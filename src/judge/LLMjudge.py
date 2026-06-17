@@ -68,58 +68,91 @@ Respond ONLY with a JSON output in this exact format, and add more issues IN THE
 }}
 """
 
-PROMPT_B = """ You are an expert radiologist comparing a CANDIDATE radiology report to a REFERENCE (ground truth) report.
 
-Count errors in the candidate report by the following categories, and classify each as clinically significant or insignificant. 
+#prompt assumes that radiologist only counts each error in 1 best-fit category- possibly incorrect assumption? few-shot prompting next. 
+PROMPT_B = """You are an expert radiologist comparing a CANDIDATE radiology report to a 
+REFERENCE (ground truth) report. The REFERENCE is correct by definition — your task is 
+only to identify where the CANDIDATE deviates from it, never to question or "correct" 
+the reference itself.
 
-BEFORE counting errors, complete this extraction step internally:
+=====================================================================
+STEP 1 — EXTRACT REFERENCE STATEMENTS (do this internally first)
+=====================================================================
+Break the REFERENCE into a numbered list of atomic clinical statements. Each statement 
+is one discrete observation: a finding, a location, a severity/extent, or an interval 
+comparison to a prior study (e.g., "remains," "again noted," "improved," "worsened," 
+"resolved," "unchanged," "new," "increased," "decreased," "previously seen," "stable").
 
-Step 1: List every phrase in the REFERENCE report that indicates an interval 
-comparison to a prior study. Comparison language includes (but is not limited 
-to): "remains," "again noted," "improved," "worsened," "resolved," "unchanged," 
-"new," "increased," "decreased," "previously seen," "stable," "interval change."
+If a single sentence contains both a finding AND a comparison (e.g., "right base 
+densities are again noted which appear improved"), treat it as ONE statement whose 
+primary character is "comparison" — not two separate statements. You will use this 
+distinction in Step 3.
 
-Step 2: For each comparison phrase identified, check whether the candidate 
-report conveys that SAME comparison (not just the same finding — the same 
-directional change). If the candidate mentions the finding but drops the 
-comparison/directionality, that is a separate omission_comparison error from 
-any omission_finding error on the same sentence.
+=====================================================================
+STEP 2 — DECISION GATE (apply before reporting any error)
+=====================================================================
+An error is only reportable if it would plausibly change what a clinician concludes 
+or does next (diagnosis, follow-up, management). Apply these exclusions strictly:
 
-Step 3: Only after completing Steps 1-2, proceed to count errors using the 
-categories below.
+- DO NOT flag omission of incidental negative findings that are not part of the 
+  standard reporting checklist for this study type (e.g., an isolated "no 
+  pneumothorax" mentioned in passing where pneumothorax is not a focus of 
+  comparison or concern).
+- DO flag omission of standard core reporting elements even when normal. For a 
+  chest x-ray, this checklist is: cardiac size, pulmonary vascularity, lungs/ 
+  pleura, mediastinum, and bones. Omitting any of these — even when the 
+  reference describes them as normal — reduces completeness and IS reportable, 
+  because every chest x-ray report is expected to address them.
+- DO NOT flag anatomic landmarks or expected post-surgical artifacts (e.g., surgical 
+  clips, suture lines, prior hardware) for descriptive wording differences — these 
+  are never pathologic regardless of how they're described.
+- DO NOT flag stylistic or phrasing differences that preserve clinical meaning.
+- DO NOT flag hedging differences UNLESS the change in certainty could plausibly 
+  alter management (e.g., "no evidence of mass" vs. "possible mass" qualifies; 
+  "densities" vs. "densities, probably improved" does not).
+- If you are unsure whether something clears this bar, do not report it. Do not 
+  generate-then-discard; simply do not generate it.
 
+=====================================================================
+STEP 3 — CLASSIFY (one category per reference statement, no overlap)
+=====================================================================
+For each atomic statement from Step 1 that survives the Step 2 gate, assign it to 
+EXACTLY ONE of the categories below — never two. Use this priority order to resolve 
+ambiguity: if a statement involves a comparison/interval-change, classify it under 
+category 5/6 (comparison), not category 1/2 (finding), even if the underlying finding 
+is also absent from the candidate. Only use omission_finding/false_prediction for 
+statements that carry no comparison language.
 
+1. false_prediction — A finding appears in the CANDIDATE with no corresponding basis 
+   in the REFERENCE (i.e., the candidate introduces something the reference never 
+   mentions, in any form).
+2. omission_finding — A non-comparison finding in the REFERENCE is entirely absent 
+   from the CANDIDATE.
+3. incorrect_location — The same finding appears in both, but the anatomic location 
+   differs in a way that changes the differential or management.
+4. incorrect_severity — The same finding appears in both, but the degree/extent 
+   differs in a way that changes the differential or management.
+5. false_comparison — The CANDIDATE states a comparison to a prior study that has no 
+   basis in the REFERENCE.
+6. omission_comparison — The REFERENCE describes an interval change or comparison to 
+   a prior study (per Step 1) that is missing from the CANDIDATE — whether the 
+   underlying finding is also omitted, mentioned without the comparison, or 
+   mentioned with a different comparison.
+7. false_uncertainty — The CANDIDATE introduces hedging not present in the REFERENCE, 
+   AND that hedging would materially change clinical confidence (see Step 2 gate).
+8. omission_uncertainty — The REFERENCE hedges a finding but the CANDIDATE states it 
+   with false certainty, AND this would materially change clinical confidence.
 
-ERROR CATEGORIES:
+=====================================================================
+EVIDENCE FIELD RULES
+=====================================================================
+- reference_evidence / candidate_evidence must each be a short verbatim excerpt from 
+  that specific report.
+- If the relevant content does not exist in a given report at all, output exactly 
+  the string "NOT PRESENT" for that field — do not paraphrase, explain, or describe 
+  the absence in any other way.
 
-1. false_prediction - False prediction of a finding- present in candidate but missing in reference. 
-2. omission_finding - Finding is present in reference but missing from candidate 
-3. incorrect_location - Finding is present but in wrong location
-4. incorrect_severity - Finding is present but to the wrong degree or extent
-5. false_comparison - Candidate report mentions a comparison to a prior study that is not present in the reference impression
-6. omission_comparison - Reference describes a change or finding from a previous study but candidate leaves it out
-7. false_uncertainty - Candidate uses hedging language that is not present in the reference
-8. omission_uncertainty - Reference uses hedging language but candidate does not. (candidate states with false uncertainty)
-
-
-Only report an error if it would plausibly affect clinical interpretation, 
-follow-up recommendations, or patient management. Do NOT report errors for:
-- Omission of normal/negative findings (e.g., "no pneumothorax," "heart size 
-  normal") unless their absence itself is clinically misleading
-- Minor wording/style differences that don't change clinical meaning
-- Hedging language differences (e.g., "may represent" vs. "represents") 
-  UNLESS the change in certainty could alter management
-If you are uncertain whether a discrepancy meets this bar, do not report it.
-
-Additionally, only flag false_uncertainty or omission_uncertainty if the change in hedging 
-materially changes how confident a clinician would be in acting on the finding 
-(e.g., "no evidence of mass" vs. "possible mass" is significant; "right base 
-densities" vs. "right base densities, probably improved" is not).
-
-After drafting your error list, review it once more and remove any error that 
-a practicing radiologist would consider too minor to mention in a clinical 
-quality review.
-
+=====================================================================
 REFERENCE REPORT:
 {ground truth: the heart size and pulmonary vascularity appear within normal limits . the left hemidiaphragm remains elevated . 
 right base densities are again noted which appear improved . previously seen left pleural effusion has resolved . 
@@ -127,15 +160,16 @@ there <unk> to be some left base opacities which may represent atelectasis . sur
 }
 
 CANDIDATE REPORT:
-
-
-{1. Continued elevation of the left hemidiaphragm.
+{
+1. Continued elevation of the left hemidiaphragm.
  2. Extensive post-op changes.
   3. Right pleural densities which may represent thickening or localized fluid.
    4. Air-fluid level below the right hemidiaphragm medially. Although this could represent air-fluid within a of bowel, a subpulmonic process is a consideration. 
    If clinically indicated, scan would better define this.}
+=====================================================================
 
-Respond ONLY with a JSON in this exact format:
+Respond ONLY with a JSON in this exact format. Do not include the Step 1 extraction 
+list in the output — use it only for your own reasoning.
 
 {{
     "error_counts": {{
@@ -147,23 +181,30 @@ Respond ONLY with a JSON in this exact format:
         "omission_comparison": <int>,
         "false_uncertainty": <int>,
         "omission_uncertainty": <int>
-    
-  }},
+    }},
     "errors": [
-    {{
-      "category": "<category>",
-      "clinically_significant": <true/false>,
-      "description": "<what the error is>",
-      "reference_evidence": "<short excerpt from reference>",
-      "candidate_evidence": "<short excerpt from candidate>"
-    }}
-  ]
+        {{
+            "category": "<category>",
+            "clinically_significant": <true/false>,
+            "description": "<what the error is>",
+            "reference_evidence": "<short excerpt from reference, or 'NOT PRESENT'>",
+            "candidate_evidence": "<short excerpt from candidate, or 'NOT PRESENT'>"
+        }}
+    ]
 }}
-
-
 """
 
 
+# {ground truth: the heart size and pulmonary vascularity appear within normal limits . the left hemidiaphragm remains elevated . 
+# right base densities are again noted which appear improved . previously seen left pleural effusion has resolved . 
+# there <unk> to be some left base opacities which may represent atelectasis . surgical clips and suture lines are noted in the mediastinum .
+# }
+
+# 1. Continued elevation of the left hemidiaphragm.
+#  2. Extensive post-op changes.
+#   3. Right pleural densities which may represent thickening or localized fluid.
+#    4. Air-fluid level below the right hemidiaphragm medially. Although this could represent air-fluid within a of bowel, a subpulmonic process is a consideration. 
+#    If clinically indicated, scan would better define this.}
 
 
 #Open TEST JSON. 
