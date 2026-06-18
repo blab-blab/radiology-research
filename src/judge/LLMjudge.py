@@ -3,25 +3,25 @@ import pandas as pd
 import json
 import pprint as pprint
 
-df = pd.read_csv(r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\done\clean_table.csv")
+# df = pd.read_csv(r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\done\clean_table.csv")
 
-inp = input("Input a row to judge: ")
-row = df.iloc[int(inp)]
+# inp = input("Input a row to judge: ")
+# row = df.iloc[int(inp)]
 
-def get_raw(row):
-    findings = len(str(row["findings"])) > 0 and str(row["findings"]).lower() != "nan"
-    impression = len(str(row["impression"])) > 0 and str(row["impression"]).lower() != "nan"
+# def get_raw(row):
+#     findings = len(str(row["findings"])) > 0 and str(row["findings"]).lower() != "nan"
+#     impression = len(str(row["impression"])) > 0 and str(row["impression"]).lower() != "nan"
     
-    if findings and impression:
-        return row["findings"] + row["impression"]
-    elif findings:
-        return row["findings"]
-    elif impression:
-        return row["impression"]
-    else:
-        return ""
+#     if findings and impression:
+#         return row["findings"] + row["impression"]
+#     elif findings:
+#         return row["findings"]
+#     elif impression:
+#         return row["impression"]
+#     else:
+#         return ""
 
-text_raw = get_raw(row) #use pandas to import this later and stuff
+# text_raw = get_raw(row) #use pandas to import this later and stuff
 
 
 PROMPT_A = """You are a professional radiologist evaluating the quality of a radiology report. Score the report on each aspect from 1-5 using the levels below, 
@@ -88,7 +88,7 @@ densities are again noted which appear improved"), treat it as ONE statement who
 primary character is "comparison" — not two separate statements. You will use this 
 distinction in Step 3.
 
-=====================================================================
+===================================================================== v
 STEP 2 — DECISION GATE (apply before reporting any error)
 =====================================================================
 An error is only reportable if it would plausibly change what a clinician concludes 
@@ -111,7 +111,7 @@ or does next (diagnosis, follow-up, management). Apply these exclusions strictly
   alter management (e.g., "no evidence of mass" vs. "possible mass" qualifies; 
   "densities" vs. "densities, probably improved" does not).
 - If you are unsure whether something clears this bar, do not report it. Do not 
-  generate-then-discard; simply do not generate it.
+  generate-then-discard; simply do not generate it. 
 
 =====================================================================
 STEP 3 — CLASSIFY (one category per reference statement, no overlap)
@@ -195,6 +195,338 @@ list in the output — use it only for your own reasoning.
 """
 
 
+
+
+PROMPT_B_FEWSHOT = """You are an expert radiologist comparing a CANDIDATE radiology report to a 
+REFERENCE (ground truth) report. The REFERENCE is correct by definition — your task is 
+only to identify where the CANDIDATE deviates from it, never to question or "correct" 
+the reference itself.
+
+Instructions:
+Generate a JSON as per the format below, classifying all possible errors in the candidate report under one of the following 8 categories:
+ 
+
+Before classifying, exclude the following — never flag them as errors:
+- Technical/quality limitations of the exam (e.g., "incompletely evaluated") are 
+  excluded everywhere they appear — whether in the reference, the candidate, or 
+  both — regardless of which anatomic structure they describe.
+- Incidental surgical or medical history mentioned only in passing (e.g., prior 
+  cholecystectomy, prior hardware) when it is not the focus of the report.
+- Isolated negative findings (e.g., "no pneumothorax," "no large effusion") are 
+  NOT core checklist items on their own, even when they fall under lungs/pleura. 
+  The checklist requires only that the candidate address the organ system in some 
+  form — a specific negative sub-finding within it is not separately reportable.
+
+
+1. false_prediction — A finding appears in the CANDIDATE with no corresponding basis 
+   in the REFERENCE (i.e., the candidate introduces something the reference never 
+   mentions, in any form).
+2. omission_finding — A non-comparison, clinically actionable finding in the 
+   REFERENCE is entirely absent from the CANDIDATE (see exclusions above).
+3. incorrect_location — The same finding appears in both, but the anatomic location 
+   differs in a way that changes the differential or management.
+4. incorrect_severity — The same finding appears in both, but the degree/extent 
+   differs in a way that changes the differential or management.
+5. false_comparison — The CANDIDATE states a comparison to a prior study that has no 
+   basis in the REFERENCE.
+6. omission_comparison — The REFERENCE describes an interval change or comparison to 
+   a prior study that is missing from the CANDIDATE. For example, the reference 
+   notes a previously seen effusion has resolved, which the candidate omits.
+7. false_uncertainty — The CANDIDATE introduces hedging not present in the REFERENCE, 
+   AND that hedging would materially change clinical confidence (see Step 2 gate).
+8. omission_uncertainty — The REFERENCE hedges a finding but the CANDIDATE states it 
+   with false certainty, AND this would materially change clinical confidence.
+ 
+=====================================================================
+EVIDENCE FIELD RULES
+=====================================================================
+- reference_evidence / candidate_evidence must each be a short verbatim excerpt from 
+  that specific report.
+- If the relevant content does not exist in a given report at all, output exactly 
+  the string "NOT PRESENT" for that field — do not paraphrase, explain, or describe 
+  the absence in any other way.
+- Do not include stylistic errors. For example, if the candidate states "no pneumothorax" and the reference states "no pneumothorax can be seen", do not flag this- this is not an error. 
+ 
+=====================================================================
+EXAMPLES
+=====================================================================
+ 
+EXAMPLE 1
+ 
+REFERENCE REPORT:
+{{normal heart size and mediastinal contours . calcified aortic xxxx . xxxx opacities 
+in the left lung xxxx atelectasis . the left lung xxxx opacities . the left lung xxxx 
+representing atelectasis versus scarring . no focal airspace consolidation . no pleural 
+effusion or pneumothorax . no acute bony abnormalities .}}
+ 
+CANDIDATE REPORT:
+{{stable bilateral interstitial opacities, could represent scarring or infiltrate . 
+ct may be helpful to further characterize .}}
+ 
+RESPONSE:
+{{
+    "error_counts": {{
+        "false_prediction": 0,
+        "omission_finding": 4,
+        "incorrect_location": 1,
+        "incorrect_severity": 0,
+        "false_comparison": 1,
+        "omission_comparison": 0,
+        "false_uncertainty": 0,
+        "omission_uncertainty": 0
+    }},
+    "errors": [
+        {{
+            "category": "omission_finding",
+            "clinically_significant": true,
+            "description": "The reference reports normal heart size and mediastinal contours, a core chest x-ray reporting element entirely absent from the candidate.",
+            "reference_evidence": "normal heart size and mediastinal contours",
+            "candidate_evidence": "NOT PRESENT"
+        }},
+        {{
+            "category": "omission_finding",
+            "clinically_significant": true,
+            "description": "The reference describes a calcified aortic finding that is entirely absent from the candidate.",
+            "reference_evidence": "calcified aortic xxxx",
+            "candidate_evidence": "NOT PRESENT"
+        }},
+        {{
+            "category": "omission_finding",
+            "clinically_significant": false,
+            "description": "The reference reports no pleural effusion or pneumothorax, which is entirely absent from the candidate.",
+            "reference_evidence": "no pleural effusion or pneumothorax",
+            "candidate_evidence": "NOT PRESENT"
+        }},
+        {{
+            "category": "omission_finding",
+            "clinically_significant": false,
+            "description": "The reference reports no acute bony abnormalities, a core chest x-ray reporting element entirely absent from the candidate.",
+            "reference_evidence": "no acute bony abnormalities",
+            "candidate_evidence": "NOT PRESENT"
+        }},
+        {{
+            "category": "incorrect_location",
+            "clinically_significant": true,
+            "description": "The reference localizes the opacities to the left lung, but the candidate describes them as bilateral, an incorrect anatomic location that changes the differential.",
+            "reference_evidence": "xxxx opacities in the left lung xxxx atelectasis . the left lung xxxx opacities",
+            "candidate_evidence": "bilateral interstitial opacities"
+        }},
+        {{
+            "category": "false_comparison",
+            "clinically_significant": true,
+            "description": "The candidate characterizes the opacities as stable, implying a comparison to a prior study, but the reference makes no such comparison.",
+            "reference_evidence": "NOT PRESENT",
+            "candidate_evidence": "stable bilateral interstitial opacities"
+        }}
+    ]
+}}
+ 
+---------------------------------------------------------------------
+ 
+EXAMPLE 2
+ 
+REFERENCE REPORT:
+{{the heart size is normal . the mediastinal contour is within normal limits . low lung 
+volumes and bronchovascular crowding . the lungs are free of any focal infiltrates . 
+there are no nodules or masses . no visible pneumothorax . no visible pleural fluid . 
+the xxxx are grossly normal . there is no visible free xxxx are grossly}}
+ 
+CANDIDATE REPORT:
+{{no acute findings .}}
+ 
+RESPONSE:
+{{
+    "error_counts": {{
+        "false_prediction": 0,
+        "omission_finding": 2,
+        "incorrect_location": 0,
+        "incorrect_severity": 0,
+        "false_comparison": 0,
+        "omission_comparison": 0,
+        "false_uncertainty": 0,
+        "omission_uncertainty": 0
+    }},
+    "errors": [
+        {{
+            "category": "omission_finding",
+            "clinically_significant": true,
+            "description": "The reference reports low lung volumes and bronchovascular crowding, a finding entirely absent from the candidate's generic summary.",
+            "reference_evidence": "low lung volumes and bronchovascular crowding",
+            "candidate_evidence": "NOT PRESENT"
+        }},
+        {{
+            "category": "omission_finding",
+            "clinically_significant": false,
+            "description": "The reference notes the absence of nodules or masses, which is entirely absent from the candidate.",
+            "reference_evidence": "there are no nodules or masses",
+            "candidate_evidence": "NOT PRESENT"
+        }}
+    ]
+}}
+ 
+---------------------------------------------------------------------
+ 
+EXAMPLE 3
+ 
+REFERENCE REPORT:
+{{heart size is normal . there is left hilar enlargement with partial opacification of 
+the left upper lobe suggestive of hilar mass with obstructive atelectasis . questionable 
+small right midlung nodule . negative for pneumothorax or pleural effusion . bony thorax 
+is unremarkable .}}
+ 
+CANDIDATE REPORT:
+{{suspected left hilar mass with obstructive atelectasis . xxxx thorax for further 
+characterization .}}
+ 
+RESPONSE:
+{{
+    "error_counts": {{
+        "false_prediction": 1,
+        "omission_finding": 5,
+        "incorrect_location": 0,
+        "incorrect_severity": 0,
+        "false_comparison": 0,
+        "omission_comparison": 0,
+        "false_uncertainty": 0,
+        "omission_uncertainty": 2
+    }},
+    "errors": [
+        {{
+            "category": "false_prediction",
+            "clinically_significant": false,
+            "description": "The candidate introduces a recommendation for further thorax imaging that has no basis in the reference.",
+            "reference_evidence": "NOT PRESENT",
+            "candidate_evidence": "xxxx thorax for further characterization"
+        }},
+        {{
+            "category": "omission_finding",
+            "clinically_significant": true,
+            "description": "The reference reports normal heart size, a core chest x-ray reporting element entirely absent from the candidate.",
+            "reference_evidence": "heart size is normal",
+            "candidate_evidence": "NOT PRESENT"
+        }},
+        {{
+            "category": "omission_finding",
+            "clinically_significant": true,
+            "description": "The reference reports left hilar enlargement, which is entirely absent from the candidate.",
+            "reference_evidence": "left hilar enlargement",
+            "candidate_evidence": "NOT PRESENT"
+        }},
+        {{
+            "category": "omission_finding",
+            "clinically_significant": true,
+            "description": "The reference reports partial opacification of the left upper lobe, which is entirely absent from the candidate.",
+            "reference_evidence": "partial opacification of the left upper lobe",
+            "candidate_evidence": "NOT PRESENT"
+        }},
+        {{
+            "category": "omission_finding",
+            "clinically_significant": true,
+            "description": "The reference reports a questionable small right midlung nodule, which is entirely absent from the candidate.",
+            "reference_evidence": "questionable small right midlung nodule",
+            "candidate_evidence": "NOT PRESENT"
+        }},
+        {{
+            "category": "omission_finding",
+            "clinically_significant": true,
+            "description": "The reference reports the bony thorax as unremarkable, a core chest x-ray reporting element entirely absent from the candidate.",
+            "reference_evidence": "bony thorax is unremarkable",
+            "candidate_evidence": "NOT PRESENT"
+        }},
+        {{
+            "category": "omission_uncertainty",
+            "clinically_significant": true,
+            "description": "The reference hedges the hilar mass with 'suggestive of' but the candidate states it as a direct suspicion without preserving the qualified nature of the reference finding.",
+            "reference_evidence": "suggestive of hilar mass with obstructive atelectasis",
+            "candidate_evidence": "suspected left hilar mass with obstructive atelectasis"
+        }},
+        {{
+            "category": "omission_uncertainty",
+            "clinically_significant": true,
+            "description": "The reference flags the right midlung nodule as questionable, but the candidate omits it entirely, losing the hedged uncertainty that would prompt follow-up.",
+            "reference_evidence": "questionable small right midlung nodule",
+            "candidate_evidence": "NOT PRESENT"
+        }}
+    ]
+}}
+ 
+---------------------------------------------------------------------
+ 
+EXAMPLE 4
+ 
+REFERENCE REPORT:
+{{the examination consists of <unk> and <unk> lateral radiographs of the chest . 
+external monitor leads the thorax . the cardiomediastinal contours are within normal 
+limits . pulmonary vascularity is within normal limits . no focal pleural or 
+pneumothorax identified . the visualized osseous structures and upper abdomen are 
+unremarkable .}}
+ 
+CANDIDATE REPORT:
+{{no evidence of acute thoracic .}}
+ 
+RESPONSE:
+{{
+    "error_counts": {{
+        "false_prediction": 0,
+        "omission_finding": 0,
+        "incorrect_location": 0,
+        "incorrect_severity": 0,
+        "false_comparison": 0,
+        "omission_comparison": 0,
+        "false_uncertainty": 0,
+        "omission_uncertainty": 0
+    }},
+    "errors": []
+}}
+ 
+=====================================================================
+NOW EVALUATE THE FOLLOWING
+=====================================================================
+ 
+REFERENCE REPORT:
+{{the cardiomediastinal silhouette is normal in size and contour . no focal pneumothorax or large pleural effusion . interval placement of right humeral incompletely evaluated . incompletely evaluated the lumbar spine fusion xxxx . xxxx cholecystectomy .
+}}
+ 
+CANDIDATE REPORT:
+{{
+Interval placement of right humeral orthopedic XXXX, incompletely evaluated. If attention is desired to this area, consider dedicated shoulder x-XXXX.
+
+}}
+ 
+=====================================================================
+ 
+Respond ONLY with a JSON in this exact format. Do not include the Step 1 extraction 
+list in the output — use it only for your own reasoning.
+ 
+{{
+    "error_counts": {{
+        "false_prediction": <int>,
+        "omission_finding": <int>,
+        "incorrect_location": <int>,
+        "incorrect_severity": <int>,
+        "false_comparison": <int>,
+        "omission_comparison": <int>,
+        "false_uncertainty": <int>,
+        "omission_uncertainty": <int>
+    }},
+    "errors": [
+        {{
+            "category": "<category>",
+            "clinically_significant": <true/false>,
+            "description": "<what the error is>",
+            "reference_evidence": "<short excerpt from reference, or 'NOT PRESENT'>",
+            "candidate_evidence": "<short excerpt from candidate, or 'NOT PRESENT'>"
+        }}
+    ]
+}}
+"""
+
+
+
+
+
+
+
 # {ground truth: the heart size and pulmonary vascularity appear within normal limits . the left hemidiaphragm remains elevated . 
 # right base densities are again noted which appear improved . previously seen left pleural effusion has resolved . 
 # there <unk> to be some left base opacities which may represent atelectasis . surgical clips and suture lines are noted in the mediastinum .
@@ -208,7 +540,7 @@ list in the output — use it only for your own reasoning.
 
 
 #Open TEST JSON. 
-with open(r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\done\569response2.json") as f:
+with open(r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\done\2631response1(b).json") as f:
     data = json.load(f)
 
 # pprint.pprint(data)
@@ -288,3 +620,72 @@ print_data(data)
 
 # 1. Continued elevation of the left hemidiaphragm. 2. Extensive post-op changes. 3. Right pleural densities which may represent thickening or localized fluid. 4. Air-fluid level below the right hemidiaphragm medially. Although this could represent air-fluid within a of bowel, a subpulmonic process is a consideration. If clinically indicated, scan would better define this.
 # ================================================================================
+
+
+
+
+#data = LLM json
+
+
+df = pd.read_csv(r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\RadEval_clinically_significant_errors.csv")
+
+pprint.pprint(df)
+
+# row = df.iloc[int(inp)]
+
+while True:
+    inp = input("Enter report_id: ")
+    
+    matches = df[df["report_id"] == int(inp)]
+    
+    if not matches.empty:
+        row = matches.iloc[0]
+        break
+    else:
+        print("ID not found. Try again.")
+
+row = row.fillna(0)
+
+# print(row)
+
+error_dict_reference = {
+    "false_prediction": row["1"],
+    "omission_finding": row["2"],
+    "incorrect_location": row["3"],
+    "incorrect_severity": row["4"],
+    "false_comparison": row["5"],
+    "omission_comparison": row["6"],
+    "false_uncertainty": row["7"],
+    "omission_uncertainty": row["8"],
+}
+
+def fix_dict(d):
+    
+    keys = list(d.keys())
+    for i in range(len(keys)):
+        if d[keys[i]] != 0:
+            d[keys[i]] = int(d[keys[i]])
+
+fix_dict(error_dict_reference)
+
+error_dict_LLM = {
+    "false_prediction": data["error_counts"]["false_prediction"],
+    "omission_finding": data["error_counts"]["omission_finding"],
+    "incorrect_location": data["error_counts"]["incorrect_location"],
+    "incorrect_severity": data["error_counts"]["incorrect_severity"],
+    "false_comparison": data["error_counts"]["false_comparison"],
+    "omission_comparison": data["error_counts"]["omission_comparison"],
+    "false_uncertainty": data["error_counts"]["false_uncertainty"],
+    "omission_uncertainty": data["error_counts"]["omission_uncertainty"],
+}
+
+
+print(error_dict_LLM)
+
+
+print(error_dict_reference)
+# for i in range(len(df)):
+#     if df[i]["report_id"] == int(inp):
+#         row = df.iloc[int(inp)]
+#     else:
+#         print("ID not found.")
