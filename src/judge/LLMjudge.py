@@ -1,9 +1,10 @@
 import anthropic
 import pandas as pd
 import json
-from sklearn.metrics import mean_absolute_error, mean_squared_error
+from sklearn.metrics import mean_absolute_error, mean_squared_error, roc_auc_score, f1_score
 import pprint as pprint
 from scipy.stats import spearmanr
+import os
 
 # df = pd.read_csv(r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\done\clean_table.csv")
 
@@ -486,12 +487,14 @@ NOW EVALUATE THE FOLLOWING
 =====================================================================
  
 REFERENCE REPORT:
-{{the cardiomediastinal silhouette is normal in size and contour . no focal pneumothorax or large pleural effusion . interval placement of right humeral incompletely evaluated . incompletely evaluated the lumbar spine fusion xxxx . xxxx cholecystectomy .
+{{the cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size . there is airspace opacity in the posterior left lower lobe . there is focal opacity in the right upper lobe which suggests scar granulomatous calcification . there is no pneumothorax or pleural effusion .
 }}
  
 CANDIDATE REPORT:
 {{
-Interval placement of right humeral orthopedic XXXX, incompletely evaluated. If attention is desired to this area, consider dedicated shoulder x-XXXX.
+1. Patchy left lower lobe airspace disease, concerning for pneumonia. 2. Right upper lobe opacity, favoring scarring and/or granulomas. .
+
+
 
 }}
  
@@ -542,51 +545,51 @@ list in the output — use it only for your own reasoning.
 
 
 #Open TEST JSON. 
-with open(r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\done\2631response1(b).json") as f:
-    data = json.load(f)
+# with open(r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\jsons\1117response(b).json") as f:
+#     data = json.load(f)
 
-# pprint.pprint(data)
+# # pprint.pprint(data)
 
 
-def print_data(data):
-    print("="*60)
-    print("\n")
-    print("ERROR COUNTS")
-    print("\n")
-    print("="*60)
+# def print_data(data):
+#     print("="*60)
+#     print("\n")
+#     print("ERROR COUNTS")
+#     print("\n")
+#     print("="*60)
 
-    for category_name in data["error_counts"]:
-        count_value = data["error_counts"][category_name]
+#     for category_name in data["error_counts"]:
+#         count_value = data["error_counts"][category_name]
         
-        title = category_name.split("_")
-        upper = []
-        for word in title:
-            upper.append(word.upper())
+#         title = category_name.split("_")
+#         upper = []
+#         for word in title:
+#             upper.append(word.upper())
         
-        format_title = ""
-        for i in range(len(upper)):
-            if i > 0:
-                format_title = format_title + " "
-            format_title = format_title + upper[i]
+#         format_title = ""
+#         for i in range(len(upper)):
+#             if i > 0:
+#                 format_title = format_title + " "
+#             format_title = format_title + upper[i]
         
-        print(format_title + " --- " + str(count_value))
+#         print(format_title + " --- " + str(count_value))
 
-    print("="*60)
-    print("\n")
-    print("EXPLICIT ERRORS")
-    print("\n")
-    print("="*60)
+#     print("="*60)
+#     print("\n")
+#     print("EXPLICIT ERRORS")
+#     print("\n")
+#     print("="*60)
 
-    error_number = 1
-    for err in data["errors"]:
-        print("ERROR #" + str(error_number))
-        print("CATEGORY: " + err["category"])
-        print("CANDIDATE EVIDENCE: " + err["candidate_evidence"])
-        print("CLINICALLY SIGNIFICANT: " + str(err["clinically_significant"]))
-        print("DESCRIPTION: " + err["description"])
-        print("REFERENCE EVIDENCE: " + err["reference_evidence"])
-        print("")
-        error_number = error_number + 1
+#     error_number = 1
+#     for err in data["errors"]:
+#         print("ERROR #" + str(error_number))
+#         print("CATEGORY: " + err["category"])
+#         print("CANDIDATE EVIDENCE: " + err["candidate_evidence"])
+#         print("CLINICALLY SIGNIFICANT: " + str(err["clinically_significant"]))
+#         print("DESCRIPTION: " + err["description"])
+#         print("REFERENCE EVIDENCE: " + err["reference_evidence"])
+#         print("")
+#         error_number = error_number + 1
 
 
 # print_data(data)
@@ -689,43 +692,140 @@ pprint.pprint(error_dict_LLM)
 
 
 
-keys = list(error_dict_LLM.keys())
+def get_values(error_dict_LLM, error_dict_reference):
+    keys = list(error_dict_LLM.keys())
 
-llm_values = []
-for k in keys:
-    llm_values.append(error_dict_LLM[k])
+    llm_values = []
+    for k in keys:
+        llm_values.append(error_dict_LLM[k])
 
-ref_values = []
-for k in keys:
-    ref_values.append(error_dict_reference[k])
+    ref_values = []
+    for k in keys:
+        ref_values.append(error_dict_reference[k])
 
-
-correlation, p_value = spearmanr(llm_values, ref_values)
-
-mae = mean_absolute_error(ref_values, llm_values)
-rmse = mean_squared_error(ref_values, llm_values) ** 0.5
+    return llm_values, ref_values
 
 
+def get_spearman(llm_values, ref_values):
+    correlation, p_value = spearmanr(llm_values, ref_values)
+    return correlation, p_value
+
+
+def get_mae(llm_values, ref_values):
+    mae = mean_absolute_error(ref_values, llm_values)
+    return mae
+
+
+def get_rmse(llm_values, ref_values):
+    rmse = mean_squared_error(ref_values, llm_values) ** 0.5
+    return rmse
+
+def get_llm_sig_count(data):
+    llm_sig_count = 0
+    llm_label = 0
+    for e in data["errors"]:
+        if e["clinically_significant"]:
+            llm_sig_count = llm_sig_count + 1
+    if llm_sig_count > 0:
+        llm_label = 1
+    else:
+        llm_label = 0
+
+    return llm_sig_count,llm_label
 
 
 
-print(f"Spearman correlation: {round(correlation,2)}")
+
+def get_ground_truth_label(error_dict_reference):
+    total = sum(error_dict_reference.values())
+
+    if total > 0:
+        gt_label = 1
+    else:
+        gt_label = 0
+
+    return gt_label
+
+def get_ground_truth_dict(row):
+    error_dict_reference = {
+        "false_prediction": row["1"],
+        "omission_finding": row["2"],
+        "incorrect_location": row["3"],
+        "incorrect_severity": row["4"],
+        "false_comparison": row["5"],
+        "omission_comparison": row["6"],
+        "false_uncertainty": row["7"],
+        "omission_uncertainty": row["8"],
+    }
+    return error_dict_reference
+    
+def build_y_true_y_score(df, json_folder):
+    y_true = []
+    y_score = []
+
+    for report_id in df["report_id"]:
+        json_path = os.path.join(json_folder, f"{report_id}response(b).json")
+
+        if not os.path.exists(json_path):
+            continue
+
+        row = df[df["report_id"] == report_id].iloc[0]
+        row = row.fillna(0)
+
+        error_dict_reference = get_ground_truth_dict(row)
+        gt_label = get_ground_truth_label(error_dict_reference)
+
+        with open(json_path) as f:
+            data = json.load(f)
+
+        llm_sig_count, llm_label = get_llm_sig_count(data)
+
+        y_true.append(gt_label)
+        y_score.append(llm_sig_count)
+
+    return y_true, y_score
+
+def get_auroc(y_true, y_score):
+    auroc = roc_auc_score(y_true, y_score)
+    return auroc
+
+
+def get_f1(y_true, y_score, threshold=0):
+    y_pred = []
+    for s in y_score:
+        if s > threshold:
+            y_pred.append(1)
+        else:
+            y_pred.append(0)
+
+    f1 = f1_score(y_true, y_pred)
+    return f1
+    
+
+
+llm_values,ref_values = get_values(error_dict_LLM,error_dict_reference)
+
+spearman,p_value = get_spearman(llm_values,ref_values)
+
+mae,rmse = get_mae(llm_values,ref_values),get_rmse(llm_values,ref_values)
+
+llm_sig_count,llm_label = get_llm_sig_count(data)
+
+y_true, y_score = build_y_true_y_score(df, r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\jsons")
+
+auroc = get_auroc(y_true, y_score)
+print(y_score)  
+print(y_true)
+f1 = get_f1(y_true, y_score)
+
+
+
+print(f"Spearman correlation: {round(spearman,2)}")
 print(f"P: {round(p_value,2)}")
 print(f"MAE: {mae}")
 print(f"RMSE: {rmse}")
-
-
-llm_sig_count = 0 
-llm_label = 0                      
-for e in data["errors"]:               
-    if e["clinically_significant"]:  
-        llm_sig_count = llm_sig_count + 1 
-
-if llm_sig_count > 0:
-    llm_label = 1
-else:
-    llm_label = 0
-
+print(f"AUROC: {auroc}")
+print(f"F1: {f1}")
 
 
 
