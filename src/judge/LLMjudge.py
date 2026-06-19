@@ -1,7 +1,9 @@
 import anthropic
 import pandas as pd
 import json
+from sklearn.metrics import mean_absolute_error, mean_squared_error
 import pprint as pprint
+from scipy.stats import spearmanr
 
 # df = pd.read_csv(r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\done\clean_table.csv")
 
@@ -587,7 +589,7 @@ def print_data(data):
         error_number = error_number + 1
 
 
-print_data(data)
+# print_data(data)
 # report_id:
 
 # 569
@@ -629,7 +631,7 @@ print_data(data)
 
 df = pd.read_csv(r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\RadEval_clinically_significant_errors.csv")
 
-pprint.pprint(df)
+# pprint.pprint(df)
 
 # row = df.iloc[int(inp)]
 
@@ -680,12 +682,58 @@ error_dict_LLM = {
 }
 
 
-print(error_dict_LLM)
+pprint.pprint(error_dict_reference)
+
+pprint.pprint(error_dict_LLM)
 
 
-print(error_dict_reference)
+
+
+keys = list(error_dict_LLM.keys())
+
+llm_values = []
+for k in keys:
+    llm_values.append(error_dict_LLM[k])
+
+ref_values = []
+for k in keys:
+    ref_values.append(error_dict_reference[k])
+
+
+correlation, p_value = spearmanr(llm_values, ref_values)
+
+mae = mean_absolute_error(ref_values, llm_values)
+rmse = mean_squared_error(ref_values, llm_values) ** 0.5
+
+
+
+
+
+print(f"Spearman correlation: {round(correlation,2)}")
+print(f"P: {round(p_value,2)}")
+print(f"MAE: {mae}")
+print(f"RMSE: {rmse}")
+
+
+llm_sig_count = 0 
+llm_label = 0                      
+for e in data["errors"]:               
+    if e["clinically_significant"]:  
+        llm_sig_count = llm_sig_count + 1 
+
+if llm_sig_count > 0:
+    llm_label = 1
+else:
+    llm_label = 0
+
+
+
+
+
 # for i in range(len(df)):
 #     if df[i]["report_id"] == int(inp):
 #         row = df.iloc[int(inp)]
 #     else:
 #         print("ID not found.")
+
+
