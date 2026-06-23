@@ -110,6 +110,7 @@ of an agreed-upon finding, not an invented finding — even though the reference
 itself does not characterize the nodule's etiology. Reserve false_prediction for
 findings, structures, anatomic regions, or recommendations with no basis in the
 reference at all.
+
 omission_finding — A non-comparison, clinically actionable finding in the
 REFERENCE is entirely absent from the CANDIDATE (see exclusions above).
 IMPORTANT: This includes cases where the candidate restates a finding the
@@ -119,6 +120,7 @@ nodule follow-up intervals depend on size). A finding stripped of its stated
 measurement is not the "same" finding for checklist purposes; the missing
 measurement is itself a reportable omission_finding, separate from whether the
 finding's existence was otherwise preserved.
+
 incorrect_location — The same finding appears in both, but the anatomic location
 differs in a way that changes the differential or management.
 IMPORTANT: Do not flag the omission of a sub-segment qualifier (e.g., "posterior,"
@@ -126,13 +128,16 @@ IMPORTANT: Do not flag the omission of a sub-segment qualifier (e.g., "posterior
 distinction materially changes the differential or management (e.g., RUL vs. RLL
 does; "posterior LLL" vs. "LLL" on a plain film generally does not, given the
 inherent limits of plain-film sub-segmental localization).
+
 incorrect_severity — The same finding appears in both, but the degree/extent
 differs in a way that changes the differential or management.
 false_comparison — The CANDIDATE states a comparison to a prior study that has no
 basis in the REFERENCE.
+
 omission_comparison — The REFERENCE describes an interval change or comparison to
 a prior study that is missing from the CANDIDATE. For example, the reference
 notes a previously seen effusion has resolved, which the candidate omits.
+
 false_uncertainty — The CANDIDATE introduces hedging not present in the REFERENCE,
 AND that hedging would materially change clinical confidence.
 IMPORTANT: false_uncertainty requires a genuinely weaker epistemic claim — e.g.,
@@ -140,6 +145,7 @@ the candidate uses "cannot exclude," "possible," or "may represent" where the
 reference states a finding directly or with higher confidence. Synonym-level
 variation in hedging language does NOT qualify. For example, "favoring X" vs.
 "suggests X" are semantically equivalent hedges — do not flag this as an error.
+
 omission_uncertainty — The REFERENCE hedges a finding but the CANDIDATE states it
 with false certainty, AND this would materially change clinical confidence.
 
@@ -150,11 +156,11 @@ reference that a radiologist would still note on careful review, but that are
 unlikely to change management or patient outcome (e.g., omitting a small incidental
 calcified granuloma). Clinically significant errors are deviations that could
 plausibly affect diagnosis, workup, or treatment. Always classify and report BOTH
-significant and insignificant errors — do not discard an error just because it is
+significant and insignificant errors- do not discard an error just because it is
 minor; mark it "clinically_significant": false instead.
 
-=====================================================================
-SENIOR RADIOLOGIST GATE
+====================================================================
+GATE: 
 
 Before classifying any error, ask: would a senior radiologist reviewing both reports
 side-by-side flag this as a reportable deviation, or would they consider the two
@@ -168,11 +174,11 @@ EVIDENCE FIELD RULES
 reference_evidence / candidate_evidence must each be a short verbatim excerpt from
 that specific report.
 If the relevant content does not exist in a given report at all, output exactly
-the string "NOT PRESENT" for that field — do not paraphrase, explain, or describe
+the string "NOT PRESENT" for that field- do not paraphrase, explain, or describe
 the absence in any other way.
 Do not include stylistic errors. For example, if the candidate states "no
 pneumothorax" and the reference states "no pneumothorax can be seen," do not flag
-this — this is not an error.
+this; this is not an error.
 
 
 =====================================================================
@@ -299,7 +305,7 @@ RESPONSE:
 {{
 "error_counts": {{
 "false_prediction": 1,
-"omission_finding": 2,
+"omission_finding": 5,
 "incorrect_location": 0,
 "incorrect_severity": 0,
 "false_comparison": 0,
@@ -310,7 +316,7 @@ RESPONSE:
 "errors": [
 {{
 "category": "false_prediction",
-"clinically_significant": false,
+"clinically_significant": true,
 "description": "The candidate introduces a recommendation for further thorax imaging that has no basis in the reference.",
 "reference_evidence": "NOT PRESENT",
 "candidate_evidence": "xxxx thorax for further characterization"
@@ -318,21 +324,42 @@ RESPONSE:
 {{
 "category": "omission_finding",
 "clinically_significant": true,
-"description": "The reference reports left hilar enlargement, which is entirely absent from the candidate.",
+"description": "The reference reports left hilar enlargement as a discrete radiographic sign; the candidate jumps straight to the inferred mass without ever stating the underlying enlargement, so this finding is entirely absent.",
 "reference_evidence": "left hilar enlargement",
 "candidate_evidence": "NOT PRESENT"
 }},
 {{
 "category": "omission_finding",
 "clinically_significant": true,
-"description": "The reference reports a questionable small right midlung nodule, which is entirely absent from the candidate.",
+"description": "The reference reports partial opacification of the left upper lobe, a separate radiographic finding contributing to the mass impression, which is entirely absent from the candidate.",
+"reference_evidence": "partial opacification of the left upper lobe",
+"candidate_evidence": "NOT PRESENT"
+}},
+{{
+"category": "omission_finding",
+"clinically_significant": true,
+"description": "The reference reports a right midlung nodule, which is entirely absent from the candidate.",
 "reference_evidence": "questionable small right midlung nodule",
+"candidate_evidence": "NOT PRESENT"
+}},
+{{
+"category": "omission_finding",
+"clinically_significant": true,
+"description": "Beyond the nodule's existence, the reference specifies its size as small, a quantitative detail that drives follow-up interval decisions; this detail is also entirely absent from the candidate.",
+"reference_evidence": "small",
+"candidate_evidence": "NOT PRESENT"
+}},
+{{
+"category": "omission_finding",
+"clinically_significant": true,
+"description": "The reference also localizes the nodule to the right midlung, a detail needed to direct any follow-up correlation; this location is entirely absent from the candidate.",
+"reference_evidence": "right midlung",
 "candidate_evidence": "NOT PRESENT"
 }},
 {{
 "category": "omission_uncertainty",
 "clinically_significant": true,
-"description": "The reference hedges the hilar mass with 'suggestive of' but the candidate states it as a direct suspicion without preserving the qualified nature of the reference finding.",
+"description": "The reference hedges the hilar mass impression with 'suggestive of,' built explicitly from the enlargement and opacification findings; the candidate drops that basis and states the mass as a primary 'suspected' finding without preserving the qualified nature of the reference's impression.",
 "reference_evidence": "suggestive of hilar mass with obstructive atelectasis",
 "candidate_evidence": "suspected left hilar mass with obstructive atelectasis"
 }},
@@ -349,7 +376,6 @@ RESPONSE:
 NOTE: The reference's "heart size is normal" and "bony thorax is unremarkable" are
 NOT flagged here, since affirmative normal-limits statements fall under the same
 exclusion as isolated negative findings.
-
 
 EXAMPLE 4
 
@@ -391,13 +417,14 @@ RESPONSE:
 NOW EVALUATE THE FOLLOWING
 
 REFERENCE REPORT (GROUND-TRUTH):
-{{stable enlarged cardiac silhouette . persistent bilateral lower lobe airspace not significantly xxxx compared to prior
- . no pleural effusion or pneumothorax . no acute bony abnormality .
+{{the lungs are clear bilaterally . no evidence of focal or pleural effusion . cardiomediastinal silhouette is unremarkable . visualized osseous structures of the thorax are without acute abnormality .
 
 }}
 
 CANDIDATE REPORT:
-{{No significant change compared to prior. Bibasilar airspace disease may represent infection or mild edema.
+{{No acute cardiopulmonary abnormality.
+
+
 
 
 }}
@@ -646,6 +673,142 @@ else:
     llm_dict_for_stats = llm_dict_sig_only     
 
 
+
+def analyze_counting_bias(df_sig, df_insig, json_folder, include_insignificant_errors):
+    import numpy as np
+    from scipy import stats
+
+    error_categories = [
+        "false_prediction",
+        "omission_finding",
+        "incorrect_location",
+        "incorrect_severity",
+        "false_comparison",
+        "omission_comparison",
+        "false_uncertainty",
+        "omission_uncertainty"
+    ]
+
+    
+   
+    diffs_by_category = {}
+    for category in error_categories:
+        diffs_by_category[category] = []
+
+    total_llm_counts = []
+    total_ref_counts  = []
+
+  
+    for report_id in df_sig["report_id"]:
+        json_path = os.path.join(json_folder, f"{report_id}response(b).json")
+        if not os.path.exists(json_path):
+            continue
+
+        row_sig   = get_row(df_sig,   report_id)
+        row_insig = get_row(df_insig, report_id)
+
+        if row_sig is None:
+            continue
+
+        error_dict_sig = build_error_dict_from_row(row_sig)
+
+        if row_insig is not None:
+            error_dict_insig = build_error_dict_from_row(row_insig)
+        else:
+            error_dict_insig = {k: 0 for k in error_dict_sig} #if not, all insig = 0
+
+        error_dict_combined = combine_error_dicts(error_dict_sig, error_dict_insig)
+        with open(json_path) as f:
+            data = json.load(f)
+
+
+        if include_insignificant_errors:
+            ref_dict  = error_dict_combined
+            llm_dict = build_llm_error_dict_all(data)
+        else:
+            ref_dict  = error_dict_sig
+            llm_dict = build_llm_error_dict_sig_only(data)
+
+
+        ref_total  = sum(ref_dict.values())
+        llm_total = sum(llm_dict.values())
+
+        total_ref_counts.append(ref_total)
+        total_llm_counts.append(llm_total)
+
+        #diff by cat
+        for category in error_categories:
+            llm_category_count = llm_dict[category]
+            ref_category_count  = ref_dict[category]
+            diff = llm_category_count - ref_category_count
+            diffs_by_category[category].append(diff)
+
+#numpy
+    total_llm_counts = np.array(total_llm_counts)
+    total_ref_counts  = np.array(total_ref_counts)
+
+
+    # Positive = LLM over counted, negative = LLM under counted
+    signed_diffs = total_llm_counts - total_ref_counts
+
+    #t-test?
+    t_stat, p_value = stats.ttest_1samp(signed_diffs, popmean=0)
+
+#overall
+    print("\n" + "=" * 60)
+    print("LLM COUNTING BIAS ANALYSIS")
+    print("=" * 60)
+
+    num_reports   = len(signed_diffs)
+    mean_bias     = np.mean(signed_diffs)
+    median_bias   = np.median(signed_diffs)
+    std_bias      = np.std(signed_diffs)
+
+    num_over      = np.sum(signed_diffs > 0)
+    num_under     = np.sum(signed_diffs < 0)
+    num_exact     = np.sum(signed_diffs == 0)
+
+    pct_over      = (num_over  / num_reports) * 100
+    pct_under     = (num_under / num_reports) * 100
+    pct_exact     = (num_exact / num_reports) * 100
+
+    print(f"  Reports evaluated       : {num_reports}")
+    print(f"  Mean bias (LLM - GT)    : {mean_bias}  (+ = overcount, - = undercount)")
+    print(f"  Median bias             : {median_bias}")
+    print(f"  Std of bias             : {std_bias}")
+    print(f"  % reports over-counted  : {pct_over}%")
+    print(f"  % reports under-counted : {pct_under}%")
+    print(f"  % reports exact match   : {pct_exact}%")
+    print(f"  t-test vs. zero bias    : t = {t_stat},  p = {p_value}")
+
+#per cat
+    print("\n" + "=" * 60)
+    print("BIAS BY ERROR CATEGORY")
+    print("=" * 60)
+
+    for category in error_categories:
+
+        diffs = np.array(diffs_by_category[category])
+
+        num_over_cat   = np.sum(diffs > 0)
+        num_under_cat  = np.sum(diffs < 0)
+        num_exact_cat  = np.sum(diffs == 0)
+        total_cat      = len(diffs)
+
+        pct_over_cat   = (num_over_cat  / total_cat) * 100
+        pct_under_cat  = (num_under_cat / total_cat) * 100
+        pct_exact_cat  = (num_exact_cat / total_cat) * 100
+        mean_bias_cat  = np.mean(diffs)
+
+        label = " ".join(word.upper() for word in category.split("_")) #join each word (made uppercase) for words in category, split by "_", with " "
+
+        print(f"  {label}  mean bias = {mean_bias_cat}    "
+              f"over = {pct_over_cat}%    "
+              f"exact = {pct_exact_cat}%    "
+              f"under = {pct_under_cat}%")
+
+
+
 # print("\nGround truth (sig only):")
 # pprint.pprint(error_dict_sig)
 
@@ -678,7 +841,7 @@ print(f"MAE:                  {mae}")
 print(f"RMSE:                 {rmse}")
 print(f"\nAUROC (sig only):     {auroc}")
 print(f"F1    (sig only):     {f1}")
-
+analyze_counting_bias(df_sig, df_insig, JSON_FOLDER, INCLUDE_INSIGNIFICANT_ERRORS)
 
 
 #questions:
@@ -686,3 +849,12 @@ print(f"F1    (sig only):     {f1}")
 #ask about the specificity and depth of nonllmjudge
 #is there anywhere to find the annotations of the ground truth reports, not just the numbers?
 #more specific guidelines for "clinically_significant"
+
+#NEXT: Run more prompts, and then do error analysis: where the LLM judge systematically over/under-counts.
+#
+#
+#ASK ABOUT THIS: 
+#  * Temperature = 0
+#  * Optional: multiple independent runs + majority/median aggregation for robustness
+#
+
