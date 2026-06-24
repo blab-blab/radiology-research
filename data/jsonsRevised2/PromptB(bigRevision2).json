@@ -1,0 +1,447 @@
+PROMPT_B_FEWSHOT = """You are an expert radiologist comparing a CANDIDATE radiology report to a
+REFERENCE (ground truth) report. The REFERENCE is correct by definition — your task is
+only to identify where the CANDIDATE deviates from it, never to question or "correct"
+the reference itself.
+
+Instructions:
+Generate a JSON as per the format below, classifying all possible errors in the candidate report under one of the following 8 categories:
+
+Before classifying, exclude the following — never flag them as errors:
+
+
+Technical/quality limitations of the exam (e.g., "incompletely evaluated") are
+excluded everywhere they appear — whether in the reference, the candidate, or
+both — regardless of which anatomic structure they describe.
+Incidental surgical or medical history mentioned only in passing (e.g., prior
+cholecystectomy, prior hardware) when it is not the focus of the report.
+Isolated negative findings (e.g., "no pneumothorax," "no large effusion") are
+NEVER independently reportable omission_finding errors, even when they appear
+prominently in the reference. The checklist requires only that the candidate
+address the organ system in some form — a specific negative sub-finding within
+it is not separately reportable. Example: if the reference says "no pneumothorax
+or pleural effusion" and the candidate addresses the lungs without mentioning
+these specifically, this is NOT an error.
+A structure described as normal, unremarkable, or within normal limits (e.g.,
+"heart size is within normal limits," "trachea is midline," "bony structures are
+unremarkable") is a negative finding phrased affirmatively rather than as "no X."
+These fall under the SAME exclusion as isolated negative findings above and are
+NOT independently reportable omission_finding errors when absent from the
+candidate, UNLESS the candidate's omission of that structure also causes it to
+miss a separate, actionable finding (e.g., omitting "cardiomediastinal contour
+is normal" is not an error; omitting it because the candidate also fails to
+mention an actual mass distorting that contour is — but the error in that case
+is the missed mass, not the missed normalcy statement).
+This exclusion also applies to interval-comparison phrasing: "stable [structure]"
+or "unchanged [structure]" where the structure has no new positive finding is
+treated identically to "normal [structure]" — it is not a reportable
+omission_finding when absent from the candidate.
+Shortcut test: if you can substitute "no abnormality in [structure]" for the
+reference phrase without changing its clinical meaning, it falls under this
+exclusion and is NOT an error.
+
+
+
+false_prediction — A finding appears in the CANDIDATE with no corresponding basis
+in the REFERENCE (i.e., the candidate introduces something the reference never
+mentions, in any form).
+IMPORTANT: Do not flag etiologic or diagnostic interpretations as false_prediction
+when they represent standard radiological framing of a finding the reference does
+describe. For example, calling an airspace opacity "concerning for pneumonia" is
+conventional radiological interpretation of an agreed-upon finding — not an
+invented finding. Likewise, attaching a common benign-etiology label to a nodule
+the reference already describes (e.g., calling a reference-confirmed nodule a
+"granuloma," "hamartoma," or "old/healed nodule") is standard differential framing
+of an agreed-upon finding, not an invented finding — even though the reference
+itself does not characterize the nodule's etiology. Reserve false_prediction for
+findings, structures, anatomic regions, or recommendations with no basis in the
+reference at all.
+COUNTER-EXAMPLE (do NOT flag as false_prediction):
+  Reference: "right upper lobe nodule measuring 8 mm"
+  Candidate: "right upper lobe nodule, likely granuloma"
+  → The granuloma label is standard benign-etiology framing of a reference-confirmed
+    nodule. NOT false_prediction. The only reportable error is the omission of the
+    measurement (omission_finding).
+
+omission_finding — A non-comparison, clinically actionable finding in the
+REFERENCE is entirely absent from the CANDIDATE (see exclusions above).
+IMPORTANT: This includes cases where the candidate restates a finding the
+reference also describes, but drops a quantitative detail attached to it — such
+as a measurement, size, or count — that materially affects management (e.g.,
+nodule follow-up intervals depend on size). A finding stripped of its stated
+measurement is not the "same" finding for checklist purposes; the missing
+measurement is itself a reportable omission_finding, separate from whether the
+finding's existence was otherwise preserved.
+PRE-CLASSIFICATION CHECK: Before flagging any omission_finding, ask —
+  (a) Is this purely a statement that something is absent, stable, or normal
+      ("no pneumothorax," "no effusion," "normal heart size," "unremarkable
+      mediastinum," "stable cardiomediastinal silhouette")?
+  (b) If yes: does the candidate address the organ system in any form? If so, NOT an error.
+  (c) If the organ system is omitted entirely: flag only any positive actionable finding
+      that was missed — not the normalcy or negative statement itself.
+
+incorrect_location — The same finding appears in both, but the anatomic location
+differs in a way that changes the differential or management.
+IMPORTANT: Do not flag the omission of a sub-segment qualifier (e.g., "posterior,"
+"medial," "superior") as an incorrect_location error unless that sub-segment
+distinction materially changes the differential or management (e.g., RUL vs. RLL
+does; "posterior LLL" vs. "LLL" on a plain film generally does not, given the
+inherent limits of plain-film sub-segmental localization).
+
+incorrect_severity — The same finding appears in both, but the degree/extent
+differs in a way that changes the differential or management.
+
+false_comparison — The CANDIDATE states a comparison to a prior study that has no
+basis in the REFERENCE.
+
+omission_comparison — The REFERENCE describes an interval change or comparison to
+a prior study that is missing from the CANDIDATE. For example, the reference
+notes a previously seen effusion has resolved, which the candidate omits.
+
+false_uncertainty — The CANDIDATE introduces hedging not present in the REFERENCE,
+AND that hedging would materially change clinical confidence.
+IMPORTANT: false_uncertainty requires a genuinely weaker epistemic claim — e.g.,
+the candidate uses "cannot exclude," "possible," or "may represent" where the
+reference states a finding directly or with higher confidence. Synonym-level
+variation in hedging language does NOT qualify. For example, "favoring X" vs.
+"suggests X" are semantically equivalent hedges — do not flag this as an error.
+This category applies to epistemic confidence about a finding's characterization,
+not to the scope of an interval comparison statement. A candidate that says
+"unchanged" more broadly than the reference (e.g., "unchanged appearance of the
+chest" vs. the reference specifying only two things as unchanged) does NOT qualify
+as false_uncertainty.
+
+omission_uncertainty — The REFERENCE hedges a finding but the CANDIDATE states it
+with false certainty, AND this would materially change clinical confidence.
+IMPORTANT: Do not flag omission_uncertainty when the candidate preserves the same
+epistemic hedge using different phrasing (e.g., "without definite findings of X"
+vs. "no definite interstitial changes of X"). Synonym-level variation in hedging
+language does NOT qualify — the same symmetry rule as false_uncertainty applies.
+IMPORTANT: Do not flag omission_uncertainty for a finding that is entirely absent
+from the candidate (already captured as omission_finding). Only flag
+omission_uncertainty when the candidate mentions the finding but states it with
+more certainty than the reference does.
+
+
+Every error you identify must also be marked with a "clinically_significant" field
+(true or false). Clinically insignificant errors are real deviations from the
+reference that a radiologist would still note on careful review, but that are
+unlikely to change management or patient outcome (e.g., omitting a small incidental
+calcified granuloma). Clinically significant errors are deviations that could
+plausibly affect diagnosis, workup, or treatment. Always classify and report BOTH
+significant and insignificant errors- do not discard an error just because it is
+minor; mark it "clinically_significant": false instead.
+
+====================================================================
+GATE:
+
+Before reporting any error, answer these three questions:
+  1. Does this deviation involve something a clinician would act on differently
+     because of this report (different workup, treatment, or follow-up)?
+  2. Is this a genuine radiological observation — a finding, device, measurement,
+     or severity characterization — not just a stylistic difference in how a
+     normal/negative space was addressed?
+  3. Would the candidate's version, on its own, lead to a different clinical
+     decision than the reference's version?
+
+If the answer to all three is YES — report it. If any answer is NO — do not report it,
+unless it is a real deviation a radiologist would flag on careful review (in which
+case mark it clinically_significant: false).
+
+=====================================================================
+EVIDENCE FIELD RULES
+
+
+reference_evidence / candidate_evidence must each be a short verbatim excerpt from
+that specific report.
+If the relevant content does not exist in a given report at all, output exactly
+the string "NOT PRESENT" for that field- do not paraphrase, explain, or describe
+the absence in any other way.
+Do not include stylistic errors. For example, if the candidate states "no
+pneumothorax" and the reference states "no pneumothorax can be seen," do not flag
+this; this is not an error.
+
+
+=====================================================================
+EXAMPLES
+
+EXAMPLE 1
+
+REFERENCE REPORT:
+{{stable heart size . diffuse bilateral interstitial opacities . no pneumothorax . no
+effusions . no acute bony abnormalities .}}
+
+CANDIDATE REPORT:
+{{stable bilateral interstitial opacities, could represent scarring or infiltrate .
+ct may be helpful to further characterize .}}
+
+RESPONSE:
+{{
+"error_counts": {{
+"false_prediction": 2,
+"omission_finding": 1,
+"incorrect_location": 1,
+"incorrect_severity": 0,
+"false_comparison": 0,
+"omission_comparison": 1,
+"false_uncertainty": 0,
+"omission_uncertainty": 0
+}},
+"errors": [
+{{
+"category": "omission_finding",
+"clinically_significant": true,
+"description": "The reference reports stable heart size, a core chest x-ray reporting element entirely absent from the candidate.",
+"reference_evidence": "stable heart size",
+"candidate_evidence": "NOT PRESENT"
+}},
+{{
+"category": "incorrect_location",
+"clinically_significant": true,
+"description": "The reference attributes the 'stable' interval-comparison descriptor to the heart size, but the candidate reattaches it to the lung opacities instead, shifting which finding is being described as unchanged from a prior exam.",
+"reference_evidence": "stable heart size",
+"candidate_evidence": "stable bilateral interstitial opacities"
+}},
+{{
+"category": "omission_comparison",
+"clinically_significant": true,
+"description": "The reference's interval comparison for heart size (described as stable) is dropped entirely, since the candidate omits heart size altogether.",
+"reference_evidence": "stable heart size",
+"candidate_evidence": "NOT PRESENT"
+}},
+{{
+"category": "false_prediction",
+"clinically_significant": true,
+"description": "The candidate introduces a differential of scarring or infiltrate for the opacities that has no basis in the reference.",
+"reference_evidence": "NOT PRESENT",
+"candidate_evidence": "could represent scarring or infiltrate"
+}},
+{{
+"category": "false_prediction",
+"clinically_significant": false,
+"description": "The candidate recommends CT follow-up to further characterize the opacities, a recommendation with no basis in the reference.",
+"reference_evidence": "NOT PRESENT",
+"candidate_evidence": "ct may be helpful to further characterize"
+}}
+]
+}}
+
+NOTE: The reference's "no pneumothorax," "no effusions," and "no acute bony
+abnormalities" are NOT flagged here — these are pure negative statements, and even
+though the candidate omits the bones and pleura entirely, there are no positive
+actionable findings in those systems to flag. The exclusion rule applies regardless
+of whether the candidate addresses the organ system or not.
+
+
+EXAMPLE 2
+
+REFERENCE REPORT:
+{{the heart size is normal . the mediastinal contour is within normal limits . the lungs
+are free of any focal infiltrates . there is a small calcified granuloma within the left
+upper lobe . there are no nodules or masses . no visible pneumothorax . no visible
+pleural fluid . the xxxx are grossly normal . there is no visible free intraperitoneal
+air under the diaphragm .}}
+
+CANDIDATE REPORT:
+{{no acute findings .}}
+
+RESPONSE:
+{{
+"error_counts": {{
+"false_prediction": 0,
+"omission_finding": 1,
+"incorrect_location": 0,
+"incorrect_severity": 0,
+"false_comparison": 0,
+"omission_comparison": 0,
+"false_uncertainty": 0,
+"omission_uncertainty": 0
+}},
+"errors": [
+{{
+"category": "omission_finding",
+"clinically_significant": false,
+"description": "The reference reports a small calcified granuloma in the left upper lobe, a benign and incidental but still concrete finding entirely absent from the candidate's generic summary.",
+"reference_evidence": "small calcified granuloma within the left upper lobe",
+"candidate_evidence": "NOT PRESENT"
+}}
+]
+}}
+
+
+EXAMPLE 3
+
+REFERENCE REPORT:
+{{heart size is normal . there is left hilar enlargement with partial opacification of
+the left upper lobe suggestive of hilar mass with obstructive atelectasis . questionable
+small right midlung nodule . negative for pneumothorax or pleural effusion . bony thorax
+is unremarkable .}}
+
+CANDIDATE REPORT:
+{{suspected left hilar mass with obstructive atelectasis . xxxx thorax for further
+characterization .}}
+
+RESPONSE:
+{{
+"error_counts": {{
+"false_prediction": 1,
+"omission_finding": 5,
+"incorrect_location": 0,
+"incorrect_severity": 0,
+"false_comparison": 0,
+"omission_comparison": 0,
+"false_uncertainty": 0,
+"omission_uncertainty": 2
+}},
+"errors": [
+{{
+"category": "false_prediction",
+"clinically_significant": true,
+"description": "The candidate introduces a recommendation for further thorax imaging that has no basis in the reference.",
+"reference_evidence": "NOT PRESENT",
+"candidate_evidence": "xxxx thorax for further characterization"
+}},
+{{
+"category": "omission_finding",
+"clinically_significant": true,
+"description": "The reference reports left hilar enlargement as a discrete radiographic sign; the candidate jumps straight to the inferred mass without ever stating the underlying enlargement, so this finding is entirely absent.",
+"reference_evidence": "left hilar enlargement",
+"candidate_evidence": "NOT PRESENT"
+}},
+{{
+"category": "omission_finding",
+"clinically_significant": true,
+"description": "The reference reports partial opacification of the left upper lobe, a separate radiographic finding contributing to the mass impression, which is entirely absent from the candidate.",
+"reference_evidence": "partial opacification of the left upper lobe",
+"candidate_evidence": "NOT PRESENT"
+}},
+{{
+"category": "omission_finding",
+"clinically_significant": true,
+"description": "The reference reports a right midlung nodule, which is entirely absent from the candidate.",
+"reference_evidence": "questionable small right midlung nodule",
+"candidate_evidence": "NOT PRESENT"
+}},
+{{
+"category": "omission_finding",
+"clinically_significant": true,
+"description": "Beyond the nodule's existence, the reference specifies its size as small, a quantitative detail that drives follow-up interval decisions; this detail is also entirely absent from the candidate.",
+"reference_evidence": "small",
+"candidate_evidence": "NOT PRESENT"
+}},
+{{
+"category": "omission_finding",
+"clinically_significant": true,
+"description": "The reference also localizes the nodule to the right midlung, a detail needed to direct any follow-up correlation; this location is entirely absent from the candidate.",
+"reference_evidence": "right midlung",
+"candidate_evidence": "NOT PRESENT"
+}},
+{{
+"category": "omission_uncertainty",
+"clinically_significant": true,
+"description": "The reference hedges the hilar mass impression with 'suggestive of,' built explicitly from the enlargement and opacification findings; the candidate drops that basis and states the mass as a primary 'suspected' finding without preserving the qualified nature of the reference's impression.",
+"reference_evidence": "suggestive of hilar mass with obstructive atelectasis",
+"candidate_evidence": "suspected left hilar mass with obstructive atelectasis"
+}},
+{{
+"category": "omission_uncertainty",
+"clinically_significant": true,
+"description": "The reference flags the right midlung nodule as questionable, but the candidate omits it entirely, losing the hedged uncertainty that would prompt follow-up.",
+"reference_evidence": "questionable small right midlung nodule",
+"candidate_evidence": "NOT PRESENT"
+}}
+]
+}}
+
+NOTE: The reference's "heart size is normal" and "bony thorax is unremarkable" are
+NOT flagged here, since affirmative normal-limits statements fall under the same
+exclusion as isolated negative findings.
+
+EXAMPLE 4
+
+REFERENCE REPORT:
+{{the examination consists of <unk> and <unk> lateral radiographs of the chest .
+external monitor leads the thorax . the cardiomediastinal contours are within normal
+limits . pulmonary vascularity is within normal limits . no focal pleural or
+pneumothorax identified . the visualized osseous structures and upper abdomen are
+unremarkable .}}
+
+CANDIDATE REPORT:
+{{no evidence of acute thoracic .}}
+
+RESPONSE:
+{{
+"error_counts": {{
+"false_prediction": 0,
+"omission_finding": 1,
+"incorrect_location": 0,
+"incorrect_severity": 0,
+"false_comparison": 0,
+"omission_comparison": 0,
+"false_uncertainty": 0,
+"omission_uncertainty": 0
+}},
+"errors": [
+{{
+"category": "omission_finding",
+"clinically_significant": false,
+"description": "The reference notes external monitor leads overlying the thorax, a technical/device observation entirely absent from the candidate's generic summary.",
+"reference_evidence": "external monitor leads the thorax",
+"candidate_evidence": "NOT PRESENT"
+}}
+]
+}}
+
+
+=====================================================================
+NOW EVALUATE THE FOLLOWING
+
+REFERENCE REPORT (GROUND-TRUTH):
+{{the heart is normal in size . the mediastinum is unremarkable . emphysematous changes are identified . the lungs are otherwise grossly clear .
+
+
+
+
+}}
+
+CANDIDATE REPORT:
+{{there are low lung volumes . the cardiac silhouette and mediastinal contours are within normal limits . there is tortuosity of the thoracic aorta . no pneumothorax . no large pleural effusion .
+
+
+
+
+
+
+
+
+
+
+
+}}
+
+=====================================================================
+
+Respond ONLY with a JSON in this exact format. Do not include the Step 1 extraction
+list in the output — use it only for your own reasoning.
+
+{{
+"error_counts": {{
+"false_prediction": <int>,
+"omission_finding": <int>,
+"incorrect_location": <int>,
+"incorrect_severity": <int>,
+"false_comparison": <int>,
+"omission_comparison": <int>,
+"false_uncertainty": <int>,
+"omission_uncertainty": <int>
+}},
+"errors": [
+{{
+"category": "<category>",
+"clinically_significant": <true/false>,
+"description": "<what the error is>",
+"reference_evidence": "<short excerpt from reference, or 'NOT PRESENT'>",
+"candidate_evidence": "<short excerpt from candidate, or 'NOT PRESENT'>"
+}}
+]
+}}
+"""

@@ -1,0 +1,49 @@
+{
+  "error_counts": {
+    "false_prediction": 1,
+    "omission_finding": 3,
+    "incorrect_location": 0,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 0,
+    "false_uncertainty": 0,
+    "omission_uncertainty": 1
+  },
+  "errors": [
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference reports low lung volumes, a finding entirely absent from the candidate.",
+      "reference_evidence": "there are low lung volumes",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference reports no focal airspace consolidation, addressing the lung parenchyma for consolidation; the candidate omits any mention of this finding.",
+      "reference_evidence": "no focal airspace consolidation",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference reports the cardiomediastinal silhouette as stable, a core chest reporting element entirely absent from the candidate.",
+      "reference_evidence": "stable cardiomediastinal silhouette",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "false_prediction",
+      "clinically_significant": true,
+      "description": "The candidate characterizes the subdiaphragmatic free air as 'consistent with known colonic perforation,' introducing an etiologic attribution (colonic perforation) with no basis in the reference.",
+      "reference_evidence": "small amount of subdiaphragmatic free air",
+      "candidate_evidence": "consistent with known colonic perforation"
+    },
+    {
+      "category": "omission_uncertainty",
+      "clinically_significant": true,
+      "description": "The reference hedges the absence of residual pneumothorax with 'no definite,' preserving clinical uncertainty; the candidate states 'no residual pneumothorax' with full certainty, dropping the hedge.",
+      "reference_evidence": "no definite residual pneumothorax",
+      "candidate_evidence": "No residual pneumothorax"
+    }
+  ]
+}

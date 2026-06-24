@@ -1,0 +1,77 @@
+{
+  "error_counts": {
+    "false_prediction": 2,
+    "omission_finding": 5,
+    "incorrect_location": 1,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 0,
+    "false_uncertainty": 0,
+    "omission_uncertainty": 1
+  },
+  "errors": [
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference reports stable mediastinal contours, a core chest x-ray reporting element entirely absent from the candidate.",
+      "reference_evidence": "the mediastinal contours are stable",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "omission_finding",
+      "clinically_significant": false,
+      "description": "The reference notes aortic calcifications, a concrete incidental finding entirely absent from the candidate.",
+      "reference_evidence": "aortic calcifications are noted",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "omission_finding",
+      "clinically_significant": false,
+      "description": "The reference reports small calcified lymph nodes, a concrete incidental finding entirely absent from the candidate.",
+      "reference_evidence": "there are small calcified lymph xxxx",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference identifies emphysema and chronic changes, clinically relevant background findings entirely absent from the candidate.",
+      "reference_evidence": "emphysema and chronic changes are identified",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference additionally describes a questionable finding related to the pleura, which is entirely absent from the candidate and represents a separate actionable observation beyond the main opacity.",
+      "reference_evidence": "there is questionable xxxx <unk> to the pleural <unk>",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "incorrect_location",
+      "clinically_significant": true,
+      "description": "The reference localizes the opacity to the left perihilar upper lobe, but the candidate places it in the left midlung — a materially different location that changes the differential and any follow-up localization.",
+      "reference_evidence": "xxxx opacity in the left perihilar upper lobe",
+      "candidate_evidence": "Left midlung opacity"
+    },
+    {
+      "category": "false_prediction",
+      "clinically_significant": true,
+      "description": "The candidate introduces 'developing mass lesion' as a differential for the opacity, a characterization with no basis in the reference, which frames the finding only as a possible acute infiltrate.",
+      "reference_evidence": "NOT PRESENT",
+      "candidate_evidence": "may be secondary to acute infectious process or developing mass lesion"
+    },
+    {
+      "category": "false_prediction",
+      "clinically_significant": false,
+      "description": "The candidate adds a follow-up recommendation for resolution, which has no basis in the reference.",
+      "reference_evidence": "NOT PRESENT",
+      "candidate_evidence": "Followup to resolution is recommended"
+    },
+    {
+      "category": "omission_uncertainty",
+      "clinically_significant": true,
+      "description": "The reference hedges the opacity finding by framing it as possibly representing acute infiltrate; the candidate partially preserves this hedge for the infectious etiology but strips it away entirely for the added mass lesion differential, presenting the overall impression with greater certainty than the reference supports.",
+      "reference_evidence": "this may represent acute infiltrate",
+      "candidate_evidence": "Left midlung opacity may be secondary to acute infectious process or developing mass lesion"
+    }
+  ]
+}

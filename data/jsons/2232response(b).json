@@ -1,0 +1,13 @@
+{
+  "error_counts": {
+    "false_prediction": 0,
+    "omission_finding": 0,
+    "incorrect_location": 0,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 0,
+    "false_uncertainty": 0,
+    "omission_uncertainty": 0
+  },
+  "errors": []
+}

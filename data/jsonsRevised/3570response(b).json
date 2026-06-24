@@ -1,0 +1,28 @@
+{
+  "error_counts": {
+    "false_prediction": 0,
+    "omission_finding": 1,
+    "incorrect_location": 1,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 0,
+    "false_uncertainty": 0,
+    "omission_uncertainty": 0
+  },
+  "errors": [
+    {
+      "category": "omission_finding",
+      "clinically_significant": false,
+      "description": "The reference specifies the atelectasis/scarring locations as the right midlung and left lower lobe. The candidate describes it as 'bilateral' but omits these specific anatomic localizations, which are discrete radiographic findings absent from the candidate.",
+      "reference_evidence": "right midlung and left lower lobe",
+      "candidate_evidence": "bilateral scarring versus atelectasis"
+    },
+    {
+      "category": "incorrect_location",
+      "clinically_significant": false,
+      "description": "The reference localizes the atelectasis/scarring to the right midlung and left lower lobe (subsegmental, discrete locations), whereas the candidate generalizes this to bilateral distribution, which shifts the implied extent and distribution of the finding.",
+      "reference_evidence": "subsegmental atelectasis versus scarring in the right midlung and left lower lobe",
+      "candidate_evidence": "patchy bilateral scarring versus atelectasis"
+    }
+  ]
+}

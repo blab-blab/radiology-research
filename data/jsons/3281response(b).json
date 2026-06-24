@@ -1,0 +1,28 @@
+{
+  "error_counts": {
+    "false_prediction": 1,
+    "omission_finding": 1,
+    "incorrect_location": 0,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 0,
+    "false_uncertainty": 0,
+    "omission_uncertainty": 0
+  },
+  "errors": [
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference specifies the right upper lobe nodule measures a particular size in millimeters, a quantitative detail that materially affects nodule follow-up management (e.g., Fleischner criteria). The candidate omits this measurement entirely.",
+      "reference_evidence": "right upper lobe nodule measuring num mm in diameter",
+      "candidate_evidence": "Right upper lobe pulmonary nodule"
+    },
+    {
+      "category": "false_prediction",
+      "clinically_significant": false,
+      "description": "The candidate characterizes the nodule as a granuloma, an etiologic label with no basis in the reference. While attaching a benign-etiology label to a reference-confirmed nodule is often standard differential framing, the reference here provides a specific measurement suggesting active reporting — the granuloma characterization goes beyond standard framing and introduces a specific diagnosis not present in or implied by the reference.",
+      "reference_evidence": "NOT PRESENT",
+      "candidate_evidence": "XXXX granuloma"
+    }
+  ]
+}

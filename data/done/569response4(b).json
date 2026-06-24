@@ -1,0 +1,42 @@
+{
+    "error_counts": {
+        "false_prediction": 1,
+        "omission_finding": 1,
+        "incorrect_location": 0,
+        "incorrect_severity": 0,
+        "false_comparison": 0,
+        "omission_comparison": 2,
+        "false_uncertainty": 0,
+        "omission_uncertainty": 0
+    },
+    "errors": [
+        {
+            "category": "omission_comparison",
+            "clinically_significant": true,
+            "description": "Reference notes right base densities are again seen but have improved compared to prior; candidate describes a similar right-sided density but omits the interval-improvement comparison entirely and also shifts the description toward a pleural/thickening characterization rather than the improving parenchymal density described in the reference.",
+            "reference_evidence": "right base densities are again noted which appear improved",
+            "candidate_evidence": "Right pleural densities which may represent thickening or localized fluid"
+        },
+        {
+            "category": "omission_comparison",
+            "clinically_significant": true,
+            "description": "Reference states the previously seen left pleural effusion has resolved; candidate makes no mention of the left pleural effusion or its resolution at all.",
+            "reference_evidence": "previously seen left pleural effusion has resolved",
+            "candidate_evidence": "NOT PRESENT"
+        },
+        {
+            "category": "omission_finding",
+            "clinically_significant": true,
+            "description": "Reference identifies left base opacities possibly representing atelectasis; this finding is entirely absent from the candidate report.",
+            "reference_evidence": "there <unk> to be some left base opacities which may represent atelectasis",
+            "candidate_evidence": "NOT PRESENT"
+        },
+        {
+            "category": "false_prediction",
+            "clinically_significant": true,
+            "description": "Candidate introduces an air-fluid level below the right hemidiaphragm with consideration of a subpulmonic process versus bowel gas, recommending further CT evaluation; this finding and recommendation have no basis anywhere in the reference report.",
+            "reference_evidence": "NOT PRESENT",
+            "candidate_evidence": "Air-fluid level below the right hemidiaphragm medially. Although this could represent air-fluid within a of bowel, a subpulmonic process is a consideration."
+        }
+    ]
+}

@@ -1,0 +1,83 @@
+{
+
+"error_counts": {
+
+"false_prediction": 1,
+
+"omission_finding": 3,
+
+"incorrect_location": 0,
+
+"incorrect_severity": 0,
+
+"false_comparison": 0,
+
+"omission_comparison": 0,
+
+"false_uncertainty": 0,
+
+"omission_uncertainty": 0
+
+},
+
+"errors": [
+
+{
+
+"category": "omission_finding",
+
+"clinically_significant": true,
+
+"description": "The reference reports a normal cardiomediastinal silhouette, a core chest x-ray reporting element entirely absent from the candidate.",
+
+"reference_evidence": "the cardiomediastinal silhouette is normal in size and contour",
+
+"candidate_evidence": "NOT PRESENT"
+
+},
+
+{
+
+"category": "omission_finding",
+
+"clinically_significant": false,
+
+"description": "The reference reports no focal pneumothorax or large pleural effusion, which is entirely absent from the candidate.",
+
+"reference_evidence": "no focal pneumothorax or large pleural effusion",
+
+"candidate_evidence": "NOT PRESENT"
+
+},
+
+{
+
+"category": "omission_finding",
+
+"clinically_significant": true,
+
+"description": "The reference notes a lumbar spine fusion that was incompletely evaluated, a bony finding entirely absent from the candidate, which only addresses the humeral hardware.",
+
+"reference_evidence": "incompletely evaluated the lumbar spine fusion",
+
+"candidate_evidence": "NOT PRESENT"
+
+},
+
+{
+
+"category": "false_prediction",
+
+"clinically_significant": false,
+
+"description": "The candidate introduces a recommendation for dedicated shoulder radiographs that has no basis in the reference.",
+
+"reference_evidence": "NOT PRESENT",
+
+"candidate_evidence": "consider dedicated shoulder x-XXXX"
+
+}
+
+]
+
+}

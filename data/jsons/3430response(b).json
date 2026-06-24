@@ -1,0 +1,35 @@
+{
+  "error_counts": {
+    "false_prediction": 0,
+    "omission_finding": 2,
+    "incorrect_location": 0,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 0,
+    "false_uncertainty": 0,
+    "omission_uncertainty": 1
+  },
+  "errors": [
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference reports a distal tip catheter near the caval atrial junction, a device/line placement finding entirely absent from the candidate.",
+      "reference_evidence": "distal tip catheter near the caval atrial junction",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "omission_finding",
+      "clinically_significant": false,
+      "description": "The reference notes no pleural effusion demonstrated, addressing the pleural space as an organ system; the candidate omits any mention of pleural findings.",
+      "reference_evidence": "no pleural effusion xxxx demonstrated",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "omission_uncertainty",
+      "clinically_significant": true,
+      "description": "The reference hedges the pulmonary edema impression with 'no definite interstitial changes of pulmonary,' preserving uncertainty about its presence; the candidate states 'without definite findings of pulmonary edema' which is semantically similar, but the reference also qualifies the vascular finding as only 'mild,' whereas the candidate's framing of 'vascular redistribution' presents it as a more affirmative discrete finding without carrying forward the reference's overall hedged tone regarding pulmonary edema diagnosis.",
+      "reference_evidence": "mild vascular no definite interstitial changes of pulmonary",
+      "candidate_evidence": "Vascular redistribution without definite findings of pulmonary edema"
+    }
+  ]
+}

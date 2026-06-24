@@ -1,0 +1,28 @@
+{
+  "error_counts": {
+    "false_prediction": 0,
+    "omission_finding": 1,
+    "incorrect_location": 0,
+    "incorrect_severity": 1,
+    "false_comparison": 0,
+    "omission_comparison": 0,
+    "false_uncertainty": 0,
+    "omission_uncertainty": 0
+  },
+  "errors": [
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference reports elevation of the left hemidiaphragm, a clinically actionable finding entirely absent from the candidate report.",
+      "reference_evidence": "left hemidiaphragm is elevated",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "incorrect_severity",
+      "clinically_significant": true,
+      "description": "The reference describes the heart as mildly enlarged, whereas the candidate downgrades this to borderline cardiomegaly, a lesser degree of enlargement that could affect clinical management and follow-up.",
+      "reference_evidence": "the heart is mildly enlarged",
+      "candidate_evidence": "Borderline cardiomegaly"
+    }
+  ]
+}

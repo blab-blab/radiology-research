@@ -1,0 +1,35 @@
+{
+"error_counts": {
+"false_prediction": 2,
+"omission_finding": 1,
+"incorrect_location": 0,
+"incorrect_severity": 0,
+"false_comparison": 0,
+"omission_comparison": 0,
+"false_uncertainty": 0,
+"omission_uncertainty": 0
+},
+"errors": [
+{
+"category": "omission_finding",
+"clinically_significant": true,
+"description": "The reference identifies emphysematous changes in the lungs, a positive parenchymal finding with clinical relevance (e.g., underlying COPD), which is entirely absent from the candidate report.",
+"reference_evidence": "emphysematous changes are identified",
+"candidate_evidence": "NOT PRESENT"
+},
+{
+"category": "false_prediction",
+"clinically_significant": false,
+"description": "The candidate introduces a finding of low lung volumes that has no basis anywhere in the reference report.",
+"reference_evidence": "NOT PRESENT",
+"candidate_evidence": "there are low lung volumes"
+},
+{
+"category": "false_prediction",
+"clinically_significant": false,
+"description": "The candidate introduces tortuosity of the thoracic aorta, a finding not mentioned or implied in the reference report.",
+"reference_evidence": "NOT PRESENT",
+"candidate_evidence": "there is tortuosity of the thoracic aorta"
+}
+]
+}

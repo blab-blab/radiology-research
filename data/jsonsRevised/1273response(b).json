@@ -1,0 +1,28 @@
+{
+  "error_counts": {
+    "false_prediction": 0,
+    "omission_finding": 2,
+    "incorrect_location": 0,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 0,
+    "false_uncertainty": 0,
+    "omission_uncertainty": 0
+  },
+  "errors": [
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference reports that the mediastinal contour is normal, a core chest x-ray reporting element entirely absent from the candidate.",
+      "reference_evidence": "mediastinal contour is normal",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference reports that pulmonary vascularity is normal, a core chest x-ray reporting element entirely absent from the candidate.",
+      "reference_evidence": "pulmonary vascularity is normal",
+      "candidate_evidence": "NOT PRESENT"
+    }
+  ]
+}

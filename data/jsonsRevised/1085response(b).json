@@ -1,0 +1,28 @@
+{
+  "error_counts": {
+    "false_prediction": 0,
+    "omission_finding": 1,
+    "incorrect_location": 0,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 0,
+    "false_uncertainty": 0,
+    "omission_uncertainty": 1
+  },
+  "errors": [
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference identifies mild streaky opacities in the left upper lobe on frontal projection, a discrete positive finding entirely absent from the candidate's generic summary.",
+      "reference_evidence": "mild streaky opacities in the left upper lobe on frontal projection are xxxx <unk> or scar",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "omission_uncertainty",
+      "clinically_significant": true,
+      "description": "The reference hedges the etiology of the left upper lobe opacities with an uncertain characterization (atelectasis or scar), but the candidate omits the finding entirely, losing the qualified uncertainty that would prompt clinical attention or follow-up.",
+      "reference_evidence": "xxxx <unk> or scar",
+      "candidate_evidence": "NOT PRESENT"
+    }
+  ]
+}

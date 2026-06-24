@@ -1,0 +1,42 @@
+{
+    "error_counts": {
+        "false_prediction": 1,
+        "omission_finding": 2,
+        "incorrect_location": 0,
+        "incorrect_severity": 0,
+        "false_comparison": 0,
+        "omission_comparison": 0,
+        "false_uncertainty": 1,
+        "omission_uncertainty": 0
+    },
+    "errors": [
+        {
+            "category": "omission_finding",
+            "clinically_significant": true,
+            "description": "The reference reports the cardiomediastinal silhouette and pulmonary vasculature as within normal limits, a core chest x-ray reporting element entirely absent from the candidate.",
+            "reference_evidence": "the cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size",
+            "candidate_evidence": "NOT PRESENT"
+        },
+        {
+            "category": "omission_finding",
+            "clinically_significant": false,
+            "description": "The reference reports no pneumothorax or pleural effusion, which is entirely absent from the candidate.",
+            "reference_evidence": "there is no pneumothorax or pleural effusion",
+            "candidate_evidence": "NOT PRESENT"
+        },
+        {
+            "category": "false_prediction",
+            "clinically_significant": true,
+            "description": "The candidate characterizes the left lower lobe airspace opacity as concerning for pneumonia, an interpretive conclusion with no basis in the reference.",
+            "reference_evidence": "NOT PRESENT",
+            "candidate_evidence": "concerning for pneumonia"
+        },
+        {
+            "category": "false_uncertainty",
+            "clinically_significant": true,
+            "description": "The candidate describes the left lower lobe finding as 'patchy' airspace disease, introducing a descriptor not present in the reference that could alter the differential (patchy disease suggests a different etiology than a simple posterior opacity).",
+            "reference_evidence": "airspace opacity in the posterior left lower lobe",
+            "candidate_evidence": "Patchy left lower lobe airspace disease"
+        }
+    ]
+}

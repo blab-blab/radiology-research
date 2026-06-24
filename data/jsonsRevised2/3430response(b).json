@@ -1,0 +1,28 @@
+{
+  "error_counts": {
+    "false_prediction": 1,
+    "omission_finding": 1,
+    "incorrect_location": 0,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 0,
+    "false_uncertainty": 0,
+    "omission_uncertainty": 0
+  },
+  "errors": [
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference describes a catheter with its distal tip near the caval atrial junction, a clinically actionable device observation entirely absent from the candidate report.",
+      "reference_evidence": "distal tip catheter near the caval atrial junction",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "false_prediction",
+      "clinically_significant": false,
+      "description": "The candidate introduces 'vascular redistribution' as a specific characterization of the vascular finding, a term with no basis in the reference, which only states 'mild vascular' without specifying redistribution.",
+      "reference_evidence": "mild vascular",
+      "candidate_evidence": "Vascular redistribution"
+    }
+  ]
+}

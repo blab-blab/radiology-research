@@ -1,0 +1,63 @@
+{
+    "error_counts": {
+        "false_prediction": 1,
+        "omission_finding": 1,
+        "incorrect_location": 1,
+        "incorrect_severity": 1,
+        "false_comparison": 0,
+        "omission_comparison": 2,
+        "false_uncertainty": 1,
+        "omission_uncertainty": 0
+    },
+    "errors": [
+        {
+            "category": "false_prediction",
+            "clinically_significant": true,
+            "description": "Candidate reports a new air-fluid level below the right hemidiaphragm with consideration of a subpulmonic process, a potentially urgent finding not present anywhere in the reference report.",
+            "reference_evidence": "no mention of air-fluid level or subpulmonic process",
+            "candidate_evidence": "Air-fluid level below the right hemidiaphragm medially...a subpulmonic process is a consideration"
+        },
+        {
+            "category": "incorrect_location",
+            "clinically_significant": true,
+            "description": "Reference describes the densities as located at the right lung base (parenchymal), while candidate relocates them to the right pleura, a different anatomic compartment with different differential implications.",
+            "reference_evidence": "right base densities are again noted",
+            "candidate_evidence": "Right pleural densities which may represent thickening or localized fluid"
+        },
+        {
+            "category": "incorrect_severity",
+            "clinically_significant": false,
+            "description": "Reference describes simple surgical clips and suture lines in the mediastinum, but candidate characterizes this as 'extensive' post-operative change, overstating the extent.",
+            "reference_evidence": "surgical clips and suture lines are noted in the mediastinum",
+            "candidate_evidence": "Extensive post-op changes"
+        },
+        {
+            "category": "omission_comparison",
+            "clinically_significant": true,
+            "description": "Reference indicates the right base densities were previously seen and have improved; candidate mentions densities but omits both the prior comparison ('again noted') and the improvement, instead introducing new uncertain language.",
+            "reference_evidence": "right base densities are again noted which appear improved",
+            "candidate_evidence": "Right pleural densities which may represent thickening or localized fluid"
+        },
+        {
+            "category": "omission_comparison",
+            "clinically_significant": true,
+            "description": "Reference states a previously seen left pleural effusion has resolved; candidate omits this finding and its resolution entirely.",
+            "reference_evidence": "previously seen left pleural effusion has resolved",
+            "candidate_evidence": "no mention of left pleural effusion or its resolution"
+        },
+        {
+            "category": "omission_finding",
+            "clinically_significant": false,
+            "description": "Reference notes left base opacities possibly representing atelectasis; this finding is entirely absent from the candidate report.",
+            "reference_evidence": "left base opacities which may represent atelectasis",
+            "candidate_evidence": "no mention of left base opacities or atelectasis"
+        },
+        {
+            "category": "false_uncertainty",
+            "clinically_significant": true,
+            "description": "Reference states the right base densities plainly as improved with no hedging; candidate introduces uncertain hedging language ('may represent thickening or localized fluid') not present in the reference, changing the clinical impression from reassuring improvement to a new uncertain process.",
+            "reference_evidence": "right base densities are again noted which appear improved",
+            "candidate_evidence": "Right pleural densities which may represent thickening or localized fluid"
+        }
+    ]
+}

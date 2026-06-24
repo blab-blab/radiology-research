@@ -1,0 +1,70 @@
+{
+  "error_counts": {
+    "false_prediction": 2,
+    "omission_finding": 3,
+    "incorrect_location": 0,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 1,
+    "false_uncertainty": 1,
+    "omission_uncertainty": 1
+  },
+  "errors": [
+    {
+      "category": "false_prediction",
+      "clinically_significant": true,
+      "description": "Candidate fabricates an air-fluid level below the right hemidiaphragm and raises concern for a subpulmonic process, neither of which is mentioned in the reference.",
+      "reference_evidence": "Right base densities are again noted which appear improved.",
+      "candidate_evidence": "Air-fluid level below the right hemidiaphragm medially. Although this could represent air-fluid within a loop of bowel, a subpulmonic process is a consideration."
+    },
+    {
+      "category": "false_prediction",
+      "clinically_significant": false,
+      "description": "Candidate adds speculative characterization of right pleural densities as possible thickening or localized fluid, not stated in the reference.",
+      "reference_evidence": "Right base densities are again noted which appear improved.",
+      "candidate_evidence": "Right pleural densities which may represent thickening or localized fluid."
+    },
+    {
+      "category": "omission_finding",
+      "clinically_significant": false,
+      "description": "Candidate omits the normal heart size and pulmonary vascularity finding.",
+      "reference_evidence": "The heart size and pulmonary vascularity appear within normal limits.",
+      "candidate_evidence": "(not mentioned)"
+    },
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "Candidate omits resolution of the previously seen left pleural effusion, a clinically important interval change.",
+      "reference_evidence": "Previously seen left pleural effusion has resolved.",
+      "candidate_evidence": "(not mentioned)"
+    },
+    {
+      "category": "omission_finding",
+      "clinically_significant": false,
+      "description": "Candidate omits left base opacities possibly representing atelectasis.",
+      "reference_evidence": "There appears to be some left base opacities which may represent atelectasis.",
+      "candidate_evidence": "(not mentioned)"
+    },
+    {
+      "category": "omission_comparison",
+      "clinically_significant": true,
+      "description": "Reference notes right base densities appear improved compared to prior study; candidate makes no mention of interval improvement.",
+      "reference_evidence": "Right base densities are again noted which appear improved.",
+      "candidate_evidence": "Right pleural densities which may represent thickening or localized fluid."
+    },
+    {
+      "category": "false_uncertainty",
+      "clinically_significant": false,
+      "description": "Candidate adds hedging language to right pleural densities characterization not present in the reference.",
+      "reference_evidence": "Right base densities are again noted.",
+      "candidate_evidence": "Right pleural densities which may represent thickening or localized fluid."
+    },
+    {
+      "category": "omission_uncertainty",
+      "clinically_significant": false,
+      "description": "Reference uses 'appear' to hedge on heart size and vascularity normality; candidate omits this finding entirely, losing the hedged qualifier.",
+      "reference_evidence": "The heart size and pulmonary vascularity appear within normal limits.",
+      "candidate_evidence": "(not mentioned)"
+    }
+  ]
+}

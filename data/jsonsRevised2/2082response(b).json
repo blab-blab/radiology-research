@@ -1,0 +1,28 @@
+{
+  "error_counts": {
+    "false_prediction": 0,
+    "omission_finding": 1,
+    "incorrect_location": 0,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 0,
+    "false_uncertainty": 0,
+    "omission_uncertainty": 1
+  },
+  "errors": [
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference describes diffusely increased interstitial opacities and mild patchy airspace opacities as distinct radiographic findings supporting the pulmonary edema impression. The candidate omits these specific findings entirely, mentioning only vascular congestion and suspected pulmonary edema.",
+      "reference_evidence": "diffusely increased interstitial and mild patchy airspace opacities",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "omission_uncertainty",
+      "clinically_significant": true,
+      "description": "The reference hedges the pulmonary edema characterization with qualifying language, whereas the candidate introduces 'suspected' as the hedge but loses the basis provided by the interstitial and airspace opacity findings. More critically, the reference's hedging phrasing around pulmonary edema is materially stronger in confidence than the candidate's 'suspected,' which arguably weakens the epistemic claim relative to what the reference conveys.",
+      "reference_evidence": "The <unk> xxxx pulmonary edema",
+      "candidate_evidence": "suspected pulmonary edema"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "error_counts": {
+    "false_prediction": 1,
+    "omission_finding": 1,
+    "incorrect_location": 0,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 0,
+    "false_uncertainty": 0,
+    "omission_uncertainty": 1
+  },
+  "errors": [
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference reports left lung base atelectasis, a discrete actionable finding entirely absent from the candidate.",
+      "reference_evidence": "there is left lung base atelectasis on frontal",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "false_prediction",
+      "clinically_significant": true,
+      "description": "The candidate states no acute cardiopulmonary disease, a conclusion that directly contradicts the reference's report of atelectasis and enlarged heart size — this negative global impression has no basis in the reference.",
+      "reference_evidence": "NOT PRESENT",
+      "candidate_evidence": "without acute cardiopulmonary disease"
+    },
+    {
+      "category": "omission_uncertainty",
+      "clinically_significant": true,
+      "description": "The reference hedges heart size as 'upper limits normal or mildly enlarged,' preserving diagnostic uncertainty about cardiomegaly; the candidate omits heart size entirely, losing both the finding and its qualified characterization.",
+      "reference_evidence": "the heart size is upper limits normal or mildly enlarged",
+      "candidate_evidence": "NOT PRESENT"
+    }
+  ]
+}

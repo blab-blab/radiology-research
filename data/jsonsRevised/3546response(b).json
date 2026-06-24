@@ -1,0 +1,49 @@
+{
+  "error_counts": {
+    "false_prediction": 1,
+    "omission_finding": 2,
+    "incorrect_location": 0,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 1,
+    "false_uncertainty": 1,
+    "omission_uncertainty": 0
+  },
+  "errors": [
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference reports cardiomegaly as a discrete finding; the candidate omits any mention of cardiac size or cardiomegaly entirely.",
+      "reference_evidence": "unchanged cardiomegaly",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "omission_comparison",
+      "clinically_significant": true,
+      "description": "The reference specifies that cardiomegaly is unchanged from a prior study; the candidate omits any mention of cardiomegaly and therefore loses this interval comparison entirely.",
+      "reference_evidence": "unchanged cardiomegaly",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference reports a patchy retrocardiac opacity, a discrete actionable finding entirely absent from the candidate.",
+      "reference_evidence": "patchy retrocardiac opacity",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "false_prediction",
+      "clinically_significant": true,
+      "description": "The candidate introduces a differential for the interstitial prominence — including interstitial edema, infectious process, and interstitial disease — that has no basis in the reference, which reports the finding without any differential characterization.",
+      "reference_evidence": "NOT PRESENT",
+      "candidate_evidence": "the differential of which is XXXX but could include interstitial edema, infectious process or interstitial disease"
+    },
+    {
+      "category": "false_uncertainty",
+      "clinically_significant": false,
+      "description": "The candidate describes the overall chest appearance as 'unchanged' in a broad sense, whereas the reference confines the unchanged comparison specifically to cardiomegaly and vascular appearance — the candidate's global unchanged framing introduces an epistemic claim broader than what the reference supports.",
+      "reference_evidence": "unchanged cardiomegaly . unchanged vascular appearance",
+      "candidate_evidence": "Unchanged appearance of the chest"
+    }
+  ]
+}

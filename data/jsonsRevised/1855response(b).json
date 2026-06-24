@@ -1,0 +1,42 @@
+{
+  "error_counts": {
+    "false_prediction": 0,
+    "omission_finding": 3,
+    "incorrect_location": 0,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 1,
+    "false_uncertainty": 0,
+    "omission_uncertainty": 0
+  },
+  "errors": [
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference specifies the nodular opacity carries a measurement ('num mm'), a quantitative detail that directly drives nodule follow-up interval decisions. The candidate reports the nodule's existence but omits its size entirely.",
+      "reference_evidence": "num mm nodular opacity in the right midlung",
+      "candidate_evidence": "nodular opacity in the right midlung"
+    },
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference reports an apparent deformity of the right humeral surgical neck, a discrete actionable finding entirely absent from the candidate.",
+      "reference_evidence": "apparent deformity of the right humeral surgical neck",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "omission_finding",
+      "clinically_significant": false,
+      "description": "The reference describes the left base airspace disease as 'focal,' a characterization that qualifies the extent of the opacity. The candidate omits this descriptor, losing a detail a radiologist would note on careful review.",
+      "reference_evidence": "focal left lateral base airspace disease",
+      "candidate_evidence": "Left base airspace disease"
+    },
+    {
+      "category": "omission_comparison",
+      "clinically_significant": true,
+      "description": "The reference explicitly notes the humeral deformity is not seen on the comparison study, establishing it as a new finding. The candidate omits the humeral finding entirely, so this interval comparison is also lost.",
+      "reference_evidence": "this is not seen on the comparison",
+      "candidate_evidence": "NOT PRESENT"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "error_counts": {
+    "false_prediction": 0,
+    "omission_finding": 0,
+    "incorrect_location": 0,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 1,
+    "false_uncertainty": 0,
+    "omission_uncertainty": 0
+  },
+  "errors": [
+    {
+      "category": "omission_comparison",
+      "clinically_significant": false,
+      "description": "The reference explicitly describes the cardiomediastinal silhouette as 'stable' relative to a prior study. The candidate omits any mention of the cardiomediastinal silhouette entirely, dropping this interval comparison.",
+      "reference_evidence": "cardiomediastinal silhouette is stable and within normal limits",
+      "candidate_evidence": "NOT PRESENT"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "error_counts": {
+    "false_prediction": 1,
+    "omission_finding": 1,
+    "incorrect_location": 0,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 1,
+    "false_uncertainty": 0,
+    "omission_uncertainty": 0
+  },
+  "errors": [
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference reports no acute bony abnormalities, a core chest x-ray reporting element entirely absent from the candidate.",
+      "reference_evidence": "no acute bony abnormalities",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "omission_comparison",
+      "clinically_significant": true,
+      "description": "The reference notes that bilateral interstitial opacities have increased since the previous exam, an interval comparison entirely absent from the candidate.",
+      "reference_evidence": "bilateral interstitial increased since the previous exam",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "false_prediction",
+      "clinically_significant": true,
+      "description": "The candidate introduces pulmonary vascular congestion and early interstitial edema as specific etiologic diagnoses with no basis in the reference, which describes only bilateral interstitial opacities without attributing them to vascular congestion or edema.",
+      "reference_evidence": "NOT PRESENT",
+      "candidate_evidence": "pulmonary vascular congestion early interstitial edema"
+    }
+  ]
+}

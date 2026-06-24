@@ -1,0 +1,35 @@
+{
+  "error_counts": {
+    "false_prediction": 1,
+    "omission_finding": 1,
+    "incorrect_location": 0,
+    "incorrect_severity": 0,
+    "false_comparison": 0,
+    "omission_comparison": 0,
+    "false_uncertainty": 0,
+    "omission_uncertainty": 1
+  },
+  "errors": [
+    {
+      "category": "omission_finding",
+      "clinically_significant": true,
+      "description": "The reference reports an enlarged cardiac silhouette as a discrete finding; the candidate omits cardiac size entirely.",
+      "reference_evidence": "stable enlarged cardiac silhouette",
+      "candidate_evidence": "NOT PRESENT"
+    },
+    {
+      "category": "false_prediction",
+      "clinically_significant": true,
+      "description": "The candidate introduces a differential of infection or mild edema for the bibasilar airspace disease that has no basis in the reference.",
+      "reference_evidence": "NOT PRESENT",
+      "candidate_evidence": "may represent infection or mild edema"
+    },
+    {
+      "category": "omission_uncertainty",
+      "clinically_significant": false,
+      "description": "The reference qualifies the bilateral lower lobe airspace with 'not significantly changed,' implying residual uncertainty about the degree of change; the candidate's broader 'no significant change compared to prior' does not preserve the finding-specific hedging applied to the airspace disease in the reference.",
+      "reference_evidence": "persistent bilateral lower lobe airspace not significantly xxxx compared to prior",
+      "candidate_evidence": "No significant change compared to prior"
+    }
+  ]
+}

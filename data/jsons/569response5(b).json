@@ -1,0 +1,49 @@
+{
+    "error_counts": {
+        "false_prediction": 1,
+        "omission_finding": 2,
+        "incorrect_location": 0,
+        "incorrect_severity": 0,
+        "false_comparison": 0,
+        "omission_comparison": 2,
+        "false_uncertainty": 0,
+        "omission_uncertainty": 0
+    },
+    "errors": [
+        {
+            "category": "omission_finding",
+            "clinically_significant": false,
+            "description": "Candidate omits the core checklist assessment of cardiac size and pulmonary vascularity entirely, even though the reference describes them as normal.",
+            "reference_evidence": "the heart size and pulmonary vascularity appear within normal limits",
+            "candidate_evidence": "NOT PRESENT"
+        },
+        {
+            "category": "omission_comparison",
+            "clinically_significant": true,
+            "description": "Reference notes the right base densities are unchanged from prior and have improved; candidate mentions a similar right-sided density but drops the interval-improvement comparison entirely and instead adds a speculative new characterization (thickening or localized fluid) not present in the reference.",
+            "reference_evidence": "right base densities are again noted which appear improved",
+            "candidate_evidence": "Right pleural densities which may represent thickening or localized fluid."
+        },
+        {
+            "category": "false_prediction",
+            "clinically_significant": true,
+            "description": "Candidate introduces an air-fluid level below the right hemidiaphragm with consideration of a subpulmonic process, a finding with no basis anywhere in the reference report.",
+            "reference_evidence": "NOT PRESENT",
+            "candidate_evidence": "Air-fluid level below the right hemidiaphragm medially. Although this could represent air-fluid within a of bowel, a subpulmonic process is a consideration."
+        },
+        {
+            "category": "omission_comparison",
+            "clinically_significant": true,
+            "description": "Reference states a previously seen left pleural effusion has resolved; candidate makes no mention of the effusion or its resolution at all.",
+            "reference_evidence": "previously seen left pleural effusion has resolved",
+            "candidate_evidence": "NOT PRESENT"
+        },
+        {
+            "category": "omission_finding",
+            "clinically_significant": true,
+            "description": "Reference notes possible left base opacities suggestive of atelectasis; candidate omits this finding entirely.",
+            "reference_evidence": "there <unk> to be some left base opacities which may represent atelectasis",
+            "candidate_evidence": "NOT PRESENT"
+        }
+    ]
+}
