@@ -12,7 +12,7 @@ INCLUDE_INSIGNIFICANT_ERRORS = True
 
 SIG_CSV_PATH   = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\RadEval_clinically_significant_errors.csv"
 INSIG_CSV_PATH = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\RadEval-clinically_insignificant_errors.csv"
-JSON_FOLDER    = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\jsons"
+JSON_FOLDER    = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\jsonsRevised"
 
 
 
@@ -788,17 +788,17 @@ def analyze_counting_bias(df_sig, df_insig, json_folder, include_insignificant_e
 
     for category in error_categories:
 
-        diffs = np.array(diffs_by_category[category])
+        diffs = np.round(np.array(diffs_by_category[category]),2)
 
-        num_over_cat   = np.sum(diffs > 0)
-        num_under_cat  = np.sum(diffs < 0)
-        num_exact_cat  = np.sum(diffs == 0)
+        num_over_cat   = np.round(np.sum(diffs > 0),2)
+        num_under_cat  = np.round(np.sum(diffs < 0),2)
+        num_exact_cat  = np.round(np.sum(diffs == 0),2)
         total_cat      = len(diffs)
 
-        pct_over_cat   = (num_over_cat  / total_cat) * 100
-        pct_under_cat  = (num_under_cat / total_cat) * 100
-        pct_exact_cat  = (num_exact_cat / total_cat) * 100
-        mean_bias_cat  = np.mean(diffs)
+        pct_over_cat   = round((num_over_cat  / total_cat) * 100,2)
+        pct_under_cat  = round((num_under_cat / total_cat) * 100,2)
+        pct_exact_cat  = round((num_exact_cat / total_cat) * 100,2)
+        mean_bias_cat  = round(np.mean(diffs),2)
 
         label = " ".join(word.upper() for word in category.split("_")) #join each word (made uppercase) for words in category, split by "_", with " "
 
@@ -847,8 +847,9 @@ analyze_counting_bias(df_sig, df_insig, JSON_FOLDER, INCLUDE_INSIGNIFICANT_ERROR
 #questions:
 #only comparing IMPRESSION of candidate to reference, correct?
 #ask about the specificity and depth of nonllmjudge
-#is there anywhere to find the annotations of the ground truth reports, not just the numbers?
+#is there anywhere to find the annotations of the ground truth reports, not just the numbers? - 1560 as an example... how is that 2 false predictions? I am just confused on the rules. 
 #more specific guidelines for "clinically_significant"
+#CANDIDATE = ?, M2TR generation or the original IU dataset?
 
 #NEXT: Run more prompts, and then do error analysis: where the LLM judge systematically over/under-counts.
 #
