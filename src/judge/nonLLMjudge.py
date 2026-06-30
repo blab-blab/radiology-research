@@ -9,19 +9,24 @@ df = pd.read_csv(r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\done\
 # print(df.isnull().sum())
 # print(df.sample(3))
 inp = input("Input a row to judge: ")
-row = df.iloc[int(inp)]
+row = df.iloc[int(inp)-1]
+#print(row)
 
 
 def get_raw(row):
     findings = len(str(row["findings"])) > 0 and str(row["findings"]).lower() != "nan"
     impression = len(str(row["impression"])) > 0 and str(row["impression"]).lower() != "nan"
-    
+    #row["findings"] +
     if findings and impression:
-        return row["findings"] + row["impression"]
+        #print("impression")
+        return row["impression"]
     elif findings:
+        #print("Findings")
         return row["findings"]
     elif impression:
+        #print("impression2")
         return row["impression"]
+    
     else:
         return ""
 
@@ -77,7 +82,7 @@ def flesch_test(text):
     words = re.findall(r"\b\w+\b", text)
 
     amt_sentences = max(len(sentences), 1)
-    amt_words = max(len(words),1)
+    amt_words = max(len(words),1) 
     syllables = 0
     for i in range(len(words)):
         syllables += count_syllables(words[i])
@@ -96,6 +101,8 @@ def flesch_test(text):
 HEALTHY = [
     # normal phrases
     "no acute cardiopulmonary abnormality",
+    "no acute pulmonary findings",
+    "no acute findings"
     "no acute disease",
     "lungs are clear",
     "within normal limits",
@@ -164,7 +171,7 @@ def keyword_presence(text,mode):
 
 
 ######################
-
+#print(text_raw)
 qualities = {
     "findings":len(str(row["findings"])) > 0 and str(row["findings"]).lower() != "nan",
     "impressions":len(str(row["impression"])) > 0 and str(row["impression"]).lower() != "nan",
