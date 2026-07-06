@@ -16,7 +16,7 @@ SIG_CSV_PATH   = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\RadEv
 INSIG_CSV_PATH = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\RadEval-clinically_insignificant_errors.csv"
 JSON_FOLDER    = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\jsonsRevised2"
 CLEAN_TABLE = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\done\clean_table.csv"
-
+OUTPUT_FOLDER = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\jsonsAQwen38B"
 def build_prompt(findings_text, impression_text):
     return PROMPT_A.format(findings_text=findings_text, impression_text=impression_text)
 
@@ -28,8 +28,9 @@ def grade_report(findings_text, impression_text, model=MODEL_NAME):
     response = ollama.chat(
         model=model,
         messages=[{"role": "user", "content": prompt}],
+        think=False,
         options={"temperature": 0, "num_ctx": 4096},
-        # format="json"  # ollama will attempt valid JSON output
+        format="json"  # ollama will attempt valid JSON output
     )
     # for chunk in ollama.chat(
     #     model=MODEL_NAME,
@@ -57,15 +58,26 @@ def get_row(df):
         if df.iloc[i]['report_id'] == int(inp):
             return df.iloc[i]
     return None 
-    
+
+def save_report_response(data, report_id, model=MODEL_NAME, output_folder=OUTPUT_FOLDER):
+    os.makedirs(output_folder, exist_ok=True)
+    filename = f"Report{report_id}_{model.replace(':', '-')}_response.json"
+    filepath = os.path.join(output_folder, filename)
+
+    with open(filepath, "w") as f:
+        json.dump(data, f, indent=2)
+
+    print(f"Saved to {filepath}")
+    return filepath
+
 PROMPT_A = """You are a professional radiologist evaluating the quality of a radiology report. Score the report on each aspect from 1-5 using the level descriptions below,
 citing specific evidence and identifying specific issues.
 
 GENERAL CALIBRATION NOTE:
-Radiology reports, especially normal or near-normal studies, are often intentionally brief. Do not equate length,
-explicit subheadings, or itemized restatement of every finding with quality. Judge fitness for clinical purpose, not verbosity.
-An Impression is a synthesis, not a transcript: it does not need to repeat every routine negative finding individually
-(e.g. "no pneumothorax", "no effusion") as long as the overall conclusion clearly subsumes them
+Radiology reports are often intentionally brief. Do not equate length,
+explicit subheadings, or itemized restatement of every finding with quality. Judge based on clinical purpose, not verbosity.
+An Impression is a summary, not a transcript: it does not need to repeat every routine negative finding individually
+(e.g. "no pneumothorax", "no effusion") as long as the overall conclusion clearly outlines them
 (e.g. "without acute pulmonary disease").
 
 ASPECTS AND SCORE ANCHORS:
@@ -142,13 +154,20 @@ df = pd.read_csv(CLEAN_TABLE)
 
 
 row = get_row(df)
+# print(row)
 
 
 findings = row["findings"]
 impressions = row["impression"]
+report_number = row["report_id"]
 
-print(grade_report(findings,impressions,MODEL_NAME))
+result = grade_report(findings,impressions,MODEL_NAME)
+pprint.pprint(result) 
 
+if result is not None:
+    save_report_response(result,report_number,MODEL_NAME,OUTPUT_FOLDER)
+else:
+    print("Response is None, not saving.")
 
 
 
