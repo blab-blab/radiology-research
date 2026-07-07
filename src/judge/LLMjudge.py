@@ -167,9 +167,23 @@ pprint.pprint(result)
 if result is not None:
     save_report_response(result,report_number,MODEL_NAME,OUTPUT_FOLDER)
 else:
-    print("Response is None, not saving.")
+    print(f"Response {report_number} is None, not saving.")
 
 
+
+for i in range(76,126):
+    row = df.iloc[i]
+    findings = row["findings"]
+    impressions = row["impression"]
+    report_number = row["report_id"]
+
+    result = grade_report(findings,impressions,MODEL_NAME)
+    # pprint.pprint(result) 
+
+    if result is not None:
+        save_report_response(result,report_number,MODEL_NAME,OUTPUT_FOLDER)
+    else:
+        print(f"Response {report_number} is None, not saving.")
 
 
 
