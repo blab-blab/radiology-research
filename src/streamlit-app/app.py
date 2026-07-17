@@ -4,7 +4,7 @@ import json
 import os
 
 CLEAN_TABLE  = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\done\clean_table.csv"
-JSON_FOLDER  = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\jsonsAQwen38B"
+JSON_FOLDER  = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\jsonsAQwen38B2"
 MODEL_NAME   = "qwen3:8b"
 
 
