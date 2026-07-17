@@ -11,12 +11,12 @@ INCLUDE_INSIGNIFICANT_ERRORS = True
 
 
 
-MODEL_NAME = "qwen3:8b"
+MODEL_NAME = "qwen3.6:27b"
 SIG_CSV_PATH   = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\RadEval_clinically_significant_errors.csv"
 INSIG_CSV_PATH = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\RadEval-clinically_insignificant_errors.csv"
 JSON_FOLDER    = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\jsonsRevised2"
 CLEAN_TABLE = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\done\clean_table.csv"
-OUTPUT_FOLDER = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\jsonsAQwen38B"
+OUTPUT_FOLDER = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\Qwen3.6-27B"
 def build_prompt(findings_text, impression_text):
     return PROMPT_A.format(findings_text=findings_text, impression_text=impression_text)
 
@@ -70,7 +70,88 @@ def save_report_response(data, report_id, model=MODEL_NAME, output_folder=OUTPUT
     print(f"Saved to {filepath}")
     return filepath
 
-PROMPT_A = """You are a professional radiologist evaluating the quality of a radiology report. Score the report on each aspect from 1-5 using the level descriptions below,
+# PROMPT_A = """You are a professional radiologist evaluating the quality of a radiology report. Score the report on each aspect from 1-5 using the level descriptions below,
+# citing specific evidence and identifying specific issues.
+
+# GENERAL CALIBRATION NOTE:
+# Radiology reports are often intentionally brief. Do not equate length,
+# explicit subheadings, or itemized restatement of every finding with quality. Judge based on clinical purpose, not verbosity.
+# An Impression is a summary, not a transcript: it does not need to repeat every routine negative finding individually
+# (e.g. "no pneumothorax", "no effusion") as long as the overall conclusion clearly outlines them
+# (e.g. "without acute pulmonary disease").
+
+# ASPECTS AND SCORE ANCHORS:
+
+# structure_completeness — Does the Impression address everything clinically important raised in the Findings?
+#   5 = Every clinically significant finding (abnormal, uncertain, or actionable) from Findings is reflected in the
+#       Impression, even if routine negatives are condensed into a general statement. Findings/Impression are clearly
+#       distinguishable even without headers.
+#   3 = Impression captures the main finding(s) but omits or understates a secondary clinically relevant detail.
+#   1 = Impression omits a clinically significant finding entirely, or Findings/Impression cannot be meaningfully separated.
+
+# clarity_concision — Is the language clear, concise, and unambiguous?
+#   5 = Precise, standard radiology phrasing with no ambiguity; no unnecessary hedging or padding.
+#   3 = Understandable but has some vague or unnecessarily wordy phrasing.
+#   1 = Ambiguous, contradictory, or confusing language that could be misread clinically.
+
+# internal_consistency — Do Findings and Impression align without contradiction?
+#   5 = Impression follows directly from Findings with no contradictions or unsupported additions.
+#   3 = Minor wording inconsistency that doesn't change clinical meaning.
+#   1 = Impression contradicts or is unsupported by Findings.
+
+# actionability_language — Are next steps and clinical implications handled appropriately?
+#   5 = For abnormal/uncertain findings, a specific, clinically appropriate next step (further imaging, comparison,
+#       clinical correlation) is recommended. For normal/routine findings that warrant no follow-up, the absence of
+#       recommendation language is correct and should NOT be penalized. Avoids vague hedge-actions like "follow up
+#       as clinically indicated" with no specificity when a more concrete recommendation is possible.
+#   3 = A follow-up is recommended but is generic/non-specific where specificity was achievable, or a borderline
+#       finding lacks any clinical-correlation language.
+#   1 = A significant or uncertain finding has no recommendation at all, or a recommendation is made for a finding
+#       that doesn't warrant one (overreach).
+
+# uncertainty_handling — Is hedging calibrated correctly?
+#   5 = Confident language used for clear findings; appropriate hedges ("probably", "likely", "difficult to exclude")
+#       used only for genuinely uncertain findings.
+#   3 = Some over- or under-hedging that doesn't materially mislead.
+#   1 = False certainty about an uncertain finding, or excessive hedging on a clear finding.
+
+# CALIBRATION EXAMPLE (score this as practice before scoring the target report):
+# Findings: "The cardiac silhouette is borderline enlarged. Otherwise, there is no focal opacity. Mediastinal
+# contours are within normal limits. There is no large pleural effusion. No pneumothorax."
+# Impression: "Borderline enlargement of the cardiac silhouette without acute pulmonary disease."
+
+# Correct scores: structure_completeness=5 (the one positive finding, borderline cardiomegaly, is carried forward;
+# the routine negatives are correctly subsumed under "without acute pulmonary disease" rather than restated),
+# clarity_concision=5, internal_consistency=5, actionability_language=5 (no follow-up needed for a borderline,
+# non-acute finding), uncertainty_handling=5 ("borderline" is the correct hedge for a borderline finding).
+
+
+
+# REPORT TO EVALUATE:
+# Findings: {findings_text}
+# Impression: {impression_text}
+
+# Respond ONLY with a JSON output in this exact format, and add more issues IN THE SAME FORMAT as necessary:
+
+# {{
+#     "scores": {{
+#         "structure_completeness": <1-5>,
+#         "clarity_concision": <1-5>,
+#         "internal_consistency": <1-5>,
+#         "actionability_language": <1-5>,
+#         "uncertainty_handling": <1-5>
+#     }},
+#     "issues": [
+#         {{
+#             "aspect": "(aspect name)",
+#             "problem": "(description of problem)",
+#             "evidence": "(short excerpt from the report)"
+#         }}
+#     ]
+# }}
+# """
+
+PROMPT_A = """You are a professional radiologist evaluating the quality of a radiology report. Score the report on each aspect from 1-4 using the level descriptions below,
 citing specific evidence and identifying specific issues.
 
 GENERAL CALIBRATION NOTE:
@@ -83,46 +164,75 @@ An Impression is a summary, not a transcript: it does not need to repeat every r
 ASPECTS AND SCORE ANCHORS:
 
 structure_completeness — Does the Impression address everything clinically important raised in the Findings?
-  5 = Every clinically significant finding (abnormal, uncertain, or actionable) from Findings is reflected in the
+  4 = Every clinically significant finding (abnormal, uncertain, or actionable) from Findings is reflected in the
       Impression, even if routine negatives are condensed into a general statement. Findings/Impression are clearly
       distinguishable even without headers.
-  3 = Impression captures the main finding(s) but omits or understates a secondary clinically relevant detail.
-  1 = Impression omits a clinically significant finding entirely, or Findings/Impression cannot be meaningfully separated.
+  3 = All clinically significant findings are captured, but phrasing is slightly less precise than ideal
+      (e.g. a secondary finding is implied rather than stated outright, or ordering buries a relevant point).
+  2 = Impression captures the main finding(s) but omits or meaningfully understates a secondary clinically
+      relevant detail.
+  1 = Impression omits a clinically significant finding entirely, or Findings/Impression cannot be meaningfully
+      separated.
 
 clarity_concision — Is the language clear, concise, and unambiguous?
-  5 = Precise, standard radiology phrasing with no ambiguity; no unnecessary hedging or padding.
-  3 = Understandable but has some vague or unnecessarily wordy phrasing.
+  4 = Precise, standard radiology phrasing with no ambiguity; no unnecessary hedging or padding.
+  3 = Understandable with only minor wordiness or a slightly non-standard phrase that doesn't risk misreading.
+  2 = Understandable but has some vague or unnecessarily wordy phrasing that could slow clinical interpretation.
   1 = Ambiguous, contradictory, or confusing language that could be misread clinically.
 
 internal_consistency — Do Findings and Impression align without contradiction?
-  5 = Impression follows directly from Findings with no contradictions or unsupported additions.
-  3 = Minor wording inconsistency that doesn't change clinical meaning.
+  4 = Impression follows directly from Findings with no contradictions or unsupported additions.
+  3 = Minor wording inconsistency that doesn't change clinical meaning (e.g. slightly different descriptor for
+      the same finding).
+  2 = A noticeable inconsistency exists (e.g. severity or laterality described differently) but the overall
+      clinical takeaway is still recoverable.
   1 = Impression contradicts or is unsupported by Findings.
 
 actionability_language — Are next steps and clinical implications handled appropriately?
-  5 = For abnormal/uncertain findings, a specific, clinically appropriate next step (further imaging, comparison,
+  4 = For abnormal/uncertain findings, a specific, clinically appropriate next step (further imaging, comparison,
       clinical correlation) is recommended. For normal/routine findings that warrant no follow-up, the absence of
       recommendation language is correct and should NOT be penalized. Avoids vague hedge-actions like "follow up
       as clinically indicated" with no specificity when a more concrete recommendation is possible.
-  3 = A follow-up is recommended but is generic/non-specific where specificity was achievable, or a borderline
-      finding lacks any clinical-correlation language.
-  1 = A significant or uncertain finding has no recommendation at all, or a recommendation is made for a finding
-      that doesn't warrant one (overreach).
+  3 = A follow-up is recommended but is generic/non-specific where specificity was achievable, OR a borderline/
+      equivocal finding receives a recommendation that is a bit stronger or more cautious than strictly necessary
+      (mild overreach, not clinically unreasonable).
+  2 = A borderline finding lacks any clinical-correlation or follow-up language where at least a general mention
+      was warranted, OR a recommendation is made for a finding that is only mildly incidental (clearer overreach,
+      but not for a plainly normal finding).
+  1 = A significant or uncertain finding has no recommendation at all, or a recommendation is made for a clearly
+      normal/incidental finding with no clinical basis (clear overreach).
 
 uncertainty_handling — Is hedging calibrated correctly?
-  5 = Confident language used for clear findings; appropriate hedges ("probably", "likely", "difficult to exclude")
+  4 = Confident language used for clear findings; appropriate hedges ("probably", "likely", "difficult to exclude")
       used only for genuinely uncertain findings.
-  3 = Some over- or under-hedging that doesn't materially mislead.
-  1 = False certainty about an uncertain finding, or excessive hedging on a clear-cut finding.
+  3 = Hedge word choice is slightly off calibration (e.g. "possible" where "likely" fits better) but doesn't
+      change clinical interpretation.
+  2 = Noticeable over- or under-hedging on one finding that could shift how urgently a reader treats it.
+  1 = False certainty about an uncertain finding, or excessive hedging on a clear finding.
 
-CALIBRATION EXAMPLE (score this mentally before scoring the target report):
+CALIBRATION EXAMPLES (score these as practice before scoring the target report):
+
+Example 1 — clean report:
 Findings: "The cardiac silhouette is borderline enlarged. Otherwise, there is no focal opacity. Mediastinal
 contours are within normal limits. There is no large pleural effusion. No pneumothorax."
 Impression: "Borderline enlargement of the cardiac silhouette without acute pulmonary disease."
-Correct scores: structure_completeness=5 (the one positive finding, borderline cardiomegaly, is carried forward;
+
+Correct scores: structure_completeness=4 (the one positive finding, borderline cardiomegaly, is carried forward;
 the routine negatives are correctly subsumed under "without acute pulmonary disease" rather than restated),
-clarity_concision=5, internal_consistency=5, actionability_language=5 (no follow-up needed for a borderline,
-non-acute finding), uncertainty_handling=5 ("borderline" is the correct hedge for a borderline finding).
+clarity_concision=4, internal_consistency=4, actionability_language=4 (no follow-up needed for a borderline,
+non-acute finding), uncertainty_handling=4 ("borderline" is the correct hedge for a borderline finding).
+
+Example 2 — borderline actionability case:
+Findings: "There is a 4mm noncalcified pulmonary nodule in the right upper lobe, indeterminate. Lungs are
+otherwise clear. No effusion or pneumothorax."
+Impression: "4mm indeterminate right upper lobe nodule. Recommend dedicated chest CT with contrast within
+1 month, plus PET imaging and pulmonary consultation to fully characterize."
+
+Correct scores: structure_completeness=4, clarity_concision=4, internal_consistency=4,
+actionability_language=3 (a follow-up recommendation is warranted here, but per standard nodule follow-up
+guidelines a sub-6mm indeterminate nodule typically only needs routine low-dose CT follow-up at a longer
+interval — recommending contrast CT, PET, and specialist referral all at once is more aggressive than the
+finding strictly requires; mild overreach, not unreasonable, so 3 rather than 1), uncertainty_handling=4.
 
 REPORT TO EVALUATE:
 Findings: {findings_text}
@@ -132,11 +242,11 @@ Respond ONLY with a JSON output in this exact format, and add more issues IN THE
 
 {{
     "scores": {{
-        "structure_completeness": <1-5>,
-        "clarity_concision": <1-5>,
-        "internal_consistency": <1-5>,
-        "actionability_language": <1-5>,
-        "uncertainty_handling": <1-5>
+        "structure_completeness": <1-4>,
+        "clarity_concision": <1-4>,
+        "internal_consistency": <1-4>,
+        "actionability_language": <1-4>,
+        "uncertainty_handling": <1-4>
     }},
     "issues": [
         {{
@@ -147,31 +257,33 @@ Respond ONLY with a JSON output in this exact format, and add more issues IN THE
     ]
 }}
 """
+
+
 df = pd.read_csv(CLEAN_TABLE)
 # print(df)
 
 
 
 
-row = get_row(df)
-# print(row)
+# row = get_row(df)
+# # print(row)
 
 
-findings = row["findings"]
-impressions = row["impression"]
-report_number = row["report_id"]
+# findings = row["findings"]
+# impressions = row["impression"]
+# report_number = row["report_id"]
 
-result = grade_report(findings,impressions,MODEL_NAME)
-pprint.pprint(result) 
+# result = grade_report(findings,impressions,MODEL_NAME)
+# pprint.pprint(result) 
 
-if result is not None:
-    save_report_response(result,report_number,MODEL_NAME,OUTPUT_FOLDER)
-else:
-    print(f"Response {report_number} is None, not saving.")
+# if result is not None:
+#     save_report_response(result,report_number,MODEL_NAME,OUTPUT_FOLDER)
+# else:
+#     print(f"Response {report_number} is None, not saving.")
 
 
 
-for i in range(76,126):
+for i in range(3600,4000):
     row = df.iloc[i]
     findings = row["findings"]
     impressions = row["impression"]
@@ -194,10 +306,116 @@ for i in range(76,126):
 
 
 
+#4 point scoring so llm cant go in the middle?
+#
 
 
+#PROMPT_A = """You are a professional radiologist evaluating the quality of a radiology report. Score the report on each aspect from 1-4 using the level descriptions below,
+# citing specific evidence and identifying specific issues.
 
+# GENERAL CALIBRATION NOTE:
+# Radiology reports are often intentionally brief. Do not equate length,
+# explicit subheadings, or itemized restatement of every finding with quality. Judge based on clinical purpose, not verbosity.
+# An Impression is a summary, not a transcript: it does not need to repeat every routine negative finding individually
+# (e.g. "no pneumothorax", "no effusion") as long as the overall conclusion clearly outlines them
+# (e.g. "without acute pulmonary disease").
 
+# ASPECTS AND SCORE ANCHORS:
+
+# structure_completeness — Does the Impression address everything clinically important raised in the Findings?
+#   4 = Every clinically significant finding (abnormal, uncertain, or actionable) from Findings is reflected in the
+#       Impression, even if routine negatives are condensed into a general statement. Findings/Impression are clearly
+#       distinguishable even without headers.
+#   3 = All clinically significant findings are captured, but phrasing is slightly less precise than ideal
+#       (e.g. a secondary finding is implied rather than stated outright, or ordering buries a relevant point).
+#   2 = Impression captures the main finding(s) but omits or meaningfully understates a secondary clinically
+#       relevant detail.
+#   1 = Impression omits a clinically significant finding entirely, or Findings/Impression cannot be meaningfully
+#       separated.
+
+# clarity_concision — Is the language clear, concise, and unambiguous?
+#   4 = Precise, standard radiology phrasing with no ambiguity; no unnecessary hedging or padding.
+#   3 = Understandable with only minor wordiness or a slightly non-standard phrase that doesn't risk misreading.
+#   2 = Understandable but has some vague or unnecessarily wordy phrasing that could slow clinical interpretation.
+#   1 = Ambiguous, contradictory, or confusing language that could be misread clinically.
+
+# internal_consistency — Do Findings and Impression align without contradiction?
+#   4 = Impression follows directly from Findings with no contradictions or unsupported additions.
+#   3 = Minor wording inconsistency that doesn't change clinical meaning (e.g. slightly different descriptor for
+#       the same finding).
+#   2 = A noticeable inconsistency exists (e.g. severity or laterality described differently) but the overall
+#       clinical takeaway is still recoverable.
+#   1 = Impression contradicts or is unsupported by Findings.
+
+# actionability_language — Are next steps and clinical implications handled appropriately?
+#   4 = For abnormal/uncertain findings, a specific, clinically appropriate next step (further imaging, comparison,
+#       clinical correlation) is recommended. For normal/routine findings that warrant no follow-up, the absence of
+#       recommendation language is correct and should NOT be penalized. Avoids vague hedge-actions like "follow up
+#       as clinically indicated" with no specificity when a more concrete recommendation is possible.
+#   3 = A follow-up is recommended but is generic/non-specific where specificity was achievable, OR a borderline/
+#       equivocal finding receives a recommendation that is a bit stronger or more cautious than strictly necessary
+#       (mild overreach, not clinically unreasonable).
+#   2 = A borderline finding lacks any clinical-correlation or follow-up language where at least a general mention
+#       was warranted, OR a recommendation is made for a finding that is only mildly incidental (clearer overreach,
+#       but not for a plainly normal finding).
+#   1 = A significant or uncertain finding has no recommendation at all, or a recommendation is made for a clearly
+#       normal/incidental finding with no clinical basis (clear overreach).
+
+# uncertainty_handling — Is hedging calibrated correctly?
+#   4 = Confident language used for clear findings; appropriate hedges ("probably", "likely", "difficult to exclude")
+#       used only for genuinely uncertain findings.
+#   3 = Hedge word choice is slightly off calibration (e.g. "possible" where "likely" fits better) but doesn't
+#       change clinical interpretation.
+#   2 = Noticeable over- or under-hedging on one finding that could shift how urgently a reader treats it.
+#   1 = False certainty about an uncertain finding, or excessive hedging on a clear finding.
+
+# CALIBRATION EXAMPLES (score these as practice before scoring the target report):
+
+# Example 1 — clean report:
+# Findings: "The cardiac silhouette is borderline enlarged. Otherwise, there is no focal opacity. Mediastinal
+# contours are within normal limits. There is no large pleural effusion. No pneumothorax."
+# Impression: "Borderline enlargement of the cardiac silhouette without acute pulmonary disease."
+
+# Correct scores: structure_completeness=4 (the one positive finding, borderline cardiomegaly, is carried forward;
+# the routine negatives are correctly subsumed under "without acute pulmonary disease" rather than restated),
+# clarity_concision=4, internal_consistency=4, actionability_language=4 (no follow-up needed for a borderline,
+# non-acute finding), uncertainty_handling=4 ("borderline" is the correct hedge for a borderline finding).
+
+# Example 2 — borderline actionability case:
+# Findings: "There is a 4mm noncalcified pulmonary nodule in the right upper lobe, indeterminate. Lungs are
+# otherwise clear. No effusion or pneumothorax."
+# Impression: "4mm indeterminate right upper lobe nodule. Recommend dedicated chest CT with contrast within
+# 1 month, plus PET imaging and pulmonary consultation to fully characterize."
+
+# Correct scores: structure_completeness=4, clarity_concision=4, internal_consistency=4,
+# actionability_language=3 (a follow-up recommendation is warranted here, but per standard nodule follow-up
+# guidelines a sub-6mm indeterminate nodule typically only needs routine low-dose CT follow-up at a longer
+# interval — recommending contrast CT, PET, and specialist referral all at once is more aggressive than the
+# finding strictly requires; mild overreach, not unreasonable, so 3 rather than 1), uncertainty_handling=4.
+
+# REPORT TO EVALUATE:
+# Findings: {findings_text}
+# Impression: {impression_text}
+
+# Respond ONLY with a JSON output in this exact format, and add more issues IN THE SAME FORMAT as necessary:
+
+# {{
+#     "scores": {{
+#         "structure_completeness": <1-4>,
+#         "clarity_concision": <1-4>,
+#         "internal_consistency": <1-4>,
+#         "actionability_language": <1-4>,
+#         "uncertainty_handling": <1-4>
+#     }},
+#     "issues": [
+#         {{
+#             "aspect": "(aspect name)",
+#             "problem": "(description of problem)",
+#             "evidence": "(short excerpt from the report)"
+#         }}
+#     ]
+# }}
+# """
 
 
 
