@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings present in the Findings section, specifically the 'tortuous aorta' and 'heart size upper limits of normal'. While these may be incidental, they are explicitly noted abnormalities/variants in the findings that are not captured in the summary. Additionally, the typo 'The are grossly normal' makes it unclear if other structures (likely lungs or bones) were evaluated, potentially hiding omitted negatives.",
+      "evidence": "Findings: 'Heart size appears upper limits of normal. Tortuous aorta.' Impression: '1. Left basilar mixed interstitial and alveolar infiltrate.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains significant grammatical errors and typos that hinder clarity, including 'Confluent and opacities' (missing noun or awkward phrasing) and 'The are grossly normal' (missing subject). These errors create ambiguity about what structures were evaluated.",
+      "evidence": "'Confluent and opacities seen within the left base.' ... 'The are grossly normal.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in terminology. The Findings describe 'Confluent and opacities', while the Impression interprets this as 'mixed interstitial and alveolar infiltrate'. While clinically consistent (confluent opacities often imply alveolar/interstitial mix), the Findings do not explicitly mention 'interstitial' changes, making the specific characterization in the Impression slightly unsupported by the explicit text of the Findings.",
+      "evidence": "Findings: 'Confluent and opacities...' vs Impression: 'mixed interstitial and alveolar infiltrate.'"
+    }
+  ]
+}

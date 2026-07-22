@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The word 'unremarkable' appears abruptly at the end of the Findings sentence fragment, making the phrasing slightly awkward and non-standard.",
+      "evidence": "Minimal apical capping slightly greater at the left. unremarkable."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The recommendation sentence is wordy and grammatically awkward, particularly the phrase 'approximately 4 months in'.",
+      "evidence": "Recommend comparison with prior films or followup chest x- films to confirm stability and approximately 4 months in."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up at 4 months is somewhat non-specific regarding the exact clinical indication (whether it is for the emphysema or the apical capping), and the phrasing of the timeframe is unconventional.",
+      "evidence": "followup chest x- films to confirm stability and approximately 4 months in."
+    }
+  ]
+}

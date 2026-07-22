@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the 'possible subtle increased opacity in right apex') and fails to clearly distinguish between findings and impression, making it difficult to assess the full clinical context.",
+      "evidence": "Findings: 'Possible subtle increased opacity in right apex versus technique. Otherwise no significant interval change compared to prior study'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, particularly with the phrase 'versus technique' which is unclear and could mislead interpretation.",
+      "evidence": "Findings: 'Possible subtle increased opacity in right apex versus technique'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression slightly misrepresents the Findings by using 'otherwise unremarkable appearance of lung' which may imply no abnormality, while the Findings mention a possible subtle opacity.",
+      "evidence": "Findings: 'Possible subtle increased opacity in right apex... Otherwise no significant interval change compared to prior study'; Impression: 'Possible subtle increased opacity in right apex otherwise unremarkable appearance of lung'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for a possible subtle opacity, which could represent a clinically relevant finding requiring follow-up.",
+      "evidence": "Impression: 'Possible subtle increased opacity in right apex otherwise unremarkable appearance of lung'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'possible' is appropriate for a subtle opacity, but the phrase 'otherwise unremarkable appearance of lung' may give a false sense of certainty about the rest of the study.",
+      "evidence": "Impression: 'Possible subtle increased opacity in right apex otherwise unremarkable appearance of lung'"
+    }
+  ]
+}

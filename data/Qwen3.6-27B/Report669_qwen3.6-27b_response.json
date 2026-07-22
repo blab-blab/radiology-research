@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two distinct findings mentioned in the Findings: eventration of the right hemidiaphragm and bony changes of renal osteodystrophy. While 'no acute disease' covers the lack of pneumonia/effusion, it does not account for these chronic but clinically relevant structural abnormalities.",
+      "evidence": "Findings: 'There is eventration of the right hemidiaphragm. Bony changes of renal osteodystrophy are noted.' Impression: '1. Cardiomegaly and mild vascular prominence. 2. No evidence of acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology. The Findings describe 'mildly prominent' vascularity, while the Impression describes 'mild vascular prominence'. While clinically similar, the shift from describing the appearance ('prominent') to a noun phrase ('prominence') is slightly less precise, though not contradictory.",
+      "evidence": "Findings: 'upper lobe pulmonary vascularity appears mildly prominent' vs Impression: 'mild vascular prominence'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies specific pathological findings (cardiomegaly, pulmonary venous hypertension, renal osteodystrophy) but provides no clinical correlation or next steps. For example, pulmonary venous hypertension suggests heart failure or valvular disease which may warrant echocardiography; renal osteodystrophy implies chronic kidney disease management. The absence of any recommendation for clinical correlation or further workup for these significant findings is a deficiency.",
+      "evidence": "Findings: 'consistent with pulmonary venous hypertension... Bony changes of renal osteodystrophy' Impression: 'No evidence of acute disease.' (No recommendations provided)"
+    }
+  ]
+}

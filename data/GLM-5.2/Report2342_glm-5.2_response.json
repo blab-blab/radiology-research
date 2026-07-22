@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific clinically significant finding mentioned in the Findings. While routine negatives are appropriately subsumed, the stable calcified granuloma represents a notable positive finding that should be carried forward in the summary.",
+      "evidence": "Findings: \"Calcified right upper lobe nodule with a granuloma is again seen but unchanged.\" Impression: \"No evidence of acute cardiopulmonary process.\""
+    }
+  ]
+}

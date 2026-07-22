@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'right aortic versus dextrocardia' is non-standard and confusing. It seems to be missing a word (e.g., 'right aortic arch') and uses 'versus' where 'or' would be more appropriate.",
+      "evidence": "suggestive of right aortic versus dextrocardia."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Cardio mediastinal suggests' is grammatically awkward and missing a noun (e.g., 'silhouette' or 'contour').",
+      "evidence": "Cardio mediastinal suggests possible right versus dextrocardia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'possible' in the Findings is slightly under-calibrated compared to 'suggestive of' in the Impression, though the overall clinical takeaway remains similar.",
+      "evidence": "Findings: \"suggests possible right versus dextrocardia\" vs Impression: \"suggestive of right aortic versus dextrocardia\""
+    }
+  ]
+}

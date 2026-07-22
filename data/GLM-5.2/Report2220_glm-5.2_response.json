@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings detailed in the Findings, specifically the bibasilar airspace disease, the probable left pleural effusion, and the low lung volumes.",
+      "evidence": "Findings: \"There low lung volumes. There is pulmonary vascular congestion... Bibasilar airspace disease is also present. Probable left pleural effusion.\" vs Impression: \"Mild heart failure versus volume overload.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and a garbled sentence that impede readability and clarity.",
+      "evidence": "There low lung volumes. / Cardiac silhouette is upper lungs are normally accentuated due to low lung volumes."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression characterizes the condition as 'mild', but the Findings describe multiple active abnormalities (pulmonary vascular congestion, bibasilar airspace disease, probable pleural effusion) which collectively suggest a more significant or at least unquantified degree of acute pathology.",
+      "evidence": "Impression: \"Mild heart failure versus volume overload.\" vs Findings: \"Bibasilar airspace disease is also present. Probable left pleural effusion.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report describes active, acute findings (pulmonary vascular congestion, airspace disease, probable effusion) but provides no specific recommendations for clinical correlation or follow-up imaging to resolve the diagnostic uncertainty.",
+      "evidence": "Impression: \"Mild heart failure versus volume overload.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge the pleural effusion as 'probable', but the Impression does not carry this uncertainty forward, simply presenting two broad diagnostic etiologies without acknowledging the specific equivocal finding.",
+      "evidence": "Findings: \"Probable left pleural effusion.\" vs Impression: \"Mild heart failure versus volume overload.\""
+    }
+  ]
+}

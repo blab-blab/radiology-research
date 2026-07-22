@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the tortuous aorta, which is a clinically significant finding that should be carried forward from the Findings.",
+      "evidence": "Findings: \"Aorta tortuous.\" Impression: \"No active cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The word 'Pulmonary' is missing a noun (likely intended to be 'Pulmonary vasculature' or 'Lungs'), making the sentence grammatically incomplete.",
+      "evidence": "Findings: \"Pulmonary are normal.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression begins with a vague, orphaned word 'change.' that lacks context and is confusing to read.",
+      "evidence": "Impression: \"change. No active cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings note that the heart size is abnormal ('slightly large'), which contradicts the Impression's statement of 'No active cardiopulmonary disease' unless specifically clarified as a chronic/non-acute change.",
+      "evidence": "Findings: \"Heart size remains slightly large.\" Impression: \"No active cardiopulmonary disease.\""
+    }
+  ]
+}

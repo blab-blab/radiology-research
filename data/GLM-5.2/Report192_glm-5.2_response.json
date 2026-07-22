@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary findings mentioned in the Findings. While 'No acute cardiopulmonary abnormality' appropriately summarizes the routine negatives, it fails to address the mild thoracic spine degenerative change or the low lung volumes.",
+      "evidence": "Findings: \"Low lung volumes... Mild thoracic spine degenerative change.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

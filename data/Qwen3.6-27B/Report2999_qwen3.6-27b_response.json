@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'patchy opacities' being potentially significant beyond just atelectasis/effusion, and fails to address the cardiac silhouette status which was noted as 'upper limits of normal'. More critically, it does not clearly distinguish between the negative findings (no consolidation) and the positive ones in a way that guides clinical management for the ambiguous opacity.",
+      "evidence": "Findings: 'Patchy opacities are demonstrated in the left lung base. No focal pulmonary consolidation.' Impression: '1. Patchy left basilar subsegmental atelectasis, infiltrates and/or small left pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('infiltrates and/or... effusion') which represents a potential pneumonia or other pathology, but provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies. This is a significant omission for an uncertain/abnormal finding.",
+      "evidence": "Impression: '1. Patchy left basilar subsegmental atelectasis, infiltrates and/or small left pleural effusion.' (No subsequent recommendation provided)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses a list of possibilities ('atelectasis, infiltrates and/or... effusion') without prioritizing or hedging appropriately based on the Findings. The Findings state 'No focal pulmonary consolidation', yet the Impression suggests 'infiltrates' (which often implies consolidation/infection) as a primary possibility alongside atelectasis. This creates ambiguity about whether infection is likely or unlikely, rather than using calibrated language like 'atelectasis favored over infiltrate given lack of consolidation' or similar.",
+      "evidence": "Findings: 'No focal pulmonary consolidation.' Impression: '...infiltrates and/or small left pleural effusion.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'atelectasis, infiltrates and/or small left pleural effusion' is slightly cluttered. It lists three distinct entities with mixed conjunctions. While understandable, it could be clearer by separating the likely benign finding (atelectasis) from the pathological possibilities (infiltrate/effusion) or clarifying the relationship.",
+      "evidence": "Impression: '1. Patchy left basilar subsegmental atelectasis, infiltrates and/or small left pleural effusion.'"
+    }
+  ]
+}

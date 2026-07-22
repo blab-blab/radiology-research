@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of mild degenerative changes of the thoracic spine mentioned in the Findings. While routine negatives are correctly summarized, this positive finding is not carried forward.",
+      "evidence": "Findings: \"Mild degenerative changes of the thoracic spine.\" | Impression: \"No acute cardiopulmonary process.\""
+    }
+  ]
+}

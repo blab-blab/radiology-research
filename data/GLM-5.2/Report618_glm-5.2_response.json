@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces a new clinical conclusion ('No evidence for metastatic disease') that is not explicitly evaluated in the Findings, while omitting mention of the demonstrated left humerus prosthesis.",
+      "evidence": "Impression: No evidence for metastatic disease by radiographic evaluation."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no evidence for metastatic disease, but the Findings do not explicitly mention evaluating the bones for metastatic lesions, making this conclusion partially unsupported by the provided text.",
+      "evidence": "Findings: The heart, pulmonary and mediastinum are within normal limits. [...] Impression: No evidence for metastatic disease by radiographic evaluation."
+    }
+  ]
+}

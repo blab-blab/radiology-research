@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (old right-sided rib deformities) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Old right-sided rib deformities are noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (old rib deformities) lacks any recommendation or clinical correlation, which is inappropriate for a potentially clinically relevant finding.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

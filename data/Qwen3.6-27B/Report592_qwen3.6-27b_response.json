@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), making it impossible to verify if the Impression addresses everything clinically important raised in the Findings. The report lacks the standard structure where detailed observations are separated from the summary.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is inconsistent in capitalization and formatting, appearing like a raw list of bullet points rather than a cohesive narrative or standard report structure. 'blunting' is lowercase while other sentences start with capitals.",
+      "evidence": "Heart size within normal limits... blunting of the posterior right sulcus..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a potential right pleural effusion ('may reflect') but provides no recommendation for clinical correlation or follow-up imaging to confirm or characterize this finding. For an uncertain/abnormal finding, specific next steps are warranted.",
+      "evidence": "blunting of the posterior right sulcus may reflect a right pleural effusion."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'may reflect' is an appropriate hedge for an uncertain finding, but without context from the Findings section regarding the size or significance of the blunting, it is difficult to judge if this level of uncertainty is calibrated correctly against the visual evidence. However, given the lack of findings, we assume the hedge is present because the finding is subtle.",
+      "evidence": "blunting of the posterior right sulcus may reflect a right pleural effusion."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (mild left lingular platelike atelectasis) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Mild left lingular platelike atelectasis. are grossly unremarkable.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'are grossly unremarkable' is unnecessarily wordy and adds ambiguity without adding meaningful clinical information.",
+      "evidence": "'are grossly unremarkable'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to address the mild atelectasis, which may have clinical implications and warrants further evaluation or follow-up.",
+      "evidence": "Findings: 'Mild left lingular platelike atelectasis.' Impression: 'No acute cardiopulmonary disease. Clear lungs.'"
+    }
+  ]
+}

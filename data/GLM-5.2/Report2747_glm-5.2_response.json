@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state a singular 'small pleural effusion' without specifying laterality, but the Impression states 'Small bilateral pleural effusions', introducing a contradiction regarding the number and laterality of the effusions.",
+      "evidence": "Findings: \"Small pleural effusion is identified.\" vs Impression: \"Small bilateral pleural effusions.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression captures the primary abnormal finding but omits the routine negative findings (clear lungs, normal cardiomediastinal silhouette). While it is acceptable to condense negatives into a general statement, omitting them entirely from the Impression is slightly less precise than ideal.",
+      "evidence": "Findings: \"The lungs are clear. The cardiomediastinal silhouette is within normal limits.\""
+    }
+  ]
+}

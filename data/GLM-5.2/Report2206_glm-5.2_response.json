@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of right perihilar atelectasis, burying it under a general statement of 'No acute cardiopulmonary abnormality'.",
+      "evidence": "Findings: \"Minimal right sided perihilar atelectasis.\" vs Impression: \"1. No acute cardiopulmonary abnormality. No active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. While 'minimal atelectasis' can be reasonably categorized as non-acute, stating 'No active disease' slightly contradicts the presence of a documented finding.",
+      "evidence": "Findings: \"Minimal right sided perihilar atelectasis.\" vs Impression: \"No active disease.\""
+    }
+  ]
+}

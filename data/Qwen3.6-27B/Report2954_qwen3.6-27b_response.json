@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to mention the stable chronic findings (atelectatic/fibrotic changes, calcified granuloma) or the comparison to prior exams regarding lung volumes. While routine negatives can be condensed, omitting the context of stability for known chronic conditions and the specific observation of lower lung volumes makes the impression incomplete relative to the full clinical picture provided in the Findings.",
+      "evidence": "Findings: 'Stable atelectatic/fibrotic changes... stable left-sided calcified granuloma.' Impression: Does not mention stability or these specific chronic findings."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces new, unsupported diagnoses ('infiltrate', 'effusions') that are not present in the Findings. The Findings describe 'obscuration' and 'stable atelectatic/fibrotic changes' but do not identify active infiltrates or pleural effusions. This is a direct contradiction where the Impression asserts pathology not described in the body of the report.",
+      "evidence": "Findings: 'Stable atelectatic/fibrotic changes... No acute osseous abnormalities.' Impression: 'combination of atelectasis, infiltrate, effusions.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('infiltrate', 'effusions') to describe findings that were only described as 'obscuration' in the Findings. Obscuration is non-specific and could be due to atelectasis, scarring, or technical factors; labeling it definitively as infiltrate/effusion without supporting evidence in the Findings represents false certainty.",
+      "evidence": "Findings: 'obscuration of the bilateral lung bases' vs Impression: 'infiltrate, effusions'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies potential acute pathology (infiltrate/effusion) in the Impression but provides no recommendation for clinical correlation or further imaging. Given the discrepancy between the vague 'obscuration' in findings and the specific 'infiltrate/effusion' in the impression, guidance on how to proceed (e.g., clinical correlation for infection vs. atelectasis) is missing.",
+      "evidence": "Impression lists 'infiltrate, effusions' but ends without any recommendation for follow-up or clinical correlation."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is slightly awkward and non-standard ('combination of atelectasis, infiltrate, effusions'). It lacks a clear syntactic structure (e.g., 'likely representing...') which creates ambiguity about whether these are confirmed findings or differential considerations.",
+      "evidence": "Impression: 'Obscuration of the bilateral lung bases, combination of atelectasis, infiltrate, effusions.'"
+    }
+  ]
+}

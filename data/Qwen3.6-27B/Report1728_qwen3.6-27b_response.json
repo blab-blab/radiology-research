@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression directly contradicts the Findings. The Findings explicitly state 'There is no focal opacity,' while the Impression claims there is a 'right upper lobe focal opacity.' This is a critical error where the summary negates the body of the report.",
+      "evidence": "Findings: 'There is no focal opacity.' Impression: '...there is a right upper lobe focal opacity reflecting pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty in the Impression ('reflecting pneumonia') despite the Findings stating the lungs are clear. Furthermore, the phrase 'After further review' introduces ambiguity about which version of the report is final without clarifying that the previous negative findings were incorrect or incomplete.",
+      "evidence": "Impression: 'After further review with staff radiologist there is a right upper lobe focal opacity reflecting pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression identifies a significant finding (pneumonia) but provides no clinical recommendation, follow-up plan, or suggestion for treatment correlation. Given the contradiction with the Findings, clarification is urgently needed.",
+      "evidence": "Impression: '...reflecting pneumonia.' [End of report]"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to accurately reflect the clinical picture presented in the Findings. Instead of summarizing the negative findings or correcting them if they were erroneous, it introduces a new positive finding that was not present in the Findings section, making the report structurally incoherent.",
+      "evidence": "Findings describe normal lungs; Impression describes pneumonia."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The inclusion of 'After further review with staff radiologist' in the Impression is non-standard and confusing. It suggests a correction but does not clearly delineate which text represents the final diagnostic conclusion, creating ambiguity for the ordering clinician.",
+      "evidence": "Impression: 'After further review with staff radiologist...'"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings such as the small left pleural effusion and the right chest wall venous access, which are mentioned in the Findings.",
+      "evidence": "Findings: 'There is a small left pleural effusion. This is unchanged as compared to the prior study. There is a right chest wall venous which appears accessed.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Severe slightly smaller than is compared to' is grammatically incorrect and unclear, making the report less precise and harder to interpret.",
+      "evidence": "Findings: 'Severe slightly smaller than is compared to.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'Severe slightly smaller than is compared to' is inconsistent with the rest of the report and may confuse the reader about the severity of the effusion.",
+      "evidence": "Findings: 'Severe slightly smaller than is compared to.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or next steps for the pleural effusions, which are clinically significant and may require further evaluation.",
+      "evidence": "Impression: '1. Moderate sized right pleural effusion appears smaller than the prior study. 2. Small left pleural effusion appears unchanged.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Scaphoid abdomen' is unclear and does not provide meaningful clinical information, contributing to unnecessary ambiguity.",
+      "evidence": "Findings: 'Scaphoid abdomen.'"
+    }
+  ]
+}

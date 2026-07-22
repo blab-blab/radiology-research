@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, including the calcified right hilar lymph node and somewhat low lung volumes, which may be important for differential diagnosis or follow-up.",
+      "evidence": "Findings: 'There is a calcified right hilar lymph node.'; 'There are somewhat low lung volumes.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the bibasilar atelectasis, which may be a significant or uncertain finding requiring further evaluation.",
+      "evidence": "Impression: 'Bibasilar atelectasis.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the right humeral internal fixation hardware mentioned in the Findings. While often an incidental finding, hardware is a clinically relevant observation that should be acknowledged in the summary to confirm it was reviewed and to establish a baseline.",
+      "evidence": "Findings: \"Right humeral internal fixation is noted.\" | Impression: \"No evidence of active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No evidence of active disease', which implicitly covers the scattered calcified granulomas as inactive, but it is a slightly less precise phrasing than stating the granulomas directly.",
+      "evidence": "Findings: \"There are scattered calcified granulomas.\" | Impression: \"No evidence of active disease.\""
+    }
+  ]
+}

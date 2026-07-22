@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the incomplete sentence about concern for soft tissue or bony abnormality of the thorax.",
+      "evidence": "Impression: 'No acute cardiopulmonary process. If there is concern for soft tissue bone or bony abnormality of the thorax,'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is grammatically incomplete and lacks clarity, making it difficult to interpret the intended meaning.",
+      "evidence": "Impression: 'No acute cardiopulmonary process. If there is concern for soft tissue bone or bony abnormality of the thorax,'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is inconsistent with the Findings, as it introduces a new, incomplete statement about soft tissue or bony abnormalities that is not fully addressed or resolved.",
+      "evidence": "Findings: 'Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.' Impression: 'No acute cardiopulmonary process. If there is concern for soft tissue bone or bony abnormality of the thorax,'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the incomplete and potentially concerning finding about soft tissue or bony abnormalities, which is a significant omission.",
+      "evidence": "Impression: 'No acute cardiopulmonary process. If there is concern for soft tissue bone or bony abnormality of the thorax,'"
+    }
+  ]
+}

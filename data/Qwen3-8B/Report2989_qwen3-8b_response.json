@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (cervical fusion and degenerative changes) that may have clinical implications, particularly in the context of chronic conditions or musculoskeletal concerns.",
+      "evidence": "Findings: 'Cervical fusion. Degenerative changes of the spine and the acromioclavicular joints.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for the degenerative changes and cervical fusion, which may be relevant in the context of chronic pain or structural abnormalities.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

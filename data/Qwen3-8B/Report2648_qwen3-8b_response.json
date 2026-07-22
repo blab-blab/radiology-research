@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of borderline cardiomegaly, which is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'Borderline cardiomegaly, at partially accentuated by low lung volumes.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (borderline cardiomegaly) lacks any recommendation or follow-up language, which is clinically inappropriate.",
+      "evidence": "Impression: 'Low lung volumes, otherwise clear.'"
+    }
+  ]
+}

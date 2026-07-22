@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, specifically the moderate degenerative changes in the thoracic spine and the postsurgical clips in the right upper quadrant.",
+      "evidence": "Findings: 'There are moderate degenerative changes in the thoracic spine. There are postsurgical clips in the right upper quadrant.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for the postsurgical clips or degenerative changes, which may require follow-up or clarification.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding mentioned in the Findings. While routine negatives are correctly summarized, the degenerative changes in the thoracic spine are dropped entirely.",
+      "evidence": "Findings: 'There are degenerative changes throughout the midlower thoracic spine.' vs Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically true that degenerative spine changes are not 'acute cardiopulmonary findings', the Impression's blanket negative statement does not explicitly acknowledge the positive extra-thoracic finding, creating a slight disconnect between the Findings and Impression.",
+      "evidence": "Findings mention 'degenerative changes' but Impression only states 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

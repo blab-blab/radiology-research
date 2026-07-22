@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'borderline cardiomegaly'. While routine negatives are correctly condensed, borderline cardiomegaly is a distinct clinical finding that should be explicitly stated in the impression rather than subsumed under a general 'no acute findings' statement, as it may require clinical correlation or monitoring depending on patient history.",
+      "evidence": "Findings: 'Stable borderline cardiomegaly' ... Impression: 'No acute cardiopulmonary findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a noticeable inconsistency between the Findings and the Impression. The Findings explicitly identify 'borderline cardiomegaly', which is an abnormality (albeit stable/borderline). The Impression states 'No acute cardiopulmonary findings'. While cardiomegaly may not be 'acute', stating 'no findings' contradicts the presence of a documented cardiac silhouette abnormality. A more consistent phrasing would be 'Stable borderline cardiomegaly without acute pulmonary disease.'",
+      "evidence": "Findings: 'Stable borderline cardiomegaly' vs Impression: 'No acute cardiopulmonary findings'"
+    }
+  ]
+}

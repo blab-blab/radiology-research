@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. 'Low lung volumes' is an abnormal finding noted in the Findings section, but it is not reflected in the Impression.",
+      "evidence": "Findings: 'Low lung volumes.' Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Impression states there are no acute cardiopulmonary abnormalities, which implicitly subsumes the low lung volumes as a non-acute finding, but it does not explicitly acknowledge the one positive finding mentioned in the Findings.",
+      "evidence": "Findings: 'Low lung volumes.' Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

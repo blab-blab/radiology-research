@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of the patient being rotated to the left, which could affect interpretation of the cardiac and pulmonary silhouette.",
+      "evidence": "The patient is rotated to left. The cardiomediastinal silhouette is normal in size."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'lucency along the left ventricular related to interface between the heart and aerated lung' is unnecessarily wordy and unclear.",
+      "evidence": "lucency along the left ventricular related to interface between the heart and aerated lung"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression refers to 'right upper lobe pneumonia' without explicitly linking it to the 'patchy right perihilar/upper lobe opacities' in the Findings, which could lead to confusion.",
+      "evidence": "Patchy right perihilar/upper lobe opacities, which abut the fissure on lateral projection."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'followup chest x-' is vague and lacks specificity, and the phrasing is incomplete.",
+      "evidence": "Consideration may be given for followup chest x-, following appropriate therapy."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'Consideration may be given' is unnecessarily hedged for a finding that may represent pneumonia, which is a definite diagnosis in the context of opacities and no pneumothorax or effusion.",
+      "evidence": "Consideration may be given for followup chest x-, following appropriate therapy."
+    }
+  ]
+}

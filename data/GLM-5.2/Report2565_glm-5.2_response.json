@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the old right-sided rib fracture, which is a clinically relevant secondary finding that should be carried forward from the Findings.",
+      "evidence": "Findings: \"Old right-sided rib fracture is noted.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'mild ectasia' of the aorta, but the Findings only describe the aorta as 'tortuous' without mentioning ectasia.",
+      "evidence": "Findings: \"The aorta is tortuous.\" vs Impression: \"Aortic tortuosity and mild ectasia.\""
+    }
+  ]
+}

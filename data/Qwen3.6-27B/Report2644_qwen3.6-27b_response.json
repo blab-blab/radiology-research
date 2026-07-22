@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address the primary finding described in the Findings (a density within the heart) and instead introduces a completely different anatomical location (lingular nodule) that was not mentioned in the Findings. It also omits other findings like cardiomegaly and spinal kyphosis.",
+      "evidence": "Findings: 'Within the heart, there is a small area of oval-shaped density...'; Impression: 'Lingular nodule measuring 2.2 x 1.6 cm.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression regarding the location of the abnormality. The Findings describe a density 'Within the heart', while the Impression describes a 'Lingular nodule'. These are distinct anatomical structures, making the report internally inconsistent and clinically dangerous.",
+      "evidence": "Findings: 'Within the heart...'; Impression: 'Lingular nodule...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague ('Recommend to further evaluate') and lacks specificity regarding modality (e.g., CT, Echo) or timing. Furthermore, because the location in the Impression contradicts the Findings, the recommendation is based on a misinterpretation of the anatomy.",
+      "evidence": "Impression: 'Recommend to further evaluate.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents a definitive diagnosis ('Lingular nodule') in the Impression for a finding that was described as an ambiguous 'area of oval-shaped density' in a different location in the Findings. This represents false certainty and a failure to characterize the nature of the finding appropriately.",
+      "evidence": "Findings: 'small area of oval-shaped density'; Impression: 'Lingular nodule'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain a grammatical error/fragment ('Costophrenic are.') which renders that sentence meaningless. The disconnect between the body and conclusion makes the entire report confusing.",
+      "evidence": "Findings: 'Costophrenic are.'"
+    }
+  ]
+}

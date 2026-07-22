@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the differential diagnosis of neoplasm mentioned in the Findings for the distorted right hilum, downgrading a potentially critical finding to a benign assumption.",
+      "evidence": "Findings: \"distortion of the right hilum which may be postsurgical versus neoplastic\" vs Impression: \"Question prior right upper lobe resection\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe general right-sided volume loss and hilar distortion, but the Impression specifically localizes this to the right upper lobe and assumes a resection, which is an unsupported addition.",
+      "evidence": "Findings: \"Volume loss of the right hand side\" vs Impression: \"Question prior right upper lobe resection\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Given the explicit differential of neoplasm for the hilar distortion, the report lacks a recommendation for clinical correlation or further imaging (e.g., CT) to resolve this uncertainty.",
+      "evidence": "Findings: \"distortion of the right hilum which may be postsurgical versus neoplastic\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'right hand side' is non-standard terminology for a radiology report.",
+      "evidence": "Findings: \"Volume loss of the right hand side.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately present a dual differential (postsurgical vs neoplastic), but the Impression inappropriately collapses this uncertainty by only questioning prior surgery.",
+      "evidence": "Impression: \"Question prior right upper lobe resection\""
+    }
+  ]
+}

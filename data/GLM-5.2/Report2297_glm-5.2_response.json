@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary skeletal findings mentioned in the Findings. While routine pulmonary negatives are correctly summarized, the positive extraskeletal findings (thoracic spondylosis and mild curvature) are not reflected in the Impression.",
+      "evidence": "Findings: \"Thoracic spondylosis. Mild curvature thoracolumbar junction.\" Impression: \"No active pulmonary disease.\""
+    }
+  ]
+}

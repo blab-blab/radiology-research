@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of chronic subsegmental atelectasis or scarring described in the Findings, which is a clinically relevant secondary finding that should be carried forward.",
+      "evidence": "opacity on the lateral view over the heart also present on the previous exam suggesting chronic subsegmental atelectasis or scarring."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Given the broad differential diagnosis provided for the increased opacities (edema vs infection/inflammation/aspiration), there is no recommendation for clinical correlation or follow-up imaging to help narrow the differential, which is warranted for an uncertain finding.",
+      "evidence": "differential diagnosis includes infection, inflammation, aspiration"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'may be compatible with' is slightly awkward and less certain than necessary for findings that are a classic presentation of pulmonary edema, though it does not severely change clinical interpretation.",
+      "evidence": "may be compatible with mild pulmonary edema"
+    }
+  ]
+}

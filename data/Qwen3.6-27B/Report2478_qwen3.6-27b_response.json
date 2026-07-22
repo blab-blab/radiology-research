@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section, specifically hyperinflation (though implied by COPD, it is a distinct finding), arthritic changes of the spine, and normal mediastinal/heart size. More critically, it fails to specify the location or nature of the 'progression' mentioned at the end.",
+      "evidence": "Findings mention 'Hyperinflation', 'arthritic changes of the spine', 'Mediastinum is normal'. Impression only states 'of COPD and interstitial lung disease... progression of changes since.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors, typos, and incomplete sentences that render it confusing and unprofessional. The Impression starts with a preposition ('of') and ends with an incomplete thought ('since').",
+      "evidence": "Findings: 'There your regular interstitial changes' (typo for 'are'); Impression: 'of COPD...' (fragment); Impression: 'progression of changes since.' (incomplete sentence, missing comparison date/study)."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe specific locations ('left mid and lower lung zone', 'right middle lobe') and specific pathologies ('fibrosis'), while the Impression generalizes this to 'interstitial lung disease' without referencing the specific distribution or the uncertainty ('possibly fibrosis') noted in the findings. The claim of 'progression' in the impression is not supported by any comparative data provided in the text.",
+      "evidence": "Findings: 'possibly fibrosis... left mid and lower lung zone'; Impression: 'interstitial lung disease... progression of changes since.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies potential progression of interstitial lung disease/fibrosis but provides no recommendation for clinical correlation, comparison with prior studies (since the date is missing), or further imaging. It also fails to address the incidental arthritic changes if they were deemed relevant enough to note in findings.",
+      "evidence": "Impression: 'There does appear to be progression of changes since.' [No follow-up recommendation provided despite claiming progression]."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('possibly fibrosis'), but the Impression asserts 'progression' with a tone of certainty ('does appear to be') despite the incomplete sentence and lack of comparative evidence in the text. This creates false certainty about a change that cannot be verified from the report alone.",
+      "evidence": "Findings: 'possibly fibrosis'; Impression: 'There does appear to be progression...'"
+    }
+  ]
+}

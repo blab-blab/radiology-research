@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific anatomical finding (levoscoliosis) present in the Findings. While 'No evidence of active disease' correctly summarizes the negative pulmonary/cardiac findings, it fails to acknowledge the structural abnormality of the spine, which is clinically relevant for patient history and potential differential diagnosis.",
+      "evidence": "Findings: 'Levoscoliosis of the thoracolumbar spine is present.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly identify a structural abnormality (scoliosis), while the Impression states there is 'no evidence of active disease.' While scoliosis is not an 'active disease' in the infectious/inflammatory sense, the phrasing creates a slight disconnect where the presence of a finding is effectively negated by the summary statement without qualification.",
+      "evidence": "Findings: 'Levoscoliosis... is present.' Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

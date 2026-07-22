@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, particularly with the phrase 'calcification of aortic question hypertension' which is unclear and non-standard.",
+      "evidence": "Mildly prominent ascending aorta with calcification of aortic question hypertension."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'calcification of aortic question hypertension' is internally inconsistent and does not align with standard radiology terminology.",
+      "evidence": "Mildly prominent ascending aorta with calcification of aortic question hypertension."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a finding that may be clinically significant (e.g., mildly prominent ascending aorta with calcification).",
+      "evidence": "Mildly prominent ascending aorta with calcification of aortic question hypertension."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses false certainty about an uncertain finding, particularly with the phrase 'calcification of aortic question hypertension' which is not a standard or clear expression.",
+      "evidence": "Mildly prominent ascending aorta with calcification of aortic question hypertension."
+    }
+  ]
+}

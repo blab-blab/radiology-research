@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild mediastinal prominence noted in the Findings.",
+      "evidence": "Findings: \"Mild prominence of the mediastinum.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the opacities as 'predominantly interstitial', but the Impression labels them as 'airspace disease', which is a contradiction in radiological pattern interpretation.",
+      "evidence": "Findings: \"...predominantly interstitial pulmonary opacities.\" vs Impression: \"Mild bibasilar airspace disease...\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of mediastinal prominence is omitted from the Impression and thus receives no follow-up recommendation, though it may warrant clinical correlation or a comparison with prior imaging.",
+      "evidence": "Findings: \"Mild prominence of the mediastinum.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'probably' is used to suggest atelectasis, which is an acceptable differential for basilar opacities, but the underlying pattern is mischaracterized (interstitial vs airspace), making the hedge slightly miscalibrated.",
+      "evidence": "Impression: \"...airspace disease, probably atelectasis.\""
+    }
+  ]
+}

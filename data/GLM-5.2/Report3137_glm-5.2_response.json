@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of a calcified density in the left mid lung, failing to reflect a clinically significant observation from the Findings.",
+      "evidence": "Findings: \"There is a calcified density in the left mid lung, most a calcified granuloma.\" Impression: \"No acute cardiopulmonary abnormalities. No active pulmonary disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'most a calcified granuloma' is slightly non-standard and appears to be missing a word such as 'likely' or 'probably'.",
+      "evidence": "most a calcified granuloma"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's statement of 'No active pulmonary disease' serves as a vague substitute for explicitly mentioning the calcified granuloma, creating a minor disconnect between the Findings and the Impression.",
+      "evidence": "Findings mention a specific calcified density, but the Impression only generally states \"No active pulmonary disease.\""
+    }
+  ]
+}

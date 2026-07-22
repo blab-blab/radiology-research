@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of left basilar patchy atelectasis, which is clinically significant and should be addressed.",
+      "evidence": "Findings: 'Redemonstration of the left basilar patchy atelectasis, unchanged from last exam.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'stable in appearance from of' is grammatically incorrect and unclear, which reduces clarity.",
+      "evidence": "Findings: 'There is a focal calcified nodules in the left upper lung, stable in appearance from of.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' despite the presence of a known left basilar atelectasis, which may be chronic but is still a relevant finding.",
+      "evidence": "Findings: 'Redemonstration of the left basilar patchy atelectasis, unchanged from last exam.' / Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a known atelectasis, which may require monitoring or further evaluation, especially if it is chronic or recurrent.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'no suspicion bony destruction identified' is unnecessarily wordy and could be simplified for clarity.",
+      "evidence": "Findings: 'No suspicion bony destruction identified.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains no data, making it impossible to verify if the Impression accurately reflects the imaging study. The report lacks any identifiable findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression cannot be supported by the Findings because the Findings are missing. Therefore, the conclusion is unsupported.",
+      "evidence": "Findings: nan\n\nImpression: No active disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "While the Impression itself is brief, the phrase 'No active disease' is non-specific and lacks standard radiology terminology (e.g., 'No acute cardiopulmonary disease').",
+      "evidence": "No active disease."
+    }
+  ]
+}

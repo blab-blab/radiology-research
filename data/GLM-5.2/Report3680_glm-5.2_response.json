@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The scattered calcified granulomas mentioned in the Findings are omitted from the Impression. While typically benign, they are a positive finding that ideally should be briefly acknowledged or subsumed under a general statement.",
+      "evidence": "Scattered calcified granulomas."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error in the Findings section where a noun is missing from the sentence 'The are intact.'",
+      "evidence": "The are intact."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'streaky bibasilar opacities', while the Impression refers to 'bibasilar airspace opacities'. This slight change in descriptor alters the presumed pathology from potentially interstitial/inflammatory to alveolar.",
+      "evidence": "Streaky bibasilar opacities, atelectasis. / Bibasilar airspace opacities, atelectasis."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression identifies a 'vague opacity' that could represent an infiltrate, but provides no recommendation for clinical correlation or follow-up imaging to characterize this uncertain finding.",
+      "evidence": "Vague opacity in the right midlung, this could reflect a small focus of atelectasis or infiltrate."
+    }
+  ]
+}

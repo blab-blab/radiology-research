@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the study as having 'No acute findings' but fails to explicitly mention the nodular density noted in the Findings. While this finding is attributed to soft tissue overlay (likely benign/artifactual), omitting it entirely from the summary means the reader must rely on scanning the Findings to see that a potential abnormality was considered and dismissed, rather than having the conclusion clearly state 'no acute cardiopulmonary process' or similar.",
+      "evidence": "Findings: 'Nodular density projected over the left base... secondary to soft tissue overlay.' Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'consider additional imaging as clinically indicated' is vague and non-specific. For a trauma or acute chest pain context (implied by the search for fractures/vascular injury), if no fracture is seen, standard practice is often to state 'no acute fracture identified' without mandating further imaging unless clinical suspicion remains high. However, phrasing it as a generic suggestion for 'additional imaging' without specifying what kind (e.g., CT) or under what specific conditions is weak actionability language. It borders on overreach by suggesting more tests are needed when the current study was negative for acute injury.",
+      "evidence": "Impression: 'Please note that fractures may not be demonstrated and consider additional imaging as clinically indicated.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'fractures may not be demonstrated' introduces uncertainty about the sensitivity of the current study. While technically true for plain films, stating this in the Impression of a negative study can cause unnecessary alarm or confusion regarding whether the exam was adequate. It hedges on the quality of the negative result rather than confidently reporting the absence of findings.",
+      "evidence": "Impression: 'Please note that fractures may not be demonstrated...'"
+    }
+  ]
+}

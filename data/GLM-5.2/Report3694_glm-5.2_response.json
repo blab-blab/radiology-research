@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the primary finding of a residual pneumothorax that has increased in size, stating instead that there is no acute cardiopulmonary abnormality.",
+      "evidence": "Findings: \"Small residual left apical pneumothorax has increased slightly in size\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression directly contradicts the Findings; an increasing pneumothorax following chest tube removal is an acute abnormality, yet the Impression explicitly states there is none.",
+      "evidence": "Findings: \"Small residual left apical pneumothorax has increased slightly\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An increasing pneumothorax after chest tube removal is a highly actionable finding that requires explicit clinical correlation or follow-up, but the Impression provides no recommendation and incorrectly dismisses the finding.",
+      "evidence": "Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

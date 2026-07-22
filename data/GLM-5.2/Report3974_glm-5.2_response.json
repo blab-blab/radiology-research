@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The follow-up recommendation is unnecessarily wordy and repetitive, restating the rationale for the follow-up twice.",
+      "evidence": "Followup examination is suggested following treatment to confirm clearing of the opacities. A 4 to 6 post treatment interval film would be reasonable to allow clearing of inflammatory opacities."
+    }
+  ]
+}

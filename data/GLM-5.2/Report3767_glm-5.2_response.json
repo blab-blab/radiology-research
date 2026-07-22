@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains 'nan' (not a number/null value) instead of actual radiological findings. Because there are no Findings to support the Impression, the two sections cannot be meaningfully separated or evaluated against one another.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

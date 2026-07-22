@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (loss of disc of a midthoracic vertebral body) and fails to address the streaky opacities in the lung bases, which may represent atelectasis or scarring.",
+      "evidence": "Findings: 'There is loss of disc of a midthoracic vertebral body. There are streaky opacities in both lung bases which may represent atelectasis or scarring.' Impression: '1. Borderline cardiomegaly. 2. Age-indeterminate, chronic, deformity in the midthoracic spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is somewhat wordy and imprecise, particularly in the description of the midthoracic spine deformity, which could be more clearly stated.",
+      "evidence": "Impression: 'Age-indeterminate, chronic, deformity in the midthoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for the loss of disc and streaky opacities, which are potentially significant findings that may require further evaluation.",
+      "evidence": "Findings: 'There is loss of disc of a midthoracic vertebral body. There are streaky opacities in both lung bases which may represent atelectasis or scarring.' Impression: '1. Borderline cardiomegaly. 2. Age-indeterminate, chronic, deformity in the midthoracic spine.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'age-indeterminate, chronic, deformity' is vague and lacks appropriate hedging for a finding that may be uncertain in its etiology or significance.",
+      "evidence": "Impression: 'Age-indeterminate, chronic, deformity in the midthoracic spine.'"
+    }
+  ]
+}

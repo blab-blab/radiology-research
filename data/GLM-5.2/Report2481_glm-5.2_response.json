@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically relevant findings mentioned in the Findings, including the elevated left hemidiaphragm, tortuous aorta, and scoliosis. The elevated hemidiaphragm is particularly important as it can be related to the adjacent basilar atelectasis or indicate underlying phrenic nerve pathology.",
+      "evidence": "Findings: 'Aorta is tortuous. There is elevation of the left hemidiaphragm... Scoliosis of the spine.' Impression: '1. Posterior basilar opacity representing subsegmental atelectasis. The lungs are otherwise clear.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is slightly wordy and repetitive regarding the visualization of the opacity on the lateral view.",
+      "evidence": "Findings: 'There is a posterior basilar opacity seen on lateral representing subsegmental atelectasis, visualized on lateral view.'"
+    }
+  ]
+}

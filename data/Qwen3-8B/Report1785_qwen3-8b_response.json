@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, specifically the granulomatous calcifications and mild streaky scarring, which are not addressed in the Impression.",
+      "evidence": "Findings: 'Granulomatous calcifications in the paratracheal region. Mild streaky scarring in the right upper lobe.' Impression: 'No lobar pneumonia is present.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the granulomatous calcifications or mild streaky scarring, which may have clinical significance.",
+      "evidence": "Impression: 'No lobar pneumonia is present.' No recommendation or follow-up is provided for the other findings."
+    }
+  ]
+}

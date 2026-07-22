@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mild bilateral acromioclavicular joint and thoracic spine degenerative changes.",
+      "evidence": "Findings: 'Mild bilateral acromioclavicular joint and thoracic spine degenerative changes are noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend clinical correlation or follow-up for the noted degenerative changes, which may be relevant in certain clinical contexts.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

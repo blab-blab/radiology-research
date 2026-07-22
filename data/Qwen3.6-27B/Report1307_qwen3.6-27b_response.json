@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, it fails to mention the 'density in the left lung base' (atelectasis/scarring) and the 'surgical clips in the left axilla'. While these may be incidental or chronic, omitting them entirely from the summary when they are explicitly described as findings reduces completeness, especially since the surgical clips provide context for potential metastatic workup.",
+      "evidence": "Findings: 'density in the left lung base represents atelectasis or scarring... Surgical clips are identified in the left axilla.' Impression: '1.Lucency in the left lateral clavicle... 2. Clear lungs'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a likely typo ('heart and very are normal' instead of 'heart and vessels') which creates momentary confusion, though the meaning is recoverable. Additionally, the phrasing 'density in the left lung base represents atelectasis or scarring' lacks an article ('A density...'), making it slightly disjointed.",
+      "evidence": "Findings: 'The heart and very are normal.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant uncertain finding ('Lucency involving the lateral aspect of the left clavicle. Metastatic disease cannot be excluded') but provides no recommendation for next steps. Given the concern for metastasis, a specific recommendation such as 'dedicated imaging of the left clavicle' or 'correlation with clinical history/other imaging' is clinically necessary. The absence of any guidance on how to evaluate this potential malignancy constitutes a failure in actionability.",
+      "evidence": "Findings: 'Metastatic disease cannot be excluded.' Impression: 'Metastatic disease is possible.' [No follow-up recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'possible' in the impression is slightly weaker than 'cannot be excluded' in the findings, but this is a minor calibration issue. The main uncertainty handling issue is that the report raises a serious concern (metastasis) without clarifying the confidence level or suggesting how to resolve the uncertainty, leaving the clinician with an alarming statement but no path forward.",
+      "evidence": "Findings: 'Metastatic disease cannot be excluded.' Impression: 'Metastatic disease is possible.'"
+    }
+  ]
+}

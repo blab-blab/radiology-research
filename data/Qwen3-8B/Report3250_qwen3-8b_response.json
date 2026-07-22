@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (moderate hiatal hernia) and fails to address the other findings (T-spine osteophytes and DISH), which may have clinical implications.",
+      "evidence": "Findings: 'Moderate hiatal hernia. T-spine osteophytes and DISH.' Impression: 'Moderate hiatal hernia. No definite pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the moderate hiatal hernia, which may require further evaluation or management.",
+      "evidence": "Impression: 'Moderate hiatal hernia. No definite pneumonia.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits all clinically significant findings identified in the Findings section (atelectasis/scarring, tortuous aorta, hiatal hernia). It fails to address any abnormality, rendering it incomplete.",
+      "evidence": "Findings: 'Mild left upper lobe atelectasis or scarring... Tortuous aorta. Hiatal hernia.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings list multiple abnormalities (atelectasis, tortuous aorta, hiatal hernia), while the Impression states there are 'No acute cardiopulmonary findings,' implying a normal study or ignoring the listed pathologies entirely.",
+      "evidence": "Findings: 'Mild left upper lobe atelectasis... Tortuous aorta. Hiatal hernia.' vs Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any clinical context or next steps for the identified abnormalities. While some may be incidental, the omission of these findings from the impression means no guidance is given regarding their significance (e.g., whether the atelectasis requires follow-up or if the hiatal hernia is noted for awareness).",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.' (Omits mention of atelectasis, aorta, and hernia entirely)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive negative language ('No acute...') which creates false certainty by ignoring the uncertain/abnormal findings listed in the Findings. It does not hedge appropriately for the 'atelectasis or scarring' distinction, nor does it acknowledge the presence of chronic changes.",
+      "evidence": "Findings: 'Mild left upper lobe atelectasis or scarring.' Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

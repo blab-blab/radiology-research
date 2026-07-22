@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mild thoracic aortic tortuosity, which may be significant depending on the clinical context.",
+      "evidence": "Findings: 'Mild tortuosity of the thoracic aorta, unchanged' / Impression: 'No acute pulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or follow-up for the mild thoracic aortic tortuosity, which may require further evaluation, especially if there is a known risk factor or prior history.",
+      "evidence": "Impression: 'No acute pulmonary abnormality.'"
+    }
+  ]
+}

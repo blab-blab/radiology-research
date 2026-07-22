@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of aortic tortuosity and vascular calcifications, which are explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'Again noted is tortuosity and unfolding of the thoracic aorta. Aortic vascular calcifications.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (aortic tortuosity and vascular calcifications) is not addressed with any recommendation or follow-up, despite being potentially clinically relevant.",
+      "evidence": "Impression: 'No acute abnormality.'"
+    }
+  ]
+}

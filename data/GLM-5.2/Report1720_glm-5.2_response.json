@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of left hemidiaphragm elevation, which is a clinically significant anatomical finding that warrants communication to the ordering provider.",
+      "evidence": "Findings: \"There is elevation of the left hemidiaphragm.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the incidental finding of mildly dilated colon in the left upper quadrant, which is a clinically relevant positive finding noted in the report.",
+      "evidence": "Findings: \"There are -filled loops of mildly dilated colon in the left upper quadrant.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a missing word in the description of the colon, leaving the finding ambiguous (likely meant 'stool-filled' or 'fluid-filled').",
+      "evidence": "Findings: \"There are -filled loops of mildly dilated colon in the left upper quadrant.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency regarding the right upper lobe finding. The Findings describe it as 'focal opacity' suggesting scar/calcification, while the Impression describes it generally as 'opacity'. While clinically consistent, the specific descriptor 'focal' is dropped in the summary.",
+      "evidence": "Findings: 'focal opacity in the right upper lobe'; Impression: 'Right upper lobe opacity'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a finding 'concerning for pneumonia' but fails to provide any recommendation for clinical correlation or follow-up imaging (e.g., repeat CXR after treatment) to confirm resolution, which is standard practice for new airspace disease.",
+      "evidence": "Impression: 'Patchy left lower lobe airspace disease, concerning for pneumonia.' [No subsequent recommendation provided]"
+    }
+  ]
+}

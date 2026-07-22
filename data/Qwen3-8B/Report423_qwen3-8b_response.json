@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of bibasilar atelectasis/airspace disease and its comparison to the prior exam, which is clinically significant.",
+      "evidence": "Findings: 'bilateral moderate to large pleural effusions with bibasilar atelectasis/airspace disease that are larger in size in comparison to the prior exam.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'courses beneath the diaphragm and out of the -of-view' is unclear and contains a typo, which may confuse the reader.",
+      "evidence": "Impression: 'Interval placement of feeding tube the courses beneath the diaphragm and out of the -of-view.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'abdominal decubitus views' is appropriate, but the report does not address the pleural effusions and airspace disease, which are significant findings requiring further evaluation.",
+      "evidence": "Impression: 'Verification with abdominal decubitus views is recommended for further evaluation.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'the courses beneath the diaphragm and out of the -of-view' is unnecessarily wordy and contains a typo, which could delay clinical interpretation.",
+      "evidence": "Impression: 'Interval placement of feeding tube the courses beneath the diaphragm and out of the -of-view.'"
+    }
+  ]
+}

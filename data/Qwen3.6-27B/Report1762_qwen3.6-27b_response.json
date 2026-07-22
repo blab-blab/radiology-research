@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary structural component of detailed observations.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression claims 'No arteriographic evidence of tuberculosis,' implying an angiogram or vascular study was performed, but the findings describe lymph nodes and a lung granuloma, which are typically evaluated on CT or X-ray, not arteriography. This suggests a mismatch between the implied modality/study type and the anatomical findings described.",
+      "evidence": "No arteriographic evidence of tuberculosis"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Calcified right paratracheal lymph calcified granuloma' is grammatically confused and redundant. It appears to conflate two different findings (a lymph node and a lung nodule) into one incoherent sentence fragment.",
+      "evidence": "Calcified right paratracheal lymph calcified granuloma in the peripheral portion right upper lobe."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies specific findings (calcified lymph node, granuloma) but provides no clinical context or next steps. While these may be benign/chronic, the lack of Findings text prevents determining if acute issues were missed, and the confusing phrasing obscures whether follow-up is needed for the 'granuloma' vs the 'lymph node'.",
+      "evidence": "Impression: Heart size is normal. Calcified right paratracheal lymph calcified granuloma in the peripheral portion right upper lobe. No arteriographic evidence of tuberculosis."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The statement 'No arteriographic evidence of tuberculosis' presents a false certainty regarding a modality that is not standard for diagnosing TB (which is primarily clinical, microbiological, or radiological via CT/X-ray). Furthermore, without Findings, it is unclear if the 'granuloma' is definitively benign or if there is uncertainty about its nature.",
+      "evidence": "No arteriographic evidence of tuberculosis"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the thoracic spine appearance, which is mentioned in the Findings but not reflected in the Impression.",
+      "evidence": "Findings: 'The thoracic spine appears intact.' Impression: '1. No acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical implications for a finding that is described as 'no acute cardiopulmonary process,' which is a normal finding but lacks any recommendation language where none is needed.",
+      "evidence": "Impression: '1. No acute cardiopulmonary process.'"
+    }
+  ]
+}

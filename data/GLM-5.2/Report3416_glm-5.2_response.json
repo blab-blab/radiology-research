@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings mentioned in the Findings. Specifically, the left basilar patchy atelectasis and the calcified nodule are not reflected in the summary, which only states 'No acute cardiopulmonary abnormality.' While these are chronic/stable findings, they should still be acknowledged in the Impression.",
+      "evidence": "Findings: \"Redemonstration of the left basilar patchy atelectasis... focal calcified nodules in the left upper lung\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There are grammatical and typographical errors in the Findings section that slightly reduce clarity and professionalism.",
+      "evidence": "\"There is a focal calcified nodules\" (subject-verb agreement) and \"stable in appearance from of.\" (typo)"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary abnormality, which is consistent with the stable/chronic nature of the findings. However, by completely omitting the atelectasis and nodule, the Impression does not fully align with the Findings.",
+      "evidence": "Findings mention atelectasis and a nodule, but Impression only states \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

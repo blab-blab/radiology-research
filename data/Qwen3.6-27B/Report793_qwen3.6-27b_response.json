@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific, clinically relevant finding described in the Findings section. While routine negatives are correctly condensed, the report identifies an 'Oval sclerotic density' with differential diagnoses (synovial osteochondromatosis or cortical irregularity) and notes it is unchanged. This is a distinct positive/uncertain finding that should be reflected in the Impression to ensure the clinician is aware of the incidental musculoskeletal observation, rather than just stating 'no acute cardiopulmonary process'.",
+      "evidence": "Findings: 'Oval sclerotic density projecting over the inferior right glenoid may represent synovial osteochondromatosis or cortical.' Impression: 'No evidence of acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a likely typographical error or garbled text ('unchanged 31 17') which makes the comparison statement unclear. It is ambiguous whether this refers to a date, a previous study ID, or is simply corrupted data.",
+      "evidence": "This is unchanged 31 17."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('may represent synovial osteochondromatosis or cortical') but provides no recommendation for clinical correlation, further imaging (e.g., dedicated shoulder views or MRI if symptomatic), or comparison with prior studies in the Impression. Although the text claims it is 'unchanged', the lack of explicit guidance on how to manage this incidental finding constitutes a failure to provide appropriate next steps for an uncertain/abnormality.",
+      "evidence": "Findings: 'Oval sclerotic density... may represent synovial osteochondromatosis...' Impression: [No mention of the glenoid finding or recommendation regarding it]"
+    }
+  ]
+}

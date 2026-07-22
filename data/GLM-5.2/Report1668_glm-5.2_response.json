@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical errors and awkward phrasing make the impression unprofessional and slightly difficult to read.",
+      "evidence": "calcified granulomas disease. If patient high for pulmonary malignancy, consider cross-sectional imaging to verify."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the additional opacities as 'consistent with chronic granulomatous disease', but the Impression states 'calcified granulomas disease', adding a new descriptor (calcified) not supported by the Findings text.",
+      "evidence": "Findings: 'consistent with chronic granulomatous disease' vs Impression: 'calcified granulomas disease'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for cross-sectional imaging is appropriate for a 1.4 cm nodule depending on risk, but the phrasing is non-standard and lacks specificity (e.g., 'chest CT' rather than 'cross-sectional imaging').",
+      "evidence": "If patient high for pulmonary malignancy, consider cross-sectional imaging to verify."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge phrasing is non-standard and poorly calibrated grammatically, making the clinical reasoning sound vague.",
+      "evidence": "If patient high for pulmonary malignancy"
+    }
+  ]
+}

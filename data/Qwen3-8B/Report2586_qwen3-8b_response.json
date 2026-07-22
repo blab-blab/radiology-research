@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings (which are missing), and the Findings/Impression cannot be meaningfully separated due to the absence of Findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings, which are missing, and the report lacks sufficient detail to determine whether the findings and impression align.",
+      "evidence": "Impression: Lungs are clear. Heart size normal. Dilated aorta secondary to aortic dissection."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a significant finding (dilated aorta secondary to aortic dissection), which is a life-threatening condition requiring immediate clinical intervention.",
+      "evidence": "Impression: Lungs are clear. Heart size normal. Dilated aorta secondary to aortic dissection."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report lacks Findings, making it impossible to assess whether the Impression addresses all clinically important findings.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

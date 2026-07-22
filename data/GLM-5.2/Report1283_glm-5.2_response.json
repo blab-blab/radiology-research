@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary findings of calcified granulomas and aortic vascular calcifications, which are clinically relevant chronic findings noted in the Findings section.",
+      "evidence": "Findings: 'There are calcified granulomas noted. There are vascular calcifications over the aortic.' vs Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'over the aortic' is grammatically incomplete and non-standard; it should specify the anatomical structure (e.g., 'aortic arch' or 'aortic knob').",
+      "evidence": "There are vascular calcifications over the aortic."
+    }
+  ]
+}

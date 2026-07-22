@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute abnormality') omits clinically significant chronic findings described in the Findings, specifically hyperexpansion of the lungs with flattening of the diaphragms (suggestive of COPD/emphysema) and borderline heart size. While routine negatives are condensed appropriately, positive chronic findings that impact clinical management or baseline status should be reflected in the summary.",
+      "evidence": "Findings: 'There is hyperexpansion of the lungs with flattening of the diaphragms.' Impression: 'No acute abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies specific findings (hyperexpansion, borderline cardiomegaly) but provides no clinical correlation or context in the impression. For a finding like hyperexpansion, which suggests underlying chronic lung disease, simply stating 'no acute abnormality' fails to guide the clinician on whether this is a new development or stable chronic condition, nor does it suggest comparison with prior studies if available.",
+      "evidence": "Findings: 'hyperexpansion of the lungs... Borderline heart size.' Impression: 'No acute abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed positive findings in the body and the blanket negative conclusion in the impression. While 'no acute abnormality' is technically true regarding pneumonia/effusion, it contradicts the presence of documented structural abnormalities (hyperexpansion, cardiomegaly) by implying a completely normal study.",
+      "evidence": "Findings: 'Borderline heart size... hyperexpansion of the lungs.' Impression: 'No acute abnormality.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language is overly definitive ('No acute abnormality') despite the presence of indeterminate or chronic findings that require context. It fails to hedge appropriately regarding the clinical significance of the borderline heart size and lung hyperexpansion, presenting them as irrelevant rather than noting their chronic nature.",
+      "evidence": "Impression: 'No acute abnormality.'"
+    }
+  ]
+}

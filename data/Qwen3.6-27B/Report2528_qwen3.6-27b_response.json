@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Thoracic spondylosis' mentioned in the Findings. While often incidental, it is a distinct positive finding that should be acknowledged or explicitly excluded from the summary if deemed irrelevant, rather than being silently dropped.",
+      "evidence": "Findings: 'Thoracic spondylosis.' Impression: 'Lungs appear relatively clear... No significant interval change...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report ends with a grammatical error and incomplete sentence ('and.'), which is confusing and unprofessional. Additionally, the phrase 'relatively clear' is vague compared to the definitive 'clear' in the findings.",
+      "evidence": "Impression: '...No significant interval change since the prior study and.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'The lungs are clear' (definitive), while the Impression states 'Lungs appear relatively clear' (hedged/less definitive). This creates a minor inconsistency in the certainty of the negative finding.",
+      "evidence": "Findings: 'The lungs are clear.' vs Impression: 'Lungs appear relatively clear...'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'relatively clear' in the impression introduces unnecessary uncertainty for a finding described as definitively 'clear' in the body. There is no evidence of ambiguity requiring such hedging.",
+      "evidence": "Impression: 'Lungs appear relatively clear...'"
+    }
+  ]
+}

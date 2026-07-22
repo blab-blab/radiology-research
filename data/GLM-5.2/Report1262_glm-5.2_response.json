@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state there is a pneumothorax, which is a critical acute finding, but the Impression concludes with 'No acute cardiopulmonary disease', directly contradicting the Findings.",
+      "evidence": "Findings: \"There is pneumothorax.\" vs Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to mention the pneumothorax, the low lung volumes, or the prominent right anterior first rib end, omitting highly significant and actionable findings.",
+      "evidence": "Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A pneumothorax requires immediate clinical correlation and intervention, but no follow-up or urgent notification is recommended.",
+      "evidence": "Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Missing a conjunction or comma between 'cardiac silhouette' and 'mediastinal contours', causing a minor grammatical error that slightly impedes reading flow.",
+      "evidence": "Findings: \"The cardiac silhouette mediastinal contours are within normal limits.\""
+    }
+  ]
+}

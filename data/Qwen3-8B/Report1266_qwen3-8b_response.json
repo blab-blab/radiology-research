@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of calcified granulomas, which may be significant depending on context (e.g., TB, sarcoidosis, or other chronic processes).",
+      "evidence": "Findings: 'There are calcified granulomas.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to mention the calcified granulomas in the Impression, which may require clinical correlation or follow-up, especially if the granulomas are newly identified or have changed over time.",
+      "evidence": "Findings: 'There are calcified granulomas.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

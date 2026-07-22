@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary finding mentioned in the Findings. While 'No acute findings' appropriately covers the routine negatives, the stable elevation of the left hemidiaphragm is a distinct positive finding that is not reflected in the summary.",
+      "evidence": "Findings: 'Stable elevation of the left hemidiaphragm.' / Impression: 'Postoperative changes of left upper lobectomy. No acute findings.'"
+    }
+  ]
+}

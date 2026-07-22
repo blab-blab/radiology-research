@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings from the Findings section, including pulmonary vascular congestion, indistinctness, bibasilar airspace disease, and probable left pleural effusion.",
+      "evidence": "Findings: 'There is pulmonary vascular congestion and indistinctness. Bibasilar airspace disease is also present. Probable left pleural effusion.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, particularly in the description of lung volumes and cardiac silhouette.",
+      "evidence": "Findings: 'There low lung volumes. There is pulmonary vascular congestion and indistinctness. Cardiac silhouette is upper lungs are normally accentuated due to low lung volumes.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not fully align with the Findings, particularly in the description of the cardiac silhouette and the lack of mention of pleural effusion.",
+      "evidence": "Findings: 'Probable left pleural effusion. No evidence of pneumothorax. Cardiac silhouette is upper lungs are normally accentuated due to low lung volumes.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to provide any actionable next steps for a finding that could represent significant clinical concern, such as probable pleural effusion or bibasilar airspace disease.",
+      "evidence": "Impression: 'Mild heart failure versus volume overload.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probable' in the Findings is appropriately hedged, but the Impression lacks any indication of uncertainty or need for further evaluation.",
+      "evidence": "Findings: 'Probable left pleural effusion.'"
+    }
+  ]
+}

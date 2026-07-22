@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the findings as 'Chronic changes without acute disease,' which captures the main conclusion. However, it omits specific mention of the 'top normal' heart size and 'atherosclerotic aorta.' While these are often considered stable or incidental in this context, they are distinct positive findings mentioned in the Findings section that are not explicitly reflected in the Impression's summary, making the phrasing slightly less precise than ideal (Score 3 anchor: 'phrasing is slightly less precise... secondary finding is implied rather than stated outright').",
+      "evidence": "Findings: 'The heart is top normal in size... The aorta is atherosclerotic.' Impression: 'Chronic changes without acute disease.'"
+    }
+  ]
+}

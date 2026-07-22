@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Missing anatomical noun makes the finding vague and grammatically incomplete, which could slow clinical interpretation.",
+      "evidence": "Stable appearance of the left-sided without acute complicating features."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency between Findings and Impression regarding the omitted anatomical structure; Findings says 'left axillary' while Impression says 'left-sided'.",
+      "evidence": "Findings: 'Stable appearance of the left axillary.' vs Impression: 'Stable appearance of the left-sided'"
+    }
+  ]
+}

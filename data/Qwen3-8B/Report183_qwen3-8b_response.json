@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'low lung volumes with bronchovascular crowding' and does not explicitly address the 'mild increased airspace opacity' which may represent atelectasis or infiltrate.",
+      "evidence": "Findings: 'There are low lung volumes with bronchovascular crowding. There is mild increased airspace opacity within the right lung base which may represent atelectasis or infiltrate.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'airspace disease within the right lung base' is vague and could be interpreted as a more serious condition than the uncertain 'at electasis or infiltrate' described in the Findings.",
+      "evidence": "Impression: 'Low lung volumes with airspace disease within the right lung base.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'followup radiographs following treatment is recommended to document resolution' is too vague and lacks specificity about the timing or type of follow-up needed.",
+      "evidence": "Impression: 'Followup radiographs following treatment is recommended to document resolution.'"
+    }
+  ]
+}

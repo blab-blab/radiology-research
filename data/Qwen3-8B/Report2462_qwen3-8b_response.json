@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'findings of prior asbestos exposure' is unnecessarily wordy and could be more concise. The term 'findings of' is redundant and less standard in radiology reporting.",
+      "evidence": "findings of prior asbestos exposure"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for follow-up, despite the presence of a clinically relevant finding (prior asbestos exposure). While the report is normal, the absence of a recommendation for further evaluation or monitoring is suboptimal for actionable findings.",
+      "evidence": "no pneumothorax, pleural effusion, or focal airspace consolidation"
+    }
+  ]
+}

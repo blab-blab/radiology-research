@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific anatomical finding (eventration of the right hemidiaphragm) identified in the Findings. While 'No acute cardiopulmonary abnormality' correctly summarizes the absence of pneumonia, effusion, or pneumothorax, eventration is a distinct structural anomaly that should be explicitly mentioned in the Impression to ensure it is not overlooked by the referring clinician, especially if it explains symptoms like shortness of breath.",
+      "evidence": "Findings: 'There is eventration of right hemidiaphragm.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency in scope. The Findings list several chronic/incidental structural findings (sternotomy clips, osteophytes, cholecystectomy clips, diaphragm eventration). The Impression states 'No acute cardiopulmonary abnormality,' which is technically true regarding acute pathology but creates a slight disconnect by implying a completely normal study when significant chronic changes are present. It is not a contradiction, but the summary does not fully reflect the content of the findings section.",
+      "evidence": "Findings list multiple chronic structural changes; Impression only addresses acute status."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute disease') omits the specific chronic findings noted in the Findings section, specifically 'Mild hyperinflation' and 'granulomatous sequela'. While these are not acute, they are clinically significant historical or physiological markers that should be acknowledged in the summary to distinguish them from a completely normal study. The report fails to reflect these positive findings.",
+      "evidence": "Findings: 'Mild hyperinflation is noted. There are granulomatous sequela.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The costophrenic are excluded' is grammatically incorrect and ambiguous. It likely intends to say the costophrenic angles are sharp or clear, but 'excluded' is non-standard radiological terminology that could be misinterpreted as meaning they were not visualized.",
+      "evidence": "The costophrenic are excluded."
+    }
+  ]
+}

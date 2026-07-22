@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states that the bilateral pulmonary nodules 'were not present on the prior study', but the Findings section makes no mention of any prior study or comparison.",
+      "evidence": "Findings: \"There are small bilateral pulmonary nodules measure approximately 5 mm in size...\" vs Impression: \"These were not present on the prior study...\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For newly appearing, potentially malignant 5 mm pulmonary nodules, the recommendation for further evaluation is overly vague ('could be performed, if clinically indicated') rather than suggesting a specific modality and timeframe.",
+      "evidence": "Further evaluation of the thorax could be performed, if clinically indicated."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error in the Findings section ('measure' instead of 'measuring') slightly disrupts the flow of the sentence.",
+      "evidence": "There are small bilateral pulmonary nodules measure approximately 5 mm in size..."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The differential phrasing is slightly imbalanced; 'may represent sequela of infection' is a bit more confident than 'could represent neoplastic process', when both are speculative etiologies for new nodules.",
+      "evidence": "...may represent sequela of infection, but could represent neoplastic process."
+    }
+  ]
+}

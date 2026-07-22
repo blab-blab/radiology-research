@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' but omits the specific finding of 'Left basilar subsegmental atelectasis versus scar' noted in the Findings. While atelectasis is often benign, it is a distinct positive finding that contradicts the blanket statement of 'no abnormality' if interpreted strictly, and its omission prevents the clinician from knowing there was any parenchymal change at all.",
+      "evidence": "Findings: 'Left basilar subsegmental atelectasis versus scar noted.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings, which identify a specific parenchymal change (atelectasis/scar), and the Impression, which declares 'No acute cardiopulmonary abnormality.' While atelectasis is not an 'acute' emergency in many contexts, it is an abnormality. The phrasing creates a slight disconnect where the summary denies any abnormality while the details confirm one.",
+      "evidence": "Findings: 'Left basilar subsegmental atelectasis versus scar noted.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

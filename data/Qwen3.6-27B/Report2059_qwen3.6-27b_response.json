@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 1,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the opacity as 'patchy' (descriptive), while the Impression labels it definitively as an 'infectious infiltrate' (diagnostic). While not a direct contradiction, the Impression adds a specific etiology not explicitly confirmed in the descriptive findings section, creating a slight disconnect between observation and conclusion.",
+      "evidence": "Findings: 'Right lower lobe patchy opacities noted.' Impression: 'Patchy right lower lobe opacities, infectious infiltrate.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a finding suggestive of pneumonia ('infectious infiltrate') but provides no recommendation for clinical correlation or follow-up. For an acute infectious process, standard practice often includes suggesting clinical correlation with symptoms/labs or follow-up imaging to ensure resolution, especially to rule out underlying malignancy if it does not clear.",
+      "evidence": "Impression: 'Patchy right lower lobe opacities, infectious infiltrate.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses false certainty. Patchy opacities are non-specific and can represent infection, atelectasis, hemorrhage, or edema. Labeling it definitively as an 'infectious infiltrate' without qualifying language (e.g., 'consistent with', 'likely') ignores the differential diagnosis and overstates the radiological certainty.",
+      "evidence": "Impression: '...infectious infiltrate.'"
+    }
+  ]
+}

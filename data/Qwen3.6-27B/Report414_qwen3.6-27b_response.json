@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute process') omits the specific positive findings of multilevel degenerative disc disease and mild dextrocurvature. While these are chronic/degenerative, they are clinically significant structural abnormalities that should be summarized in the impression rather than being subsumed under a generic 'no acute process' statement, which risks implying a completely normal study.",
+      "evidence": "Findings: 'Multilevel degenerative disc disease with mild dextrocurvature...' Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed positive findings in the body and the generic negative summary in the impression. The phrase 'No acute process' is technically true (degenerative changes are not acute), but it creates a disconnect by failing to acknowledge the presence of pathology identified in the findings.",
+      "evidence": "Findings describe specific spinal pathology; Impression states only 'No acute process' without referencing the spine."
+    }
+  ]
+}

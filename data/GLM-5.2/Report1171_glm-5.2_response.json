@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of 'mild bronchovascular crowding' and 'heart size upper limits of normal' described in the Findings. While these are secondary and likely physiologic, explicitly carrying forward the cardiac finding or summarizing the crowding would make it perfectly complete.",
+      "evidence": "Findings: 'Heart size upper limits of normal. Low lung volumes with mild bronchovascular crowding...' vs Impression: 'Low lung volumes with right base airspace disease.'"
+    }
+  ]
+}

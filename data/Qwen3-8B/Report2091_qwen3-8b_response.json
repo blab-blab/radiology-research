@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (thoracic spondylosis) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Thoracic spondylosis. of the spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Thoracic spondylosis. of the spine.' is grammatically incorrect and unclear, which may confuse the reader.",
+      "evidence": "Findings: 'Thoracic spondylosis. of the spine.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression 'No acute process' does not explicitly address the thoracic spondylosis, which may be a chronic or non-acute finding, but the lack of specificity could be misleading.",
+      "evidence": "Findings: 'Thoracic spondylosis. of the spine.' Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for the thoracic spondylosis, which may be a clinically relevant finding.",
+      "evidence": "Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses confident language ('No acute process') for a finding that may not be clearly defined or evaluated for its clinical significance.",
+      "evidence": "Impression: 'No acute process.'"
+    }
+  ]
+}

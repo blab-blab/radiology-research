@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'blunting of the right costophrenic' (suggestive of pleural effusion or scarring). While routine negatives are condensed, a specific positive/abnormal finding regarding the pleura is dropped entirely from the summary, which is clinically relevant for management.",
+      "evidence": "Findings: 'There is blunting of the right costophrenic...'; Impression: 'Bibasilar airspace disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'blunting of the right costophrenic unchanged scarring' in the Findings is syntactically ambiguous and poorly constructed. It is unclear if the blunting is due to scarring, or if there is separate scarring that is unchanged. This phrasing risks misinterpretation.",
+      "evidence": "Findings: 'There is blunting of the right costophrenic unchanged scarring.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'bibasilar airspace disease' (likely pneumonia or edema) but provides no recommendation for clinical correlation, comparison with prior studies, or follow-up imaging. For an acute/active finding like airspace disease, a lack of any guidance on next steps is a significant omission.",
+      "evidence": "Impression: 'Bibasilar airspace disease.' (No recommendation provided)"
+    }
+  ]
+}

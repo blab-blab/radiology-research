@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, which are not provided. Without the Findings, it is impossible to determine if all clinically significant findings are included.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Probable interstitial edema, less fibrosis' is somewhat vague and could be more precise. The use of 'probable' may imply uncertainty that is not clearly justified without supporting findings.",
+      "evidence": "Probable interstitial edema, less fibrosis."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or follow-up suggested for the small bilateral pleural effusions or the probable interstitial edema, which may be clinically significant and require further evaluation.",
+      "evidence": "Heart size is normal. Small bilateral pleural effusions right greater than left. Probable interstitial edema, less fibrosis."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probable' for interstitial edema may be an over-hedge if the findings do not clearly support such a conclusion. This could lead to misinterpretation or underestimation of the clinical significance.",
+      "evidence": "Probable interstitial edema, less fibrosis."
+    }
+  ]
+}

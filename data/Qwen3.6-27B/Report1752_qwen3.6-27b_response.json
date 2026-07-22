@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to mention the 'vague opacity in the right infrahilar region' described in the Findings. While the nodule is addressed, the opacity is a distinct finding that requires clinical attention or exclusion of pathology (e.g., pneumonia, mass), and its omission from the summary leaves the clinician unaware of this secondary abnormality.",
+      "evidence": "Findings: 'There is a vague opacity in the right infrahilar region.' Impression: '1. Right perihilar lung nodule.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report ends with an incomplete, nonsensical sentence fragment ('Dr. the findings.') which renders the conclusion ambiguous and unprofessional. Additionally, the phrasing 'Size is normal limits' in the findings is grammatically poor.",
+      "evidence": "Impression: '...Dr. the findings.' Findings: 'Size is normal limits.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in anatomical localization between the Findings and Impression. The Findings describe a 'vague opacity in the right infrahilar region' and a 'nodule in the right upper lung'. The Impression labels the finding as a 'Right perihilar lung nodule', conflating the location of the opacity (infrahilar/perihilar) with the nodule (upper lung), or implying the nodule is perihilar when it was stated to be in the upper lung. This creates confusion about which lesion is being referred to.",
+      "evidence": "Findings: 'vague opacity in the right infrahilar region... 5 mm well circumscribed nodule in the right upper lung.' Impression: 'Right perihilar lung nodule.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'CT thorax with contrast' is slightly aggressive/non-specific for a 5mm well-circumscribed nodule, which typically warrants low-dose CT surveillance per Fleischner guidelines rather than immediate contrast-enhanced characterization, unless there are specific risk factors not mentioned. However, it is not entirely unreasonable given the concurrent vague opacity, so it scores a 3 (mild overreach/generic) rather than a 1.",
+      "evidence": "Impression: 'Recommend CT thorax with contrast to further assess.'"
+    }
+  ]
+}

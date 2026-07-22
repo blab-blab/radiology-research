@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a distinct positive finding noted in the Findings. While routine negatives are correctly condensed, 'Prior granulomatous disease' is a clinically significant observation that should be reflected in the summary.",
+      "evidence": "Findings: \"Prior granulomatous disease.\" vs Impression: \"NO acute preoperative findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency: the Findings describe the lungs as 'clear' (aside from the granuloma), while the Impression uses the phrase 'NO acute... findings', which is functionally equivalent but slightly different in scope.",
+      "evidence": "Findings: \"The lungs are otherwise clear.\" vs Impression: \"NO acute preoperative findings.\""
+    }
+  ]
+}

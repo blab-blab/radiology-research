@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings from the Findings section, including the tortuous calcified aorta, scattered granulomas, and kyphotic degenerated osteopenic thoracic spine.",
+      "evidence": "Findings: Tortuous calcified aorta. Scattered granulomas. No lobar pneumonia. Probable post your recess effusions. Kyphotic degenerated osteopenic thoracic spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Probable post your recess effusions' is unclear and contains a grammatical error, which may confuse the reader.",
+      "evidence": "Findings: Probable post your recess effusions."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The term 'post your recess effusions' is inconsistent with the rest of the report and may be a typo for 'posterior recess effusions', which is a known finding.",
+      "evidence": "Findings: Probable post your recess effusions."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendations for the identified findings, such as the scattered granulomas, kyphotic thoracic spine, or the uncertain 'probable' effusions.",
+      "evidence": "Impression: Probable posterior recess effusions with mild basilar atelectasis. No lobar pneumonia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probable' for 'post your recess effusions' is an over-hedge, as the term 'probable' implies a higher degree of uncertainty than may be warranted without further evidence.",
+      "evidence": "Findings: Probable post your recess effusions."
+    }
+  ]
+}

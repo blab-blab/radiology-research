@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the findings regarding degenerative changes and mild dextroscoliosis in the thoracic spine. While these are often incidental, they were explicitly noted in the Findings section. A score of 4 requires every clinically significant finding to be reflected; omitting skeletal findings entirely drops it to a 3 (all major pulmonary/cardiac issues captured, but secondary details missing).",
+      "evidence": "Findings: 'There are degenerative changes and a mild dextroscoliosis in the thoracic spine.' Impression: [Does not mention spine]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The final sentence of the Impression is grammatically incomplete and awkwardly phrased, reducing clarity. It cuts off abruptly without finishing the comparison statement.",
+      "evidence": "Impression: '4. No abnormalities as compared to prior study of earlier the same'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the characterization of the right midlung finding. The Findings describe it as a 'curvilinear density... which may represent some pulmonary scarring or thickening of the right fissure.' The Impression recharacterizes this as 'Minimal atelectasis... versus pleural scarring.' Introducing 'atelectasis' in the impression, which was not mentioned in the findings, creates an inconsistency. Additionally, the Findings state 'mild cardiomegaly' while the Impression states 'Cardiomegaly' (dropping the qualifier), which is a minor inconsistency but less severe than the atelectasis issue.",
+      "evidence": "Findings: 'curvilinear density... may represent some pulmonary scarring or thickening of the right fissure.' Impression: 'Minimal atelectasis in the right midlung zone versus pleural scarring'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'versus' in the impression ('atelectasis... versus pleural scarring') is appropriate for differential diagnosis, but the shift from 'curvilinear density' (Findings) to 'atelectasis' (Impression) introduces a new diagnostic possibility that wasn't hedged or explained in the findings. This slightly miscalibrates the uncertainty because the reader must infer why atelectasis is now being considered.",
+      "evidence": "Impression: 'Minimal atelectasis in the right midlung zone versus pleural scarring'"
+    }
+  ]
+}

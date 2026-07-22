@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The report structure is fundamentally broken. The content labeled 'Findings' is 'nan', while the actual descriptive findings (heart size, lung details, etc.) are placed under the 'Impression' header. This makes it impossible to distinguish between detailed observations and the final summary/conclusion, violating the requirement that Findings/Impression be clearly distinguishable.",
+      "evidence": "Findings: nan\nImpression: Heart size and mediastinal contour are normal... Subtle airspace density..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'subtle airspace density' suggestive of pneumonia but provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies. For an uncertain finding like 'subtle' opacity, some guidance on next steps (e.g., 'clinical correlation recommended') is expected.",
+      "evidence": "Subtle airspace density within the medial right lung base... This may represent focal right lower lobe pneumonia given history."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'not obscuring the right heart' is slightly non-standard and wordy. Standard phrasing would typically be 'preservation of the right heart border' or simply noting the location relative to anatomical landmarks without this specific negative descriptor unless it was a key differential point explicitly ruled out in a confusing way.",
+      "evidence": "Subtle airspace density within the medial right lung base, not obscuring the right heart."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'This may represent' is appropriate for an uncertain finding, but the lack of context regarding the certainty level (e.g., comparing to prior exams if available) leaves the clinical significance somewhat ambiguous. However, it is not a severe error.",
+      "evidence": "This may represent focal right lower lobe pneumonia given history."
+    }
+  ]
+}

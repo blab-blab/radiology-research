@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression subsumes all findings under a general negative statement, omitting mention of secondary non-acute findings (tortuous aorta, spinal degenerative changes) which are typically carried forward in the summary even if routine.",
+      "evidence": "Impression: Negative for acute cardiopulmonary findings."
+    }
+  ]
+}

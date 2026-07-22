@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits mention of the indwelling devices (PICC line and NG tube) noted in the Findings. While these are routine support lines, documenting their presence in the Impression is standard practice to confirm correct positioning and serve as a baseline for future comparisons.",
+      "evidence": "Findings: 'Left PICC line and NG tube remain in.' vs Impression: '1. Small bilateral pleural effusions.'"
+    }
+  ]
+}

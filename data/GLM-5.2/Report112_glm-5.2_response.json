@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant secondary findings mentioned in the Findings, specifically the history of cervical spine fusion and the presence of degenerative spine changes.",
+      "evidence": "Findings: 'Previous lower spine cervical fusion.' and 'Degenerative changes in the spine.' vs Impression: 'Hyperexpanded but clear lungs.'"
+    }
+  ]
+}

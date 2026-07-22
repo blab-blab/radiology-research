@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The small calcified granulomata identified in the Findings are not mentioned or alluded to in the Impression.",
+      "evidence": "Findings: \"There are small calcified granulomata in the right lateral lung.\" | Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression does not strictly contradict the Findings, stating 'No acute cardiopulmonary abnormality' implies a completely normal study, which is slightly inconsistent with the presence of documented lung granulomata.",
+      "evidence": "Findings: \"There are small calcified granulomata in the right lateral lung.\" | Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

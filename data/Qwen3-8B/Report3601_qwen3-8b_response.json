@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings from the Findings section, including osteopenia, degenerative changes in the spine and right shoulder, and vascular calcification.",
+      "evidence": "Findings: 'Osteopenia and degenerative changes are present in the spine. Vascular calcification is noted. Degenerative changes are present in the right shoulder.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendations for the identified findings, such as osteopenia, degenerative changes, or vascular calcification, which may have clinical implications.",
+      "evidence": "Impression: '1. Large hiatal hernia. 2. Clear lungs.'"
+    }
+  ]
+}

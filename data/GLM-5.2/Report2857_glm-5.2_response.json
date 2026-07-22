@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding (eventration of the right hemidiaphragm) that was explicitly mentioned in the Findings.",
+      "evidence": "Findings: \"There is eventration of right hemidiaphragm.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary abnormality, which is acceptable for the lungs and heart, but it effectively ignores the documented diaphragmatic eventration, making the overall conclusion feel slightly disconnected from the Findings.",
+      "evidence": "Findings: \"There is eventration of right hemidiaphragm.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

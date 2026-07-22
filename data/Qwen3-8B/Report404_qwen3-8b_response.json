@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (artifact in the upper abdomen) and fails to clearly distinguish between Findings and Impression.",
+      "evidence": "Findings: 'Artifact in the region of the central upper abdomen.' Impression: 'Limited exam secondary to artifact within the upper abdomen (this does not represent free intra-abdominal ).'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, particularly in the phrase 'this does not represent free intra-abdominal' which is incomplete and unclear.",
+      "evidence": "'(this does not represent free intra-abdominal )'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is inconsistent with the Findings in terms of clarity and completeness, and the phrase 'Limited exam secondary to artifact' is not clearly linked to the specific finding of artifact in the upper abdomen.",
+      "evidence": "Findings: 'Artifact in the region of the central upper abdomen.' Impression: 'Limited exam secondary to artifact within the upper abdomen (this does not represent free intra-abdominal ).'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is incomplete and lacks specificity, with an unfinished sentence and no clear next steps for the artifact in the upper abdomen.",
+      "evidence": "Recommend repeat chest x-."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses a vague and incomplete phrase to describe the artifact, which could lead to misinterpretation, but there is no clear over- or under-hedging in this case.",
+      "evidence": "'(this does not represent free intra-abdominal )'"
+    }
+  ]
+}

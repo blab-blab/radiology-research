@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding raised in the Findings: the questionable old left posterior rib fractures.",
+      "evidence": "Findings: \"Questionable old left posterior third and fourth rib fractures.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An equivocal finding with a broad differential (acute pulmonary edema vs. chronic changes) lacks any recommendation for clinical correlation or comparison with prior imaging to help narrow the etiology.",
+      "evidence": "Impression: \"Subtle interstitial markings bilateral, may represent mild pulmonary edema or chronic interstitial changes.\""
+    }
+  ]
+}

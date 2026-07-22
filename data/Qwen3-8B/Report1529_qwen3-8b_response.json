@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (right paratracheal density, aortic atherosclerosis, mild diaphragm eventration, and surgical clips) that may have clinical significance.",
+      "evidence": "Findings: 'Right paratracheal density is stable from prior radiographs and may reflect tortuous vasculature. There is aortic atherosclerotic vascular calcification. There are mild degenerative changes of the spine. Surgical clips are noted in the region of the left breast. There is mild diaphragm eventration.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend follow-up or clinical correlation for findings that may require attention, such as the right paratracheal density, aortic atherosclerosis, and mild diaphragm eventration.",
+      "evidence": "Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

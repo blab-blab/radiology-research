@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific recommendation for contrast-enhanced imaging mentioned in the Findings. While the nodules are summarized, the actionable advice to perform a CT with contrast is lost, which is clinically significant for characterizing the lesions.",
+      "evidence": "Findings: 'If not already performed, contrast-enhanced would be suited to evaluate these findings.' Impression: Does not mention this recommendation."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains grammatical errors and awkward phrasing that hinder readability. Specifically, 'To the stomach contours appear grossly clear' is incoherent (likely a typo for 'The'), and 'contrast-enhanced would be suited' is passive and vague.",
+      "evidence": "'If not already performed, contrast-enhanced would be suited to evaluate these findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for further imaging is present in the Findings but buried and phrased vaguely ('would be suited'). It should be explicitly stated in the Impression as a clear next step (e.g., 'Recommend contrast-enhanced CT chest for further characterization') rather than being omitted from the summary.",
+      "evidence": "Findings: 'If not already performed, contrast-enhanced would be suited to evaluate these findings.' Impression: No recommendation listed."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'suggesting pulmonary metastases' is appropriately hedged for a radiological impression based on morphology, but the lack of specific follow-up instructions in the Impression leaves the clinical uncertainty unresolved. The hedge is acceptable, but the actionability gap reduces the utility of that uncertainty assessment.",
+      "evidence": "'Bilateral pulmonary nodules suggesting pulmonary metastases'"
+    }
+  ]
+}

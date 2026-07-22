@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically significant findings. The report lacks the necessary descriptive detail in the Findings section to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is grammatically broken and ambiguous, specifically regarding the follow-up recommendation. The phrase 'A followup study and 4 to 6 weeks could be considered' is syntactically incorrect and unclear (likely meant 'in 4 to 6 weeks'). Additionally, 'further characterization with may be warranted' is missing the modality (e.g., CT), rendering the sentence nonsensical.",
+      "evidence": "A followup study and 4 to 6 weeks could be considered... further characterization with may be warranted."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression lists specific findings (cardiac enlargement, tortuous aorta, prominent hila, opacification) but there are no corresponding Findings to align with or contradict. The report is internally disjointed because the body of the report is missing.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for next steps is incoherent due to grammatical errors. It fails to specify what type of follow-up study is needed or what modality should be used for further characterization, making the advice clinically unusable.",
+      "evidence": "A followup study and 4 to 6 weeks could be considered... further characterization with may be warranted."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "While 'would be a consideration' is an appropriate hedge for the differential diagnosis, the overall uncertainty handling is compromised by the lack of descriptive findings to justify the level of certainty or uncertainty expressed in the Impression.",
+      "evidence": "A pneumonia superimposed on changes of emphysema and parenchymal scarring would be a consideration."
+    }
+  ]
+}

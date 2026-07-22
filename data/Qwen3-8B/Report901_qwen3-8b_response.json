@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, including stable sequela of granulomatous disease, stable sternotomy with fracture, and degenerative endplate changes of the spine.",
+      "evidence": "Findings: 'Stable sequela prior granulomatous disease. Stable sternotomy with fracture of the superior-most sternotomy. The lungs are normally inflated without evidence of focal airspace disease, pleural effusion, or pneumothorax. Degenerative endplate changes of the spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise, particularly with the phrase 'Stable cardiomegaly without acute cardio pulmonary process.'",
+      "evidence": "Impression: 'Stable cardiomegaly without acute cardio pulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the stable sternotomy with fracture and degenerative endplate changes, which may require clinical correlation or further imaging.",
+      "evidence": "Findings: 'Stable sternotomy with fracture of the superior-most sternotomy. Degenerative endplate changes of the spine.'"
+    }
+  ]
+}

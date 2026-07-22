@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence fragment 'are grossly intact' lacks a subject and is grammatically incoherent, making the report confusing to read. It appears to be a copy-paste error or missing text (likely referring to ribs or soft tissues).",
+      "evidence": "Normal heart size and pulmonary vasculature. are grossly intact."
+    }
+  ]
+}

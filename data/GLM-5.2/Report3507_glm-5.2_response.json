@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding noted in the Findings.",
+      "evidence": "Findings: \"There is a mild dextro scoliotic curvature of the midthoracic spine.\" Impression: \"No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression restricts the conclusion to 'cardiopulmonary' findings, which technically aligns with the negative findings but ignores the positive skeletal finding mentioned, making the overall summary slightly disconnected from the full Findings section.",
+      "evidence": "Impression: \"No acute radiographic cardiopulmonary process.\""
+    }
+  ]
+}

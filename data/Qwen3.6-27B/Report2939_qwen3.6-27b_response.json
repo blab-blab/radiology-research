@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address the primary clinical question implied by a standard chest radiograph (acute cardiopulmonary disease) and omits all findings described in the Findings section. It provides a specific negative conclusion ('No evidence of active TB') that is not supported by the general nature of the findings provided, while ignoring the overall assessment of the lungs, heart, and bones.",
+      "evidence": "Findings: 'The lungs are grossly clear... Normal heart size.' Impression: 'No evidence of active TB.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a disconnect between the Findings and the Impression. The Findings describe a normal chest radiograph with incidental surgical clips, but the Impression jumps to a specific exclusion of Tuberculosis without mentioning the general absence of acute pathology (pneumonia, effusion, etc.) which is the standard takeaway for such findings. While 'No evidence of active TB' is technically consistent with clear lungs, it is an unsupported narrowing of scope that ignores the rest of the report's content.",
+      "evidence": "Findings describe 'grossly clear' lungs and 'normal heart size'. Impression only states 'No evidence of active TB', omitting the general negative conclusion for acute disease."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('No evidence') to rule out a specific infectious disease (TB) based on a standard chest X-ray. While CXR is sensitive for active TB, it is not the gold standard for exclusion in high-risk scenarios, and the phrasing implies a level of diagnostic certainty regarding a specific etiology that isn't fully justified by the generic 'grossly clear' description without clinical context. However, this is a minor calibration issue compared to the structural failure.",
+      "evidence": "Impression: 'No evidence of active TB.'"
+    }
+  ]
+}

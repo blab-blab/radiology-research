@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (i.e., lung hypoinflation), which is a significant finding that may have clinical implications.",
+      "evidence": "Findings: 'The lungs are hypoinflated but clear.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the finding of hypoinflation, which may be associated with underlying respiratory or cardiac conditions.",
+      "evidence": "Findings: 'The lungs are hypoinflated but clear.' Impression: 'No acute disease.'"
+    }
+  ]
+}

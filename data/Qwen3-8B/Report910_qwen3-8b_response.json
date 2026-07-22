@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings such as previous aortic valve replacement and degenerative changes of the spine, which are important for clinical management and follow-up.",
+      "evidence": "Findings: 'There is evidence of previous aortic valve replacement. sternotomy are grossly intact. The pulmonary and mediastinum are within normal limits. There is no pleural effusion or pneumothorax. There are chronically increased interstitial lung markings without superimposed focal airspace disease identified. There are degenerative changes of the spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'sternotomy are grossly intact' is grammatically incorrect and could be more concise and precise.",
+      "evidence": "Findings: 'sternotomy are grossly intact'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for a moderately enlarged heart, which is a clinically significant finding that may require further evaluation.",
+      "evidence": "Impression: 'Cardiomegaly without superimposed acute disease noted.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not mention the chronically increased interstitial lung markings, which may be relevant for differential diagnosis and follow-up.",
+      "evidence": "Findings: 'There are chronically increased interstitial lung markings without superimposed focal airspace disease identified.'"
+    }
+  ]
+}

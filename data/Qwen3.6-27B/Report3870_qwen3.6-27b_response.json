@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the detailed description. The report lacks the necessary structural component (Findings) to support the summary.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic conclusions and observations that are not supported by any text in the Findings section. There is a complete disconnect between the empty Findings and the detailed Impression.",
+      "evidence": "Findings: nan vs Impression: 1. Worsening bilateral lower lobe opacities..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'worsening' opacities and 'possible' superimposed airspace abnormalities (suggesting pneumonia or edema) but provides no recommendation for clinical correlation, further imaging, or follow-up. Given the acute nature of 'worsening' findings, a lack of guidance is a significant omission.",
+      "evidence": "Impression: 1. Worsening bilateral lower lobe opacities... Superimposed lower lobe airspace abnormalities are possible."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'Worsening' implies a comparison with prior studies, but without the Findings section describing the current state or referencing the prior study explicitly in the text provided, the basis for this comparative judgment is unclear. Additionally, 'possible' is used for superimposed abnormalities, which is appropriate hedging, but the lack of context makes the calibration hard to judge fully; however, the primary issue is the unsupported assertion of change.",
+      "evidence": "Worsening bilateral lower lobe opacities"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings mention an 'Acute osseous abnormality', but the Impression concludes 'without acute cardiopulmonary abnormality identified'. While technically an osseous abnormality is not cardiopulmonary, failing to mention an acute finding in the Impression is a significant omission that could lead to it being overlooked by the referring clinician.",
+      "evidence": "Findings: 'Acute osseous abnormality.' vs Impression: 'without acute cardiopulmonary abnormality identified.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the indeterminate blunting of the costophrenic recesses. While small effusions or pleural thickening/scar may be minor, it represents an uncertain finding that should be acknowledged in the summary.",
+      "evidence": "Findings: 'blunting of costophrenic recesses bilaterally may represent small effusions or pleural thickening/scar.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An acute osseous abnormality is noted in the Findings, but no specific follow-up, clinical correlation, or further imaging is recommended for it in the Impression.",
+      "evidence": "Findings: 'Acute osseous abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Acute osseous abnormality' in the Findings is likely a typographical omission of the word 'No' (i.e., 'No acute osseous abnormality'). This creates ambiguity in the report's text.",
+      "evidence": "Acute osseous abnormality."
+    }
+  ]
+}

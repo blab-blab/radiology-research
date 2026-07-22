@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The Findings section is empty, so it is unclear if any findings were intended to be reported.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the hyperinflation and calcified nodules, which are potentially actionable findings. No follow-up or clinical correlation is suggested despite the presence of findings that may require further evaluation.",
+      "evidence": "Impression: Lungs are hyperinflated suggesting underlying emphysema. No consolidation or pleural effusion. No pneumothorax. Heart size and mediastinal silhouette appear stable. No edema. Couple scattered small calcified nodules compatible with old granulomatous disease."
+    }
+  ]
+}

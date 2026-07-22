@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the presence of an old calcified granuloma) that could be important for clinical correlation or follow-up.",
+      "evidence": "Findings: 'An old calcified granuloma is present in the left upper lobe.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for the old calcified granuloma, which may be clinically relevant in certain contexts (e.g., TB history, sarcoidosis, or malignancy considerations).",
+      "evidence": "Impression: 'No active disease.'"
+    }
+  ]
+}

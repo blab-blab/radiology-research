@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a 'region of left upper lobe perihilar opacity' without specifying the nature (e.g., consolidation, mass, atelectasis). The Impression jumps directly to a specific diagnosis ('pneumonia') without explicitly linking the descriptive finding to this conclusion in the text, creating a slight disconnect between observation and interpretation.",
+      "evidence": "Findings: 'region of left upper lobe perihilar opacity' vs Impression: 'Left upper lobe pneumonia'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('Left upper lobe pneumonia') for a finding described only as an 'opacity'. While pneumonia is the most likely cause, an opacity can also represent atelectasis, malignancy, or other pathologies. Without clinical context (fever, cough) or specific radiographic features (air bronchograms, lobar distribution) cited in the findings, stating it *is* pneumonia rather than 'consistent with' or 'likely' pneumonia represents under-hedging/false certainty.",
+      "evidence": "Impression: 'Left upper lobe pneumonia.'"
+    }
+  ]
+}

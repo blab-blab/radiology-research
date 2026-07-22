@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary, actionable finding mentioned in the Findings. While 'No acute cardiopulmonary abnormality' accurately summarizes the negative findings, it entirely ignores the positive finding of vertebral body deformity.",
+      "evidence": "Findings: \"stable mild deformity of the lower thoracic vertebral body.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's exclusive focus on 'cardiopulmonary' findings creates a subtle mismatch with the Findings, which included a musculoskeletal observation.",
+      "evidence": "Findings: \"stable mild deformity of the lower thoracic vertebral body.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

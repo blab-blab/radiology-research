@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the subtle increased opacity of the right mid hemithorax related to superimposed soft tissues.",
+      "evidence": "Findings: 'Subtle increased opacity of right mid hemithorax related to superimposed soft tissues.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant or uncertain finding (subtle increased opacity) has no recommendation or follow-up language, which is inappropriate for a potentially clinically relevant finding.",
+      "evidence": "Findings: 'Subtle increased opacity of right mid hemithorax related to superimposed soft tissues.' Impression: 'No acute disease.'"
+    }
+  ]
+}

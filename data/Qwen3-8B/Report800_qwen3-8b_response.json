@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a mid-thoracic and lower thoracic deformities, which are clinically relevant and may indicate underlying pathology.",
+      "evidence": "Findings: 'Diffuse osteopenia of the thoracic spine with a mid thoracic and several lower thoracic deformities, age-indeterminate.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'limited evaluation of the thoracic spine secondary to osteopenia, age-indeterminate fracture deformities' is unnecessarily wordy and could be more concise.",
+      "evidence": "Impression: 'Limited evaluation of the thoracic spine secondary to osteopenia, age-indeterminate fracture deformities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the osteopenia and deformities, which may require further evaluation or follow-up.",
+      "evidence": "Impression: 'Limited evaluation of the thoracic spine secondary to osteopenia, age-indeterminate fracture deformities.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probable large hiatal hernia' is appropriately hedged, but the phrase 'age-indeterminate fracture deformities' introduces unnecessary uncertainty without clear clinical justification.",
+      "evidence": "Impression: 'Limited evaluation of the thoracic spine secondary to osteopenia, age-indeterminate fracture deformities.'"
+    }
+  ]
+}

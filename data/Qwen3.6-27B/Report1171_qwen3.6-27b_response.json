@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Heart size upper limits of normal' (borderline cardiomegaly). While routine negatives are condensed, a borderline abnormality in heart size is clinically significant and should be reflected in the summary to ensure the clinician is aware of potential cardiac involvement or volume status issues.",
+      "evidence": "Findings: 'Heart size upper limits of normal.' Impression: 'Low lung volumes with right base airspace disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'right basilar airspace disease' (suggestive of pneumonia or atelectasis) but provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies. For an acute/abnormal finding like airspace disease, a lack of guidance on next steps (e.g., 'clinical correlation recommended' or 'follow-up to resolution') is a significant omission.",
+      "evidence": "Findings: 'right basilar airspace disease.' Impression: 'Low lung volumes with right base airspace disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology between Findings and Impression. The Findings describe 'mild bronchovascular crowding' as part of the low lung volume context, but the Impression omits this descriptor entirely, focusing only on the airspace disease. While not a contradiction, it creates a slight disconnect in the level of detail provided for the pulmonary findings.",
+      "evidence": "Findings: 'mild bronchovascular crowding' vs Impression: (omitted)"
+    }
+  ]
+}

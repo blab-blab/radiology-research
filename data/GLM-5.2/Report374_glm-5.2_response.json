@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression captures all clinically significant findings or if the two sections are properly distinguishable.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because there are no Findings to support the Impression, the Impression is entirely unsupported by the preceding text.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A large pleural effusion with compressive atelectasis/infiltrate is a significant finding that typically warrants a recommendation for clinical correlation or further management (e.g., thoracentesis or follow-up imaging), but none is provided.",
+      "evidence": "Large right effusion. Compressive atelectasis or infiltrate in the right base"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'or' is used to express uncertainty between atelectasis and infiltrate. While acceptable, it is slightly less calibrated than standard phrasing like 'may represent' or 'versus', though it does not drastically alter clinical interpretation.",
+      "evidence": "Compressive atelectasis or infiltrate"
+    }
+  ]
+}

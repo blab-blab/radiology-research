@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the finding of 'Anterior wedging of multiple vertebral bodies including T6, T8, T11 and T12'. Vertebral compression fractures are clinically significant findings that require inclusion in the summary, especially when labeled as 'No acute findings' without qualification.",
+      "evidence": "Findings: 'Anterior wedging of multiple vertebral bodies...' Impression: '...No acute findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute findings', which contradicts the Findings describing 'Anterior wedging of multiple vertebral bodies'. While these may be chronic, labeling them as part of a 'no acute' summary without distinguishing them from the negative lung/heart findings is inconsistent and potentially misleading regarding the patient's skeletal status.",
+      "evidence": "Findings: 'Anterior wedging of multiple vertebral bodies...' Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies multiple vertebral body wedge deformities but provides no recommendation for clinical correlation or further evaluation (e.g., bone scan, MRI, or comparison with prior imaging) to determine acuity or etiology. This is a significant finding that warrants specific guidance rather than being buried in a 'no acute findings' statement.",
+      "evidence": "Findings: 'Anterior wedging of multiple vertebral bodies...' Impression lacks any mention of spine or recommendation."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression hedges the lung opacity as 'scarring or pleural plaque', whereas the Findings were more definitive, stating it 'represents chronic scarring'. This introduces unnecessary uncertainty in the summary that was not present in the detailed findings.",
+      "evidence": "Findings: '...represents chronic scarring.' Impression: 'scarring or pleural plaque...'"
+    }
+  ]
+}

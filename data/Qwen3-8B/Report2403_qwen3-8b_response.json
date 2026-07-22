@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'stable left basilar atelectasis versus scarring' being a non-acute finding, which is not clearly differentiated from other possible findings, and does not explicitly address the 'stable' nature of the atelectasis/scarring, which may be clinically relevant for follow-up.",
+      "evidence": "Findings: 'Stable left basilar atelectasis versus scarring.' Impression: 'Stable left basilar atelectasis versus scarring. No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up despite the presence of a stable but potentially significant finding (atelectasis versus scarring), which may require monitoring or further evaluation.",
+      "evidence": "Impression: 'Stable left basilar atelectasis versus scarring. No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

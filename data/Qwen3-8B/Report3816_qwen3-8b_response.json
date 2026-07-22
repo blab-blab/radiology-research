@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (degenerative changes in the spine) that is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'Degenerative changes are present in the spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to address the degenerative changes in the spine, which may have clinical implications, especially if the patient is experiencing symptoms or if follow-up is needed.",
+      "evidence": "Impression: '1. No evidence of active disease.'"
+    }
+  ]
+}

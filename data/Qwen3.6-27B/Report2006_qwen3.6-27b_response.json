@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section. Specifically, it fails to mention the 'chronic increased interstitial markings' (which may suggest underlying chronic lung disease like fibrosis or COPD) and the 'calcified granuloma'. While routine negatives are correctly condensed, these positive/abnormal findings are distinct from acute pathology and should be acknowledged in the summary to ensure the clinician is aware of the patient's baseline chronic conditions.",
+      "evidence": "Findings: 'There are some chronic increased interstitial markings noted.' Impression: 'Cardiomegaly without superimposed acute disease identified.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in the description of the heart size. The Findings describe it as 'mildly enlarged', while the Impression uses the broader term 'Cardiomegaly'. While not a contradiction, 'Cardiomegaly' can sometimes imply a more significant enlargement than 'mild', and failing to preserve the qualifier 'mild' loses specific clinical nuance regarding severity.",
+      "evidence": "Findings: 'Heart size is mildly enlarged.' Impression: 'Cardiomegaly...'"
+    }
+  ]
+}

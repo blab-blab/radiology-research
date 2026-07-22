@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the presence of right chest wall surgical clips, which may be relevant for clinical correlation or follow-up.",
+      "evidence": "Findings: 'Right chest wall surgical clips, compatible with prior lumpectomy.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for the identified findings, despite the presence of a surgically relevant finding (chest wall clips) and a negative study for acute abnormalities.",
+      "evidence": "Impression: 'Negative for acute abnormality.'"
+    }
+  ]
+}

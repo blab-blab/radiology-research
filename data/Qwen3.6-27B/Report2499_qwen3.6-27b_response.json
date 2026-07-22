@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of low lung volumes. While often a technical factor or related to effort, in the context of bibasilar opacities and effusions, noting low volumes is clinically relevant as it can exaggerate the appearance of cardiomegaly and atelectasis. Its absence makes the summary slightly less precise regarding the etiology of the findings (e.g., distinguishing true consolidation from volume loss/atelectasis).",
+      "evidence": "Findings: 'Low lung volumes bilaterally...' Impression: 'Cardiomegaly with bibasilar airspace disease...'"
+    }
+  ]
+}

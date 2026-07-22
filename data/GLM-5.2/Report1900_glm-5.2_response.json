@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant secondary findings mentioned in the Findings, specifically the calcified and tortuous aorta and the scattered calcified granulomas. While these are chronic/non-acute, they are significant enough to be acknowledged in the summary rather than being entirely subsumed by 'No acute process'.",
+      "evidence": "Findings: \"The aorta is calcified and tortuous. There are scattered calcified granulomas throughout both lungs.\" Impression: \"1. Stable appearance of the chest. No acute process.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states the chest is 'stable', but there is no mention of a prior comparison study in the Findings to support this claim.",
+      "evidence": "Findings: \"There are sternotomy identified...\" Impression: \"1. Stable appearance of the chest.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error in the Findings section.",
+      "evidence": "\"There are sternotomy identified.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression claims a 'Stable appearance', but the Findings do not reference any prior imaging to substantiate stability.",
+      "evidence": "Impression: \"1. Stable appearance of the chest.\""
+    }
+  ]
+}

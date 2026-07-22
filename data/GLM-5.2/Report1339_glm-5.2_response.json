@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "A pneumothorax is an actionable finding, but the report lacks any recommendation for clinical correlation or follow-up imaging to ensure resolution.",
+      "evidence": "Impression: 1. Small 3.3 mm right-sided pneumothorax."
+    }
+  ]
+}

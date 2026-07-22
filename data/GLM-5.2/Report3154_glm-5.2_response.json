@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the severe dextroscoliosis and chronic rib deformities mentioned in the Findings. While these are chronic skeletal findings, they are the primary structural abnormality and significantly limit the exam, warranting at least brief mention in the Impression.",
+      "evidence": "Findings: \"severe dextroscoliosis of the thoracic spine with chronic deformity of the bilateral ribs\" vs Impression: \"Low lung volumes with probable mild bibasilar airspace disease/atelectasis.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Both the Findings and Impression contain dangling prepositions where a date should be, resulting in incomplete sentences.",
+      "evidence": "\"prior study from.\" and \"interval change from.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the basilar findings non-specifically as 'may be due to basilar airspace disease/atelectasis', whereas the Impression upgrades this to 'probable mild bibasilar airspace disease/atelectasis', adding a severity grading ('mild') and laterality ('bibasilar') not explicitly established in the Findings.",
+      "evidence": "Findings: \"may be due to basilar airspace disease/atelectasis\" vs Impression: \"probable mild bibasilar airspace disease/atelectasis\""
+    }
+  ]
+}

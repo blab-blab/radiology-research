@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the surgical clips mentioned in the Findings and fails to summarize the negative pulmonary findings appropriately.",
+      "evidence": "Findings: \"There are surgical clips in the right upper abdomen, from cholecystectomy.\" vs Impression: \"No evidence of active TB.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a specific diagnosis (active TB) that is completely unsupported by the Findings, which only describe clear lungs and no acute abnormalities.",
+      "evidence": "Findings: \"The lungs are grossly clear...\" vs Impression: \"No evidence of active TB.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty by concluding the absence of a specific disease (TB) that was neither searched for specifically nor supported by the documented findings.",
+      "evidence": "Impression: \"No evidence of active TB.\""
+    }
+  ]
+}

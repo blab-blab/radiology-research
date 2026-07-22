@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'scattered bandlike opacities' (scars) and 'degenerative changes in the right shoulder'. While these are likely incidental/chronic, the prompt notes that routine negatives can be condensed, but positive findings like scars or degenerative changes, if mentioned in Findings, should ideally be acknowledged or explicitly dismissed as chronic/incidental in the Impression to ensure completeness. However, given they are clearly benign/chronic, this is a minor omission rather than a critical failure, warranting a 3.",
+      "evidence": "Findings: 'Some scattered bandlike opacities are present which appear to represent scars. Degenerative changes are present in the right shoulder.' Impression does not mention these."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Outward of PICC line' is grammatically incorrect and non-standard radiological phrasing. It should be 'Migration of the PICC line' or 'PICC line has migrated outward'. This creates unnecessary ambiguity.",
+      "evidence": "Impression: '3. Outward of PICC line.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a change in the position of the PICC line ('moved outward', 'Tip now projects over upper SVC'). While the tip is still in the SVC (generally acceptable), noting migration warrants a specific recommendation for clinical correlation or verification of function/position, especially since it moved. The current impression states the fact but lacks any guidance on whether this position is optimal or requires adjustment/re-imaging.",
+      "evidence": "Impression: '3. Outward of PICC line. Tip now projects over upper SVC.' No recommendation for clinical correlation or verification provided."
+    }
+  ]
+}

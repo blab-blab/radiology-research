@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild aortic tortuosity and atherosclerotic calcifications, which are clinically relevant and should be addressed.",
+      "evidence": "Findings: 'Aorta is mildly tortuous and demonstrates atherosclerotic calcifications.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is somewhat vague and could be more precise, particularly in the description of 'scattered opacities' without specifying their exact nature or distribution.",
+      "evidence": "Impression: 'Scattered opacities may be secondary to scarring and underlying emphysematous changes versus mild interstitial lung disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, despite the presence of findings that may require further evaluation (e.g., increased peripheral lung markings, mild eventration of the left hemidiaphragm).",
+      "evidence": "Impression: 'No acute infiltrate.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may be secondary to' introduces uncertainty that is not fully justified by the findings, which are not clearly equivocal or indeterminate.",
+      "evidence": "Impression: 'Scattered opacities may be secondary to scarring and underlying emphysematous changes versus mild interstitial lung disease.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a bullet in the right chest wall. While 'No acute cardiopulmonary abnormality' correctly summarizes the lung/heart status, it fails to acknowledge a significant foreign body noted in the Findings. Although not an acute cardiopulmonary process, its presence is clinically relevant for patient safety and record-keeping, making the Impression incomplete regarding all findings raised.",
+      "evidence": "Findings: 'A bullet is noted in the soft tissues of the inferior right chest wall.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad summary in the Impression. The Findings explicitly note 'Mild tortuosity of the thoracic aorta' and a 'bullet', yet the Impression states 'No acute cardiopulmonary abnormality' without qualifying that this refers only to acute pathology or excluding chronic/incidental findings like the bullet. While clinically recoverable (the reader sees the Findings), the summary does not fully align with the totality of the reported observations.",
+      "evidence": "Findings: 'Mild tortuosity... A bullet is noted...' vs Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

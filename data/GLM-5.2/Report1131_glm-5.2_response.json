@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding mentioned in the Findings. While routine negatives are correctly subsumed, the calcified granuloma is an abnormal finding that should be carried forward.",
+      "evidence": "Findings: \"Calcified granuloma, right lung base.\" Impression: \"No acute cardiopulmonary abnormality identified.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states no acute cardiopulmonary abnormality, which is technically consistent with a calcified granuloma being a chronic/benign finding. However, by omitting the granuloma entirely, the Impression implies a completely normal study rather than one with a chronic finding.",
+      "evidence": "Findings: \"Calcified granuloma, right lung base.\" vs Impression: \"No acute cardiopulmonary abnormality identified.\""
+    }
+  ]
+}

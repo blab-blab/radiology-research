@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant secondary finding. The Findings mention 'numerous clips overlying the pelvis and lower abdomen', which indicates prior surgical intervention and is an actionable piece of clinical context, but this is entirely omitted from the Impression.",
+      "evidence": "Findings: 'There are numerous clips overlying the pelvis and lower abdomen.' | Impression: '2. Pelvis. No acute osseous findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Findings explicitly mention the bowel pattern and lack of pathologic calcifications, but the Impression condenses the pelvic summary strictly to 'osseous findings', which does not fully encompass the soft tissue and bowel evaluations described.",
+      "evidence": "Findings: 'Nonobstructive bowel pattern. No pathologic calcifications.' | Impression: 'No acute osseous findings.'"
+    }
+  ]
+}

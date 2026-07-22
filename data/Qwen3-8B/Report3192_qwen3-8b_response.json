@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'mild fullness of the left hilum' and 'small interval change from prior exam', which are clinically relevant and should be reflected in the summary.",
+      "evidence": "Findings: 'Mild fullness of the left hilum, small interval change from prior exam.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is unnecessarily wordy and vague, particularly in the first bullet point, which could confuse clinical interpretation.",
+      "evidence": "Impression: 'This may represent superimposed, adenopathy cannot be excluded on this exam.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is overly vague and lacks specificity for the uncertain finding of left hilar fullness. A more concrete follow-up, such as a CT chest or comparison to prior imaging, is warranted.",
+      "evidence": "Impression: 'If there is clinical concern, suggest reference to prior exam or CT chest.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent superimposed' is slightly over-hedged for a finding that is not clearly uncertain, and 'adenopathy cannot be excluded' is not a standard or precise way to express uncertainty.",
+      "evidence": "Impression: 'This may represent superimposed, adenopathy cannot be excluded on this exam.'"
+    }
+  ]
+}

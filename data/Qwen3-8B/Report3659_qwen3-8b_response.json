@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the calcified granuloma) from the Findings, which could be important for follow-up or differential diagnosis.",
+      "evidence": "Findings: 'Calcified granuloma is noted.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a calcified granuloma, which may be incidental but could warrant further evaluation depending on clinical context.",
+      "evidence": "Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

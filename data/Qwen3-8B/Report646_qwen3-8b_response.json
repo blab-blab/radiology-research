@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (nipple ring on left) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Nipple ring on left.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A potentially clinically relevant finding (nipple ring) lacks any recommendation or follow-up language, despite being a finding that may warrant further evaluation.",
+      "evidence": "Impression: 'Normal chest exam.'"
+    }
+  ]
+}

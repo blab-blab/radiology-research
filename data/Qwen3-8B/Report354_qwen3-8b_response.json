@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the mention of a stable mediastinum, which could be important in certain clinical contexts (e.g., post-operative or follow-up cases).",
+      "evidence": "Findings: 'The mediastinum is stable.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal finding, which is appropriate, but the absence of any actionable language for a normal study may be seen as under-communicating in some clinical settings where follow-up is expected.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

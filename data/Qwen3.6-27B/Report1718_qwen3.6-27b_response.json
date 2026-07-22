@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address the specific differential diagnosis raised in the Findings (edema vs. atypical infection). While it mentions the opacity, it omits the clinical context of *why* the opacity is present or what it might represent, which is a key part of the radiologist's interpretation provided in the findings.",
+      "evidence": "Findings: 'Question edema or atypical infection?' Impression: 'Mild increased reticular interstitial opacity.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an uncertain finding ('Question edema or atypical infection?') but provides no recommendation for clinical correlation, comparison with prior studies, or follow-up. For an indeterminate finding that could represent pathology requiring treatment (infection) or management adjustment (edema), a lack of guidance is a significant omission.",
+      "evidence": "Findings: 'Question edema or atypical infection?' Impression: [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings explicitly raise uncertainty ('Question...'), but the Impression states the finding as a definitive fact ('Mild increased reticular interstitial opacity') without retaining the differential or uncertainty. This creates a false sense of certainty about the nature of the finding, ignoring the diagnostic dilemma presented in the findings.",
+      "evidence": "Findings: 'Question edema or atypical infection?' Impression: 'Mild increased reticular interstitial opacity.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is slightly informal and fragmented ('Increased interstitial opacities non-specific. Question edema or atypical infection?'). While understandable, it lacks the professional polish of standard radiology syntax.",
+      "evidence": "Findings: 'Increased interstitial opacities non-specific. Question edema or atypical infection?'"
+    }
+  ]
+}

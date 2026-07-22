@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'mild unfolding of the thoracic aorta', which is a clinically relevant detail that could have implications for aortic pathology.",
+      "evidence": "Findings: 'Mild unfolding of the thoracic aorta.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the cardiomegaly, which may be a borderline or significant finding that warrants further evaluation.",
+      "evidence": "Impression: 'Cardiomegaly without acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

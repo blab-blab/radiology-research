@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the normal cardiac and mediastinal silhouette, which is important for ruling out cardiac causes of the lingular airspace disease.",
+      "evidence": "Findings: 'The cardiomediastinal silhouette is within normal limits for size and contour.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is unnecessarily wordy and lacks precision, particularly with the phrase 'which in the setting of is concerning for pneumonia.'",
+      "evidence": "Impression: '1. Lingular airspace disease which in the setting of is concerning for pneumonia.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a concern for pneumonia without clearly linking it to the findings, which may lead to confusion about the clinical relevance of the lingular airspace disease.",
+      "evidence": "Impression: 'Lingular airspace disease which in the setting of is concerning for pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the uncertain finding of lingular airspace disease, which could represent pneumonia or another condition.",
+      "evidence": "Impression: 'Lingular airspace disease which in the setting of is concerning for pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'is concerning for pneumonia' is overly definitive for a finding that is not definitively diagnostic, leading to false certainty.",
+      "evidence": "Impression: 'Lingular airspace disease which in the setting of is concerning for pneumonia.'"
+    }
+  ]
+}

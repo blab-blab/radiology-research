@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'without acute cardiopulmonary abnormality' but omits the specific finding of possible small bilateral pleural effusions or thickening mentioned in the Findings. While these may be chronic, their presence contradicts a blanket statement of 'no abnormality' without qualification, and they are clinically relevant enough to warrant mention or explicit exclusion in the summary.",
+      "evidence": "Findings: 'blunting of costophrenic recesses bilaterally may represent small effusions or pleural thickening/scar.' Impression: 'without acute cardiopulmonary abnormality identified.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression regarding bone pathology. The Findings explicitly state 'Acute osseous abnormality' (likely a typo for 'No acute', but as written, it asserts an abnormality). The Impression claims 'without acute cardiopulmonary abnormality'. Even if we assume the Finding meant 'No acute', the text as written creates a logical conflict where an acute finding is present in the body but denied in the summary. If taken literally, the Impression ignores a stated acute osseous abnormality.",
+      "evidence": "Findings: 'Acute osseous abnormality.' Impression: 'without acute cardiopulmonary abnormality identified.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Acute osseous abnormality' in the Findings is grammatically incomplete and ambiguous. It lacks a verb (e.g., 'No acute...') or a descriptor, making it unclear if an abnormality is present or absent. This requires the reader to infer intent rather than reading clear data.",
+      "evidence": "Findings: 'Acute osseous abnormality.'"
+    }
+  ]
+}

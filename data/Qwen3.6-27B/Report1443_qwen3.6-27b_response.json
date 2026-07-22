@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute pulmonary disease' but omits the specific findings of increased interstitial markings (attributed to COPD) and calcified hilar lymph nodes. While these may be chronic, they are distinct radiological findings that should be acknowledged or summarized in the impression rather than ignored entirely, especially since 'increased interstitial markings' can sometimes represent acute processes like edema or infection.",
+      "evidence": "Findings: 'Lungs demonstrate increased interstitial markings probably COPD. There is calcified hilar lymph.' Impression: '1. No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains grammatical errors and non-standard phrasing that reduce clarity. 'Aortic appear unremarkable' is missing a verb or article (should be 'The aorta appears...'). 'Probably COPD' is an informal diagnosis rather than a descriptive finding (e.g., 'consistent with emphysema/COPD changes').",
+      "evidence": "'Aortic appear unremarkable.' 'Lungs demonstrate increased interstitial markings probably COPD.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed findings and the broad negative impression. The findings describe specific abnormalities (interstitial markings, calcified nodes), while the impression broadly declares 'No acute pulmonary disease' without qualifying that chronic changes are present. This creates a slight disconnect where the reader might assume the lungs are completely normal based on the impression alone.",
+      "evidence": "Findings mention 'increased interstitial markings' and 'calcified hilar lymph'; Impression says 'No acute pulmonary disease'."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'probably COPD' is used to describe the etiology of interstitial markings. While likely correct in context, radiology reports typically describe the appearance (e.g., 'hyperinflation,' 'bullae') and suggest correlation with clinical history for COPD, rather than asserting a probability diagnosis directly in the findings section without further qualification.",
+      "evidence": "'Lungs demonstrate increased interstitial markings probably COPD.'"
+    }
+  ]
+}

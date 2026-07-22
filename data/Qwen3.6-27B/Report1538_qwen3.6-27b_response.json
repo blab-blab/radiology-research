@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence 'Normal heart size is prominent left ventricular contour' is grammatically incoherent and ambiguous. It appears to be a concatenation of two separate thoughts ('Heart size is normal' and 'There is a prominent left ventricular contour') or a typo, making it difficult to determine if the heart size is truly normal or if the prominence implies hypertrophy/enlargement.",
+      "evidence": "Normal heart size is prominent left ventricular contour."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a 'prominent left ventricular contour' and 'unfolding of the thoracic aorta'. While these are often benign age-related changes, they are technically deviations from a perfectly normal anatomy. The Impression states 'No acute cardiopulmonary abnormalities', which is clinically acceptable as a summary of stability, but it completely omits mention of the specific morphological findings noted in the Findings section, creating a slight disconnect between the detailed observation and the broad negative conclusion.",
+      "evidence": "Findings: 'prominent left ventricular contour... Unfolding of the thoracic aorta.' Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

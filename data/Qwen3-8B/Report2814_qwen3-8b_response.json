@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits key findings from the Findings section, such as the 'nan' placeholder which suggests missing data, and fails to clearly distinguish between findings and impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, particularly with the phrase 'lateral view somewhat limited however small bilateral pleural effusions suspected' which is unclear and awkwardly phrased.",
+      "evidence": "Lateral view somewhat limited however small bilateral pleural effusions suspected"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The report lacks a clear Findings section, making it impossible to verify whether the Impression is consistent with the actual findings, which are not provided.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or next step provided for the identified findings, which is inappropriate for a report containing potentially significant findings such as cardiomegaly and pleural effusions.",
+      "evidence": "There is cardiomegaly. Lateral view somewhat limited however small bilateral pleural effusions suspected. There is central vascular congestion."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'small bilateral pleural effusions suspected' is unnecessarily hedged and lacks specificity, which could delay appropriate clinical action.",
+      "evidence": "Lateral view somewhat limited however small bilateral pleural effusions suspected"
+    }
+  ]
+}

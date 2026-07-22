@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence structure in the Findings is grammatically broken and lacks necessary punctuation, making it slightly difficult to parse (e.g., 'expanded area heart' instead of 'expanded. The heart'). While the meaning is recoverable, it falls short of precise standard phrasing.",
+      "evidence": "Both lungs are clear and expanded area heart and mediastinum are normal."
+    }
+  ]
+}

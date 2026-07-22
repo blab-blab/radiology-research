@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (mildly tortuous thoracic aorta) and the mild elevation of the right hemidiaphragm, which could be significant in certain clinical contexts.",
+      "evidence": "Findings: 'Mildly tortuous thoracic aorta. ... Mild elevation right hemidiaphragm.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the mildly tortuous thoracic aorta or the elevated hemidiaphragm, which may require further evaluation depending on the clinical context.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

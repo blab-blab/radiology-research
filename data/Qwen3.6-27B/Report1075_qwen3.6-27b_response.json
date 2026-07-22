@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression focuses heavily on the lung findings but omits mention of the skeletal findings (degenerative changes, osteopenia) noted in the Findings. While these are often incidental, a score of 4 requires every clinically significant finding to be reflected; omitting them entirely drops it slightly below perfect completeness, though they are likely low priority.",
+      "evidence": "Findings: 'There are mild degenerative endplate changes... generalized osteopenia.' Impression: [No mention of spine or bone density]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence structure in the Impression is grammatically broken and confusing. The phrase 'This may irregular pleural-parenchymal scarring' is missing a verb (likely 'represent') and creates ambiguity.",
+      "evidence": "Impression: 'This may irregular pleural-parenchymal scarring, however, recommend comparison...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The recommendation for follow-up is vague regarding the modality. It states 'recommend short-term in 3 to 4 months' but does not specify if this should be a CT or CXR, which is critical for evaluating an indeterminate opacity.",
+      "evidence": "Impression: 'If none are available, recommend short-term in 3 to 4 months.'"
+    }
+  ]
+}

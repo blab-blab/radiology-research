@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, specifically the 'negative for acute bone abnormality' which is not reflected in the Impression.",
+      "evidence": "Findings: 'Negative for acute bone abnormality.' Impression: 'Negative.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to provide any actionable language for a finding that may require further evaluation, such as an acute bone abnormality.",
+      "evidence": "Findings: 'Negative for acute bone abnormality.' Impression: 'Negative.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is overly brief and lacks specificity, which could lead to misinterpretation or underestimation of potential findings.",
+      "evidence": "Impression: 'Negative.'"
+    }
+  ]
+}

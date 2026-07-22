@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings and Impression are too brief and lack the necessary detail to confirm a complete evaluation was performed (e.g., absence of explicit mention of pleural spaces, bony structures, or subdiaphragmatic area).",
+      "evidence": "Findings: The heart and lungs have in the interval. Both lungs are clear and expanded. Heart and mediastinum normal."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error/omission in the Findings that makes the sentence ambiguous and confusing.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a slightly broader clinical scope ('No active disease') than what was explicitly evaluated in the Findings (heart and lungs). While clinically understood, it is a minor overstatement of the anatomical areas reviewed.",
+      "evidence": "Impression: No active disease."
+    }
+  ]
+}

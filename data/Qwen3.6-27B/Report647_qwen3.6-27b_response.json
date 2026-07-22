@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several findings mentioned in the Findings section that are clinically relevant or at least notable, specifically 'calcified hilar lymph' (suggesting prior granulomatous disease) and 'slightly prominent pulmonary arteries' (which may suggest pulmonary hypertension). While routine negatives can be condensed, omitting positive incidental findings like calcified nodes reduces completeness.",
+      "evidence": "Findings: 'Calcified hilar lymph. Pulmonary are slightly prominent.' Impression: 'Right basilar infiltrate or atelectasis, and bilateral pleural effusions.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the description of pleural effusions. The Findings state 'mild blunting of the costophrenic' (singular or unspecified laterality, often implying unilateral or minimal), whereas the Impression states 'bilateral pleural effusions'. This creates ambiguity about whether both sides are affected and the severity.",
+      "evidence": "Findings: 'mild blunting of the costophrenic.' Impression: 'bilateral pleural effusions.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and non-standard phrasing that reduce clarity. 'Pulmonary are slightly prominent' is missing the noun (likely 'arteries'). 'Costophrenic' is used as a noun without 'angles'.",
+      "evidence": "Findings: 'mild blunting of the costophrenic... Pulmonary are slightly prominent.'"
+    }
+  ]
+}

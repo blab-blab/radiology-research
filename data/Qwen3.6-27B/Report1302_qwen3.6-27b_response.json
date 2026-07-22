@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific chronic findings mentioned in the Findings (aortic ectasia and degenerative spinal changes). While 'without acute abnormality' covers the lack of emergency pathology, it fails to reflect the stable but notable structural abnormalities (ectasia) which are clinically relevant for long-term monitoring, unlike routine negatives like clear lungs.",
+      "evidence": "Findings: 'ectasia of the aorta... Degenerative changes in the spine.' Impression: 'Stable appearance of the chest without acute abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in specificity. The Findings explicitly note 'ectasia of the aorta' and 'heart size is upper limits of normal', but the Impression generalizes this to 'Stable appearance'. While not a direct contradiction, it loses the specific detail of the aortic finding which distinguishes it from a completely normal mediastinum.",
+      "evidence": "Findings: 'ectasia of the aorta' vs Impression: 'Stable appearance... without acute abnormality'"
+    }
+  ]
+}

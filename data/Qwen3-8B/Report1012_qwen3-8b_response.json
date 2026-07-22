@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of low lung volumes and fails to mention the shunt tubing, which is clinically relevant in the context of a patient with potential respiratory compromise or mechanical ventilation.",
+      "evidence": "Findings: 'Lung volumes are low. Bibasilar consolidation and bilateral costophrenic blunting are present. Heart size normal. Pulmonary normal. Shunt tubing traverses the entire image from top to.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Shunt tubing traverses the entire image from top to' is incomplete and unclear, making it difficult to interpret the exact clinical relevance of the finding.",
+      "evidence": "'Shunt tubing traverses the entire image from top to.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'bibasilar airspace disease' and 'bilateral pleural fluid,' but the Findings only describe 'bibasilar consolidation' and 'bilateral costophrenic blunting,' which may not be equivalent. This creates a potential inconsistency in the interpretation of the findings.",
+      "evidence": "Findings: 'Bibasilar consolidation and bilateral costophrenic blunting are present.' Impression: 'Bibasilar airspace disease and bilateral pleural fluid.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next steps for the identified findings, which are potentially significant and may require further evaluation or intervention.",
+      "evidence": "Impression: 'Bibasilar airspace disease and bilateral pleural fluid.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Pulmonary normal' is vague and does not provide meaningful clinical context, and should be omitted or clarified.",
+      "evidence": "'Pulmonary normal.'"
+    }
+  ]
+}

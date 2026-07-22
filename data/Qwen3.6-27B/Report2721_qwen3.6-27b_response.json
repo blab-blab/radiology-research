@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings regarding the spine. While 'chronic changes' is a broad summary, it fails to capture the specific finding of 'minimal anterior loss of several vertebral bodies,' which implies compression fractures. This is an actionable/clinically relevant detail distinct from general degenerative changes or osteopenia, and its omission in the summary reduces the report's utility for clinical management (e.g., pain evaluation, fall risk assessment).",
+      "evidence": "Findings: '...minimal anterior loss of several vertebral bodies.' Impression: 'Chronic changes without acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and fragmented sentences that render parts of the report confusing or ambiguous. Specifically, 'Calcified aortic.' is an incomplete sentence fragment. Additionally, 'are diffusely osteopenic' lacks a subject (likely referring to the bones/vertebrae mentioned previously), making it unclear what is osteopenic without guessing.",
+      "evidence": "Findings: 'Calcified aortic. curvature of the thoracic spine. Exaggerated kyphosis. are diffusely osteopenic.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology. The Findings describe specific structural abnormalities (vertebral body loss, tortuous aorta), while the Impression labels them broadly as 'Chronic changes.' While not a direct contradiction, the Impression's vagueness does not fully align with the specificity of the pathological findings described, particularly regarding the vertebral fractures which are more than just 'chronic changes'—they are acute-on-chronic or subacute events depending on context, though labeled minimal here. The primary issue is that 'Chronic changes' is too generic to accurately reflect the specific pathology of vertebral compression.",
+      "evidence": "Findings: 'Multilevel degenerative changes... with minimal anterior loss of several vertebral bodies.' Impression: 'Chronic changes...'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding that a previously identified nodule has increased in size. While 'multiple nodules' covers the new findings, the progression of a known lesion is a distinct clinically significant detail that should be explicitly stated or clearly implied as part of the disease burden/progression.",
+      "evidence": "Findings: 'The previously identified left lower lobe nodule has increased in size.' Impression: 'Multiple pulmonary nodules consistent with metastases.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a significant editing error/repetition at the beginning of the Findings section ('In the interval, the interval'), which detracts from professionalism and clarity.",
+      "evidence": "Findings: 'In the interval, the interval, there has been development...'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression states the nodules are 'consistent with metastases' without using hedging language (e.g., 'likely', 'suspicious for'). While clinically probable given the context of multiple new nodules, radiology reports typically use slightly more cautious phrasing unless biopsy-proven or pathognomonic, to acknowledge that other etiologies (infection, inflammation) exist, even if less likely. However, this is a minor calibration issue rather than a major error.",
+      "evidence": "Impression: 'Multiple pulmonary nodules consistent with metastases.'"
+    }
+  ]
+}

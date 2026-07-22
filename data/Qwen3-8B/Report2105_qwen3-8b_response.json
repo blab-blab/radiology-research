@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings: the 'Calcified 5 mm granuloma in the left midlung' is mentioned in Findings but not explicitly referenced in the Impression, which may lead to underemphasis or misinterpretation of this finding.",
+      "evidence": "Findings: 'Calcified 5 mm granuloma in the left midlung.' Impression: 'Heart size is normal. Lungs are clear.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The granuloma is a stable, non-urgent finding that does not require specific follow-up, yet the report does not explicitly state that no further action is needed, which could be misleading if interpreted as requiring intervention.",
+      "evidence": "Impression: 'Heart size is normal. Lungs are clear. Calcified 5 mm granuloma in the left midlung. Status post resection of left upper lobe. No adenopathy, nodules, or masses. No effusion.'"
+    }
+  ]
+}

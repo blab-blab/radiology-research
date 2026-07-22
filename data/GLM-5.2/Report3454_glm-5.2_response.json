@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank, making it impossible to verify if all clinically significant findings have been addressed in the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Without a Findings section, the Impression is completely unsupported by preceding text, violating the basic structural requirement of a radiology report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A PICC catheter tip located in the mid SVC is typically considered malpositioned (as the optimal position is the cavoatrial junction) and usually requires repositioning. The report lacks any recommendation or alert for this actionable finding.",
+      "evidence": "PICC catheter tip mid SVC."
+    }
+  ]
+}

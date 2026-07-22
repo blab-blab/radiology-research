@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'limited lateral view given overlapping tissue silhouettes'.",
+      "evidence": "Findings: 'Limited lateral view given overlapping tissue silhouettes.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that may have clinical relevance (limited lateral view), even though it may affect interpretation.",
+      "evidence": "Impression: 'Low lung volumes, otherwise clear.'"
+    }
+  ]
+}

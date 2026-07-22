@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While routine negatives are correctly subsumed under 'No acute radiographic cardiopulmonary process', the redemonstration of the calcified granuloma is a specific positive finding that should be mentioned in the Impression.",
+      "evidence": "Findings: \"There is redemonstration of a calcified granuloma within the left upper lobe.\" Impression: \"1. No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor typographical error/omission in the Findings section, missing the anatomical word (likely 'bones' or 'costophrenic angles') before 'are grossly normal'.",
+      "evidence": "The are grossly normal."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute preoperative findings') is a broad summary that subsumes the specific incidental findings mentioned in the Findings section (mild atherosclerosis, thoracic spondylosis). While these are likely non-acute and do not change the immediate surgical clearance status, they are clinically significant chronic conditions. A score of 4 requires every clinically significant finding to be reflected; here, the specific nature of the incidental findings is lost in the general negative summary, making it slightly less precise than ideal (Score 3 definition: 'phrasing is slightly less precise... secondary finding is implied rather than stated outright').",
+      "evidence": "Findings: 'Mild atherosclerosis. Thoracic spondylosis.' Impression: 'No acute preoperative findings.'"
+    }
+  ]
+}

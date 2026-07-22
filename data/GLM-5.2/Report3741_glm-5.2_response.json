@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant detail. The surgical clips in the right axilla are mentioned in the Findings but not reflected in the Impression.",
+      "evidence": "Findings: \"There are surgical clips in the right axilla region.\" | Impression: \"No active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Findings specifically describe the lungs, heart, and mediastinum, while the Impression generalizes this to 'No active disease', which is slightly less precise but does not change the clinical meaning.",
+      "evidence": "Findings: \"The lungs are clear... The heart and mediastinum are normal.\" | Impression: \"No active disease.\""
+    }
+  ]
+}

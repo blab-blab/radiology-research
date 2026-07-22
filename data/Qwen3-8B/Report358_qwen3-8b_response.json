@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding mentioned in the Findings: the 'limbus vertebra noted within the partial visualized lumbar vertebral body'. This finding may be incidental but is still a notable anatomical detail that should be addressed in the Impression.",
+      "evidence": "Limbus vertebra noted within the partial visualized lumbar vertebral body."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression does not provide any actionable language or recommendation for the incidental finding of the limbus vertebra, which may be relevant for further evaluation or clarification, especially if it is a new or abnormal finding.",
+      "evidence": "No acute cardiopulmonary disease."
+    }
+  ]
+}

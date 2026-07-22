@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, 'hyperinflation' is a positive finding often indicative of COPD or asthma and should be mentioned in the summary to guide clinical management. While the calcified granuloma is benign, hyperinflation is an active physiological state that warrants inclusion.",
+      "evidence": "Findings: 'There is hyperinflation.' Impression: 'No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad Impression. The Findings explicitly note 'hyperinflation' and a 'calcified granuloma', while the Impression states 'No acute pulmonary disease'. While hyperinflation is not necessarily 'acute', its omission creates a disconnect where the reader must look back at the findings to see the full picture of the lung status (chronic changes vs acute).",
+      "evidence": "Findings: 'There is hyperinflation.' Impression: 'No acute pulmonary disease.'"
+    }
+  ]
+}

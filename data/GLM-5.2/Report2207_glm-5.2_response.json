@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant findings mentioned in the Findings, specifically the tortuous thoracic aorta and mild degenerative changes of the thoracic spine.",
+      "evidence": "Findings: \"Tortuous thoracic aorta.\" and \"There mild degenerative changes throughout the thoracic spine.\" vs Impression: \"Right lower lobe pneumonia.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency regarding the location of the airspace disease. Findings localizes it to the right base, while the Impression specifies the right lower lobe. While clinically equivalent, the phrasing is slightly less precise than ideal.",
+      "evidence": "Findings: \"patchy right base airspace disease\" vs Impression: \"Right lower lobe pneumonia\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A diagnosis of pneumonia is an actionable finding that typically warrants some form of clinical correlation or follow-up recommendation to ensure appropriate management, which is absent here.",
+      "evidence": "Impression: \"Right lower lobe pneumonia.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error in the Findings section.",
+      "evidence": "Findings: \"There mild degenerative changes throughout the thoracic spine.\""
+    }
+  ]
+}

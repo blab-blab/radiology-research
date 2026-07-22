@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of hypoinflation, which is a clinically significant finding that should be reflected in the summary.",
+      "evidence": "Findings: 'The lungs are hypoinflated. with opacities in the lung bases, bronchovascular crowding.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'with opacities in the lung bases, bronchovascular crowding' is awkwardly phrased and could be more concise and clear.",
+      "evidence": "Findings: 'The lungs are hypoinflated. with opacities in the lung bases, bronchovascular crowding.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation for the bibasilar opacities, which may be clinically significant.",
+      "evidence": "Impression: 'Low lung volumes with bibasilar opacities bronchovascular crowding. No acute infiltrate.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'bronchovascular crowding' is not clearly defined or contextualized, which could lead to ambiguity in interpretation.",
+      "evidence": "Findings: '...opacities in the lung bases, bronchovascular crowding.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of scattered granulomatous changes and mild unfolding of the thoracic aorta, which are not addressed in the summary.",
+      "evidence": "Findings: 'Scattered granulomatous changes. Mild unfolding of the thoracic aorta.' Impression: 'Negative for acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend further evaluation for the granulomatous changes or aortic findings, which may require clinical correlation or follow-up.",
+      "evidence": "Impression: 'Negative for acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

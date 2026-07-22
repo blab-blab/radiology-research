@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of stable postoperative changes with midline sternotomy and myocardial revascularization, which are important for clinical context and follow-up.",
+      "evidence": "Findings: 'PA and lateral views. stable postoperative changes with midline sternotomy and myocardial revascularization.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Constellation findings is most compatible with congestive heart failure' is grammatically incorrect and unclear, which reduces clarity and concision.",
+      "evidence": "Impression: 'Constellation findings is most compatible with congestive heart failure.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The term 'Constellation findings' is used in the Impression but is not clearly defined or linked to the specific findings listed, creating a minor inconsistency.",
+      "evidence": "Impression: 'Constellation findings is most compatible with congestive heart failure.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next steps for the findings, which includes mild pulmonary vascular congestion and bilateral pleural effusions, despite the potential clinical significance.",
+      "evidence": "Impression: 'Mild pulmonary vascular congestion, with bilateral effusions. Constellation findings is most compatible with congestive heart failure.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'most compatible with congestive heart failure' implies a level of certainty that may not be fully supported by the findings, which are limited to mild vascular congestion and small effusions.",
+      "evidence": "Impression: 'Constellation findings is most compatible with congestive heart failure.'"
+    }
+  ]
+}

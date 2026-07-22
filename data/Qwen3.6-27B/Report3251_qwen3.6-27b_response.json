@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the primary finding identified in the Findings section: a right mid-lung nodule. It fails to address this clinically significant abnormality, providing only a generic statement about the chest view.",
+      "evidence": "Findings: 'Right mid lung nodule stable...'; Impression: 'Stable radiographic view of chest.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings explicitly identify a specific abnormality (a noncalcified nodule) and discuss its stability/etiology, while the Impression implies a normal or unremarkable study by stating only that the view is stable, ignoring the presence of the nodule entirely.",
+      "evidence": "Findings describe 'Right mid lung nodule'; Impression states 'Stable radiographic view of chest' without mentioning the nodule."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a noncalcified pulmonary nodule with undetermined etiology but provides no recommendation for follow-up, comparison, or further characterization. Given that it is noncalcified and the etiology was initially 'not determined' (despite later claiming benignity based on stability), standard of care usually requires specifying surveillance intervals or confirming stability against prior imaging.",
+      "evidence": "Findings: 'Right mid lung nodule stable ; etiology not determined...'; Impression lacks any follow-up recommendation."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings section contains contradictory language regarding certainty. It first states 'etiology not determined' and then immediately asserts it 'is benign etiology' based on stability. This creates confusion about whether the nodule is definitively benign or merely stable. The Impression fails to resolve this uncertainty, offering no clarification.",
+      "evidence": "Findings: 'etiology not determined... and is benign etiology.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and incomplete sentences that hinder clarity, such as 'stable since a CT examination from and is benign etiology' (missing date/reference) and 'normal in and alignment'.",
+      "evidence": "Findings: 'stable since a CT examination from and is benign etiology', 'normal in and alignment'"
+    }
+  ]
+}

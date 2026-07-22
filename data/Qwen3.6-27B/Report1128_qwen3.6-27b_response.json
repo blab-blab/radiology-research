@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains all diagnostic information without supporting descriptive evidence. This violates the structural requirement that Findings and Impression be distinguishable, with Findings providing the basis for the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'left effusion in the left lateral costophrenic recess' is redundant and non-standard. Standard radiology terminology would simply state 'small left pleural effusion' or 'blunting of the left costophrenic angle'. The repetition of 'left' adds unnecessary wordiness.",
+      "evidence": "left effusion in the left lateral costophrenic recess"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies acute/subacute pathology ('effusion', 'airspace disease') but provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies. For abnormal findings like effusions and airspace disease, a lack of guidance on next steps (e.g., 'clinical correlation recommended' or 'follow up to resolution') is a significant omission.",
+      "evidence": "Impression: left effusion... Minimal residual left lung base airspace disease."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'residual' implies knowledge of prior imaging or clinical context that is not explicitly stated in the report. Without reference to a prior study, this hedge is unsupported. However, it is not false certainty about an uncertain finding, so it scores higher than 1.",
+      "evidence": "Minimal residual left lung base airspace disease"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of the first rib fracture. While described as 'not well demonstrated,' it is a specific finding noted in the Findings section that represents potential trauma or pathology. Omitting it entirely from the summary means the clinician might miss this detail, especially since the rest of the report is negative.",
+      "evidence": "Findings: 'First rib fracture not well demonstrated on study.' Impression: '1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings explicitly note a potential fracture (even if poorly visualized), while the Impression states there is 'No acute radiographic cardiopulmonary process.' While a rib fracture is musculoskeletal, its presence contradicts the spirit of a completely negative report. The Impression should ideally acknowledge the limitation regarding the ribs or the potential finding to remain consistent with the detailed findings.",
+      "evidence": "Findings: 'First rib fracture not well demonstrated on study.' Impression: 'No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a potential fracture ('not well demonstrated') but provides no recommendation for further evaluation (e.g., dedicated rib series, CT, or clinical correlation). For an uncertain finding of trauma/fracture, failing to suggest how to clarify the diagnosis is a significant omission in actionability.",
+      "evidence": "Findings: 'First rib fracture not well demonstrated on study.' Impression: [No recommendation provided]"
+    }
+  ]
+}

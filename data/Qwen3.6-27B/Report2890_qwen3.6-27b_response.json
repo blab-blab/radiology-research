@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a projectile fragment in the subcutaneous fat. While this is an incidental/chronic finding, it is a distinct positive observation mentioned in the Findings that is not captured by the summary 'No acute radiographic cardiopulmonary process'. A score of 2 is assigned because the main clinical question (acute cardiopulmonary disease) is answered, but a secondary relevant detail (the foreign body) is omitted from the summary.",
+      "evidence": "Findings: 'Small rounded radiopaque density within the posterior superficial subcutaneous fat represents projectile fragment.' Impression: '1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings explicitly state 'No displaced fracture' and identify a subcutaneous projectile fragment, implying evaluation of soft tissues/bones beyond just the cardiopulmonary system. The Impression limits its conclusion strictly to 'cardiopulmonary process', which technically ignores the musculoskeletal/soft tissue findings described. However, since the omitted findings are non-acute/incidental, the clinical takeaway remains recoverable.",
+      "evidence": "Findings: 'No displaced fracture... projectile fragment.' Impression: 'No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

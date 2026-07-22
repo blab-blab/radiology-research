@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report structure is fundamentally broken as there are no findings to summarize.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic details (normal heart, 1cm nodule) that have no corresponding source text in the Findings section. The Impression is unsupported by the provided Findings.",
+      "evidence": "Findings: nan ... Impression: 1. Heart size... normal. 2. Approximately 1 cm right middle lobe nodular opacity."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'consider followup of the chest for characterization' is vague and non-standard. It lacks specificity regarding modality (e.g., CT) and timing, which slows clinical interpretation compared to standard guidelines.",
+      "evidence": "consider followup of the chest for characterization"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While a recommendation is present, it is generic ('followup of the chest') rather than specific. For a 1cm indeterminate nodule, standard guidelines (e.g., Fleischner) typically recommend a specific modality (CT) and interval. The current language is non-specific where specificity was achievable.",
+      "evidence": "consider followup of the chest for characterization"
+    }
+  ]
+}

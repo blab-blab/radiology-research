@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'Calcified left suprahilar' (likely referring to calcified lymph nodes). While this is often a benign, chronic finding, it is an explicit positive observation in the Findings section that is not reflected in the summary. A score of 2 is assigned because while it may not be 'acute,' omitting a distinct anatomical finding entirely from the impression reduces completeness compared to a report that acknowledges stable/chronic changes.",
+      "evidence": "Findings: 'Calcified left suprahilar.' Impression: 'No acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in granularity. The Findings explicitly note a specific abnormality (calcification), while the Impression provides a broad negative summary ('No acute...') without acknowledging that specific finding. This creates a slight disconnect where the reader must look back at the findings to know what was seen, rather than having it summarized as 'stable calcified lymph nodes' or similar.",
+      "evidence": "Findings mention 'Calcified left suprahilar'; Impression states only 'No acute cardiopulmonary process'."
+    }
+  ]
+}

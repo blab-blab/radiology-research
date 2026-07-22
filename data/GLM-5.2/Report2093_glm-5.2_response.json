@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of a right-sided Mediport catheter, which implies an underlying condition and is important for clinical context.",
+      "evidence": "Findings: 'A right-sided Mediport catheter is noted.' vs Impression: 'No focal lung infiltrates.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the lungs are clear, while the Impression specifically states there are no focal lung infiltrates. While technically not a contradiction, 'clear lungs' is a broader and more standard summary statement than isolating 'no infiltrates'.",
+      "evidence": "Findings: 'The lungs are clear.' vs Impression: 'No focal lung infiltrates.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'low lung volumes' mentioned in the Findings. While often incidental, low lung volumes can affect the interpretation of other findings (like apparent cardiomegaly or atelectasis) and are a distinct observation from the infiltrate. However, since the primary acute finding is captured, this is a minor omission rather than a critical failure.",
+      "evidence": "Findings: 'Lung volumes are low.' Impression: '. patchy right lower lobe infiltrate consistent with pneumonia.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction regarding the cardiac silhouette. The Findings state 'Heart ... [is] normal,' but the Impression does not address this, and more importantly, the phrasing in Findings 'Heart and pulmonary are normal' is syntactically broken ('pulmonary' is an adjective, not a noun). While the Impression focuses on the pneumonia, it fails to reconcile or mention the stated normality of the heart, creating a disjointed narrative. More critically, if 'pulmonary' was meant to imply pulmonary vasculature/parenchyma generally, stating they are 'normal' contradicts the presence of an infiltrate in the same sentence.",
+      "evidence": "Findings: 'Heart and pulmonary are normal.' vs Findings: 'patchy infiltrate has developed'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a new ('in the interval') patchy infiltrate consistent with pneumonia. This is an acute, clinically significant finding that typically warrants clinical correlation (e.g., assessment for infection, treatment initiation) or follow-up imaging to ensure resolution. The Impression provides no recommendation for clinical correlation or follow-up, which is inappropriate for a new acute abnormality.",
+      "evidence": "Impression: '. patchy right lower lobe infiltrate consistent with pneumonia.' (No mention of clinical correlation or follow-up)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('consistent with pneumonia') for a finding described as 'patchy infiltrate' in the Findings. While 'infiltrate' often implies infection, radiological appearances can be non-specific (e.g., atelectasis, edema, hemorrhage). Without clinical context provided in the report, stating it is 'consistent with pneumonia' presents a level of certainty that may not be fully supported by imaging alone, especially given the lack of specific features like air bronchograms or consolidation description. A more calibrated hedge might be 'suggestive of pneumonia' or 'likely infectious etiology.'",
+      "evidence": "Impression: '...consistent with pneumonia.'"
+    }
+  ]
+}

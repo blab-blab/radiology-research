@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of prior ligamentous repair, which is a clinically relevant detail mentioned in the Findings.",
+      "evidence": "Findings: \"There has been prior ligamentous repair.\" Impression: \"2. Right knee. Stable advanced degenerative changes, most severe in the medial compartment.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression describes the degenerative changes as 'stable', but there is no mention of a prior comparison study in the Findings to support this assessment of stability.",
+      "evidence": "Findings: \"There is tricompartmental joint space narrowing...\" Impression: \"Stable advanced degenerative changes...\""
+    }
+  ]
+}

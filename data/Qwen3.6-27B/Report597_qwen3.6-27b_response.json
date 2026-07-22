@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the first point of the Impression is grammatically fragmented and slightly ambiguous. 'The appearance subsegmental atelectasis' lacks a verb (e.g., 'is consistent with' or 'suggests'), making it read like a list item rather than a complete clinical statement.",
+      "evidence": "1. bilateral lower lobe opacities. The appearance subsegmental atelectasis."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'bilateral lower lobe opacities' and suggests they are likely atelectasis, but provides no recommendation for clinical correlation or follow-up to rule out pneumonia, which is a critical differential diagnosis in this context. While pneumoperitoneum is explained as postoperative, the pulmonary findings warrant at least a suggestion to correlate with clinical symptoms (fever, leukocytosis) to ensure infection is not missed.",
+      "evidence": "Impression: 1. bilateral lower lobe opacities. The appearance subsegmental atelectasis."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report states the pneumoperitoneum is 'postoperative secondary to recent laparoscopic surgery' as a definitive fact. While likely true given the clips, the radiologist cannot confirm the surgical history from the image alone without clinical context provided in the prompt. It would be more precise to say 'consistent with postoperative changes' or 'likely postoperative' rather than stating it as an established cause, unless the clinical history was explicitly provided and referenced.",
+      "evidence": "Pneumoperitoneum, postoperative secondary to recent laparoscopic surgery."
+    }
+  ]
+}

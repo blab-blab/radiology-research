@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'visualized osseous structures appear intact'. This detail, while routine, may be important in certain clinical contexts (e.g., trauma, suspected skeletal pathology), and is not reflected in the Impression.",
+      "evidence": "Findings: ... visualized osseous structures appear intact."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a finding that may require further evaluation, despite the presence of a potentially significant finding ('no focal consolidation, suspicious pulmonary opacity'). The absence of a recommendation for follow-up or further imaging is inappropriate for an uncertain or potentially significant finding.",
+      "evidence": "Findings: No focal consolidation, suspicious pulmonary opacity, pneumothorax or definite pleural effusion. ... Impression: No acute cardiopulmonary abnormality."
+    }
+  ]
+}

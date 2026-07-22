@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'The are unremarkable' which is likely a typo for 'The mediastinum is unremarkable' or similar. This omission could lead to misinterpretation of the full clinical context.",
+      "evidence": "Findings: Lungs are clear. Heart size normal. The are unremarkable."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The phrase 'The are unremarkable' is grammatically incorrect and potentially ambiguous, which may obscure the intended meaning and reduce the report's clarity and completeness.",
+      "evidence": "Findings: Lungs are clear. Heart size normal. The are unremarkable."
+    }
+  ]
+}

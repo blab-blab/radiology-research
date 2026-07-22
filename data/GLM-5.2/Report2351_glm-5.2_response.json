@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The scattered calcifications from prior granulomatous disease are mentioned in the Findings but are not reflected in the Impression.",
+      "evidence": "Findings: \"Scattered calcifications are noted, compatible with prior granulomatous disease.\" vs Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression's conclusion of no acute disease is supported by the Findings, it fails to acknowledge the one positive (though chronic) finding present, making the summary slightly incomplete rather than a perfectly direct reflection of the Findings.",
+      "evidence": "Findings mention \"calcifications\" and \"prior granulomatous disease\", but the Impression only states \"No acute cardiopulmonary disease.\""
+    }
+  ]
+}

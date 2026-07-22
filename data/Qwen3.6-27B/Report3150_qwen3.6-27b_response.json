@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Contains a grammatical error/typo ('The there are') and slightly awkward phrasing that reduces professional polish.",
+      "evidence": "The there are opacities in the left lower lobe of the lung, which are most dependent atelectasis."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'opacities' generally attributed to atelectasis, while the Impression introduces a specific negative conclusion regarding tuberculosis ('no infiltrates that would suggest active tuberculosis') which was not explicitly analyzed or mentioned in the Findings section. While clinically consistent (atelectasis is not TB), the sudden introduction of this specific differential exclusion in the impression without prior mention in findings is a minor inconsistency in flow.",
+      "evidence": "Findings: 'opacities... most dependent atelectasis' vs Impression: 'no infiltrates that would suggest active tuberculosis'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'most dependent atelectasis' in the findings implies a high degree of certainty about the etiology of the opacity. However, the impression adds a specific exclusion for TB. While likely correct, the transition from describing an opacity as 'atelectasis' to explicitly ruling out TB suggests the radiologist considered other differentials but didn't reflect that uncertainty or reasoning in the findings text itself. The hedge is slightly off because the findings present the diagnosis as fact ('are... atelectasis') rather than a likely appearance.",
+      "evidence": "Findings: 'which are most dependent atelectasis'"
+    }
+  ]
+}

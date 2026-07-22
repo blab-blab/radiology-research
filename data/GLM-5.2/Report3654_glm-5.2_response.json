@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains garbled, incomplete sentences that disrupt flow and readability.",
+      "evidence": "This appears from. Consider further evaluation with dedicated PA and lateral chest radiographs the patient is."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the nodule definitively 'appears from the prior study', but the Impression introduces uncertainty about its existence ('may be artifactual'). While comparing to a prior study implies it is a real finding, the sudden equivocation creates a minor inconsistency in tone.",
+      "evidence": "Findings: 'This appears from the prior study.' vs Impression: 'This may be artifactual secondary to overlapping vascular structures.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A follow-up recommendation is appropriately made for an indeterminate finding, but the specific recommendation is slightly overly cautious given it was reportedly seen on a prior study. If it is a known finding, recommending dedicated chest radiographs for further evaluation is a mild overreach compared to recommending routine follow-up or comparison with the actual prior imaging.",
+      "evidence": "Consider further evaluation with dedicated PA and lateral chest radiographs"
+    }
+  ]
+}

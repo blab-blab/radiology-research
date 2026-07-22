@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific positive finding (calcified mediastinal lymph nodes) identified in the Findings. While these are likely benign/chronic, they are distinct from 'acute pulmonary disease' and should be acknowledged or explicitly excluded from the acute summary to ensure completeness.",
+      "evidence": "Findings: 'There are calcified mediastinal lymph.' Impression: 'No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency in scope. The Findings describe specific anatomical observations (including mediastinal nodes), while the Impression provides a broad negative summary ('No acute pulmonary disease') that does not explicitly account for the presence of the calcified nodes, creating a slight disconnect between the detailed findings and the summarized conclusion.",
+      "evidence": "Findings mention 'calcified mediastinal lymph' but Impression only states 'No acute pulmonary disease' without referencing the nodal status."
+    }
+  ]
+}

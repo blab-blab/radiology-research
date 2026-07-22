@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings raised in the Findings, specifically the tortuous aorta with atherosclerotic calcification and the right lower lung granuloma.",
+      "evidence": "Findings: \"Tortuous aorta. [...] Atherosclerotic calcification within the aorta. Right lower lung granuloma.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary abnormality, which broadly aligns with the lack of acute findings, but it fails to reflect the chronic/active findings present in the Findings, making the overall summary incomplete rather than directly contradictory.",
+      "evidence": "Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

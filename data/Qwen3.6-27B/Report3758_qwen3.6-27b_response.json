@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically significant findings raised in the detailed description. The report lacks the necessary structural component (Findings) to support the summary.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'Mediastinal silhouette otherwise and pulmonary vascularity are unremarkable' is grammatically awkward and non-standard. It appears to be a fragmented sentence or a copy-paste error where 'otherwise' was left dangling from a previous thought (likely 'Heart size is top normal, mediastinal silhouette otherwise...'). This reduces clarity.",
+      "evidence": "Mediastinal silhouette otherwise and pulmonary vascularity are unremarkable."
+    }
+  ]
+}

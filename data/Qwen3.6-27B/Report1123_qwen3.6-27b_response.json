@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a right cervical rib. While often incidental, it is a distinct anatomical variant noted in the Findings that is not captured by the general summary 'Stable chronic lung changes'. Omitting specific skeletal findings from the impression can lead to them being overlooked if the clinician only reads the summary.",
+      "evidence": "Findings: 'right cervical rib.' Impression: '1. Stable chronic lung changes without acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence 'Limited evaluation reveals the are grossly intact' contains a grammatical error (missing noun after 'the'), making it unclear what structures were evaluated. It likely refers to bones or soft tissues, but the phrasing is broken.",
+      "evidence": "Limited evaluation reveals the are grossly intact."
+    }
+  ]
+}

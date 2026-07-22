@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 1,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of cardiomegaly (enlarged heart), which is a clinically significant chronic finding mentioned in the Findings. While not acute, it is distinct from the pulmonary findings and usually warrants mention or at least acknowledgment that it was stable/unchanged.",
+      "evidence": "Findings: 'Heart size is enlarged, stable.' Impression: 'Left lower lobe and right perihilar airspace disease...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a severe grammatical error/typo in the final sentence ('a is recommended'), rendering it ambiguous and unprofessional. It is unclear what specific test or action is being recommended.",
+      "evidence": "Impression: '...If clinical findings are discordant, a is recommended.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the typo ('a is recommended'), the specific next step for discordant clinical findings is missing. While follow-up radiography is correctly suggested for pneumonia, the alternative pathway for non-infectious etiologies (e.g., CT chest) is not clearly stated due to the error.",
+      "evidence": "Impression: '...a is recommended.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'compatible with infection/pneumonia' is appropriate hedging for airspace disease. However, the incomplete sentence prevents proper assessment of uncertainty handling for the differential diagnosis branch.",
+      "evidence": "Impression: '...compatible with infection/pneumonia...'"
+    }
+  ]
+}

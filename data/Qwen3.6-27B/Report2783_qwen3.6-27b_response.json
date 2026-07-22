@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of an 'ectatic tortuous aorta'. While this is often a chronic/incidental finding, it is explicitly stated in the Findings. The Impression summarizes as 'no acute or progressive abnormality' which covers the stability, but fails to mention the specific anatomical variant (aortic ectasia) identified, making the summary slightly less precise than ideal for a complete clinical picture.",
+      "evidence": "Findings: '...ectatic tortuous aorta.' Impression: 'Stable chest radiograph with no acute or progressive abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'known right retrohilar pulmonary nodule' and notes it is unchanged. However, it provides no recommendation regarding surveillance intervals or further characterization (e.g., comparison with prior CTs if not already done, or timing of next follow-up). For a known nodule, even if stable, standard practice often involves confirming the stability against the gold standard (CT) or reiterating the follow-up schedule. The absence of any guidance on how to manage this 'known' finding is a gap in actionability.",
+      "evidence": "Findings: '...unchanged suggesting no progression of the retrohilar nodule on the CT scan.' Impression: 'There is no suggestion of enlargement of the known right retrohilar pulmonary nodule...'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant details mentioned in the Findings, specifically the right mastectomy and sequelae of prior granulomatous disease. While these are chronic/non-acute findings, they represent significant historical/structural changes that should be briefly acknowledged in the summary to fully reflect the Findings.",
+      "evidence": "Impression: \"No acute cardiopulmonary abnormality.\" omits Findings: \"Changes of right mastectomy. Sequelae of prior granulomatous disease.\""
+    }
+  ]
+}

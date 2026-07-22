@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section, specifically mild cardiomegaly and underlying emphysematous changes. While routine negatives can be condensed, positive chronic or structural findings like heart enlargement and COPD/emphysema are relevant to the patient's clinical picture (shortness of breath) and should be acknowledged in the summary.",
+      "evidence": "Findings: 'The heart is mildly enlarged... Underlying emphysematous changes are identified.' Impression: 'Hypoinflation with elevated left hemidiaphragm and possible left basilar infiltrate versus atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant formatting errors and redundancy. The text repeats the Findings and Impression sections verbatim, and includes raw metadata (Date, Exam type) within the narrative flow, making it confusing and unprofessional.",
+      "evidence": "IMPRESSION: Hypoinflation with elevated left hemidiaphragm... Followup evaluation is suggested in 2 to 4 weeks. IMPRESSION: Exam: CHEST 2V FRONTAL/LATERAL Date:, PM Comparison: CT chest History: Shortness of breath FINDINGS: The heart is mildly enlarged..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up in 2-4 weeks is appropriate for the indeterminate opacity (infiltrate vs atelectasis), but it is somewhat generic. Given the study was 'limited secondary to moderate motion,' a more specific recommendation might be to repeat the exam with better technique if symptoms persist, rather than just a time-based follow-up which may yield another limited study.",
+      "evidence": "The study is limited secondary to moderate motion... Followup evaluation is suggested in 2 to 4 weeks."
+    }
+  ]
+}

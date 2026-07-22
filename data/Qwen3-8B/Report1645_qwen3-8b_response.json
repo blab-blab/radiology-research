@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (stable chronic left basilar opacities), which could be important for clinical follow-up or correlation.",
+      "evidence": "Findings: 'Stable chronic appearing left basilar opacities. No focal areas of consolidation. Heart size within normal limits. No pleural effusions. No evidence of pneumothorax. Osseous structures appear intact. Degenerative changes of the visualized thoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a potentially significant finding (stable chronic left basilar opacities), which may require clinical correlation or monitoring.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

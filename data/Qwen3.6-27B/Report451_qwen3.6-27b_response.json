@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of calcified mediastinal lymph nodes. While often incidental, this is a distinct positive finding mentioned in the Findings that is not subsumed by 'no acute pulmonary disease' or the arthritis summary. It is a secondary clinically relevant detail (potential prior granulomatous disease) that was dropped.",
+      "evidence": "Findings: 'There are calcified mediastinal lymph.' Impression: Does not mention lymph nodes."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains significant grammatical errors and typos that hinder readability and professional tone, such as 'For of the Left hip' (likely meant 'AP view of the left hip') and 'calcified mediastinal lymph' (missing noun 'nodes').",
+      "evidence": "\"For of the Left hip shows near-complete obliteration...\" and \"There are calcified mediastinal lymph.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is somewhat disjointed and repetitive, e.g., repeating 'no fracture or destructive process' for both hips separately rather than summarizing.",
+      "evidence": "\"I do not see evidence for fracture or destructive process... No fracture or destructive process is identified.\""
+    }
+  ]
+}

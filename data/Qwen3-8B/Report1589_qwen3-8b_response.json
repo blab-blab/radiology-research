@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of degenerative changes of the right shoulder and right humerus consistent with distal humeral amputation, which is a clinically relevant finding.",
+      "evidence": "The bony structures of the thorax demonstrate degenerative changes of the right shoulder and a right humerus consistent with distal humeral amputation."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'redemonstration without significant change in right hilar calcified lymph' is unnecessarily wordy and could be more concise.",
+      "evidence": "There is redemonstration without significant change in right hilar calcified lymph."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the degenerative changes of the right shoulder and humerus, which may require further evaluation or clarification.",
+      "evidence": "The bony structures of the thorax demonstrate degenerative changes of the right shoulder and a right humerus consistent with distal humeral amputation."
+    }
+  ]
+}

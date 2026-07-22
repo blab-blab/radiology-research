@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a severe grammatical error and incomplete sentence ('acute thoracic'), rendering it ambiguous and unprofessional. It fails to specify what is absent (e.g., acute thoracic injury, disease, or abnormality).",
+      "evidence": "\"No radiographic evidence of acute thoracic.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression uses vague terminology ('acute thoracic') that does not precisely map to the specific negative findings listed in the Findings section (no fracture, no malalignment, no consolidation, etc.). While the general intent is consistent (negative study), the phrasing is inconsistent with standard radiological reporting conventions for multi-region exams.",
+      "evidence": "Findings list specific negatives for Chest, Thoracic Spine, and Sternum; Impression summarizes as 'acute thoracic'."
+    }
+  ]
+}

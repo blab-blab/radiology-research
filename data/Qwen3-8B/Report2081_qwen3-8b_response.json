@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of acute osseous lesions, which may be important in certain clinical contexts (e.g., trauma, malignancy, or metastatic disease).",
+      "evidence": "Findings: 'No acute osseous lesions are identified.' Impression: 'No active pulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal finding, which is appropriate, but the absence of any actionable language for a normal finding is not an issue. However, the report does not provide any actionable language for the normal findings, which may be acceptable, but the lack of specificity in the Impression could be seen as missing an opportunity to reinforce the normality of the study.",
+      "evidence": "Impression: 'No active pulmonary disease.'"
+    }
+  ]
+}

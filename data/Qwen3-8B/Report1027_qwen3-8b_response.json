@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of limited examination due to obscuration of the costophrenic sulci, which could affect the interpretation of the study.",
+      "evidence": "Findings: 'This examination is somewhat limited secondary to obscuration of the bilateral posterior costophrenic sulci on the lateral view.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Limited chest radiograph examination without demonstration of an acute intrathoracic abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, despite the limited examination which may affect diagnostic confidence.",
+      "evidence": "Impression: 'Limited chest radiograph examination without demonstration of an acute intrathoracic abnormality.'"
+    }
+  ]
+}

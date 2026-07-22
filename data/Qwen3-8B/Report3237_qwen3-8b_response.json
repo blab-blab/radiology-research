@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a cardiac defibrillator generator projecting over the left mid-lateral lung, which may be clinically relevant depending on the clinical context.",
+      "evidence": "Findings: 'Cardiac defibrillator generator projects over the left mid lateral lung.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The minimal bibasilar opacities are described as possibly atelectasis or infiltrate, but no specific follow-up or clinical correlation is recommended, which is appropriate for minimal opacities, but the lack of recommendation for potentially more significant findings is suboptimal.",
+      "evidence": "Impression: 'Minimal bibasilar opacities which may reflect atelectasis or infiltrate.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' but omits the specific finding of a 'Right lower lung granuloma'. While a granuloma is often benign, it is a distinct positive finding that should be acknowledged in the impression to distinguish it from an acute process or to confirm stability if prior imaging exists. Omitting it entirely makes the report incomplete regarding the findings section.",
+      "evidence": "Findings: 'Right lower lung granuloma.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed positive findings in the Findings section (tortuous aorta, atherosclerotic calcification, granuloma) and the blanket negative statement in the Impression. While 'no acute abnormality' is technically true for these chronic/incidental findings, the phrasing creates a disconnect where the reader might assume the lungs and mediastinum are entirely normal without reviewing the Findings text.",
+      "evidence": "Findings: 'Tortuous aorta... Atherosclerotic calcification... Right lower lung granuloma.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a pulmonary nodule/granuloma but provides no recommendation regarding follow-up or comparison with prior studies. Even if deemed benign, standard practice often suggests comparing with prior imaging to confirm stability or noting that no further workup is needed if it is clearly calcified/benign in appearance. The complete absence of guidance for a discrete pulmonary finding is a significant omission.",
+      "evidence": "Findings: 'Right lower lung granuloma.' Impression: [No mention of the granuloma or follow-up recommendations]."
+    }
+  ]
+}

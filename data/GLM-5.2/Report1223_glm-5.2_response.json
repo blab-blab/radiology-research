@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the clinically significant positive finding of a foreign body in the left chest wall, instead stating there is no active disease.",
+      "evidence": "foreign body is noted in the soft tissues of the left chest wall. / Impression: No evidence of active disease."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings; a foreign body is an abnormal finding, but the Impression states there is no evidence of active disease, ignoring the finding.",
+      "evidence": "foreign body is noted... / No evidence of active disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of a foreign body lacks any recommendation for clinical correlation or follow-up, which is warranted for an abnormal finding.",
+      "evidence": "foreign body is noted in the soft tissues of the left chest wall."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence describing the foreign body is missing a capital letter at the beginning and an article (e.g., 'A foreign body'), making it slightly non-standard.",
+      "evidence": "foreign body is noted in the soft tissues of the left chest wall."
+    }
+  ]
+}

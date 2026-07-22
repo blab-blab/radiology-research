@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, which are not provided. The report lacks any Findings section, making it impossible to assess whether the Impression addresses all clinically important findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat vague and could be more precise. The phrase 'near 100%' is not standard radiology phrasing and may be interpreted differently by different readers.",
+      "evidence": "Recurrent right pneumothorax, complete collapse of the right lung, near 100%."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'near 100%' collapse, which is not a standard radiological descriptor, and the phrase 'suggesting physiology' is vague and not clearly linked to the findings.",
+      "evidence": "Right-to-left mediastinal shift is present, suggesting physiology."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or next step provided for a significant finding such as a complete right pneumothorax with mediastinal shift, which could have life-threatening implications.",
+      "evidence": "Recurrent right pneumothorax, complete collapse of the right lung, near 100%. Right-to-left mediastinal shift is present, suggesting physiology."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'suggesting physiology' is unclear and does not provide a clear clinical implication, making the report less actionable and more ambiguous.",
+      "evidence": "Right-to-left mediastinal shift is present, suggesting physiology."
+    }
+  ]
+}

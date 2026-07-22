@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant secondary findings mentioned in the Findings, specifically the sequelae of old granulomatous disease and the degenerative changes in the spine.",
+      "evidence": "Findings: 'Sequelae of old granulomatous disease.' and 'Degenerative changes in the spine.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression adds a justification ('given patient's history') that is not mentioned or supported anywhere in the Findings section.",
+      "evidence": "Impression: '...given patient's history.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An uncertain, potentially actionable finding (vague opacity that may represent early pneumonia) lacks any recommendation for clinical correlation or follow-up imaging to ensure resolution.",
+      "evidence": "Impression: 'Vague patchy opacity in the right midlung which may represent an early pneumonia given patient's history.'"
+    }
+  ]
+}

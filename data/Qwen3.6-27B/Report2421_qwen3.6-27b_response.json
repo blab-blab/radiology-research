@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, it fails to mention the 'hilar enlargement' and the 'opacities compatible with subsegmental atelectasis or scarring'. While these are described as 'unchanged', omitting them entirely from the summary prevents the clinician from quickly assessing the stability of all major abnormalities without re-reading the full text. The Impression only addresses the cardiomegaly.",
+      "evidence": "Findings: 'There is again hilar enlargement... opacities are unchanged and compatible with subsegmental atelectasis or scarring.' Impression: 'Stable moderate to marked cardiomegaly.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains slightly awkward phrasing that reduces clarity. The sentence 'There is again hilar enlargement, superimposes enlarged pulmonary vasculature' is grammatically disjointed and unclear regarding whether the hilar enlargement is distinct from or caused by the vascular enlargement.",
+      "evidence": "Findings: 'There is again hilar enlargement, superimposes enlarged pulmonary vasculature.'"
+    }
+  ]
+}

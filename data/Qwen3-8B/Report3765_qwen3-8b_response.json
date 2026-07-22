@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'osseous structures are within normal limits for patient age' which is not reflected in the Impression.",
+      "evidence": "Findings: 'Osseous structures are within normal limits for patient age.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for a finding that is explicitly stated as 'no active disease' and 'no radiographic evidence for tuberculosis', which may require clinical correlation or follow-up.",
+      "evidence": "Impression: '1. No active disease. Specifically, no radiographic evidence for tuberculosis.'"
+    }
+  ]
+}

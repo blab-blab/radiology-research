@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'low lung volumes' and does not clearly address the uncertainty between 'at-electasis' and 'infiltrate'.",
+      "evidence": "Findings: 'Low lung volumes with minimal left basilar opacities. No pneumothorax or pleural effusions.' Impression: 'Minimal left basilar atelectasis versus infiltrate. Low lung volumes.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'versus infiltrate' is slightly non-standard and could be interpreted as implying a differential rather than a finding.",
+      "evidence": "Impression: 'Minimal left basilar atelectasis versus infiltrate.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a finding that is uncertain and potentially clinically significant.",
+      "evidence": "Impression: 'Minimal left basilar atelectasis versus infiltrate. Low lung volumes.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'versus' implies a differential diagnosis rather than a hedging of uncertainty, which may mislead the reader.",
+      "evidence": "Impression: 'Minimal left basilar atelectasis versus infiltrate.'"
+    }
+  ]
+}

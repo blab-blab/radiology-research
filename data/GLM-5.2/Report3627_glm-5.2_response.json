@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings, stating only 'No acute radiographic cardiopulmonary process' while the Findings mention hilar lymph nodes, bibasilar atelectasis, a stable elevated hemidiaphragm, and degenerative changes.",
+      "evidence": "Impression: 1. No acute radiographic cardiopulmonary process."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain incomplete and grammatically incorrect sentences that reduce clarity and concision.",
+      "evidence": "Stable elevation right hemidiaphragm compared to exam on. Bilateral hilar lymph."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of bilateral hilar lymph nodes is significant and uncertain, warranting a recommendation for clinical correlation or further imaging (e.g., CT), but none is provided.",
+      "evidence": "Bilateral hilar lymph."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of increased opacities in the right middle lobe, which is explicitly stated in the Findings section as representative of infiltrate. While the main finding is included, the secondary detail (infiltrate) is not clearly reflected in the Impression.",
+      "evidence": "Findings: 'Right middle lobe with increased opacities, representative of infiltrate.' Impression: 'Right middle lobe infiltrate.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation for the identified infiltrate, which is a potentially actionable finding. The absence of a recommendation is inappropriate for a finding that may require further evaluation.",
+      "evidence": "Impression: 'Right middle lobe infiltrate.' No further recommendation or follow-up suggested."
+    }
+  ]
+}

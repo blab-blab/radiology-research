@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a significant grammatical error/typo in the Impression section ('since at'), which renders the sentence incomplete and confusing. Additionally, 'Calcified right hilar lymph' is non-standard phrasing; 'lymph node' or 'adenopathy' should be used.",
+      "evidence": "This has been present and without significant change since at."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a 'focal contour abnormality', while the Impression describes it as 'Focal convexity'. While likely referring to the same entity, the terminology shift is slightly inconsistent. More importantly, the Findings mention 'Calcified right hilar lymph' which is omitted from the Impression entirely. While this may be considered an incidental/benign finding not requiring explicit mention in a summary of acute disease, its complete absence creates a minor gap between the detailed findings and the summary.",
+      "evidence": "Findings: 'Calcified right hilar lymph.' ... Impression: [Omitted]"
+    }
+  ]
+}

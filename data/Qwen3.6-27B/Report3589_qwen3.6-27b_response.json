@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('streaky left basal opacities' which could be atelectasis or infection) but provides no recommendation for clinical correlation, comparison with prior studies, or follow-up imaging. While not a critical emergency, distinguishing between atelectasis and pneumonia often requires clinical context or short-interval follow-up to ensure resolution, making the complete absence of guidance slightly suboptimal.",
+      "evidence": "Impression: Streaky left basilar airspace opacities, which could reflect atelectasis and/or infection."
+    }
+  ]
+}

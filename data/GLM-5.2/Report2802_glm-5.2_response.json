@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two clinically significant findings mentioned in the Findings: hyperexpanded lungs and surgical clips in the midabdomen.",
+      "evidence": "Findings: 'Hyperexpanded lungs.' and 'Multiple surgical clips overlie the midabdomen.' vs Impression: 'Negative for acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states a completely negative exam, which slightly contradicts the Findings that note hyperexpanded lungs (a chronic but abnormal finding).",
+      "evidence": "Findings: 'Hyperexpanded lungs.' vs Impression: 'Negative for acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression lists 'Low lung volumes' and the opacities but fails to explicitly mention the negative findings (no pneumothorax, no effusion, normal heart size/vasculature). While routine negatives can be condensed, omitting them entirely in a report with acute pathology like potential pneumonia leaves the clinical picture incomplete regarding other acute thoracic emergencies.",
+      "evidence": "Findings: 'No pneumothorax or pleural effusion is seen.' Impression: [Does not mention absence of effusion/pneumothorax]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression begins with a fragmented sentence fragment 'opacities.' which lacks a verb or clear subject connection, making it grammatically poor and slightly confusing. It should read 'Bibasilar opacities' or similar.",
+      "evidence": "Impression: '2. opacities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a clinically significant uncertainty ('early pneumonia') in the left base but provides no recommendation for clinical correlation, follow-up imaging, or treatment consideration. For a finding that could represent infection, stating 'clinical correlation recommended' is standard and necessary.",
+      "evidence": "Findings: 'left base opacities could represent early pneumonia'. Impression: [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'could represent' is appropriate for the differential, but the lack of a concluding statement on likelihood or next steps leaves the uncertainty unmanaged. It is not false certainty, but it is under-managed.",
+      "evidence": "Impression: 'Left base could be atelectasis or pneumonia.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of left upper lobe opacity (atelectasis/scarring). While 'No acute radiographic cardiopulmonary process' covers the lack of pneumonia or effusion, it fails to explicitly address the chronic/structural abnormality noted in the findings, which is clinically relevant for baseline comparison.",
+      "evidence": "Findings: 'opacity in the left upper lobe, atelectasis or scarring.' Impression: 'No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains significant grammatical errors and typos that hinder readability and professional tone. 'Surgical cervical is redemonstrated' is incomplete (likely meant 'surgical clips' or 'cervical spine changes'), and 'Cardiac and mediastinal appear normal' lacks the noun 'contours'.",
+      "evidence": "'Surgical cervical is redemonstrated.' 'Cardiac and mediastinal appear normal.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology regarding the device. The Findings state 'stable intact placement' (implying the existing device is unchanged), while the Impression states 'intact replacement'. 'Replacement' implies a new device was installed, whereas 'placement' or 'position' refers to the location of the current hardware. This could cause confusion about whether a procedure occurred.",
+      "evidence": "Findings: 'stable intact placement.' Impression: 'Stable AICD with intact replacement.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('atelectasis or scarring') for an indeterminate opacity. However, the Impression's blanket statement 'No acute... process' effectively dismisses this uncertainty without acknowledging the chronic nature of the finding, slightly under-hedging the presence of a non-acute abnormality.",
+      "evidence": "Findings: 'opacity in the left upper lobe, atelectasis or scarring.' Impression: 'No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

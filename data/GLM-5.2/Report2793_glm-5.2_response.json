@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the lungs simply as 'Hyperexpanded', but the Impression escalates this to 'Mild lung hyperexpansion'. Adding a severity grading in the impression that was not specified in the findings is a minor inconsistency.",
+      "evidence": "Findings: 'Hyperexpanded lungs' vs Impression: 'Mild lung hyperexpansion'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The addition of the modifier 'mild' in the impression acts as a slight mis-calibration of certainty regarding the degree of hyperexpansion, as the findings did not explicitly characterize the severity.",
+      "evidence": "Impression: 'Mild lung hyperexpansion'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the detailed description. The report lacks the necessary structural component (Findings) to support the summary.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic conclusions (normal heart, tortuous aorta, infiltrate) that are completely unsupported by the Findings section, which is empty. There is no logical link between the provided text and the conclusion.",
+      "evidence": "Findings: nan ... Impression: Heart size normal. Tortuous dilated aorta."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression identifies a 'Minimal basilar infiltrate left base,' which is an abnormal finding potentially indicating pneumonia or atelectasis. However, no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies is provided.",
+      "evidence": "Impression: ... Minimal basilar infiltrate left base"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents definitive diagnoses ('Heart size normal', 'Tortuous dilated aorta') without any supporting descriptive evidence in the Findings section. This creates false certainty because the reader cannot verify if these conclusions were actually derived from image analysis or are hallucinated/placeholder text.",
+      "evidence": "Findings: nan ... Impression: Heart size normal."
+    }
+  ]
+}

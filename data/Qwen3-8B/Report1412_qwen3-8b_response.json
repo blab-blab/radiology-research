@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding about potential bony overlap obscuring a small pulmonary nodule, which is mentioned in the Findings section.",
+      "evidence": "Bony overlap in the lung apices could obscure a small pulmonary nodule."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A potentially significant finding (possible small pulmonary nodule obscured by bony overlap) is not addressed with any recommendation or follow-up language, despite being a clinically relevant finding.",
+      "evidence": "Bony overlap in the lung apices could obscure a small pulmonary nodule."
+    }
+  ]
+}

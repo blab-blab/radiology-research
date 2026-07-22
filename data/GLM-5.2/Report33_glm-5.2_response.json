@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of left axillary surgical clips. While it is an incidental finding with no required follow-up, it is a clinically significant observation that should be reflected in the summary to ensure completeness.",
+      "evidence": "Findings: \"Left axillary surgical clips.\" | Impression: \"No active pulmonary disease.\""
+    }
+  ]
+}

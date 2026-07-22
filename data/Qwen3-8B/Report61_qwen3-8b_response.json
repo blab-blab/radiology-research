@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (the calcified lymph node) and fails to address the uncertainty about the etiology of the lymph node.",
+      "evidence": "Findings: nan (missing), Impression: '3 cm calcified right paratracheal lymph node. This most due to old histoplasmosis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for a calcified lymph node, which may require clinical correlation or further evaluation, especially given the uncertain etiology.",
+      "evidence": "Impression: '3 cm calcified right paratracheal lymph node. This most due to old histoplasmosis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'This most due to old histoplasmosis' is vague and imprecise, which could lead to misinterpretation.",
+      "evidence": "Impression: 'This most due to old histoplasmosis.'"
+    }
+  ]
+}

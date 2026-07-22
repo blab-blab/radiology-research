@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The impression omits the finding of mild cardiomegaly and tortuous aorta, which are clinically significant and should be reflected in the summary.",
+      "evidence": "Findings: Mild cardiomegaly. Tortuous aorta. No focal infiltrate. No pneumothorax or large pleural effusion. Soft tissue density identified in the medial right apex which is asymmetric compared to left."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and includes redundant phrasing, such as 'Findings and recommendations were discussed. in the department at a.m. /.'",
+      "evidence": "Findings and recommendations were discussed. in the department at a.m. /."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The impression mentions 'upper lobe airspace disease or pulmonary nodule is not entirely excluded' which is not directly supported by the findings, which only mention a soft tissue density in the medial right apex.",
+      "evidence": "Upper lobe airspace disease or pulmonary nodule is not entirely excluded."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a chest and apical lordotic view is somewhat vague and lacks specificity about the purpose or urgency of the follow-up.",
+      "evidence": "Recommend chest and apical lordotic view of the chest to further evaluate."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'not entirely excluded' is slightly over-hedged for a finding that is not clearly uncertain, and could be interpreted as unnecessarily cautious.",
+      "evidence": "Upper lobe airspace disease or pulmonary nodule is not entirely excluded."
+    }
+  ]
+}

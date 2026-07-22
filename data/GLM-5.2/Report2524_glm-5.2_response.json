@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, but clinically relevant, chronic/incidental findings that were specifically called out in the Findings.",
+      "evidence": "Findings mention 'Prior granulomatous disease' and 'Thoracic spondylosis', but the Impression only states 'No acute process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'No acute process' is technically supported by the Findings, it ignores the positive incidental findings, making the Impression an incomplete reflection of the radiological observations.",
+      "evidence": "Findings: 'Prior granulomatous disease. The lungs are clear. Thoracic spondylosis.' vs Impression: 'No acute process.'"
+    }
+  ]
+}

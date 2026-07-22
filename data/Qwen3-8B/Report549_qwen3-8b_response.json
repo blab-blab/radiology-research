@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, such as the presence of mild scarring at the right apex and volume loss in the left lung, which are stable but still important for clinical follow-up.",
+      "evidence": "Findings: 'Mild scarring at the right apex. No acute bony abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains redundant and awkward phrasing, such as 'cardiomediastinal silhouette is within normal limits normal appearance, similar to prior,' which is unnecessarily wordy and confusing.",
+      "evidence": "Findings: 'Cardiomediastinal silhouette is within normal limits normal appearance, similar to prior.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for stable findings that may require monitoring, such as the volume loss in the left lung and scarring, which could be clinically significant.",
+      "evidence": "Impression: '1. No acute cardiopulmonary process. 2. Stable appearance of the left upper lobe.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not mention the stable volume loss in the left lung, which is a clinically relevant finding that should be reflected in the summary.",
+      "evidence": "Findings: 'Volume loss in the left lung, stable.'"
+    }
+  ]
+}

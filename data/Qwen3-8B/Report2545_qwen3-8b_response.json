@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the presence of a 'normal' chest x-ray, which is a key clinical conclusion.",
+      "evidence": "Findings: ... Lung are clear without evidence of effusion, infiltrate, or pneumothorax. Visualized bony structures are intact. Visualized soft tissues appear normal. Impression: Normal chest x-."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is incomplete and lacks clarity due to truncation, making it ambiguous and unhelpful for clinical interpretation.",
+      "evidence": "Impression: Normal chest x-."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable language or follow-up recommendation for a normal chest x-ray, which is appropriate, but the truncation of the Impression makes it impossible to determine if the report is truly normal or incomplete.",
+      "evidence": "Impression: Normal chest x-."
+    }
+  ]
+}

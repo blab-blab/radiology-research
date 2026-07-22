@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' as the first point, which broadly subsumes the negative findings. However, it fails to explicitly mention the 'scattered calcified granulomas' noted in the Findings. While these are likely benign, omitting them entirely from the summary when a specific differential is provided for the hilar node creates a slight disconnect in completeness regarding the full extent of parenchymal findings.",
+      "evidence": "Findings: 'Scattered calcified granulomas also seen.' Impression: Does not mention scattered granulomas."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is grammatically awkward and non-standard. The clause 'there is large lymph node or partially calcified granuloma' lacks an article ('a') and reads like a fragment rather than a professional diagnostic statement. It should be phrased as 'likely representing a large lymph node or...' or similar.",
+      "evidence": "Impression: '...there is large lymph node or partially calcified granuloma.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a 'Followup radiograph' for a 1.7 cm hilar opacity is potentially insufficient and non-specific. A 1.7 cm mass/nodule in the hilum typically warrants CT characterization to distinguish between lymphadenopathy, granuloma, or malignancy more definitively than a plain film can provide. While not a dangerous error, it is less specific/robust than ideal for a finding of this size and location.",
+      "evidence": "Impression: 'Followup radiograph to assess stability may be of benefit.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression shifts from the tentative language in the Findings ('may represent') to a more definitive listing of possibilities without appropriate hedging verbs (e.g., 'likely', 'possible'). Stating 'there is large lymph node or...' implies these are the established facts rather than differential diagnoses, which slightly overstates certainty compared to the Findings.",
+      "evidence": "Findings: '...which may represent...' vs Impression: '...there is large lymph node or...'"
+    }
+  ]
+}

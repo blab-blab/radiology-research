@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Old right rib fractures'. While these are chronic and not acute, they are a distinct positive finding mentioned in the Findings section. A score of 4 requires every clinically significant finding to be reflected; omitting a specific skeletal abnormality reduces completeness, though it is not a critical safety omission (hence not 1).",
+      "evidence": "Findings: 'Old right rib fractures.' Impression: '1. No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly note 'Old right rib fractures', which are structural abnormalities. The Impression states 'No acute cardiopulmonary disease'. While technically true (fractures are not cardiopulmonary and are old/not acute), the Impression phrasing implies a completely normal study to a casual reader, failing to acknowledge the presence of the noted skeletal findings. This is a minor wording inconsistency where the summary does not fully encompass the scope of the findings.",
+      "evidence": "Findings: 'Old right rib fractures.' Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

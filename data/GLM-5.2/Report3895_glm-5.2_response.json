@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report diagnoses pneumonia and raises the question of pulmonary hypertension but provides no follow-up or clinical correlation recommendations for either finding.",
+      "evidence": "Left lower lobe opacities representing pneumonia. 2. Enlargement of the central pulmonary arteries raising the question of pulmonary hypertension."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately describe 'scattered opacities', but the Impression states they represent pneumonia with false certainty without mentioning the lack of clinical correlation or alternative diagnoses.",
+      "evidence": "There are scattered opacities in the left lower lobe... Left lower lobe opacities representing pneumonia."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of minimal subsegmental atelectasis at the left base, which is mentioned in the Findings section.",
+      "evidence": "Findings: 'Minimal subsegmental atelectasis at the left base otherwise negative for focal confluent airspace disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a finding that may require clinical correlation, such as minimal atelectasis.",
+      "evidence": "Impression: 'Negative for acute cardiopulmonary process.'"
+    }
+  ]
+}

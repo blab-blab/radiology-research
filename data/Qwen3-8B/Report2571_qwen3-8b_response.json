@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (i.e., the 'Degenerative spine') and fails to address the 'cardiomediastinal silhouette' which is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Degenerative spine.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a borderline or uncertain finding (e.g., 'cardiomediastinal silhouette' which is described as 'normal in size and configuration' but could be a subtle abnormality).",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

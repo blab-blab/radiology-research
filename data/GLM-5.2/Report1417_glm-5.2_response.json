@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the abnormal findings of apical lucencies and left upper lobe scarring mentioned in the Findings.",
+      "evidence": "Findings: 'There are increased lucencies in the bilateral apices along with horizontal oblique scarring in the left upper lobe.' vs Impression: '1. No active disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a sentence fragment and a grammatical error, making the end of the section confusing.",
+      "evidence": "This could suggest emphysematous bullae. are grossly unremarkable."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No active disease', which contradicts the presence of scarring and potential bullae described in the Findings. While 'active disease' might imply acute infection, the phrasing fails to acknowledge the documented structural abnormalities.",
+      "evidence": "Findings: 'increased lucencies... scarring... suggest emphysematous bullae' vs Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An uncertain finding (possible emphysematous bullae) is identified but receives no recommendation for clinical correlation or further imaging (such as CT) to characterize the lucencies.",
+      "evidence": "This could suggest emphysematous bullae."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'could suggest' is slightly non-standard and weaker than typical phrasing like 'may represent' or 'consistent with', though it does not fundamentally alter the clinical picture of an uncertain finding.",
+      "evidence": "This could suggest emphysematous bullae."
+    }
+  ]
+}

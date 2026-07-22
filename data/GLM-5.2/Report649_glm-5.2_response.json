@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the probable small residual pleural effusion described in the Findings, which is a clinically relevant detail in a postoperative patient.",
+      "evidence": "Findings: \"...with probable small residual effusion.\" | Impression: \"...basilar air space opacities.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'mild chronic opacities' and a 'probable small residual effusion', but the Impression condenses this into 'basilar air space opacities', which alters the clinical meaning by dropping the chronic nature of the opacities and the effusion.",
+      "evidence": "Findings: \"mild chronic opacities... probable small residual effusion\" | Impression: \"basilar air space opacities\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A probable residual pleural effusion in a post-surgical patient warrants at least a recommendation for clinical correlation or follow-up imaging, but none is provided.",
+      "evidence": "Findings: \"...with probable small residual effusion.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error in the Findings section.",
+      "evidence": "\"since prior study study.\""
+    }
+  ]
+}

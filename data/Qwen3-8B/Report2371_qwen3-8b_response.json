@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of T-spine osteophytes, which is a clinically relevant detail, and incorrectly attributes the left basilar opacity to subsegmental atelectasis without addressing the low lung volumes.",
+      "evidence": "Findings: 'There are T-spine osteophytes... There are low lung volumes.' Impression: 'Lung volumes with streaky left basilar opacity consistent with subsegmental atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the left basilar opacity, which may represent a clinically relevant finding that requires further evaluation.",
+      "evidence": "Impression: 'Lung volumes with streaky left basilar opacity consistent with subsegmental atelectasis.' No recommendation for follow-up or further imaging."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, 'chronic pleural-parenchymal scarring' and 'hyperinflation' are not mentioned. While 'emphysema' covers the obstructive disease aspect, the scarring is a distinct finding that may have clinical relevance (e.g., differentiating from active infection or assessing baseline for future comparison) and should be included in the summary.",
+      "evidence": "Findings: 'There is chronic pleural-parenchymal scarring within the lung bases.' Impression: 'Emphysema.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency in descriptive completeness. The Findings describe a constellation of findings (hyperinflation, coarse interstitial markings, emphysema, scarring), while the Impression reduces this to a single diagnosis ('Emphysema'). While not a direct contradiction, it fails to fully reflect the extent of the described pathology, specifically ignoring the scarring component.",
+      "evidence": "Findings: 'The lungs are hyperinflated with coarse interstitial markings... chronic pleural-parenchymal scarring...' Impression: 'Emphysema.'"
+    }
+  ]
+}

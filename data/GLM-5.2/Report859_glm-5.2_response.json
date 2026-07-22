@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The right lower lung opacity is mentioned in the Findings but is not reflected in the Impression.",
+      "evidence": "Findings: \"right lower lung opacity represents combination of soft tissue overlay and minimal atelectasis.\" Impression: \"1. No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While stating 'No acute radiographic cardiopulmonary process' is technically consistent with the finding of minimal atelectasis, the complete omission of the right lower lung opacity from the Impression creates a slight disconnect between the Findings and the Impression.",
+      "evidence": "Findings mention \"right lower lung opacity\" and \"minimal atelectasis\"; Impression only states \"No acute radiographic cardiopulmonary process.\""
+    }
+  ]
+}

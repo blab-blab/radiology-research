@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mild bibasilar focal atelectasis, which is explicitly mentioned in the Findings section. The report also fails to address the minimal atherosclerotic changes in the thoracic aorta, which may be relevant in certain clinical contexts.",
+      "evidence": "Findings: 'There is mild bibasilar focal atelectasis. No evidence of pleural effusion or pneumothorax. Minimal atherosclerotic changes are present in the thoracic aorta.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or follow-up for the mild bibasilar focal atelectasis, which may require clinical correlation or further imaging depending on the patient's clinical context.",
+      "evidence": "Impression: 'Minimal bibasilar focal atelectasis.'"
+    }
+  ]
+}

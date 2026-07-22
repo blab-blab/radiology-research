@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the Impression. The Impression cannot be evaluated for completeness against non-existent findings, and the two sections are not distinguishable in terms of content generation.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific clinical conclusions (heart size, lung clarity) that are completely unsupported by the Findings section, which is empty. There is a total disconnect between the evidence provided and the conclusion drawn.",
+      "evidence": "Findings: nan ... Impression: Heart size at upper limits normal..."
+    }
+  ]
+}

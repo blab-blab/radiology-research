@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical and capitalization errors in the Findings section.",
+      "evidence": "opacities are seen within the aerated right lung, subsegmental atelectasis. No focal consolidation or pneumothorax identified. No acute osseous abnormality. Cardio mediastinal silhouette is stable..."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency between Findings and Impression regarding the type of atelectasis. Findings describes the lower lobe collapse as 'partial' and does not specify the mechanism, while the Impression generalizes the lower lobe involvement and labels the atelectasis as 'passive'.",
+      "evidence": "Findings: \"partial collapse of the right lower lobe\" vs Impression: \"passive atelectasis of the right middle and lower lobes\""
+    }
+  ]
+}

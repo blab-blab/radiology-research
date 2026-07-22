@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression broadly summarizes the scarring as 'Chronic lung disease', which omits the specific locations (right apical and left basilar) and the specific nature of the findings (scarring) mentioned in the Findings.",
+      "evidence": "Findings: \"persistent stable appearing right apical scarring. There is persistent left basilar scarring.\" Impression: \"Chronic lung disease\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Chronic lung disease' is slightly less precise than 'scarring' for describing stable, localized fibrotic changes, which could be misinterpreted as a more diffuse or active process.",
+      "evidence": "Impression: \"Chronic lung disease without superimposed acute disease identified.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe localized 'scarring', while the Impression generalizes this to 'Chronic lung disease'. While not a direct contradiction, it is a slightly less precise descriptor that alters the characterization of the finding.",
+      "evidence": "Findings: \"scarring\" vs Impression: \"Chronic lung disease\""
+    }
+  ]
+}

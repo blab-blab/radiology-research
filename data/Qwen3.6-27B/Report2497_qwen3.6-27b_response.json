@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically significant findings. The report lacks the necessary descriptive detail in the Findings to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is grammatically broken and contains nonsensical phrases, rendering it ambiguous and unprofessional. Phrases like 'enlargement of the, lymphadenopathy' and 'correlation with a of the chest' are incoherent.",
+      "evidence": "Bilateral enlargement of the, lymphadenopathy. Consider correlation with a of the chest."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a fundamental disconnect between an empty Findings section and a specific Impression. The Impression claims findings (lymphadenopathy) that are not described in the Findings section.",
+      "evidence": "Findings: nan ... Impression: Bilateral enlargement of the, lymphadenopathy."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for next steps is unintelligible due to missing words ('correlation with a of the chest'), preventing any clinical action. It fails to specify what imaging or test is needed.",
+      "evidence": "Consider correlation with a of the chest."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "While differential diagnoses are listed, the extreme grammatical errors and lack of descriptive findings make it impossible to assess if the uncertainty is appropriately calibrated or if the conclusions are supported by evidence.",
+      "evidence": "Sarcoidosis would be a consideration, less lymphoproliferative /lymphoma."
+    }
+  ]
+}

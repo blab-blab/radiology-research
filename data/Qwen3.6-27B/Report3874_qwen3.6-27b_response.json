@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant incidental findings present in the Findings section. Specifically, 'mild calcification of the aortic' (atherosclerosis) and 'Moderate degenerative changes of the spine' are not mentioned or summarized in the Impression. While these may be chronic/incidental, omitting them entirely when they are explicitly described as moderate/mild abnormalities reduces the completeness of the summary compared to a report that would note 'no acute cardiopulmonary process; incidental aortic calcification and spinal degenerative changes.'",
+      "evidence": "Findings: 'There is mild calcification of the aortic... Moderate degenerative changes of the spine.' Impression: '1. Low lung volume study, no acute pulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency in phrasing precision. The Findings describe 'low lung volumes' leading to 'bronchovascular crowding,' while the Impression states 'Low lung volume study.' This is a standard radiological shorthand and does not change clinical meaning, but it slightly shifts from describing the anatomical state (volumes) to characterizing the technical quality of the exam (study).",
+      "evidence": "Findings: 'The lung volumes are low...' Impression: 'Low lung volume study...'"
+    }
+  ]
+}

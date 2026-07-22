@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings documented in the Findings section, specifically emphysema, osteopenia, and degenerative changes.",
+      "evidence": "Findings: \"suggesting emphysema... Osteopenia and degenerative changes are present\" vs Impression: \"No evidence of active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by stating there is no active disease, while the Findings explicitly identify chronic abnormalities (emphysema, osteopenia, degenerative changes).",
+      "evidence": "Impression: \"No evidence of active disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section is missing a verb in the opening sentence, resulting in slightly non-standard phrasing.",
+      "evidence": "The lungs hyperexpanded suggesting emphysema."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (calcified granuloma in the right lower lobe) that was explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Calcified granuloma in the right lower lobe is stable in appearance compared to the previous examinations.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A stable calcified granuloma, which is a non-urgent, non-actionable finding, is not mentioned in the Impression, and no follow-up or clinical correlation is recommended, which is inappropriate for a stable, non-urgent finding.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

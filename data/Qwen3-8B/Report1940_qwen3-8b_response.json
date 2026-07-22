@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (postsurgical changes overlying the left axilla).",
+      "evidence": "Findings: 'Postsurgical changes noted overlying the left axilla.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant or uncertain finding (postsurgical changes) has no recommendation or follow-up language, which is inappropriate.",
+      "evidence": "Findings: 'Postsurgical changes noted overlying the left axilla.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

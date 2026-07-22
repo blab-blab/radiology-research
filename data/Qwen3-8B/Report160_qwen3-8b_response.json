@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'mild opacities in the retrocardiac region' and does not clearly address the 'patchy infiltrate within normal right lower lobe'.",
+      "evidence": "Findings: 'There is patchy infiltrate within normal right lower lobe. Mild opacities in the retrocardiac region. No large effusions or pneumothorax.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'probable left basilar infiltrate versus atelectasis' is slightly vague and could be more precise.",
+      "evidence": "Impression: 'Patchy right lower lobe infiltrate as well as probable left basilar infiltrate versus atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the uncertain findings, such as the 'probable left basilar infiltrate versus atelectasis'.",
+      "evidence": "Impression: 'Patchy right lower lobe infiltrate as well as probable left basilar infiltrate versus atelectasis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probable' may be slightly over-hedged for a finding that could be more confidently described, especially given the presence of 'patchy infiltrate' in the right lower lobe.",
+      "evidence": "Impression: 'Patchy right lower lobe infiltrate as well as probable left basilar infiltrate versus atelectasis.'"
+    }
+  ]
+}

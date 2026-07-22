@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the calcified granuloma) that is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'A calcified granuloma is seen in the left midlung zone.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to address the presence of a calcified granuloma, which may require clinical correlation or follow-up depending on the clinical context.",
+      "evidence": "Impression: 'No acute pulmonary disease.'"
+    }
+  ]
+}

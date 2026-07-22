@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the mention of 'Lungs remain clear and expanded' which is not reflected in the Impression.",
+      "evidence": "Findings: 'Lungs remain clear and expanded. Heart and mediastinum normal.' Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation or follow-up language for a normal finding that may require clinical correlation, especially if the 'clear and expanded' lungs are part of a follow-up study.",
+      "evidence": "Impression: 'No active disease.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of a calcified pleural plaque. While 'No active disease' covers acute pathology, it fails to acknowledge the chronic/incidental finding explicitly mentioned in the Findings, which is clinically relevant for baseline comparison.",
+      "evidence": "Findings: 'A calcified pleural plaque...'; Impression: '1. Chest. No active disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and incoherent phrasing that render parts of the report ambiguous or nonsensical. Specifically, 'has not since the abdomen CT' is incomplete, and 'Left and right knees., spaces, and soft tissues are normal' is syntactically broken.",
+      "evidence": "'A calcified pleural plaque in the right subpulmonic area has not since the abdomen CT.'; 'Left and right knees., spaces, and soft tissues are normal.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in how the findings are summarized. The Findings describe a specific stable abnormality (calcified plaque), while the Impression summarizes the chest as having 'No active disease' without mentioning the plaque, creating a slight disconnect between the detailed observation and the summary conclusion.",
+      "evidence": "Findings mention 'calcified pleural plaque'; Impression states 'No active disease' without referencing the plaque."
+    }
+  ]
+}

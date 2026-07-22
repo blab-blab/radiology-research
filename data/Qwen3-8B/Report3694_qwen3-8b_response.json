@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of a small residual left apical pneumothorax that has increased in size, which is a significant change and may require follow-up.",
+      "evidence": "Findings: 'Small residual left apical pneumothorax has increased slightly in size the prior exam, now measuring approximately 0.9 cm from the thoracic apex.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a pneumothorax that has increased in size, which is a clinically significant change that may require further imaging or clinical evaluation.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

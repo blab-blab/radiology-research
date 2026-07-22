@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately and comprehensively reflects the reported findings. The Findings and Impression cannot be meaningfully separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is a run-on sentence that strings together multiple disparate pathological findings, tubes, and lines, making it difficult to read and parse clinically.",
+      "evidence": "displacement of a fusion on the lateral view with distal tip closely approximating the skin surface with a change in alignment since the previous exam. Severe scoliosis, tracheostomy tube, left PICC tip..."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because there are no Findings provided, the Impression is entirely unsupported by the preceding text in this report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'due at in part to atelectasis' contains a typo ('at in') and awkwardly hedges the etiology of the retrocardiac opacity, though the intent to attribute it partly to atelectasis is still understandable.",
+      "evidence": "retrocardiac opacity due at in part to atelectasis"
+    }
+  ]
+}

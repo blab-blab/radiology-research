@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, including the dual-lumen right IJ catheter, ill-defined density possibly representing healing deformity or superimposition, and the presence of a catheter without pneumothorax.",
+      "evidence": "Findings: 'Dual-lumen right IJ catheter is identified without pneumothorax. The lungs are moderately hypoinflated with bibasilar opacities adjacent atelectasis. There is ill-defined density overlying the anterior left 5th rib, possibly healing deformity versus superimposition of structures.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise, particularly in the description of the ill-defined density.",
+      "evidence": "Findings: 'There is ill-defined density overlying the anterior left 5th rib, possibly healing deformity versus superimposition of structures.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for findings that may require further evaluation, such as the ill-defined density and the presence of a catheter.",
+      "evidence": "Impression: 'Moderate hypoinflation with associated bibasilar atelectasis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'possibly healing deformity versus superimposition of structures' which is appropriately hedged, but the overall impression lacks clarity on the significance of the ill-defined density.",
+      "evidence": "Findings: 'There is ill-defined density overlying the anterior left 5th rib, possibly healing deformity versus superimposition of structures.'"
+    }
+  ]
+}

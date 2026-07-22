@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, non-acute but clinically relevant findings mentioned in the Findings. While 'No acute cardiopulmonary disease' appropriately summarizes the acute negatives, it fails to reflect the presence of mild biapical pleural thickening and the evidence of previous anterior cervical spine fusion/degenerative changes.",
+      "evidence": "Findings: \"There is mild biapical pleural thickening which is smooth. There is evidence of previous anterior cervical spine fusion. There are degenerative changes of the spine.\" Impression: \"No acute cardiopulmonary disease.\""
+    }
+  ]
+}

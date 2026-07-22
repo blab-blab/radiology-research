@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of stable scoliosis being a non-urgent, non-actionable finding, but fails to clearly distinguish between actionable and non-actionable findings, which could lead to misinterpretation of the clinical significance.",
+      "evidence": "Findings: 'Stable scoliosis. The lungs are clear. Heart size normal. No pneumothorax.' Impression: '1. Clear lungs. No radiographic evidence of tuberculosis. 2. Stable scoliosis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for the stable scoliosis, which is a non-urgent, non-actionable finding, but the absence of follow-up language is appropriate. However, the report does not provide any guidance for the 'no radiographic evidence of tuberculosis' finding, which is a negative finding that does not require follow-up.",
+      "evidence": "Impression: '1. Clear lungs. No radiographic evidence of tuberculosis. 2. Stable scoliosis.'"
+    }
+  ]
+}

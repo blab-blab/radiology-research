@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant skeletal findings present in the Findings. Specifically, 'kyphosis and osteopenia of the thoracic spine' are not mentioned in the summary. While routine negatives (no effusion/pneumothorax) can be condensed, positive structural abnormalities like osteopenia and kyphosis should ideally be reflected in the impression to ensure the referring clinician is aware of the patient's bone health status.",
+      "evidence": "Findings: 'There is a kyphosis and osteopenia of the thoracic spine.' Impression: 'No focal lung consolidation. COPD. No displaced fractures.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency regarding the scope of negative findings. The Findings explicitly state 'No displaced rib fractures,' while the Impression generalizes this to 'No displaced fractures.' While clinically the takeaway is similar (no acute traumatic fracture), the Impression phrasing is slightly broader than the specific anatomical limitation provided in the Findings, creating a minor disconnect.",
+      "evidence": "Findings: 'No displaced rib fractures.' Impression: 'No displaced fractures.'"
+    }
+  ]
+}

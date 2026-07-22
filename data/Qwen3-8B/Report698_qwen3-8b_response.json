@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (T-spine osteophytes), which may be significant in the context of chronic spinal disease or degenerative changes.",
+      "evidence": "Findings: 'T-spine osteophytes.' Impression: 'Negative for acute abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the T-spine osteophytes, which may be a chronic finding requiring no action, but the absence of any language is not appropriate for a finding that may be incidental or non-urgent.",
+      "evidence": "Findings: 'T-spine osteophytes.' Impression: 'Negative for acute abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a grammatical error or missing punctuation between 'congestion' and 'early', making the phrase 'pulmonary vascular congestion early interstitial edema' slightly awkward to parse, though the meaning is recoverable.",
+      "evidence": "Moderate cardiomegaly with pulmonary vascular congestion early interstitial edema."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'bilateral interstitial opacities' as a descriptive observation, while the Impression interprets this as 'early interstitial edema'. While clinically consistent, the Impression adds a specific etiological diagnosis (edema) not explicitly stated in the Findings text, which is a minor shift from description to interpretation without explicit bridging language.",
+      "evidence": "Findings: 'bilateral interstitial opacities' vs Impression: 'early interstitial edema'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant change ('increased since the previous exam') and a pathological state (interstitial edema/congestion). However, it provides no recommendation for clinical correlation or follow-up. Given that worsening pulmonary edema can indicate acute heart failure exacerbation, a suggestion for clinical correlation is warranted to ensure appropriate management.",
+      "evidence": "Findings: 'increased since the previous exam' ... Impression: [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression states 'early interstitial edema' with high certainty. While likely correct given the context of cardiomegaly, the Findings only noted 'interstitial opacities'. Other causes for interstitial opacities (e.g., fibrosis, atypical infection) exist. A slight hedge or reference to the clinical context would be more precise, though 'edema' is a reasonable primary differential.",
+      "evidence": "Impression: 'early interstitial edema'"
+    }
+  ]
+}

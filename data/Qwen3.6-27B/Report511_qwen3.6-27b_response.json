@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant chronic findings (hyperinflation/emphysema) present in the Findings. While 'No acute findings' correctly summarizes the absence of pneumonia or effusion, it fails to reflect the positive findings of hyperaerated lungs and flattened diaphragms, which are actionable for patient management (e.g., COPD assessment).",
+      "evidence": "Findings: 'Hyperaerated lungs with flattened hemidiaphragms.' Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed positive findings in the body and the blanket negative summary in the impression. The impression implies a completely normal study ('No acute findings') while the findings describe clear pathological changes (hyperinflation). This creates ambiguity about whether the chronic changes were noted or ignored.",
+      "evidence": "Findings: 'Hyperaerated lungs... Increased retrosternal airspace.' Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant structural lung changes (hyperinflation, flattened diaphragms) but provides no recommendation for clinical correlation or further evaluation. For a finding suggestive of COPD/emphysema, suggesting clinical correlation or noting the chronic nature is standard practice to ensure the referring physician addresses the underlying condition.",
+      "evidence": "Findings: 'Hyperaerated lungs with flattened hemidiaphragms.' Impression: 'No acute findings.'"
+    }
+  ]
+}

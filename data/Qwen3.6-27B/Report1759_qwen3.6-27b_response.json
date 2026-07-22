@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'hyperexpansion' (noted in Findings) and instead jumps to a diagnosis of 'Emphysema'. While related, hyperexpansion is a radiographic sign that can have multiple causes (e.g., asthma, COPD, technical factors). The Impression fails to reflect the specific finding described or acknowledge the uncertainty between simple hyperinflation and definitive emphysema without further clinical context.",
+      "evidence": "Findings: 'There is hyperexpansion.' Impression: 'Emphysema.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Contains a typo ('to to') and slightly awkward phrasing in the recommendation.",
+      "evidence": "Recommend rib series to to establish that circular densities overlying ribs are in the ribs."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('Emphysema') for a finding described only as 'hyperexpansion'. Hyperexpansion is a non-specific sign; diagnosing emphysema definitively on a plain film without mentioning parenchymal changes (like bullae or lucencies) or clinical correlation represents false certainty. Additionally, the nature of the 'circular densities' is uncertain (external artifact vs. rib lesion), but the impression treats the need for clarification as a procedural step rather than highlighting the diagnostic uncertainty in the summary.",
+      "evidence": "Findings: 'There is hyperexpansion.' Impression: 'Emphysema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a rib series is appropriate given the new finding of densities overlying ribs not seen on prior CT. However, the phrasing is slightly imprecise ('establish that... are in the ribs'). A more standard recommendation might be 'dedicated rib views to evaluate osseous vs extra-osseous origin.' This is a minor issue, hence score 3 rather than lower.",
+      "evidence": "Recommend rib series to to establish that circular densities overlying ribs are in the ribs."
+    }
+  ]
+}

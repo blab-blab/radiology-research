@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the documented low lung volumes, which is a clinically relevant secondary finding that can contribute to the patient's respiratory status.",
+      "evidence": "Findings: 'Low lung volumes.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a likely typographical error that makes the sentence fragment ambiguous.",
+      "evidence": "Findings: 'Prominent are stable.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression upgrades a mild/uncertain finding into a definitive diagnosis. Findings describe only 'minimal right costophrenic blunting', but the Impression states a definitive 'right pleural effusion'.",
+      "evidence": "Findings: 'Minimal right costophrenic blunting.' vs Impression: 'right pleural effusion'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "False certainty is applied to an uncertain finding. Costophrenic blunting can be caused by effusion, atelectasis, or chronic pleural change, particularly in the setting of low lung volumes. Stating a definitive effusion without hedge words (e.g., 'likely' or 'small') is inappropriate.",
+      "evidence": "Impression: 'Cardiomegaly with right pleural effusion.'"
+    }
+  ]
+}

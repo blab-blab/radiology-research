@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of atherosclerosis of the thoracic aorta, which is a clinically significant finding in the Findings section.",
+      "evidence": "Findings: 'Cardiomediastinal silhouette stable with atherosclerosis of the thoracic aorta.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'clinically feasible' is vague and does not provide a clear recommendation for next steps.",
+      "evidence": "Impression: 'PA and lateral chest radiograph may be of benefit clinically feasible.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague and lacks specificity, failing to provide a clear next step for the observed findings.",
+      "evidence": "Impression: 'PA and lateral chest radiograph may be of benefit clinically feasible.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'ill-defined patchy left apical and right basilar airspace disease' is unnecessarily wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Changes of chronic interstitial lung disease with ill-defined patchy left apical and right basilar airspace disease.'"
+    }
+  ]
+}

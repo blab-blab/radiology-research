@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the marked interval increase in heart size, which is a clinically significant finding that should be addressed.",
+      "evidence": "Findings: 'There is an marked interval increase in heart size.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression only mentions pericardial effusion but does not address the small right pleural effusion, which is also a clinically relevant finding.",
+      "evidence": "Findings: 'A small right pleural effusion the present.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'the configuration, compatible with pericardial effusion' is unnecessarily wordy and could be more concise.",
+      "evidence": "Findings: 'The heart also demonstrates the configuration, compatible with pericardial effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks a specific recommendation for follow-up, which is needed for a pericardial effusion, especially if it is a new finding.",
+      "evidence": "Impression: 'Large pericardial effusion.'"
+    }
+  ]
+}

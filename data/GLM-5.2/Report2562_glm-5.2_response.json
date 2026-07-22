@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant positive findings documented in the Findings, specifically the low lung volumes, bronchovascular crowding, and mild bibasilar opacities/atelectasis. While these can be non-acute, they represent the primary pathological observations of the exam and should be reflected in the summary rather than dismissed entirely by a blanket negative statement.",
+      "evidence": "Findings: \"Low lung volumes and bronchovascular crowding. Mild bibasilar opacities, atelectasis.\" vs Impression: \"No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight inconsistency between the Findings and Impression. The Findings explicitly describe mild bibasilar opacities and atelectasis, which are technically cardiopulmonary processes, whereas the Impression states there is no cardiopulmonary process. Adding the qualifier 'acute' mitigates this, but the summary still fails to acknowledge the documented abnormalities.",
+      "evidence": "Findings: \"Mild bibasilar opacities, atelectasis.\" vs Impression: \"No acute radiographic cardiopulmonary process.\""
+    }
+  ]
+}

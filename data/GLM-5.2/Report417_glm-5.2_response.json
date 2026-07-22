@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While 'No acute cardiopulmonary abnormality' appropriately summarizes the routine negatives, it fails to reflect the positive finding of stable calcified granulomas mentioned in the Findings.",
+      "evidence": "Findings: 'Stable calcified granulomas.' vs Impression: '1. No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

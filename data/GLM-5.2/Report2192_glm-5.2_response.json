@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary but clinically relevant findings mentioned in the Findings, specifically the thoracic spine deformity and the presence of a subcutaneous shunt catheter. While routine negatives are correctly summarized, positive findings should be carried forward into the Impression.",
+      "evidence": "The previously<BR>described deformity in the midthoracic spine is again seen. There is subcutaneous shunt catheter tubing along the anterior chest wall"
+    }
+  ]
+}

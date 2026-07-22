@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant grammatical errors and typos that impair readability and professionalism. Specifically, the opening sentence is a fragment missing the subject ('PA'), and 'Aortic' is used as a plural noun without an article or correct verb agreement.",
+      "evidence": "and lateral chest examination was obtained... Aortic appear unremarkable."
+    }
+  ]
+}

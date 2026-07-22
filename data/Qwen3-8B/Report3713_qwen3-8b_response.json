@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is the 'left chest wall changes suggest prior thoracotomy'. This finding is not reflected in the Impression, despite being a significant historical and anatomical detail.",
+      "evidence": "Findings: 'Left chest wall changes suggest prior thoracotomy.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity, particularly in the phrase 'Mediastinal silhouette otherwise and pulmonary vascularity is within normal limits'.",
+      "evidence": "Mediastinal silhouette otherwise and pulmonary vascularity is within normal limits."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for the 'prior thoracotomy' finding, which may be clinically relevant for patient management or further evaluation.",
+      "evidence": "Left chest wall changes suggest prior thoracotomy."
+    }
+  ]
+}

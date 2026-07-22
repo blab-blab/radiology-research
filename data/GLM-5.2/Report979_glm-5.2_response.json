@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant detail. The presence of right chest wall surgical clips indicating prior lumpectomy is an important historical finding that should be reflected in the Impression to ensure it is not overlooked by the ordering provider.",
+      "evidence": "Findings: \"Right chest wall surgical clips, compatible with prior lumpectomy.\" | Impression: \"Negative for acute abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Findings specifically note hyperexpanded lungs, which is a chronic but notable abnormality, but the Impression broadly categorizes the exam as completely negative for abnormality.",
+      "evidence": "Findings: \"Hyperexpanded lungs...\" | Impression: \"Negative for acute abnormality.\""
+    }
+  ]
+}

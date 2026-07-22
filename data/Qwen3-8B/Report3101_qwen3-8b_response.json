@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings from the Findings section, including the calcified granuloma, thoracic aortic tortuosity, and the presence of a stent in the abdomen. These are not addressed in the Impression, which only states 'no evidence of active disease.'",
+      "evidence": "Findings: 'Calcified granuloma are noted.'; 'Thoracic aorta is tortuous.'; 'Stent is noted in the abdomen.'; Impression: '1. No evidence of active disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Calcified granuloma are noted' is grammatically incorrect and could be more concise and precise. The use of 'are' with a singular noun is incorrect and may cause confusion.",
+      "evidence": "Findings: 'Calcified granuloma are noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides no actionable language or recommendation for the noted findings, such as the calcified granuloma, stent, or tortuous aorta, which may require further evaluation or follow-up.",
+      "evidence": "Impression: '1. No evidence of active disease.'"
+    }
+  ]
+}

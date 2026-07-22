@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings: the report mentions 'Prominent interstitial markings in the lungs are unchanged' but does not explicitly state that the interstitial markings are unchanged in the Impression, which could be critical for follow-up or comparison.",
+      "evidence": "Findings: 'Prominent interstitial markings in the lungs are unchanged. No focal infiltrates. Heart and pulmonary are normal.' Impression: 'Chronic interstitial lung disease and scars unchanged. No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the unchanged interstitial markings, which may represent a chronic condition that may require monitoring or further evaluation, especially if the patient is being followed for progression.",
+      "evidence": "Impression: 'Chronic interstitial lung disease and scars unchanged. No acute disease.'"
+    }
+  ]
+}

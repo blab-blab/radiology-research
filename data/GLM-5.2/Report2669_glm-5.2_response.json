@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank (recorded as 'nan'), meaning the Impression is entirely unsupported by any documented observations in the report. There is no way to verify if all clinically significant findings have been addressed or if the findings and impression can be meaningfully separated.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

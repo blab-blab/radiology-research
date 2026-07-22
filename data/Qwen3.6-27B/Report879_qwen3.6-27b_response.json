@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a significant typographical error ('x-') which renders the sentence incomplete and unprofessional. While the meaning is likely inferred as 'negative chest x-ray', the truncation creates ambiguity and reduces clarity.",
+      "evidence": "Impression: Negative chest x-."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology between the Findings (which describe specific normal structures) and the Impression (which uses a truncated, informal summary). While the clinical meaning aligns (normal study), the phrasing in the Impression does not cleanly follow from the precise language of the Findings due to the error.",
+      "evidence": "Findings: 'Cardiac and mediastinal contours are within normal limits...' vs Impression: 'Negative chest x-.'"
+    }
+  ]
+}

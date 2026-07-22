@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning no detailed observations are provided to support the Impression. The report fails to distinguish between findings and impression, rendering it structurally incomplete.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression claims specific normal findings (normal heart size, clear lungs) but there are no corresponding Findings to support these conclusions. The conclusion is unsupported by the body of the report.",
+      "evidence": "Findings: nan ... Impression: Heart size is normal and the lungs are clear."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the lack of findings, it is impossible to determine if appropriate next steps were considered or omitted. The report provides no clinical utility.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report expresses false certainty about the patient's anatomy and pathology without providing any observational evidence to justify that confidence.",
+      "evidence": "Impression: Heart size is normal and the lungs are clear."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The impression omits a clinically relevant finding from the findings section, which is the presence of right hilar calcifications. While the impression mentions these calcifications, it does not clearly address their clinical significance or whether they are suggestive of a specific condition, such as prior granulomatous disease, which is stated in the findings.",
+      "evidence": "Findings: 'Right hilar calcifications are suggestive of prior granulomatous disease.' Impression: 'Right hilar calcifications are suggestive of prior granulomatous disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The impression lacks a specific recommendation for follow-up or clinical correlation for the right hilar calcifications, which are suggestive of a prior granulomatous process. While the findings are non-urgent, the impression does not provide guidance on whether further evaluation or correlation with the patient's history is needed.",
+      "evidence": "Impression: 'Right hilar calcifications are suggestive of prior granulomatous disease. Otherwise the mediastinal silhouette and pulmonary vascularity are within normal limits. There is no focal airspace consolidation, pleural effusion or pneumothorax.'"
+    }
+  ]
+}

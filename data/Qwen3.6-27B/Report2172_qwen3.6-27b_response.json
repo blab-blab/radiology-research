@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Biapical fibronodular thickening/scarring'. While this may be chronic, it is a specific positive finding distinct from the general statement 'Negative for acute abnormality'. Omitting it entirely from the summary means the reader might miss the presence of scarring if they only read the Impression.",
+      "evidence": "Findings: 'Biapical fibronodular thickening/scarring.' Impression: 'Hyperexpanded lungs. Negative for acute abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in specificity. The Findings explicitly note 'Biapical fibronodular thickening/scarring', but the Impression summarizes the study as 'Negative for acute abnormality' without acknowledging this chronic finding. While not a direct contradiction (scarring is not acute), the Impression fails to reflect the complete picture presented in the Findings, creating a slight disconnect between the detailed observation and the summary.",
+      "evidence": "Findings: 'Biapical fibronodular thickening/scarring.' Impression: 'Negative for acute abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (the overlying common bile duct) and fails to clearly distinguish between findings and impression.",
+      "evidence": "Right paratracheal calcifications due to old histoplasmosis. overlies the common bile duct."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'overlies the common bile duct' is awkwardly phrased and could be misinterpreted as a finding rather than a clarification.",
+      "evidence": "Right paratracheal calcifications due to old histoplasmosis. overlies the common bile duct."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'overlies the common bile duct' is presented as a finding but is not clearly separated from the impression, creating confusion about its clinical significance.",
+      "evidence": "Right paratracheal calcifications due to old histoplasmosis. overlies the common bile duct."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A clinically significant finding (the calcifications overlying the common bile duct) lacks any recommendation or follow-up language, which is critical for patient management.",
+      "evidence": "Right paratracheal calcifications due to old histoplasmosis. overlies the common bile duct."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Bilateral nipple shadows' is vague and lacks context, making it unclear whether this is a normal finding or a potential abnormality.",
+      "evidence": "Bilateral nipple shadows."
+    }
+  ]
+}

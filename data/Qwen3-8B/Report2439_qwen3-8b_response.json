@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of hyperinflation, which is a clinically relevant and actionable finding, and instead generalizes to 'emphysema' without explicitly addressing the hyperinflation.",
+      "evidence": "Findings: 'The lungs are hyperinflated. There is biapical scarring. No acute infiltrate or pleural effusion seen.' Impression: 'Emphysema without acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or further evaluation for hyperinflation, which is a significant finding that may require clinical correlation or further imaging.",
+      "evidence": "Impression: 'Emphysema without acute disease.'"
+    }
+  ]
+}

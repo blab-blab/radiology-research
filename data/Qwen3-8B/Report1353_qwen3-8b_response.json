@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of the PICC line retraction, which may have implications for patient management or follow-up.",
+      "evidence": "Findings: 'A right upper extremity PICC is seen with the tip in the right brachiocephalic vein, representing an interval retraction of approximately 6 cm.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up regarding the PICC line retraction, which could be clinically significant.",
+      "evidence": "Impression: 'Multifocal right-sided pneumonia.'"
+    }
+  ]
+}

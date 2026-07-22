@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'chondral cartilages causing over the anterior lungs on lateral view', which may be a technical artifact or a finding that could be relevant in certain clinical contexts.",
+      "evidence": "Chondral cartilages causing over the anterior lungs on lateral view."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'intact. Chondral cartilages causing over the anterior lungs on lateral view' is unclear and poorly structured, making it difficult to interpret the actual finding.",
+      "evidence": "intact. Chondral cartilages causing over the anterior lungs on lateral view."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'intact' is used in the Findings section without clear context, and it is not reflected in the Impression, creating a minor inconsistency in the report.",
+      "evidence": "intact. Chondral cartilages causing over the anterior lungs on lateral view."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that may be of clinical interest, such as the mention of chondral cartilages on the lateral view.",
+      "evidence": "No acute cardiopulmonary abnormality."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('No acute cardiopulmonary abnormality') without addressing the potential significance of the chondral cartilage finding, which may require further clarification or follow-up.",
+      "evidence": "No acute cardiopulmonary abnormality."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (mildly tortuous thoracic aorta with atherosclerotic calcification) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Thoracic aorta is mildly tortuous and demonstrates atherosclerotic vascular calcification.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'scattered of scarring' is grammatically incorrect and could be interpreted as unclear.",
+      "evidence": "Impression: 'Scattered of scarring, most notably in the left upper lobe.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a mildly tortuous aorta with atherosclerotic calcification, which may be a significant finding requiring further evaluation.",
+      "evidence": "Findings: 'Thoracic aorta is mildly tortuous and demonstrates atherosclerotic vascular calcification.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not mention the degenerative changes of the spine, which are explicitly stated in the Findings.",
+      "evidence": "Findings: 'There are degenerative changes of the spine.'"
+    }
+  ]
+}

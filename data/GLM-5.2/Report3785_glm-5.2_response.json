@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression subsumes all findings under a general negative statement, which is acceptable for routine negatives, but it omits the one positive/uncertain finding of mildly prominent perihilar opacities. While the Findings attribute this to benign bronchovascular crowding, it is still a clinically significant observation that should be explicitly carried forward in the Impression.",
+      "evidence": "Findings: \"Mildly prominent perihilar opacities, due to bronchovascular crowding.\" Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is an incomplete sentence in the Findings that lacks a predicate, creating a minor grammatical error.",
+      "evidence": "Cardiomediastinal silhouette is."
+    }
+  ]
+}

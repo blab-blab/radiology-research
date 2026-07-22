@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the elevated right hemidiaphragm and aortic tortuosity/ectasia. While routine negatives are condensed, an elevated hemidiaphragm is a distinct anatomical finding that may have clinical significance (e.g., phrenic nerve palsy, subpulmonic effusion) and should be mentioned or explicitly excluded in the summary if deemed insignificant.",
+      "evidence": "Findings: 'Elevated right hemidiaphragm.' Impression: Does not mention diaphragm."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an 'age-indeterminate' vertebral wedge deformity but provides no recommendation for further evaluation (e.g., MRI to assess for acute fracture vs. chronic change, or comparison with prior imaging). This is a clinically significant uncertainty that requires specific next steps to guide patient management.",
+      "evidence": "Findings: 'In the upper lumbar spine there is an age-indeterminate wedge of a vertebral body.' Impression: 'Age-indeterminate deformity...' [No follow-up recommendation provided]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical inconsistency and capitalization issues ('heart size' vs standard capitalization, 'Generative changes' likely a typo for 'Degenerative'). While understandable, it lacks professional polish.",
+      "evidence": "Findings: 'heart size is upper limits... Generative changes within the spine.'"
+    }
+  ]
+}

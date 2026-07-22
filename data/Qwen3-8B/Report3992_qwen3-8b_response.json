@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The Findings section is empty, but the Impression includes 'Prior sternotomy' and 'Midline sternotomy' which may be part of the Findings but are not clearly separated from the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next steps for a finding that may have clinical implications, such as 'Prior sternotomy' or 'Vascular congestion', which could suggest underlying cardiac or systemic pathology.",
+      "evidence": "Impression: Prior sternotomy. Midline sternotomy. Normal heart size. Vascular congestion. No overt edema or lobar pneumonia. No pleural effusion."
+    }
+  ]
+}

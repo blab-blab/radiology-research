@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary findings of thoracic spine degenerative changes and bilateral acromioclavicular joint osteoarthritis. While routine negatives are correctly condensed, positive findings should generally be reflected in the Impression.",
+      "evidence": "Multilevel degenerative changes are seen throughout the thoracic spine... There is mild bilateral acromioclavicular joint osteoarthritis."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a fragmented sentence in the Findings that lacks a subject and verb, making it grammatically incorrect and confusing.",
+      "evidence": "anchors over the left humeral head."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the exam as 'unremarkable' but fails to explicitly acknowledge the presence of sternotomy wires. While not an acute abnormality, noting prior cardiac surgery is clinically relevant context that distinguishes this from a truly normal chest. The summary implies a completely normal anatomy rather than a stable post-surgical state.",
+      "evidence": "Findings: 'sternotomy are intact' ... Impression: 'Unremarkable examination of the chest.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains significant grammatical errors and awkward phrasing that reduce professionalism and clarity. Specifically, 'sternotomy are intact' is missing a noun (wires/clips), and the sentence fragment 'and soft tissues are unremarkable' lacks a subject or proper connection to the previous sentence.",
+      "evidence": "'sternotomy are intact and unchanged position from prior exam.' ... 'Cardiomediastinal silhouette is within normal limits. and soft tissues are unremarkable.'"
+    }
+  ]
+}

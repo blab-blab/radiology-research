@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several chronic but clinically relevant findings noted in the Findings section, specifically calcified lymph nodes and atherosclerotic changes. While 'No acute pulmonary disease' covers the lung parenchyma, it does not account for the mediastinal or vascular findings which are distinct from acute pulmonary pathology.",
+      "evidence": "Findings: 'There are calcified right hilar and mediastinal lymph. There are atherosclerotic changes of the aorta.' Impression: 'No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is narrower in scope than the Findings. The Findings describe multiple systems (lungs, pleura, heart, mediastinum, vessels, skeleton), but the Impression only addresses the lungs/pleura. This creates a minor inconsistency where the reader might assume the other findings were deemed irrelevant or missed, rather than intentionally excluded from the summary.",
+      "evidence": "Findings list: 'calcified right hilar and mediastinal lymph', 'atherosclerotic changes of the aorta', 'Arthritic changes'. Impression lists only: 'No acute pulmonary disease'."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of a tortuous aorta. While 'No active disease' covers the negative findings (clear lungs, normal heart size), it fails to reflect the positive anatomical variant noted in the Findings. A score of 2 is assigned because the main clinical takeaway (no acute pathology) is present, but a secondary descriptive detail is lost.",
+      "evidence": "Findings: 'The aorta is tortuous' vs Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence 'The heart and lungs have in the interval' is grammatically incomplete and semantically ambiguous. It appears to be a typo for 'have not changed in the interval' or similar, but as written, it is confusing and lacks clear meaning.",
+      "evidence": "\"The heart and lungs have in the interval.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed description of the aorta in the Findings ('tortuous') and the blanket statement in the Impression ('No active disease'). While not a direct contradiction (tortuosity is often chronic/benign), the Impression does not fully align with the specific positive finding described.",
+      "evidence": "Findings: 'The aorta is tortuous' vs Impression: 'No active disease.'"
+    }
+  ]
+}

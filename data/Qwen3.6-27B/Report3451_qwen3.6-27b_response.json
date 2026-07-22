@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Calcified AP lymph' (mediastinal lymph nodes). While calcified nodes are often benign, they are a distinct anatomical finding mentioned in the Findings section that is not addressed or subsumed in the Impression summary.",
+      "evidence": "Findings: 'Calcified AP lymph are seen.' Impression: [Does not mention lymph nodes]"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an uncertain finding ('small right-sided pleural effusion versus thickening') but provides no recommendation for clinical correlation, comparison with prior studies (beyond the vague 'stable' descriptor in findings), or follow-up. Given the diagnostic uncertainty between effusion and thickening, a suggestion to correlate clinically or compare with older imaging is warranted.",
+      "evidence": "Impression: 'Stable blunting of right costophrenic with small pleural effusion versus thickening...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'effusion versus thickening' in the Impression is slightly ambiguous regarding whether this is a new differential or a persistent uncertainty. Additionally, 'Stable blunting' implies comparison to prior studies which are not explicitly referenced in the Impression text itself, though implied by 'Stable' in findings.",
+      "evidence": "Impression: 'Stable blunting of right costophrenic with small pleural effusion versus thickening'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'versus' indicates uncertainty, which is appropriate. However, labeling it 'Stable' without explicitly stating that the *nature* of the finding (effusion vs thickening) remains indeterminate could be slightly misleading if the reader assumes stability implies a confirmed diagnosis. It is a minor calibration issue.",
+      "evidence": "Impression: 'Stable blunting... with small pleural effusion versus thickening'"
+    }
+  ]
+}

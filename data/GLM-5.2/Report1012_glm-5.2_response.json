@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains incomplete sentences and non-standard phrasing, including a truncated sentence and an apparent typo.",
+      "evidence": "Pulmonary normal. Shunt tubing traverses the entire image from top to."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of low lung volumes, which is a clinically relevant detail that can contribute to the basilar opacities.",
+      "evidence": "Lung volumes are low."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The presence of a VP shunt indicates a specific patient population (e.g., hydrocephalus), but the report lacks any recommendation for clinical correlation or comparison with prior imaging to determine the chronicity or progression of the acute findings (consolidation and pleural fluid).",
+      "evidence": "Shunt tubing traverses the entire image... Bibasilar consolidation and bilateral costophrenic blunting are present."
+    }
+  ]
+}

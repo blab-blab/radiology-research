@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits significant structural abnormalities identified in the Findings. While 'no acute cardiopulmonary findings' covers the negative pulmonary/vascular workup, it fails to mention the scoliosis, focal eventration of the diaphragm, and exaggerated kyphosis. These are clinically relevant chronic/anatomical findings that should be summarized or acknowledged, rather than being completely erased from the final conclusion.",
+      "evidence": "Findings: 'Scoliosis and focal eventration of the posterior left hemidiaphragm... Exaggerated kyphosis'. Impression: 'No acute cardiopulmonary findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings explicitly describe multiple abnormalities (scoliosis, diaphragmatic eventration, kyphosis). The Impression states there are 'No acute cardiopulmonary findings,' which implies a normal study or at least ignores the documented structural pathology. A report cannot simultaneously document specific anatomical defects and conclude with a blanket statement of no findings without qualifying that the noted defects are chronic/non-acute.",
+      "evidence": "Findings: 'Scoliosis and focal eventration... Exaggerated kyphosis'. Impression: 'No acute cardiopulmonary findings'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'focal eventration of the posterior left hemidiaphragm.' While often incidental, this is an abnormality. The impression provides no guidance on whether this is new, stable, or requires correlation with prior imaging to rule out acute pathology (like hernia or paralysis). By stating 'No acute... findings' without mentioning the eventration, it fails to provide appropriate context or next steps for a documented abnormality.",
+      "evidence": "Findings: 'focal eventration of the posterior left hemidiaphragm'. Impression: 'No acute cardiopulmonary findings'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language in the Findings uses appropriate hedges ('considering technical factors', 'No definite pleural effusion'). However, the Impression's absolute statement 'No acute cardiopulmonary findings' creates false certainty by ignoring the structural abnormalities present. It presents a binary 'normal/abnormal' conclusion that doesn't fit the mixed nature of the report (chronic structural issues + no acute lung disease).",
+      "evidence": "Impression: 'No acute cardiopulmonary findings'"
+    }
+  ]
+}

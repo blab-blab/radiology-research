@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the normal size and contour of the heart and mediastinum, which are important for ruling out cardiac or mediastinal pathology.",
+      "evidence": "Findings: 'Heart and mediastinum of normal size and contour.' Impression: 'Clear lungs.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation or follow-up language for a normal finding, which is appropriate, but the report does not address any abnormal or uncertain findings that might require further evaluation.",
+      "evidence": "Impression: 'Clear lungs.' Findings: 'Lungs are clear without focal consolidation. No suspicious pulmonary nodules identified. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.'"
+    }
+  ]
+}

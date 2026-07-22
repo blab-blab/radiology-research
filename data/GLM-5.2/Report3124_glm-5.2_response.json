@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "For a marked and persistent abnormality of the pulmonary arteries with a broad differential diagnosis, the report lacks a specific recommendation for further evaluation (e.g., dedicated chest CT or echocardiography) to narrow the differential, relying instead on a general statement of exclusion.",
+      "evidence": "This may be due to previous/chronic pulmonary embolism or pulmonary arterial hypertension."
+    }
+  ]
+}

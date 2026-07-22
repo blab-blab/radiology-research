@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'no definite pleural effusion seen' introduces unnecessary hedging for a routine negative finding on a chest radiograph, where small effusions are often clinically occult. Standard radiology phrasing typically states 'no pleural effusion' unless there is a specific questionable density that needs to be called out.",
+      "evidence": "no definite pleural effusion seen"
+    }
+  ]
+}

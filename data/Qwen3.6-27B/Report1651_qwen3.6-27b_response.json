@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks a proper descriptive body.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language in the Impression is grammatically incoherent and nonsensical, rendering it ambiguous and clinically useless. 'Heart size or great lungs are clear' is not standard medical phrasing and appears to be a garbled attempt at stating normal heart size and clear lungs.",
+      "evidence": "Heart size or great lungs are clear."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is no Findings section to align with, creating a fundamental structural inconsistency. The Impression contains findings (granuloma) that have no corresponding description in the body.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the incoherent language and missing Findings, it is unclear if appropriate next steps are provided. While a calcified granuloma typically requires no follow-up, the report's poor quality prevents verification of whether this was correctly interpreted as benign or if other findings were missed.",
+      "evidence": "Impression: Heart size or great lungs are clear. Calcified 5 mm granuloma..."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report fails to use calibrated language due to severe grammatical errors. It is impossible to determine the radiologist's confidence level regarding the 'clear' lungs or heart size because the statement is syntactically broken.",
+      "evidence": "Heart size or great lungs are clear."
+    }
+  ]
+}

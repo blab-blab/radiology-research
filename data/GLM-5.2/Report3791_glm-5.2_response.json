@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no detailed radiographic description to support the Impression. Findings and Impression cannot be meaningfully separated, and it is impossible to verify if all clinically significant observations are addressed.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a finding described as 'concerning for metastatic disease', there is no recommendation for the next appropriate diagnostic step (e.g., CT chest/abdomen/pelvis, tissue biopsy, or PET imaging) to confirm or further characterize the masses.",
+      "evidence": "The appearance is concerning for metastatic disease, given the history of right-sided breast cancer."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant positive findings documented in the Findings, specifically the hyperexpansion of the lungs and mild degenerative changes in the spine.",
+      "evidence": "There is hyperexpansion of the lungs. Mild degenerative changes are present in the spine."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No evidence of metastatic disease', but the Findings do not explicitly evaluate for or mention metastatic disease, making the conclusion unsupported by the provided text.",
+      "evidence": "Impression: No evidence of metastatic disease."
+    }
+  ]
+}

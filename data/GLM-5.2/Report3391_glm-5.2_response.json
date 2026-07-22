@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The stable left mid lung granuloma mentioned in the Findings is not reflected in the Impression.",
+      "evidence": "Findings: \"Stable left mid lung granuloma.\" | Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression correctly summarizes the acute negative findings, it fails to acknowledge the one positive (though stable) finding, making the summary slightly incomplete rather than a direct, full reflection of the Findings.",
+      "evidence": "Findings: \"Stable left mid lung granuloma.\" | Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

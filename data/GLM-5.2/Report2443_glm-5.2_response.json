@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the only positive finding mentioned in the Findings (vascular calcification), failing to reflect all clinically significant observations.",
+      "evidence": "Findings: \"Vascular calcification is noted.\" Impression: \"1. No evidence of active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no active disease, which is generally supported by the Findings, but it completely ignores the presence of vascular calcification, making the summary slightly disconnected from the positive finding.",
+      "evidence": "Findings: \"Vascular calcification is noted.\" Impression: \"1. No evidence of active disease.\""
+    }
+  ]
+}

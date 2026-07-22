@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning no detailed observations are recorded. The Impression contains the actual diagnostic content but fails to distinguish between findings and summary, violating the requirement that Findings/Impression be clearly distinguishable.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression lists specific negative findings (normal heart size, no consolidation, etc.) which are not supported by any text in the Findings section. There is a complete disconnect between the empty Findings and the populated Impression.",
+      "evidence": "Findings: nan ... Impression: The heart size and cardiomediastinal silhouette are within normal limits..."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several findings mentioned in the Findings section. While 'clear lungs' and 'heart not grossly enlarged' are routine negatives that can be condensed, the report explicitly notes 'atherosclerotic changes of the aorta' and 'arthritic changes'. These are positive, albeit often incidental, findings that are completely absent from the Impression summary. A score of 2 is assigned because while the main acute/uncertain issues (effusions, deformity) are captured, secondary relevant details are omitted.",
+      "evidence": "Findings: 'There are atherosclerotic changes of the aorta... Arthritic changes are seen.' Impression: [Does not mention aorta or arthritis]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and incoherent phrasing that make it difficult to read. Specifically, the sentence regarding kyphosis is syntactically broken ('Increased kyphosis is seen in the may be a thoracic deformity...'), mixing two different thoughts into one nonsensical clause. This violates the requirement for clear, unambiguous language.",
+      "evidence": "Findings: 'Increased kyphosis is seen in the may be a thoracic deformity that is not well-characterized.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in how the pleural effusions are described. The Findings state 'There appear to be small bilateral pleural effusions' (suggesting visual confirmation with some uncertainty), while the Impression states 'Probable small bilateral pleural effusions'. While not a direct contradiction, the shift from descriptive observation to probabilistic conclusion without new evidence is slightly disjointed, though clinically recoverable.",
+      "evidence": "Findings: 'There appear to be small bilateral pleural effusions.' vs Impression: '1. Probable small bilateral pleural effusions.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedging is generally appropriate for the findings (using 'probable' and 'possible'), but the poor grammar in the Findings section makes it difficult to assess if the uncertainty was calibrated correctly at the source. The Impression correctly uses 'Probable' for effusions seen on X-ray (which can be subtle) and 'Possible' for an uncharacterized deformity. This is a 3 because the word choice itself is okay, but the context is muddy.",
+      "evidence": "Impression: '1. Probable small bilateral pleural effusions. 2. Possible lower thoracic deformity...'"
+    }
+  ]
+}

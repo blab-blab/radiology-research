@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding mentioned in the Findings: the tortuous and ectatic aorta.",
+      "evidence": "Aorta appears tortuous and ectatic, unchanged from comparison exam."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states lung volumes are 'Improved', but the Findings do not mention lung volumes or provide a comparison to support this claim.",
+      "evidence": "Impression: ...Improved lung volumes..."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a 'dual ICD/pacemaker' without specifying laterality, but the Impression adds 'left chest' which is unsupported by the Findings text.",
+      "evidence": "Findings: ...stable dual ICD/pacemaker. vs Impression: Stable left chest dual ICD/pacemaker."
+    }
+  ]
+}

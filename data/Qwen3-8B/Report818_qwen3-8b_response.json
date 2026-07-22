@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings: the report mentions 'focal airspace consolidation' which is a key finding that should be reflected in the Impression. The Impression only states 'Right upper lobe pneumonia' without explicitly mentioning the consolidation, which is a critical component of the diagnosis.",
+      "evidence": "Findings: 'There is focal airspace consolidation in the lateral aspect of the right upper lobe.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks a specific recommendation for follow-up, which is needed for a diagnosis of pneumonia. The report does not suggest clinical correlation, imaging follow-up, or other appropriate next steps, which is required for actionable language.",
+      "evidence": "Impression: 'Right upper lobe pneumonia.'"
+    }
+  ]
+}

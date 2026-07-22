@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of aortic calcifications, which is a clinically significant observation noted in the Findings that should be carried forward.",
+      "evidence": "Findings: \"Note is of calcifications in the aortic.\" Impression: \"1. No acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor grammatical error/omission in the Findings, missing the noun 'knob' or 'arch' after 'aortic'.",
+      "evidence": "\"Note is of calcifications in the aortic.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits significant chronic/surgical findings present in the Findings. While 'No acute cardiopulmonary disease' correctly summarizes the absence of pneumonia, effusion, or pneumothorax, it fails to mention the elevated right hemidiaphragm and evidence of right upper lobectomy. These are clinically relevant structural abnormalities that define the patient's baseline anatomy and should be reflected in the summary to avoid confusion with acute pathology (e.g., phrenic nerve palsy vs post-surgical change).",
+      "evidence": "Findings: 'There is elevated right hemidiaphragm and evidence of right upper lobectomy.' Impression: '1. No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The opening sentence of the Findings contains a grammatical error/typo ('and lateral chest examination was obtained'), which is slightly unprofessional and unclear, though the meaning is recoverable.",
+      "evidence": "Findings: 'and lateral chest examination was obtained.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the small stable foreign body) and does not address the vascular calcifications or mild degenerative changes of the spine, which may have clinical implications.",
+      "evidence": "Findings: 'There is a small stable foreign body noted over the left chest. There are vascular calcifications over the aortic. There are mild degenerative changes of the spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for the small stable foreign body, vascular calcifications, or spinal changes, which may require further evaluation or monitoring.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of mild degenerative changes of the thoracic spine. While routine negatives are correctly subsumed under 'No acute cardiopulmonary abnormalities', incidental skeletal findings are typically carried forward in the Impression.",
+      "evidence": "Findings: \"Mild degenerative changes of the thoracic spine.\" Impression: \"No acute cardiopulmonary abnormalities.\""
+    }
+  ]
+}

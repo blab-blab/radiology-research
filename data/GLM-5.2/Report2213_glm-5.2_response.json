@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the primary abnormal finding of innumerable bilateral calcified nodules, as well as the secondary finding of lingular scarring/atelectasis. Stating 'No acute disease' buries highly significant chronic abnormalities that require documentation in the summary.",
+      "evidence": "Findings: \"Innumerable bilateral nodules are identified, most of which appear calcified... lingular scarring and/or atelectasis.\" | Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically true that calcified nodules and scarring are not 'acute', concluding with only 'No acute disease' creates a misleading clinical takeaway that contradicts the significance of the findings in the body of the report.",
+      "evidence": "Findings: \"Innumerable bilateral nodules... lingular scarring\" vs Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The presence of innumerable bilateral nodules warrants at least a recommendation for clinical correlation or comparison with prior imaging to ensure stability, but none is provided.",
+      "evidence": "Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The final sentence in the Findings section starts with a lowercase letter and lacks grammatical flow, reading more like a fragmented afterthought than a complete sentence.",
+      "evidence": "lingular scarring and/or atelectasis."
+    }
+  ]
+}

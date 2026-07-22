@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical typo in the Findings section where a noun is missing from the sentence, making it slightly ambiguous as to what is being described as 'grossly normal' (likely the lungs or the overall study).",
+      "evidence": "The are grossly normal."
+    }
+  ]
+}

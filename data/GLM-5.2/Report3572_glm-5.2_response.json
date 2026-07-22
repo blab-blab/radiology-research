@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains 'nan' (not a number/null value) and is completely blank, meaning there are no formal findings documented to support the Impression. The Findings and Impression cannot be meaningfully separated or evaluated for completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For an uncertain finding (prominent infrahilar markings that may represent reactive airway/bronchitic changes) where the radiologist explicitly notes the absence of comparison radiographs, there is no recommendation to obtain prior studies or follow-up imaging to resolve the uncertainty.",
+      "evidence": "difficult to completely exclude some reactive airway/bronchitic changes in the absence of comparison radiographs"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'which represents appearance for the patient' is slightly non-standard and awkward, though the intended meaning (that this is likely the patient's baseline appearance) is recoverable.",
+      "evidence": "which represents appearance for the patient"
+    }
+  ]
+}

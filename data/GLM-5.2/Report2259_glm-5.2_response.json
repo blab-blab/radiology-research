@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings mentioned in the Findings, specifically the bilateral glenohumeral degenerative joint disease, thoracic spine degenerative changes, and the left upper lobe focal opacity/scarring.",
+      "evidence": "Findings: \"Bilateral glenohumeral degenerative joint disease. Scattered degenerative changes of the thoracic spine... Focal opacity in the left upper lobe represents scarring or related to overlying rib opacity.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains incomplete, fragmented sentences regarding the comparison of the mediastinal density, making it awkward to read.",
+      "evidence": "It is increased from most recent prior exam on. However, it appears similar compared to exams performed in."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings section uses 'or' to present two distinct etiologies for the left upper lobe opacity without indicating a preference, which is slightly less precise than ideal.",
+      "evidence": "Focal opacity in the left upper lobe represents scarring or related to overlying rib opacity."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant or uncertain finding has no recommendation at all, which is inappropriate for a borderline finding.",
+      "evidence": "Impression: Borderline heart size. ... No active pulmonary edema or lobar pneumonia. Probable large retrocardiac hiatal hernia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'probable' is used for a finding that may not be sufficiently uncertain to warrant such hedging.",
+      "evidence": "Impression: Probable large retrocardiac hiatal hernia."
+    }
+  ]
+}

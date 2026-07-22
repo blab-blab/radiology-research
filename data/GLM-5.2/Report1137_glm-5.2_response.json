@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report is entirely blank, containing no findings or impression to evaluate.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains no actual language or diagnostic information.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Without any content, there is no clinical information to be consistent or inconsistent.",
+      "evidence": "nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No findings are presented, making it impossible to provide any clinical recommendations or next steps.",
+      "evidence": "nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "No diagnostic language is present to assess the calibration of diagnostic certainty.",
+      "evidence": "nan"
+    }
+  ]
+}

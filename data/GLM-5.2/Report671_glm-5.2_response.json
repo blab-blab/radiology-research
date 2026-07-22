@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant positive finding detailed in the Findings. While routine negatives are correctly condensed, the calcified nodules represent an abnormal finding that should be reflected in the summary.",
+      "evidence": "Findings: \"There are calcified mediastinal perihilar pulmonary nodules consistent with sequela of old granulomatous infection.\" vs Impression: \"1. No acute pulmonary disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains minor grammatical errors and awkward phrasing.",
+      "evidence": "\"and lateral chest examination was obtained.\" (missing 'Frontal' or similar antecedent); \"Aortic appear unremarkable.\" (missing noun such as 'knob' or 'contours')"
+    }
+  ]
+}

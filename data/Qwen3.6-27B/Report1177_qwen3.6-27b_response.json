@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant musculoskeletal findings (scoliosis and degenerative changes) present in the Findings. While these are often incidental, they are distinct abnormalities that should be acknowledged or summarized in the impression to ensure completeness, rather than being entirely subsumed under 'no acute cardiopulmonary abnormality' which implies a normal study.",
+      "evidence": "Findings: 'Scoliosis of lower thoracic spine. Degenerative changes of thoracic spine.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad summary in the Impression. The Findings explicitly list structural abnormalities (scoliosis, degenerative changes), while the Impression states 'No acute cardiopulmonary abnormality.' While technically true regarding acute cardiopulmonary issues, the phrasing creates a slight disconnect by implying overall normalcy without qualifying that chronic musculoskeletal findings were noted.",
+      "evidence": "Findings: 'Scoliosis... Degenerative changes...' vs Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

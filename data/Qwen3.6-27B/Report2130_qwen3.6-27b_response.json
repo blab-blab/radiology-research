@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a grammatical error and redundant phrasing ('These lesions are and could be...') which creates ambiguity and reduces professional polish. It is unclear if the author meant 'are indeterminate' or simply made a typo.",
+      "evidence": "These lesions are and could be followed up radiographically after treatment of edema, or could be further characterized with CT."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'interstitial pulmonary edema' without a severity qualifier, while the Impression specifies 'mild interstitial edema'. While likely consistent in clinical intent, the addition of 'mild' in the summary is not explicitly supported by the descriptive text in the Findings section.",
+      "evidence": "Findings: 'interstitial pulmonary edema'; Impression: 'mild interstitial edema'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is somewhat generic and passive ('could be followed up... or could be further characterized'). For 10mm and 17mm indeterminate nodules, a more specific recommendation (e.g., 'CT chest with contrast for characterization' or 'follow-up CT in 3 months per Fleischner guidelines') would be more actionable. The current phrasing leaves the decision entirely to the clinician without guiding them toward the standard of care for nodules of this size.",
+      "evidence": "These lesions are and could be followed up radiographically after treatment of edema, or could be further characterized with CT."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report identifies two significant nodules (17mm and 10mm) but fails to explicitly label them as 'indeterminate' or 'suspicious' in the Impression, relying instead on the vague phrasing 'could be followed up'. This under-hedges the clinical significance; a 17mm nodule is not trivial and warrants stronger language regarding the need for characterization rather than just an option to follow up.",
+      "evidence": "17 mm nodular opacity in the left lung and 10 mm nodular opacity in the right lung. These lesions are and could be followed up..."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the incidental note of the nipple, which is not addressed in the Impression.",
+      "evidence": "Findings: 'Incidental note is of nipple.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is unnecessarily wordy and awkward, such as 'appear to be are unremarkable' which is grammatically incorrect and unclear.",
+      "evidence": "The mediastinum and perihilar structures appear to be are unremarkable."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'An element of atelectasis and infiltrate is noted involving the right upper lobe' is vague and lacks specificity, making it difficult to interpret the exact nature of the finding.",
+      "evidence": "An element of atelectasis and infiltrate is noted involving the right upper lobe."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the noted atelectasis and infiltrate, which are potentially significant findings that may require further evaluation.",
+      "evidence": "An element of atelectasis and infiltrate is noted involving the right upper lobe."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'subsegmental atelectatic change is present overlying the left ventricle' is inconsistent with the rest of the report, which uses 'atelectasis' and 'infiltrate' without clear correlation or explanation.",
+      "evidence": "An element of atelectasis and infiltrate is noted involving the right upper lobe. In addition, subsegmental atelectatic change is present overlying the left ventricle."
+    }
+  ]
+}

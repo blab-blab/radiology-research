@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression subsumes all findings into a general statement, which is appropriate for routine negatives, but it omits explicitly mentioning the positive finding of granulomatous calcifications. While this is a common and acceptable practice in preoperative screening, explicitly noting it in the Impression would be slightly more precise.",
+      "evidence": "Findings: \"Granulomatous calcifications are present.\" vs Impression: \"No acute preoperative findings.\""
+    }
+  ]
+}

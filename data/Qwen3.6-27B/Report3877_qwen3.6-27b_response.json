@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the stable 1.0 cm nodular opacity in the left midlung. While routine negatives are condensed, a specific, measured nodule (even if stable) is a clinically significant finding that should be acknowledged or explicitly excluded from the summary to ensure the reader knows it was reviewed and deemed non-acute/stable. Omitting it entirely risks the clinician missing this known abnormality.",
+      "evidence": "Findings: '1.0 cm nodular opacity in the left midlung is stable...' Impression: 'Central pulmonary vascular congestion without edema, consolidation. bilateral pleural effusions.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 1.0 cm pulmonary nodule. Even though it is described as stable, standard of care for a nodule of this size typically involves specific follow-up recommendations (e.g., comparison with older studies if available, or continued surveillance per Fleischner guidelines) or at least explicit confirmation that stability has been established over an adequate interval. The Impression provides no guidance on the nodule, leaving the clinical next step undefined for a potentially significant finding.",
+      "evidence": "Findings: '1.0 cm nodular opacity in the left midlung is stable...' Impression: [No mention of nodule or follow-up]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains minor grammatical errors and capitalization issues ('bilateral' is lowercase after a period) which slightly detract from professional polish, though the meaning remains clear.",
+      "evidence": "Impression: '...consolidation. bilateral pleural effusions.'"
+    }
+  ]
+}

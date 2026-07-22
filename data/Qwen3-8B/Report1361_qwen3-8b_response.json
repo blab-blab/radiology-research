@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, specifically the 'stable right paratracheal opacity' which is not clearly addressed in the Impression.",
+      "evidence": "Findings: 'Stable right paratracheal opacity. correlated of the chest, this represents vascular shadows.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'correlated of the chest, this represents vascular shadows' is unclear and unnecessarily wordy, making the report less concise and potentially confusing.",
+      "evidence": "'correlated of the chest, this represents vascular shadows'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'correlated of the chest, this represents vascular shadows' is inconsistent with standard radiology phrasing and may confuse the reader about the nature of the finding.",
+      "evidence": "'correlated of the chest, this represents vascular shadows'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the 'stable right paratracheal opacity' or other findings, which is required for abnormal or uncertain findings.",
+      "evidence": "Impression: 'Mild cardiomegaly. Tortuous aorta. No consolidation, pleural effusion or pneumothorax. Stable right paratracheal opacity. correlated of the chest, this represents vascular shadows. Mild right apex curvature of the lower thoracic spine. Degenerative endplate spurring mid and lower thoracic spine with minimal grade 1 anterolisthesis of a lower thoracic vertebral level, T10 on T11.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'correlated of the chest, this represents vascular shadows' which is vague and lacks appropriate hedging for uncertain findings, potentially leading to misinterpretation.",
+      "evidence": "'correlated of the chest, this represents vascular shadows'"
+    }
+  ]
+}

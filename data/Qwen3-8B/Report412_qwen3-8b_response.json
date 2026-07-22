@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings such as the nodular right lower lobe opacity and contour abnormality of the right 7th rib, which are noted in the Findings.",
+      "evidence": "Findings: 'Nodular right lower lobe opacity, nipple. Contour abnormality of the posterior aspect of the right 7th rib again noted, stable.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, particularly with phrases like 'emphysematous again noted' and 'postsurgical changes of the chest including CABG procedure, stable.'",
+      "evidence": "Findings: 'Bilateral emphysematous again noted and lower lobe fibrotic changes. Postsurgical changes of the chest including CABG procedure, stable.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a nodular opacity in the right lower lobe, which could be clinically significant and warrants further evaluation.",
+      "evidence": "Findings: 'Nodular right lower lobe opacity, nipple.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'nipple' in the context of a nodular opacity is ambiguous and could be misinterpreted as a reference to a breast structure rather than a lung lesion.",
+      "evidence": "Findings: 'Nodular right lower lobe opacity, nipple.'"
+    }
+  ]
+}

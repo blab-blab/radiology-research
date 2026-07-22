@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of a density foreign body in the soft tissues overlying the left lateral chest wall.",
+      "evidence": "Findings: 'density foreign body present in the soft tissues overlying the left lateral chest wall.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (density foreign body) has no recommendation or follow-up language, which is clinically inappropriate.",
+      "evidence": "Impression: 'Minimal atelectasis left base, no acute abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical errors and missing words make the report unnecessarily wordy and slightly difficult to read.",
+      "evidence": "sclerotic change overlying the midthoracic spine the lateral view"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Missing anatomical noun after 'thoracic', resulting in a vague phrase.",
+      "evidence": "a sclerotic focus within the thoracic cannot be excluded"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces new information not mentioned in the Findings, specifically that the finding was present on a prior study.",
+      "evidence": "from prior study"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the location of the finding between the Findings and the Impression.",
+      "evidence": "Findings: 'midthoracic spine' vs Impression: 'posterior spine'"
+    }
+  ]
+}

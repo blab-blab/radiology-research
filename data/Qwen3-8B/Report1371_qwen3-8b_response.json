@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is the presence of calcified nodules in the left base as sequelae of old granulomatous disease.",
+      "evidence": "Findings: 'Couple of nodules in the left base are calcified sequela of old granulomatous disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for follow-up or clinical correlation for the calcified nodules, which may be clinically relevant, especially if there is concern for old granulomatous disease or other chronic conditions.",
+      "evidence": "Impression: 'Heart size is normal. Mildly tortuous aorta, otherwise mediastinal silhouette and pulmonary vascularity are within normal limits. No focal airspace consolidation of pneumonia, pleural effusion or pneumothorax. Couple of nodules in the left base are calcified sequela of old granulomatous disease. No pleural effusion or pneumothorax.'"
+    }
+  ]
+}

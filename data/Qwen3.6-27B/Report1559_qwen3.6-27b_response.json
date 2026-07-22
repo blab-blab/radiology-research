@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Severe degenerative disease' mentioned in the Findings. While this may be incidental, it is a distinct clinical finding that was not addressed or dismissed in the summary.",
+      "evidence": "Findings: 'Severe degenerative disease of the.' Impression: [Does not mention degenerative disease]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a severe grammatical error/incomplete sentence ('Severe degenerative disease of the.') which renders that part of the report ambiguous and unprofessional. Additionally, the Impression repeats the phrase 'seen on lateral view' unnecessarily.",
+      "evidence": "Findings: 'Severe degenerative disease of the.' Impression: '...seen on lateral view...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the density as 'Increasing', while the Impression describes it as 'consistent worsening'. While semantically similar, the Impression adds a diagnostic conclusion ('known tumor') that is not explicitly supported by the descriptive language in the Findings alone, creating a slight disconnect between observation and interpretation.",
+      "evidence": "Findings: 'Increasing density...' Impression: '...consistent worsening of known tumor.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant change ('Increasing density') and interprets it as tumor progression. However, it provides no recommendation for next steps (e.g., comparison with prior studies, biopsy, oncology consultation, or further imaging). For a finding suggestive of cancer progression, silence on management is a critical failure.",
+      "evidence": "Impression: '...consistent worsening of known tumor.' [No follow-up recommended]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('consistent worsening') to diagnose tumor progression based solely on an X-ray finding of 'increasing density'. Without explicit reference to prior imaging comparison in the text or a hedge acknowledging the limitations of plain film, this represents false certainty. It should likely state 'concerning for progression' or recommend correlation with prior CT.",
+      "evidence": "Impression: '...consistent worsening of known tumor.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits multiple clinically significant findings present in the Findings section, including cardiac hypertrophy, prior sternotomy, cholecystectomy clips, and scoliosis. It fails to summarize the overall clinical picture beyond a generic negative statement.",
+      "evidence": "Findings mention 'Stable prominence of the cardiac apex... Mid sternotomy... Clips in the right upper quadrant... Dextroscoliosis' but Impression only states 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings explicitly describe 'prominence of the cardiac apex, from ventricular hypertrophy,' which is an abnormality. The Impression claims 'No acute cardiopulmonary abnormalities,' effectively denying the presence of the documented cardiac finding.",
+      "evidence": "Findings: 'Stable prominence of the cardiac apex...'; Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any context or recommendation for the documented findings. While the hypertrophy is described as stable, a complete omission in the impression leaves the clinician unaware of this chronic condition's presence on this specific study.",
+      "evidence": "Impression: '1. No acute cardiopulmonary abnormalities.' (No mention of the known hypertrophy or surgical history)."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language in the Impression presents false certainty by stating there are 'no... abnormalities' when abnormalities (hypertrophy, scoliosis, surgical changes) were clearly identified in the Findings. This is not a hedge issue but a factual error in summarization.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

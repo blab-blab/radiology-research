@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors, awkward phrasing, and an incomplete sentence that reduce clarity and professional quality.",
+      "evidence": "There is a approximately 4 cm opacity with one margin and the other ill-defined in the lateral lower left lung is seen... There are calcified hilar lymph there"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the size of the finding between the Findings (4 cm) and the Impression (4.8 cm).",
+      "evidence": "Findings: \"approximately 4 cm opacity\" vs Impression: \"Approximately 4.8 cm mass\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression asserts the mass is favored to arise from the chest wall and be pleural based, which is an unsupported addition as the Findings do not mention any pleural or chest wall connection.",
+      "evidence": "Impression: \"favored to be arising from the chest wall and be pleural based\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings describe an opacity that is not definitely seen on the lateral view, making it highly uncertain. The Impression upgrades this directly to a 'mass' and confidently favors a chest wall origin without acknowledging the uncertainty.",
+      "evidence": "Findings: \"not definitely seen on the lateral view\" vs Impression: \"mass... favored to be arising from the chest wall\""
+    }
+  ]
+}

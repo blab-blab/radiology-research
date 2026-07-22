@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and awkward phrasing that make it difficult to read and interpret smoothly.",
+      "evidence": "Calcification is seen over the anterior mediastinum a calcified lymph node at is not identified on the PA projection. Arthritic changes the spine are seen."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of spine arthritic changes, failing to reflect all findings noted in the report.",
+      "evidence": "Findings: \"Arthritic changes the spine are seen.\" / Impression: \"COPD and old granulomatous disease.\""
+    }
+  ]
+}

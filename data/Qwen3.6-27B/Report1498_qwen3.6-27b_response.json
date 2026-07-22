@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant chronic findings noted in the Findings. Specifically, the 'chronic appearing contour irregularity of the distal left clavicle' and 'vertebroplasty' are actionable or relevant historical details that should be acknowledged in the summary to ensure the referring physician is aware of these skeletal abnormalities, rather than being subsumed under a generic 'no acute cardiopulmonary findings' statement which ignores the musculoskeletal observations.",
+      "evidence": "Findings: 'Chronic appearing contour irregularity of the distal left clavicle... verterbroplasty noted'; Impression: 'No acute cardiopulmonary findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings describe specific abnormalities (aortic ectasia, clavicular irregularity, vertebroplasty), while the Impression provides a blanket negative for 'acute cardiopulmonary findings'. While technically true that these are not acute cardiopulmonary emergencies, the Impression fails to reflect the presence of the non-acute abnormalities described, creating a disconnect between the detailed observations and the summary conclusion.",
+      "evidence": "Findings: 'mild aortic ectasia/tortuosity... Chronic appearing contour irregularity'; Impression: 'No acute cardiopulmonary findings'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings from the Findings section, including the tortuous and dilated aorta, chronic interstitial markings, and left base opacity, which are not addressed in the Impression.",
+      "evidence": "Findings: ... Tortuous and dilated aorta. Chronic interstitial markings. Left base opacity. ... Impression: Left basilar airspace disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for the left base opacity, which is a potentially significant finding that may require further evaluation.",
+      "evidence": "Findings: ... Left base opacity. ... Impression: Left basilar airspace disease."
+    }
+  ]
+}

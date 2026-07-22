@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of interstitial opacification, which is a clinically relevant detail that could suggest underlying pathology such as pulmonary edema or interstitial lung disease.",
+      "evidence": "Findings: 'There is perihilar prominence and interstitial opacification.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, despite the presence of interstitial opacification, which may require further evaluation.",
+      "evidence": "Impression: 'Stable cardiomegaly with prominent perihilar opacities which may represent scarring or edema.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' is slightly over-hedged for a finding that could be more definitively characterized with additional imaging or clinical correlation.",
+      "evidence": "Impression: '...which may represent scarring or edema.'"
+    }
+  ]
+}

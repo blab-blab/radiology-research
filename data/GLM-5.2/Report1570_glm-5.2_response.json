@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant limitation (incomplete evaluation of the pulmonary apices for pneumothorax) and a secondary finding (mild degenerative changes of the thoracic spine).",
+      "evidence": "Findings: \"Evaluation for pneumothorax is limited due to exclusion of the superior-most pulmonary apices.\" ... \"Mild degenerative changes of the thoracic spine.\" vs Impression: \"No acute pulmonary disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No visible pleural' is a non-standard and incomplete description, likely missing a noun such as 'abnormality' or 'effusion'.",
+      "evidence": "No visible pleural."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a specific limitation in evaluating for pneumothorax but the Impression does not recommend clinical correlation or further imaging to address this limitation.",
+      "evidence": "Evaluation for pneumothorax is limited due to exclusion of the superior-most pulmonary apices."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of discrete nodules or adenopathy, which may be important for certain clinical contexts (e.g., oncologic or infectious workup).",
+      "evidence": "Findings: 'No discrete nodules or adenopathy are noted.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation or follow-up language for a finding that may have clinical implications, such as the absence of discrete nodules or adenopathy, which could be relevant in certain diagnostic scenarios.",
+      "evidence": "Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

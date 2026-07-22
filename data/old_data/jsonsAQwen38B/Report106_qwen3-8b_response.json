@@ -1,0 +1,36 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the incomplete or cut-off statement about soft tissue or bony abnormalities.",
+      "evidence": "Impression: 'No acute cardiopulmonary process. If there is concern for soft tissue bone or bony abnormality of the thorax,'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is grammatically incomplete and lacks clarity, making it confusing for the reader.",
+      "evidence": "Impression: 'No acute cardiopulmonary process. If there is concern for soft tissue bone or bony abnormality of the thorax,'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is inconsistent with the Findings, as it introduces a new, incomplete statement that is not fully addressed in the Findings.",
+      "evidence": "Findings: 'Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Lungs are clear. No pleural effusions or pneumothoraces.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the incomplete or cut-off finding about soft tissue or bony abnormalities, which could be clinically significant.",
+      "evidence": "Impression: 'No acute cardiopulmonary process. If there is concern for soft tissue bone or bony abnormality of the thorax,'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses vague language in the incomplete statement about soft tissue or bony abnormalities, which could be misleading if it implies uncertainty without proper hedging.",
+      "evidence": "Impression: 'If there is concern for soft tissue bone or bony abnormality of the thorax,'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Calcified mediastinal' is grammatically incomplete and non-standard radiology phrasing. It likely intends to describe calcified mediastinal lymph nodes or vessels, but the missing noun makes it slightly ambiguous and unprofessional.",
+      "evidence": "Calcified mediastinal."
+    }
+  ]
+}

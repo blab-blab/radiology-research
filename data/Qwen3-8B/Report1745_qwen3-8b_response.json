@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of a 'grossly clear lungs' and 'no obvious pneumothorax or hemothorax' which are important for ruling out acute pathology.",
+      "evidence": "Findings: 'Grossly clear lungs. No obvious pneumothorax or hemothorax.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'allowing for an AP projection' is unnecessarily wordy and does not add meaningful clinical information, reducing clarity.",
+      "evidence": "Findings: 'Frontal and lateral views of the chest show normal size cardiac silhouette, allowing for an AP projection.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a normal or routine finding, which is inappropriate for a normal study. The absence of a recommendation is not justified since no abnormal or uncertain findings are present.",
+      "evidence": "Impression: 'No acute thoracic.'"
+    }
+  ]
+}

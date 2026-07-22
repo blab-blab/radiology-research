@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains 'nan' (not a number/missing data), meaning there are no formal findings documented. The Impression cannot be verified against the Findings, and the two sections cannot be meaningfully separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report describes significant and uncertain findings (large pleural effusion, possible infiltrates or pulmonary edema) but provides no specific recommendations for next steps, such as clinical correlation, follow-up imaging, or comparison to prior studies.",
+      "evidence": "Large left pleural effusion with minimal residual left lung aeration... infiltrates or pulmonary edema."
+    }
+  ]
+}

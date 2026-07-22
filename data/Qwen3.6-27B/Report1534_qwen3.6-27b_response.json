@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings section. Specifically, it fails to mention 'Aortic atherosclerosis', 'Hyperexpanded lungs' (suggestive of COPD/emphysema), 'right perihilar/midlung density', and 'Streaky bibasilar opacities'. While 'No focal air space consolidation' addresses the acute infectious concern, omitting chronic changes like hyperinflation and vascular disease reduces the report's clinical utility.",
+      "evidence": "Findings: 'Aortic atherosclerosis. Hyperexpanded lungs. right perihilar/midlung density. Streaky bibasilar opacities...' vs Impression: '1. No focal air space consolidation. 2. Nodular opacity...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The recommendation in the Impression contains a grammatical error or missing word ('chest may provide further evaluation'), making it unclear what modality is being suggested (likely 'CT chest' or 'lateral view'). This ambiguity hinders immediate clinical action.",
+      "evidence": "'chest may provide further evaluation, if warranted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for the left upper lobe nodule is vague due to the missing word ('chest...'). While a follow-up or clarification is appropriate for an indeterminate nodule potentially obscured by bone, the specific next step (e.g., 'CT chest' or 'lateral view') should be explicitly stated rather than implied by a broken sentence.",
+      "evidence": "'chest may provide further evaluation, if warranted.'"
+    }
+  ]
+}

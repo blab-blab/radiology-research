@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a significant grammatical error and incomplete sentence in the Findings section ('The are intact'), which creates ambiguity regarding what structures were evaluated (likely bones or soft tissues) and reduces professional quality.",
+      "evidence": "The are intact."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight inconsistency in the characterization of the left basilar opacity. The Findings describe it neutrally as an 'airspace opacity,' while the Impression immediately jumps to 'concerning for pneumonia' without explicitly stating that this is an interpretation rather than a direct observation, though this is common practice, the lack of bridging language makes the shift abrupt.",
+      "evidence": "Findings: 'left basilar airspace opacity' vs Impression: 'concerning for pneumonia'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a finding 'concerning for pneumonia' but fails to provide any recommendation for clinical correlation, follow-up imaging, or comparison with prior studies. While not strictly mandatory in all contexts, standard best practice for an acute infectious process involves suggesting clinical correlation or follow-up to ensure resolution.",
+      "evidence": "Impression: '1.There is a left basilar airspace opacity, which is concerning for pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'concerning for pneumonia' is an appropriate hedge for an airspace opacity, but the report lacks context on whether this is new or chronic. Without comparison to prior imaging, the certainty of 'pneumonia' vs other causes (atelectasis, edema) is higher uncertainty than implied by the definitive tone of the impression.",
+      "evidence": "Impression: 'concerning for pneumonia'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'moderate wedge deformity of the midthoracic vertebrae, T6, age-indeterminate' which is not reflected in the Impression.",
+      "evidence": "Findings: ... Breast implants there is a moderate wedge deformity of the midthoracic vertebrae, T6, age-indeterminate."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Breast implants there is a moderate wedge deformity...' is awkwardly phrased and could be confusing.",
+      "evidence": "Findings: ... Breast implants there is a moderate wedge deformity of the midthoracic vertebrae, T6, age-indeterminate."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of a 'moderate wedge deformity of the midthoracic vertebrae, T6, age-indeterminate' is not accompanied by any recommendation or follow-up, which is clinically relevant.",
+      "evidence": "Findings: ... Breast implants there is a moderate wedge deformity of the midthoracic vertebrae, T6, age-indeterminate."
+    }
+  ]
+}

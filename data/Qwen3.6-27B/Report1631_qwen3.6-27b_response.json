@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression focuses heavily on the nodules but omits mention of the calcified lymph nodes and degenerative spine changes found in the Findings. While these are likely chronic/incidental, a score of 4 requires every clinically significant finding to be reflected or clearly subsumed. The omission is minor as they are benign, but strictly speaking, they are not addressed in the summary.",
+      "evidence": "Findings: 'Calcified mediastinal and hilar lymph... mild degenerative changes of the spine.' Impression: [Does not mention these findings]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in laterality/localization. The Findings describe nodules 'overlying the left 6th posterior rib' (which typically corresponds to the mid-to-lower lung zone depending on projection, but definitely not the upper lobe apex). The Impression states they are in the 'left upper lung'. This is a noticeable inconsistency in anatomical description that could confuse clinical correlation.",
+      "evidence": "Findings: 'overlying the left 6th posterior rib' vs Impression: 'in the left upper lung'"
+    }
+  ]
+}

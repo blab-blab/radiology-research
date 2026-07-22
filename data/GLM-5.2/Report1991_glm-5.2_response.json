@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces 'mild central vascular congestion' which is not explicitly stated in the Findings, though it is a reasonable radiologic deduction from the stated findings of 'B-lines' and 'hypoinflated' lungs with crowding.",
+      "evidence": "Findings: 'The lungs are hypoinflated... B-lines are also noted.' vs Impression: '2. Mild central vascular congestion and bronchovascular crowding.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Infiltrate is less but not entirely excluded' is awkwardly worded and missing the word 'likely', which slightly impedes readability, though the clinical meaning remains clear.",
+      "evidence": "Impression: 'Infiltrate is less but not entirely excluded.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency in how the uncertainty regarding infiltrate is communicated between the two sections.",
+      "evidence": "Findings: 'Definite infiltrate is not excluded.' vs Impression: 'Infiltrate is less but not entirely excluded.'"
+    }
+  ]
+}

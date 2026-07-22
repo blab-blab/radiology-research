@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the Impression. A complete radiology report must distinguish between detailed observations (Findings) and the summary conclusion (Impression). Without Findings, the Impression cannot be verified or contextualized.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a grammatical error ('The appears to be') and awkward phrasing ('normal orientation on the lateral film' is vague; typically one describes the catheter tip position or course). While the meaning is recoverable, the language is not precise or professional.",
+      "evidence": "The appears to be a normal orientation on the lateral film."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'appears to be' introduces unnecessary hedging for a finding that seems definitive (catheter position/orientation). If the position is normal, it should be stated confidently. If uncertain, the uncertainty should be linked to a specific limitation (e.g., 'limited by motion'), not just vague phrasing.",
+      "evidence": "The appears to be a normal orientation"
+    }
+  ]
+}

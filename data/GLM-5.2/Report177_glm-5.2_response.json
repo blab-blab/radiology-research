@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical errors and missing words make the Findings slightly difficult to read.",
+      "evidence": "Calcification is seen within the aortic. interstitial opacities. ... The are grossly normal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Laterality of the pleural effusions/atelectasis is contradicted between Findings and Impression. Findings state left is worse than right, while Impression states right is worse than left.",
+      "evidence": "Findings: 'Bilateral costophrenic blunting, left worse than right.' vs Impression: 'Bilateral effusions and/or atelectasis, right worse than left.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of hyperinflation, which is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'Lungs are hyperinflated.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains redundant and awkward phrasing, such as 'Heart size is normal in cardiomediastinal silhouette is normal in contour,' which is unclear and verbose.",
+      "evidence": "Findings: 'Heart size is normal in cardiomediastinal silhouette is normal in contour.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality,' which may not fully capture the finding of hyperinflation, which could be a clinically relevant abnormality.",
+      "evidence": "Findings: 'Lungs are hyperinflated.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the finding of hyperinflation, which may require further evaluation, especially if it is a new or progressive finding.",
+      "evidence": "Findings: 'Lungs are hyperinflated.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

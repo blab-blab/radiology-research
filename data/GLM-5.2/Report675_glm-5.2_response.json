@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (cardiac valve replacement) that was explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Cardiac valve replacement.' vs Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'No acute process' is technically true, it does not acknowledge the presence of the valve replacement, making the Impression feel disconnected from the positive finding in the Findings section.",
+      "evidence": "Findings: 'Cardiac valve replacement.' vs Impression: 'No acute process.'"
+    }
+  ]
+}

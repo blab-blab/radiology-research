@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute findings') omits specific chronic/incidental findings noted in the Findings section (prior granulomatous disease, thoracic spondylosis, breast prostheses with calcification). While these are not 'acute', a high-quality report typically acknowledges significant incidental findings or explicitly states they are stable/chronic to prevent unnecessary alarm or redundant workups. Omitting them entirely makes the Impression less complete than it could be.",
+      "evidence": "Findings: 'Prior granulomatous disease... Thoracic spondylosis. Bilateral breast prostheses with calcification.' Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings list specific positive observations (spondylosis, granulomatous disease), but the Impression provides a blanket negative ('No acute findings') without acknowledging these positives as 'stable' or 'chronic'. This creates a slight disconnect where the reader must infer that the listed findings are non-acute.",
+      "evidence": "Findings list specific abnormalities; Impression only states absence of acute disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Bilateral breast prostheses with calcification'. While often benign, calcifications in implants can sometimes warrant specific attention or correlation with prior mammograms to ensure stability, especially if new. The Impression provides no guidance on whether these are stable or require comparison, which is a missed opportunity for clinical utility regarding incidental findings.",
+      "evidence": "Findings: 'Bilateral breast prostheses with calcification.' Impression: 'No acute findings.'"
+    }
+  ]
+}

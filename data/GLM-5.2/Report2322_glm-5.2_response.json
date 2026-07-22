@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Lung volumes remain' is grammatically incomplete and non-standard; it should specify what they remain as (e.g., 'remain low' or 'remain unchanged').",
+      "evidence": "Lung volumes remain."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe an 'opacity' in the right middle lobe, but the Impression states 'focal atelectasis'. While atelectasis is a common cause of opacity, the Impression introduces a more specific diagnosis than what is described in the Findings without explicitly connecting the two.",
+      "evidence": "Findings: opacity is present in the right middle lobe... Impression: right middle lobe focal atelectasis."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression assigns a confident diagnosis of 'atelectasis' to a finding only described as an 'opacity' in the Findings. An opacity could represent atelectasis, pneumonia, or a mass; the language is slightly overconfident without a qualifying term like 'likely' or 'probably'.",
+      "evidence": "opacity is present... right middle lobe focal atelectasis."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The report includes no Findings section, so the Impression must address all clinically significant findings, but in this case, the Findings are absent, making it impossible to evaluate completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal or routine finding, which is appropriate, but the absence of Findings makes it impossible to determine if any actionable findings were omitted. The report is incomplete and therefore cannot be scored for actionability.",
+      "evidence": "Impression: The lungs are clear. No focal consolidation to suggest pneumonia or active tuberculous infection. Normal heart size and mediastinal silhouette. No edema. No pleural effusions or pneumothorax."
+    }
+  ]
+}

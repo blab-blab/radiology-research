@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding mentioned in the Findings. Scattered calcified granulomas are an abnormal finding that should be carried forward into the Impression, even if they are benign and of no acute concern.",
+      "evidence": "Findings: \"There are scattered calcified granulomas.\" vs Impression: \"No evidence of active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency: the Findings explicitly state there is no 'focal airspace consolidation', while the Impression broadly summarizes this as no evidence of 'active disease'. While clinically recoverable, 'active disease' is less precise than 'active cardiopulmonary disease' or 'acute pulmonary disease'.",
+      "evidence": "Findings: \"No focal airspace consolidation.\" -> Impression: \"No evidence of active disease.\""
+    }
+  ]
+}

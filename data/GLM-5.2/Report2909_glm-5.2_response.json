@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary findings mentioned in the Findings, specifically the granulomatous mediastinal calcifications and the right chest catheter tip at the SVC.",
+      "evidence": "Findings: \"Granulomatous mediastinal calcifications. Right chest tip at SVC.\""
+    }
+  ]
+}

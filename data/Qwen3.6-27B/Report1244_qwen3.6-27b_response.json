@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'increased' bibasilar opacities (implying progression or worsening compared to prior), whereas the Impression describes them simply as 'Bibasilar airspace disease' without acknowledging the change in status. While not a direct contradiction, it fails to capture the dynamic nature ('increased') noted in the findings.",
+      "evidence": "Findings: 'There are increased bibasilar airspace opacities'; Impression: '1. Bibasilar airspace disease left greater than right.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'increased' airspace opacities, which suggests active or worsening pathology (e.g., pneumonia, edema). However, the Impression provides no recommendation for clinical correlation, comparison with prior studies to confirm progression, or further workup. Given the descriptor 'increased', a suggestion to correlate clinically or compare with priors is warranted to guide management.",
+      "evidence": "Impression: '1. Bibasilar airspace disease left greater than right.' (No recommendation provided for an acute/worsening finding)"
+    }
+  ]
+}

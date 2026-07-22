@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects all documented observations or if the two sections are properly separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor wordiness in the description of the calcification's shape and location.",
+      "evidence": "near spherical shaped calcification projecting over the right upper quadrant, apparently within the anterior-superior aspect of liver"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a 6 cm calcified lesion is somewhat generic ('if clinically indicated'). While CT is the appropriate next step, the phrasing is slightly non-specific for a large finding.",
+      "evidence": "Could be further evaluated with CT if clinically indicated."
+    }
+  ]
+}

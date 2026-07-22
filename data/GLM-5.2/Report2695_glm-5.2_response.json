@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant positive findings documented in the Findings, specifically hyperinflated lungs and thoracic spondylosis.",
+      "evidence": "Findings: \"The lungs are hyperinflated with flattened diaphragms... Thoracic spondylosis.\" vs Impression: \"No acute process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not strictly a contradiction, the Impression's blanket statement fails to reflect the specific chronic/active non-acute findings detailed in the Findings, creating a disconnect between the detailed observations and the final summary.",
+      "evidence": "Findings mention \"hyperinflated with flattened diaphragms\" and \"spondylosis\", but Impression only states \"No acute process.\""
+    }
+  ]
+}

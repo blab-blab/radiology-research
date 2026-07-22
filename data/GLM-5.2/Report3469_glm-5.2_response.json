@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding documented in the Findings: the interval placement of a chest tube/catheter.",
+      "evidence": "Interval placement of the chest with the tip in the superior."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing regarding the interval device placement is fragmented and ambiguous, making it difficult to interpret what was placed and where the tip resides.",
+      "evidence": "Interval placement of the chest with the tip in the superior."
+    }
+  ]
+}

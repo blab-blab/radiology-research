@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects the documented radiographic observations. Findings and Impression cannot be meaningfully separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies probable interstitial edema and small bilateral pleural effusions, which are clinically significant findings that typically warrant correlation with clinical status (e.g., volume status, heart failure) or follow-up imaging to ensure resolution, but no recommendations are provided.",
+      "evidence": "Probable interstitial edema, less fibrosis."
+    }
+  ]
+}

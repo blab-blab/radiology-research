@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings section. Specifically, 'Bone demineralization' (suggestive of osteopenia/osteoporosis) and 'Scoliosis' are not mentioned. While routine negatives like normal heart size and clear lungs can be condensed, positive incidental findings with potential clinical implications for patient management or further workup should be included in the summary.",
+      "evidence": "Findings: 'Bone demineralization. Scoliosis which is possibly positional.' Impression: 'Clear lungs. Fracture-dislocation of the proximal right shoulder.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a major acute trauma ('Fracture-dislocation of the right shoulder') but provides no recommendation for next steps. Standard practice requires recommending orthopedic consultation, reduction, or further imaging (e.g., CT/MRI) to assess soft tissue or complex fracture patterns. The absence of any guidance on such a significant finding is a critical omission.",
+      "evidence": "Impression: 'Fracture-dislocation of the proximal right shoulder.' [No recommendation for orthopedic consult or further imaging provided]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in anatomical specificity. The Findings describe the injury as 'Fracture-dislocation of the right shoulder,' while the Impression specifies 'proximal right shoulder.' While likely referring to the same pathology, the Impression adds a specific anatomical qualifier ('proximal') not explicitly stated in the Findings text, creating a slight inconsistency in description.",
+      "evidence": "Findings: 'Fracture-dislocation of the right shoulder.' Impression: 'Fracture-dislocation of the proximal right shoulder.'"
+    }
+  ]
+}

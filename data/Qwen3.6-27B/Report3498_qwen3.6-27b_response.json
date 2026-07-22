@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of pleural fluid (hemothorax) associated with the rib fracture. While 'No cardiopulmonary injury' is stated, this contradicts or fails to account for the explicitly noted 'small amount of pleural fluid' in the Findings, which is a clinically significant component of the trauma assessment.",
+      "evidence": "Findings: 'The small amount of pleural fluid is deep to the fracture.' Impression: 'No cardiopulmonary injury.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the incidental finding of levoscoliosis noted in the Findings. While often benign, it is a distinct anatomical observation that was documented but not summarized.",
+      "evidence": "Findings: 'Note of a levoscoliosis of the thoracolumbar spine.' Impression: [Omitted]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and punctuation issues that disrupt flow, such as 'Right humerus. and soft tissues are intact.'",
+      "evidence": "Findings: 'Right humerus. and soft tissues are intact.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a rib fracture with associated pleural fluid but provides no recommendation for clinical correlation or follow-up (e.g., pain management, monitoring for respiratory compromise). For a traumatic finding like this, stating 'No cardiopulmonary injury' without addressing the presence of fluid or the need for clinical monitoring is insufficient actionability.",
+      "evidence": "Impression: '1. Chest. Right 4th rib fracture. No cardiopulmonary injury.'"
+    }
+  ]
+}

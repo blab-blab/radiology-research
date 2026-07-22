@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the Impression. A complete radiology report must distinguish between detailed findings and the summary impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression makes specific clinical claims (normal heart, clear lungs) that are completely unsupported by the Findings section, which contains no data. There is a total disconnect between the evidence provided and the conclusion drawn.",
+      "evidence": "Findings: nan ... Impression: Heart size normal. Lungs are clear."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Because the Findings are missing, it is impossible to determine if appropriate next steps were considered or if the 'normal' conclusion is accurate. The report fails to provide a basis for clinical decision-making.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive, confident language ('Heart size normal', 'Lungs are clear') despite having no underlying findings to justify this certainty. This represents false certainty due to missing data.",
+      "evidence": "Impression: Heart size normal. Lungs are clear."
+    }
+  ]
+}

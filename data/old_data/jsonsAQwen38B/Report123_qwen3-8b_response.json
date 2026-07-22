@@ -1,0 +1,36 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild cardiomegaly and tortuous aorta, which are clinically significant and should be reflected in the summary.",
+      "evidence": "Findings: Mild cardiomegaly. Tortuous aorta."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'which may be attributable to the sternoclavicular joint' is vague and lacks specificity, making the finding less actionable.",
+      "evidence": "Impression: Asymmetric right medial apical opacity which may be attributable to the sternoclavicular joint."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'upper lobe airspace disease or pulmonary nodule is not entirely excluded' without clear correlation to the findings, which do not mention such findings.",
+      "evidence": "Impression: Upper lobe airspace disease or pulmonary nodule is not entirely excluded."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'not entirely excluded' is excessive for a finding that is not mentioned in the Findings section, leading to unnecessary uncertainty.",
+      "evidence": "Impression: Upper lobe airspace disease or pulmonary nodule is not entirely excluded."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Findings and recommendations were discussed. in the department at a.m. /.' is awkwardly phrased and includes a grammatical error, reducing clarity.",
+      "evidence": "Impression: Findings and recommendations were discussed. in the department at a.m. /."
+    }
+  ]
+}

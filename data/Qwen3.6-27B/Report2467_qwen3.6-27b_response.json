@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to summarize the negative findings regarding cardiac size and vascular congestion. While routine negatives can be condensed, omitting 'no cardiomegaly' and 'no vascular congestion' entirely in a report that otherwise focuses on lung pathology leaves the clinical picture incomplete regarding heart failure or volume status.",
+      "evidence": "Findings: 'Negative for cardiac enlargement. Negative for vascular congestion.' Impression: [Does not mention heart size or congestion]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a significant discrepancy in the description of the lung findings. The Findings describe 'several small circular opacities... some of which are centrally lucent' (suggesting cavitation or specific morphology), whereas the Impression describes them as 'Multiple round opacities... measuring up to 7 mm'. The Impression introduces a specific measurement ('up to 7 mm') not present in the Findings and omits the critical morphological detail of central lucency, which changes the differential diagnosis (e.g., cavitary lesions vs. solid nodules).",
+      "evidence": "Findings: 'some of which are centrally lucent' vs Impression: 'Multiple round opacities... measuring up to 7 mm'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies indeterminate pulmonary nodules/opacities with uncertain etiology but provides no recommendation for follow-up, comparison with prior imaging, or further characterization (e.g., CT chest). For findings described as 'unclear' in etiology, a lack of guidance on next steps is a critical omission.",
+      "evidence": "Impression: 'Exact etiology of these is unclear.' [No recommendation for follow-up or comparison provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression states the etiology is 'unclear' but fails to provide any hedging language regarding the nature of the opacities themselves (e.g., 'likely benign,' 'indeterminate,' 'suspicious for infection/malignancy'). Simply stating the etiology is unclear without characterizing the risk or likelihood of specific pathologies leaves the clinician without a calibrated sense of urgency.",
+      "evidence": "Impression: 'Exact etiology of these is unclear.'"
+    }
+  ]
+}

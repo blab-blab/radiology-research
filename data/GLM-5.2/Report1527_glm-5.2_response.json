@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant secondary findings mentioned in the Findings, specifically the atherosclerotic calcifications and the slightly upper normal heart size.",
+      "evidence": "Findings: \"Atherosclerotic calcifications within the aorta.\" and \"Heart size slightly upper normal.\" vs Impression: \"Emphysematous change without acute radiographic cardiopulmonary process.\""
+    }
+  ]
+}

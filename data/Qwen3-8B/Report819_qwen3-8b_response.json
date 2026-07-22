@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (bilateral breast implants) that is mentioned in the Findings.",
+      "evidence": "Findings: 'Incidental note of bilateral breast implants.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the incidental finding of bilateral breast implants, which may require further evaluation depending on clinical context.",
+      "evidence": "Impression: 'No active cardiopulmonary disease.'"
+    }
+  ]
+}

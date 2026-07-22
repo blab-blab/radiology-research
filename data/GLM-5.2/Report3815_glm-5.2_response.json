@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is missing entirely (recorded as 'nan'), making it impossible to verify if the Impression accurately reflects all documented observations or to distinguish between the two sections.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An interval change raising suspicion for atypical pneumonia lacks a specific recommendation for clinical correlation or follow-up imaging to ensure resolution.",
+      "evidence": "This has developed in the interval, and may represent atypical pneumonia."
+    }
+  ]
+}

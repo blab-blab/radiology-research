@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (calcified nodules) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There are calcified nodules projecting in the right upper lung.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (calcified nodules) is not addressed with any recommendation or follow-up, despite being potentially clinically relevant.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'heart pulmonary appear normal' is awkward and imprecise, though not misleading.",
+      "evidence": "Findings: 'The heart pulmonary appear normal.'"
+    }
+  ]
+}

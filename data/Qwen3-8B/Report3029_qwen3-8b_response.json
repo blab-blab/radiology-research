@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of degenerative changes in the cervical spine, which is a clinically relevant detail.",
+      "evidence": "Findings: 'Degenerative seen throughout cervical spine.' Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a potentially significant finding (degenerative changes in the cervical spine), which may require clinical correlation or further imaging.",
+      "evidence": "Findings: 'Degenerative seen throughout cervical spine.' Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

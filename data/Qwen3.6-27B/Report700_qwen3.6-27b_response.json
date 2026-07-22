@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific clinically significant findings noted in the Findings section. While 'No acute findings' covers the lack of pneumonia or effusion, it fails to mention the calcified granuloma (a benign but distinct finding) and osteopenia with degenerative changes (chronic conditions that may require clinical correlation or monitoring). A score of 2 is assigned because the main negative conclusion is present, but secondary relevant details are understated/omitted.",
+      "evidence": "Findings: 'There is a calcified granuloma... Osteopenia with mild degenerative changes...' Impression: 'Stable appearance of the chest. No acute findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'Stable appearance,' which implies comparison with prior studies to confirm stability. However, the Findings section describes the anatomy and pathology without explicitly stating that a comparison was made or confirming stability for each finding (e.g., it just says 'There is a calcified granuloma'). While 'stable' is often used loosely to mean 'unchanged from expected baseline,' strictly speaking, the Findings do not provide the evidence of comparison required to support the specific claim of 'stability' in the Impression. This is a minor inconsistency (score 3) rather than a contradiction.",
+      "evidence": "Findings: 'There is a calcified granuloma...' (no mention of prior comparison). Impression: 'Stable appearance...'"
+    }
+  ]
+}

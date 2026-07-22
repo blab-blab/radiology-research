@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of aortic ectasia/atherosclerosis and blunted costophrenic angles. While 'mild chronic changes' covers the lung scarring, the vascular findings (ectatic aorta) are clinically significant for cardiovascular risk assessment and should be reflected in the summary or at least not ignored if they are considered part of the 'chronic changes' without explicit linkage.",
+      "evidence": "Findings: 'The aorta is atherosclerotic and ectatic.' Impression: 'Borderline cardiomegaly and mild chronic changes.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the description of cardiac size. The Findings state the heart is 'mildly enlarged,' while the Impression describes it as 'borderline cardiomegaly.' These are distinct clinical descriptors; 'mild enlargement' implies a definite abnormality, whereas 'borderline' suggests it is on the threshold of normal. This inconsistency could lead to confusion regarding the severity.",
+      "evidence": "Findings: 'The heart is mildly enlarged.' Impression: 'Borderline cardiomegaly...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'mild chronic changes' in the Impression is vague. It attempts to summarize both parenchymal scarring/atelectasis and potentially the aortic findings, but it is imprecise. A more specific summary like 'chronic lung changes and aortic ectasia' would be clearer.",
+      "evidence": "Impression: '...and mild chronic changes.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The shift from 'mildly enlarged' (definite) to 'borderline' (uncertain/threshold) in the Impression represents a slight under-hedging or mischaracterization of the certainty established in the Findings. It softens a definite finding into an equivocal one without justification.",
+      "evidence": "Findings: 'mildly enlarged' vs Impression: 'Borderline cardiomegaly'"
+    }
+  ]
+}

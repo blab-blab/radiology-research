@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' but omits the explicitly noted stable findings (aortic tortuosity, scoliosis, degenerative changes) and the incidental finding of a biliary stent. While routine negatives are condensed appropriately, specific chronic/incidental findings mentioned in the Findings should ideally be acknowledged or summarized in the Impression to ensure the reader is aware of what was seen, rather than implying a completely normal study.",
+      "evidence": "Findings: 'Stable aortic tortuosity... Scoliosis and degenerative changes... Stent visualized... biliary stent.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad negative summary in the Impression. The Findings list specific structural abnormalities (tortuosity, scoliosis, stent), while the Impression implies a lack of abnormality by stating 'No acute cardiopulmonary abnormality' without qualifying that chronic/incidental findings were present. This creates a slight disconnect where the Impression does not fully reflect the content of the Findings.",
+      "evidence": "Findings describe multiple structural issues; Impression is a blanket negative statement."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely in the report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'very mild right apex curvature' and 'upper thoracic spine is nonspecific' are findings that should be reflected in the Impression, but they are not clearly addressed or summarized.",
+      "evidence": "Impression: Heart size, mediastinal silhouette and pulmonary vascularity are within normal limits. No focal consolidation, pleural effusion or pneumothorax. Very mild right apex curvature and upper thoracic spine is nonspecific."
+    }
+  ]
+}

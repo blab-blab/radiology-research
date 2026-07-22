@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits any clinically significant finding from the Findings, which are all routine negatives. The report fails to address any abnormal, uncertain, or actionable findings, which are absent in this case. The Findings and Impression are not distinguishable and do not serve the clinical purpose of summarizing important findings.",
+      "evidence": "Findings: Heart size is normal lungs are clear. No edema or effusions. Impression: Heart size is normal lungs are clear. No edema or effusions."
+    }
+  ]
+}

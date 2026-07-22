@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of a calcified granuloma mentioned in the Findings. While it is a benign and routine finding, it is a distinct abnormality that should be briefly acknowledged in the summary rather than completely omitted.",
+      "evidence": "Findings: \"A calcified granuloma is present in the right costophrenic.\" Impression: \"No active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No active disease', which implicitly covers the granuloma by confirming it is not active. However, because the finding itself is dropped entirely, the Impression is slightly disconnected from the Findings.",
+      "evidence": "Findings: \"A calcified granuloma is present...\" Impression: \"No active disease.\""
+    }
+  ]
+}

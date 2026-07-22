@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address the clinically significant finding of calcified subcarinal and right hilar lymph nodes mentioned in the Findings. It also omits the specific recommendation for further imaging (fluoroscopy) suggested in the Findings.",
+      "evidence": "Findings: 'There are calcified subcarinal and right hilar lymph.' Impression: 'Nodular density noted on recent PA chest radiograph represents an artifact. No nodules noted within the lungs on a recent outside from.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a significant typo ('outside from' instead of 'outside film') and uses vague phrasing ('recent PA chest radiograph') without specifying which study is being referenced, creating confusion about whether the current or prior study is being discussed.",
+      "evidence": "Impression: 'No nodules noted within the lungs on a recent outside from.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a 1.2 cm opacity that 'may be artifact' and explicitly state that 'Chest fluoroscopy would confirm this.' The Impression, however, definitively states it 'represents an artifact' without evidence of confirmation, contradicting the uncertainty expressed in the Findings. Additionally, the Impression claims no nodules were seen on an outside film, which is a new finding not present in the provided Findings text.",
+      "evidence": "Findings: 'This may be artifact. Chest fluoroscopy would confirm this.' vs Impression: 'Nodular density... represents an artifact.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Findings suggest a specific next step ('Chest fluoroscopy would confirm this') for an indeterminate 1.2 cm opacity. The Impression dismisses the finding as artifact without confirming it, thereby failing to provide any actionable guidance or follow-up recommendation for a potentially significant nodule.",
+      "evidence": "Findings: 'Chest fluoroscopy would confirm this.' Impression: [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge the 1.2 cm opacity as 'may be artifact.' The Impression removes this uncertainty entirely, stating definitively that it 'represents an artifact' without providing the confirmatory evidence (fluoroscopy) mentioned in the Findings. This is false certainty regarding an unconfirmed finding.",
+      "evidence": "Findings: 'This may be artifact.' Impression: '...represents an artifact.'"
+    }
+  ]
+}

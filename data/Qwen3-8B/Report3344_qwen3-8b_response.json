@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely in the report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, particularly in describing the ill-defined opacity and its relation to the prior scan.",
+      "evidence": "Ill-defined opacity projecting over midthoracic spine on lateral view corresponding with residual mass/nodularity seen scan from."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'corresponding with residual mass/nodularity seen scan from' is ambiguous and lacks clarity, making it difficult to determine if the finding is new or a follow-up.",
+      "evidence": "Ill-defined opacity projecting over midthoracic spine on lateral view corresponding with residual mass/nodularity seen scan from."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No specific recommendation is provided for the ill-defined opacity or the residual mass/nodularity, despite the potential clinical significance.",
+      "evidence": "No acute cardiopulmonary abnormality identified."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses vague language without appropriate hedging for uncertain findings, which could lead to misinterpretation.",
+      "evidence": "Ill-defined opacity projecting over midthoracic spine on lateral view corresponding with residual mass/nodularity seen scan from."
+    }
+  ]
+}

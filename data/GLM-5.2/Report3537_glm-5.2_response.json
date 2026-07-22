@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings and Impression are too brief and lack the necessary detail to constitute a complete radiology report. It is unclear what specific anatomy was evaluated (e.g., pleura, osseous structures) and the clinical context is entirely missing.",
+      "evidence": "Findings: The heart and lungs have in the interval. Both lungs are clear and expanded. Heart and mediastinum normal."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error in the Findings that creates ambiguity. The phrase 'have in the interval' is missing a verb (such as 'changed' or 'remained unchanged'), making the sentence incomplete and confusing.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight mismatch in terminology between Findings and Impression. The Findings describe the lungs as 'clear' and structures as 'normal', while the Impression uses the phrase 'No active disease'. While clinically equivalent in this context, 'active disease' is a slightly non-standard phrasing for a routine normal chest radiograph.",
+      "evidence": "Findings: Both lungs are clear... Impression: No active disease."
+    }
+  ]
+}

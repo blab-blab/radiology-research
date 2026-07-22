@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the finding of 'lungs are expanded and clear of airspace disease'. This detail may be important in certain clinical contexts, such as assessing for chronic obstructive pulmonary disease or other restrictive lung diseases.",
+      "evidence": "Findings: 'Lungs are expanded and clear of airspace disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise. The phrase 'No acute cardiopulmonary abnormality' is clear but could be more precise in reflecting the full scope of the findings.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that may require further evaluation, such as 'lungs are expanded and clear of airspace disease', which could be relevant in certain clinical scenarios.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

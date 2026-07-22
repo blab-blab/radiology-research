@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'question small bilateral pleural effusions', but the Findings do not mention pleural effusions at all. While interlobar fissural thickening can be associated with effusions, explicitly questioning them in the Impression without any supporting text in the Findings is an unsupported addition.",
+      "evidence": "Findings: \"lateral view interlobar fissural thickening\" vs Impression: \"question small bilateral pleural effusions\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The specific finding of 'interlobar fissural thickening' is not explicitly carried forward into the Impression. While fissural thickening can be a feature of pulmonary edema (subsumed under point 2), stating it outright would have been more precise.",
+      "evidence": "Findings: \"lateral view interlobar fissural thickening\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is slightly fragmented and non-standard, lacking a verb in the second sentence.",
+      "evidence": "Findings: \"Stable enlargement of the cardiac silhouette, lateral view interlobar fissural thickening.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'question' is used as a shorthand verb, which is slightly non-standard compared to typical phrasing like 'cannot exclude' or 'possible'.",
+      "evidence": "Impression: \"question small bilateral pleural effusions\""
+    }
+  ]
+}

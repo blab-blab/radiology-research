@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The Findings section is empty, so the Impression cannot be evaluated for completeness in relation to the Findings, but the presence of 'no acute cardiopulmonary abnormality identified' suggests that the report may have been improperly formatted or incomplete.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for a finding that may require further evaluation, such as a tortuous thoracic aorta. While the aorta may be a normal variant, the absence of any clinical correlation or follow-up is inappropriate for a finding that could have clinical significance.",
+      "evidence": "Impression: Tortuous thoracic aorta. Well-expanded and clear lungs. Mediastinal contour within normal limits. No acute cardiopulmonary abnormality identified."
+    }
+  ]
+}

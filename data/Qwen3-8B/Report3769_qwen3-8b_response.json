@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'increased perihilar opacities bilaterally' compared to the prior study, which is a clinically significant change that should be explicitly mentioned.",
+      "evidence": "Findings: 'However as compared to the prior study, there are increased perihilar opacities bilaterally.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'with slightly increased perihilar opacities bilaterally' is vague and lacks specificity, making it unclear whether the increase is significant or not.",
+      "evidence": "Impression: 'Low lung volumes with slightly increased perihilar opacities bilaterally, infectious etiology.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend a specific follow-up action for the increased perihilar opacities, which could indicate an infectious or other process requiring further evaluation.",
+      "evidence": "Impression: 'Low lung volumes with slightly increased perihilar opacities bilaterally, infectious etiology.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'infectious etiology' without any hedging or qualification is overly definitive for a finding that may not yet have a clear cause, potentially leading to misinterpretation.",
+      "evidence": "Impression: 'Low lung volumes with slightly increased perihilar opacities bilaterally, infectious etiology.'"
+    }
+  ]
+}

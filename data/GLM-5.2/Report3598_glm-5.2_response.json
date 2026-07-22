@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific finding mentioned in the Findings. The 'convexity' is addressed in the Findings but completely left out of the Impression.",
+      "evidence": "Findings: \"convexity also present on the previous exam.\" / Impression: \"No acute findings\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The mention of 'convexity' is vague and lacks anatomical context, making it difficult for the clinician to know what structure is being referenced.",
+      "evidence": "convexity also present on the previous exam."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency regarding the pleural effusion. The Findings hedge with 'no definite', while the Impression concludes broadly with 'No acute findings', which implies a definitive negative.",
+      "evidence": "Findings: \"no definite pleural effusion seen\" vs Impression: \"No acute findings\""
+    }
+  ]
+}

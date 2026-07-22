@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of calcified hilar lymph nodes mentioned in the Findings. While the mass is the primary concern, incidental findings like calcified nodes (suggesting prior granulomatous disease) are clinically relevant for differential diagnosis and should be acknowledged or summarized.",
+      "evidence": "Findings: 'There are calcified hilar lymph there'; Impression: [Does not mention lymph nodes]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors, repetition, and an incomplete sentence at the end, making it difficult to read and unprofessional.",
+      "evidence": "Findings: 'There is a approximately 4 cm opacity with one margin and the other ill-defined... There is no pneumothorax or pleural effusion. The cardiac silhouette is within normal limits. There are T-spine osteophytes. There is no pneumothorax or pleural effusion. There are calcified hilar lymph there'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the size of the lesion between Findings and Impression (4 cm vs 4.8 cm). Additionally, the Findings state the opacity is 'not definitely seen on the lateral view,' which usually suggests an artifact or projectional overlap, yet the Impression confidently labels it a 'mass' favored to be pleural/chest wall based without addressing this discrepancy in visibility.",
+      "evidence": "Findings: 'approximately 4 cm opacity... not definitely seen on the lateral view'; Impression: 'Approximately 4.8 cm mass'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language in the Impression ('favored to be arising from the chest wall') is relatively confident given that the finding was not clearly visualized on the lateral view in the Findings section. While 'favored' is a reasonable hedge, the jump from 'not definitely seen' to a specific anatomical origin without further qualification is slightly aggressive.",
+      "evidence": "Findings: 'not definitely seen on the lateral view'; Impression: 'This is favored to be arising from the chest wall'"
+    }
+  ]
+}

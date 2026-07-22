@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits multiple clinically significant findings mentioned in the Findings, specifically the chronic granulomatous disease and the degenerative changes of the thoracic spine.",
+      "evidence": "Evidence of chronic granulomatous disease. ... Impression: 1. Clear lungs."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a sentence fragment in the Findings that makes the text grammatically confusing and vague.",
+      "evidence": "No focal air space opacities, pleural effusion, or pneumothorax. are grossly unremarkable."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not align with the Findings because it ignores the positive findings (chronic granulomatous disease, spinal degenerative changes), creating a disconnect between the detailed findings and the final conclusion.",
+      "evidence": "Evidence of chronic granulomatous disease. ... Impression: 1. Clear lungs."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding of chronic granulomatous disease is mentioned but receives no follow-up recommendation or suggestion for clinical correlation in the Impression.",
+      "evidence": "Evidence of chronic granulomatous disease."
+    }
+  ]
+}

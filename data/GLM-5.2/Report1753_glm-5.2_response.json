@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant positive findings documented in the Findings, specifically the persistently enlarged heart size and low lung volumes.",
+      "evidence": "Findings: \"The heart size is persistently enlarged. Lung volumes are low.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight inconsistency between the Findings and Impression. While 'acute' findings are absent, the Impression's blanket statement fails to reflect the chronic/ongoing abnormalities described in the Findings.",
+      "evidence": "Findings note \"heart size is persistently enlarged\" and \"Lung volumes are low\", but Impression states \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

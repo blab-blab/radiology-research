@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of hyperinflation ('lungs are hyperinflated'), which is a clinically relevant detail often associated with COPD or asthma, distinct from the acute infiltrate. While routine negatives are condensed appropriately, this positive structural finding is missing from the summary.",
+      "evidence": "Findings: 'the lungs are hyperinflated.' Impression: 'left upper lobe infiltrate.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Findings explicitly state 'Possibility of tuberculosis should be excluded,' indicating a significant clinical concern requiring specific workup (e.g., sputum studies, isolation precautions). The Impression fails to carry forward this critical recommendation or implication, providing only a descriptive label ('infiltrate') without addressing the stated differential diagnosis.",
+      "evidence": "Findings: 'Possibility of tuberculosis should be excluded.' Impression: 'left upper lobe infiltrate.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('Possibility of...') regarding a serious infectious etiology. The Impression uses definitive language ('infiltrate') which, while describing the radiographic appearance, fails to reflect the uncertainty and specific concern for TB raised in the findings. This creates a disconnect where the impression sounds like a routine pneumonia rather than a potential case of active TB requiring public health measures.",
+      "evidence": "Findings: 'Possibility of tuberculosis should be excluded.' Impression: 'left upper lobe infiltrate.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a run-on sentence with poor punctuation ('No pleural effusion is seen. There is no pneumothorax the lungs are hyperinflated.'), which reduces readability and professional polish.",
+      "evidence": "Findings: 'There is no pneumothorax the lungs are hyperinflated.'"
+    }
+  ]
+}

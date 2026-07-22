@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'Clear lungs' and focuses solely on ruling out active TB. It fails to mention the specific finding of a 'calcified opacity in the left lung base suggestive of old empyema, hematoma, or prior TB.' While this may be an incidental chronic finding, omitting it entirely from the summary when it was explicitly described as having differential diagnoses in the Findings section is a meaningful understatement/omission of a documented abnormality.",
+      "evidence": "Findings: 'There is is a calcified opacity in the left lung base suggestive of old empyema, hematoma, or prior TB.' Impression: '1. Clear lungs.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains significant grammatical errors and typos that impair readability and professionalism. Specifically, there is a repeated word ('is is') and a sentence fragment at the end ('are grossly unremarkable.') which lacks a subject.",
+      "evidence": "Findings: 'There is is a calcified opacity...' and '...No cavitary lesions are seen. are grossly unremarkable.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression regarding lung status. The Findings describe a specific abnormality ('calcified opacity'), whereas the Impression summarizes the lungs as 'Clear.' While 'clear' often implies no acute infiltrates, it contradicts the presence of the noted opacity if interpreted literally.",
+      "evidence": "Findings: 'calcified opacity in the left lung base'; Impression: 'Clear lungs.'"
+    }
+  ]
+}

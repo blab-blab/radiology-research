@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (borderline cardiomegaly) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Borderline cardiomegaly. Midline sternotomy. Enlarged pulmonary arteries. Clear lungs. Inferior.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by stating 'No acute pulmonary findings' while the Findings include 'borderline cardiomegaly' and 'enlarged pulmonary arteries', which are potentially significant.",
+      "evidence": "Findings: 'Borderline cardiomegaly. Enlarged pulmonary arteries.' Impression: 'No acute pulmonary findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend appropriate follow-up for a borderline cardiomegaly and enlarged pulmonary arteries, which may indicate underlying cardiac or pulmonary pathology.",
+      "evidence": "Impression: 'No acute pulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not address the midline sternotomy or enlarged pulmonary arteries, which may be relevant to the clinical context.",
+      "evidence": "Findings: 'Midline sternotomy. Enlarged pulmonary arteries.' Impression: 'No acute pulmonary findings.'"
+    }
+  ]
+}

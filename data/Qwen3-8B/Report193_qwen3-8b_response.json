@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of degenerative changes in the thoracic spine, which is a clinically relevant detail that may impact the patient's overall condition or refer to a separate clinical concern.",
+      "evidence": "Degenerative changes in the thoracic spine."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the degenerative changes in the thoracic spine, which may be relevant to the patient's clinical management.",
+      "evidence": "Degenerative changes in the thoracic spine."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant historical and incidental findings present in the Findings section. Specifically, it fails to mention the status post sternotomy (relevant for cardiac history/surgical context) and the previous left rotator repair. While degenerative spine changes are often omitted from impressions if asymptomatic, the surgical history is a significant positive finding that should be acknowledged or at least not ignored if the impression claims to summarize the study.",
+      "evidence": "Findings: 'heart size is normal status post sternotomy... incidental note is of previous left rotator repair.' Impression: 'lungs without focal consolidation.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains minor grammatical errors and non-standard phrasing ('incidental note is of', lowercase 'heart'), which slightly detracts from professional polish, though the meaning remains clear.",
+      "evidence": "'heart size is normal status post sternotomy. Degenerative changes in the thoracic spine. incidental note is of previous left rotator repair.'"
+    }
+  ]
+}

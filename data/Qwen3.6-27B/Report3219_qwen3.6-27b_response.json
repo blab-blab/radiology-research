@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the standard structure where Findings detail observations and Impression summarizes them.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a fundamental contradiction between the empty Findings section and the detailed Impression. The Impression contains specific diagnostic conclusions (e.g., 'mild aortic ectasia', 'hyperinflated lungs') that have no corresponding descriptive evidence in the Findings section, violating the requirement that the Impression follows directly from the Findings.",
+      "evidence": "Findings: nan ... Impression: Heart size within normal limits, mild aortic ectasia/tortuosity..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies potentially significant findings such as 'left perihilar and bibasilar opacities' (which could represent infection or other pathology despite the suggestion of atelectasis) and 'Right upper abdominal coiled artifacts, question prior embolization procedure'. No clinical correlation, comparison with prior studies, or follow-up recommendations are provided for these uncertain or actionable findings.",
+      "evidence": "left perihilar and bibasilar opacities which may be compatible with subsegmental atelectasis or scarring... Right upper abdominal coiled artifacts, question prior embolization procedure."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses uncertain language ('may be compatible', 'question') for findings that require clarification but fails to provide the necessary context or recommendation to resolve this uncertainty. Without Findings to support the degree of certainty, the hedging in the Impression is uncalibrated and unsupported.",
+      "evidence": "opacities which may be compatible with subsegmental atelectasis... question prior embolization procedure"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report is confusing because it presents a full diagnostic impression without the supporting narrative findings. The abrupt transition from 'nan' to a complex list of findings in the Impression section creates ambiguity about what was actually observed versus what is being inferred.",
+      "evidence": "Findings: nan\nImpression: Heart size within normal limits..."
+    }
+  ]
+}

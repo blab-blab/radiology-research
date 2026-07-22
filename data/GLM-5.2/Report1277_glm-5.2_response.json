@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section. The observation regarding the right middle lobe collapse is not mentioned at all in the Impression.",
+      "evidence": "Findings: \"right middle lobe collapse appears less distinct than on prior study.\" Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor capitalization error at the beginning of a sentence.",
+      "evidence": "Findings: \"...lobar air space consolidation. right middle lobe collapse appears...\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of right middle lobe collapse changing in appearance compared to a prior study warrants at least a general recommendation for clinical correlation or comparison with prior imaging, but none is provided.",
+      "evidence": "Findings: \"right middle lobe collapse appears less distinct than on prior study.\" Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrasing of the finding is slightly awkward and does not clearly convey whether the collapse is improving, worsening, or simply less visible. This slight ambiguity in hedge calibration makes the clinical significance uncertain.",
+      "evidence": "Findings: \"right middle lobe collapse appears less distinct than on prior study.\""
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section, specifically the moderate degenerative changes of the thoracic spine and the redemonstrated calcified left perihilar granuloma. While these may be incidental, omitting them entirely from the summary when they are explicitly noted as findings reduces completeness.",
+      "evidence": "Findings: 'Moderate degenerative changes of the thoracic spine. Calcified left perihilar granuloma redemonstrated.' Impression: [Does not mention spine or granuloma]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language in the Impression is grammatically broken and ambiguous. The phrase 'chest if warranted clinically' is a sentence fragment that lacks a verb (e.g., 'CT chest' or 'clinical correlation'). It is unclear what action is being recommended.",
+      "evidence": "Impression: '...pneumonitis or fibrosis. chest if warranted clinically given recent onset of dyspnea.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'Mild increased lung markings due to chronic changes,' implying a stable, non-acute process. The Impression introduces new differential diagnoses ('edema', 'pneumonitis') and attributes them to 'recent onset of dyspnea' which is not mentioned in the Findings. This creates a disconnect between the observed imaging features (chronic) and the proposed acute clinical context.",
+      "evidence": "Findings: 'Mild increased lung markings due to chronic changes.' Impression: 'This could be due to edema superimposed on emphysema or pneumonitis... given recent onset of dyspnea.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague and syntactically incomplete. It suggests a test ('chest') without specifying the modality (CT vs X-ray) or providing clear instructions. It relies on external clinical context ('recent onset of dyspnea') not established in the report itself to justify the recommendation.",
+      "evidence": "Impression: 'chest if warranted clinically given recent onset of dyspnea.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression hedges significantly ('could be due to...') regarding findings described as 'chronic' in the Findings. While differential diagnosis is appropriate, the lack of clarity on whether these are new or old changes makes the uncertainty handling confusing rather than calibrated.",
+      "evidence": "Findings: 'due to chronic changes.' Impression: 'This could be due to edema... or pneumonitis...'"
+    }
+  ]
+}

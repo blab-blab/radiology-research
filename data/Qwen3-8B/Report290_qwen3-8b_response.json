@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of the screw in the right shoulder, which is a clinically relevant finding that may require follow-up or clarification.",
+      "evidence": "Findings: 'There is a screw in the right shoulder.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'of uncertain significance' is unnecessarily vague and could be more precise, potentially leading to confusion about the clinical relevance of the surgical clips.",
+      "evidence": "Impression: '...surgical clips seen overlying the upper thorax bilaterally and the lower cervical region of uncertain significance.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the surgical clips or the screw, which are both potentially clinically relevant findings that may require further evaluation or follow-up.",
+      "evidence": "Impression: '1. No active disease. 2. There are numerous small surgical clips seen overlying the upper thorax bilaterally and the lower cervical region of uncertain significance.'"
+    }
+  ]
+}

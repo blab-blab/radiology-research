@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains 'nan' (not a number/null value), meaning there is no separate Findings section. The Findings and Impression cannot be meaningfully separated, and the structure fails to distinguish the descriptive radiographic observations from the concluding summary.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Three total images' is slightly non-standard and awkwardly phrased for a radiology report, though it is understandable in the context of a limited study.",
+      "evidence": "Three total images."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For an ectatic ascending aorta without prior comparisons, a generic recommendation for follow-up imaging to establish stability is warranted, but none is provided. However, the explicit mention that comparisons are unavailable appropriately flags the limitation.",
+      "evidence": "Tortuous aorta including mildly ectatic appearing ascending aorta. No comparisons are available to evaluate stability."
+    }
+  ]
+}

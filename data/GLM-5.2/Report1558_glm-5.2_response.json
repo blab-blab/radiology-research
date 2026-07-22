@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Low lung volumes', which is a clinically relevant detail that can help correlate with patient respiratory status or underlying pathology.",
+      "evidence": "Findings: \"Low lung volumes.\" vs Impression: \"1. No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a significant grammatical/typographical error in the Findings. The phrase 'Lungs are clear airspace disease' is missing a preposition (e.g., 'clear of'). Additionally, the fragment 'are grossly intact.' is left dangling at the end of the sentence without a subject, creating confusion.",
+      "evidence": "\"Lungs are clear airspace disease. Negative for pneumothorax or pleural effusion. are grossly intact.\""
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the stable dextroscoliosis and the tracheostomy tube mentioned in the Findings. While scoliosis is a chronic finding, the presence of a tracheostomy tube is clinically relevant and should be acknowledged.",
+      "evidence": "Stable dextroscoliosis of the lower thoracic spine... The tracheostomy tube is in unchanged position."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatically incomplete sentence ('limited evaluation of the spinal').",
+      "evidence": "limited evaluation of the spinal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the opacities as 'increased', while the Impression describes them as 'slightly increased', representing a minor inconsistency in severity.",
+      "evidence": "Findings: \"increased perihilar opacities\" vs Impression: \"slightly increased perihilar opacities\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression concludes the opacities are due to an infectious etiology but provides no recommendation for clinical correlation or follow-up imaging to confirm this suspected diagnosis.",
+      "evidence": "infectious etiology."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression states 'infectious etiology' with false certainty. Increased perihilar opacities in the setting of low lung volumes are frequently due to atelectasis or fluid overload; asserting an infectious etiology without a hedge (e.g., 'possibly infectious') is inappropriate.",
+      "evidence": "infectious etiology."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary but clinically relevant findings mentioned in the Findings, specifically the moderate degenerative changes of the thoracic spine and the right upper quadrant postsurgical clips.",
+      "evidence": "There are moderate degenerative changes in the thoracic spine. There are postsurgical clips in the right upper quadrant."
+    }
+  ]
+}

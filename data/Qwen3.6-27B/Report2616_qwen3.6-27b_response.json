@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant grammatical errors and typos that render the language confusing and unprofessional. Specifically, 'There is an the right base /fluid level' is incoherent due to the extra article and slash notation.",
+      "evidence": "There is an the right base /fluid level."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression repeats the confusing phrasing from the Findings ('Right base /fluid level') rather than clarifying it, failing to provide a clear summary.",
+      "evidence": "2. Right base /fluid level."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'Does not appear to be a hydropneumothorax or empyema' while simultaneously stating 'Cannot exclude a right lower lobe cavity.' A cavity with an air-fluid level is often associated with abscess/empyema. While not a direct contradiction, the simultaneous exclusion of empyema and inability to exclude a cavitary lesion (which could be an abscess) creates clinical ambiguity regarding the nature of the fluid/air interface.",
+      "evidence": "Cannot exclude a right lower lobe cavity... Does not appear to be a hydropneumothorax or empyema."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'Correlation scan recommended' is vague. It does not specify the modality (e.g., CT chest) or the urgency, which is critical for a finding that could represent a cavity/abscess vs. hernia.",
+      "evidence": "Correlation scan recommended."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive negative language ('Does not appear to be... empyema') for a finding that is described as uncertain in the same sentence ('Cannot exclude a right lower lobe cavity'). This under-hedges the certainty of excluding serious pathology like an abscess/empyema when the imaging features (air-fluid level) are inherently ambiguous on plain film.",
+      "evidence": "Does not appear to be a hydropneumothorax or empyema."
+    }
+  ]
+}

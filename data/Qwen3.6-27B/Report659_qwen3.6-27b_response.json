@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant incidental findings present in the Findings. Specifically, 'Moderate degenerative disc disease' and 'Tortuous aorta' are not mentioned. While these may be chronic/incidental, omitting them entirely from the summary can lead to missed clinical context or patient confusion if they were known issues. The Impression focuses solely on acute cardiopulmonary status, failing to reflect the full scope of reported observations.",
+      "evidence": "Findings: 'Tortuous aorta... Moderate degenerative disc disease in the midthoracic spine.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad summary in the Impression. The Findings explicitly note 'Tortuous aorta' and 'Moderate degenerative disc disease', which are positive findings. The Impression states 'No acute cardiopulmonary findings'. While technically true that these are not *acute*, the phrasing creates a slight disconnect where the reader might assume the report is entirely normal/negative, whereas it actually contains specific chronic abnormalities. This is a minor wording inconsistency (3) rather than a contradiction (1), as the clinical takeaway (no emergency) is preserved.",
+      "evidence": "Findings: 'Tortuous aorta... Moderate degenerative disc disease' vs Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

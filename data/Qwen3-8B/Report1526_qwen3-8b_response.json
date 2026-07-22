@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of motion artifact, which could affect diagnostic accuracy and should be addressed in the Impression.",
+      "evidence": "Findings: ... There is motion artifact on the lateral radiograph."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or further imaging for the motion artifact, which could impact diagnostic confidence and requires clarification or additional imaging.",
+      "evidence": "Impression: 1. No acute cardiopulmonary findings."
+    }
+  ]
+}

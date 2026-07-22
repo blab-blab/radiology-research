@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings section, specifically the 'tortuous calcified aorta', 'scattered granulomas', and 'kyphotic degenerated osteopenic thoracic spine'. While routine negatives can be condensed, chronic structural abnormalities like aortic calcification and spinal degeneration/osteopenia are distinct clinical entities that should be acknowledged or summarized in the impression to ensure complete communication of the patient's status.",
+      "evidence": "Findings: 'Tortuous calcified aorta. Scattered granulomas... Kyphotic degenerated osteopenic thoracic spine.' Impression: 'Probable posterior recess effusions with mild basilar atelectasis. No lobar pneumonia.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant typographical errors and non-standard phrasing that create ambiguity. 'post your recess' is likely a typo for 'posterior recess', but as written, it is confusing. Additionally, 'Kyphotic degenerated osteopenic thoracic spine' is grammatically awkward and unclear (likely meaning 'kyphosis with degenerative changes and osteopenia').",
+      "evidence": "'Probable post your recess effusions.' 'Kyphotic degenerated osteopenic thoracic spine.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces 'mild basilar atelectasis' which is not explicitly stated in the Findings section. While this may be an interpretation of the effusions or lung bases, it is a new finding added to the summary without being described in the detailed findings, creating a minor disconnect.",
+      "evidence": "Findings do not mention atelectasis; Impression states: 'Probable posterior recess effusions with mild basilar atelectasis.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section, specifically the status of the cardiac device (stable position), the normal heart size, and the presence of aortic calcification. While routine negatives are condensed appropriately, positive incidental findings like aortic calcification and device status are often included for completeness or baseline establishment.",
+      "evidence": "Findings mention 'Left-sided dual- cardiac in stable position', 'heart is of normal size', and 'Calcification of the thoracic aorta'. Impression only lists device position and atelectasis."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant grammatical errors and typos that create ambiguity. 'Left-sided dual- cardiac' is missing a noun (likely 'pacemaker' or 'defibrillator'). 'Interval decrease and left basilar opacity' is syntactically broken; it likely means 'decrease in left basilar opacity'. These errors make the report difficult to read and interpret quickly.",
+      "evidence": "'Left-sided dual- cardiac in stable position.' and 'Interval decrease and left basilar opacity.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology. The Findings describe 'opacities' (which can imply pneumonia, edema, or atelectasis), while the Impression definitively labels them as 'atelectasis'. While this is a common interpretive step, the shift from descriptive ('opacity') to diagnostic ('atelectasis') without explicit reasoning in the findings section creates a slight disconnect, though it does not fundamentally contradict the clinical picture.",
+      "evidence": "Findings: 'Increase in opacities in the right lung base.' Impression: 'Increase in right ... basilar atelectasis.'"
+    }
+  ]
+}

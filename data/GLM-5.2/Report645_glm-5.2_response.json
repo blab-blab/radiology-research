@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While 'No acute cardiopulmonary abnormality' appropriately summarizes the acute negatives, it entirely leaves out the chronic/incidental finding of degenerative spine changes mentioned in the Findings.",
+      "evidence": "Findings: \"Degenerative changes of the spine.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error/wordiness in the Findings section.",
+      "evidence": "\"Heart size and mediastinal contours appear normal limits.\""
+    }
+  ]
+}

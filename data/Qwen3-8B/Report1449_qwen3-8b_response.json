@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings such as the suspected pericardial effusion and the degenerative changes of the thoracic spine, which are explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'pericardial effusion is suspected', 'degenerative changes of the thoracic spine'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, particularly in the description of the cardiac silhouette and the hemidiaphragm eventration.",
+      "evidence": "Findings: 'cardiac silhouette is enlarged with no comparison studies. Findings are accentuated by low lung volumes and eventration of the anterior right hemidiaphragm'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression uses 'less pericardial effusion' which is inconsistent with the Findings that state 'pericardial effusion is suspected', creating ambiguity about the severity and certainty of the finding.",
+      "evidence": "Impression: 'Suspected cardiomegaly, less pericardial effusion'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the suspected pericardial effusion and cardiomegaly, which are clinically significant findings that may require further imaging or clinical correlation.",
+      "evidence": "Impression: 'Prior comparison studies would be helpful' — this is too vague and does not address the suspected pericardial effusion or cardiomegaly."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'suspected' for pericardial effusion is appropriate, but the phrase 'less pericardial effusion' introduces unnecessary ambiguity and may mislead the reader about the severity of the finding.",
+      "evidence": "Impression: 'Suspected cardiomegaly, less pericardial effusion'"
+    }
+  ]
+}

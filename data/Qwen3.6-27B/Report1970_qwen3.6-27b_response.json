@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section, specifically the 'Right base calcified granuloma' and 'Stable right infrahilar nodular density'. While routine negatives (consolidation, effusion) can be condensed, specific incidental or stable findings like nodules/granulomas are distinct entities that should be acknowledged or summarized to ensure complete clinical picture transfer.",
+      "evidence": "Findings: 'Right base calcified granuloma. Stable right infrahilar nodular density...' Impression: 'Borderline cardiomegaly without heart failure.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'Stable right infrahilar nodular density' but provides no recommendation regarding its management (e.g., continued surveillance, comparison with prior studies). For any pulmonary nodule or density, even if described as stable, standard practice requires explicit confirmation of stability via comparison or a statement that no further workup is needed based on that stability. The complete absence of guidance for this finding is a significant omission.",
+      "evidence": "Findings: 'Stable right infrahilar nodular density (lateral view).' Impression: [No mention of nodule or follow-up]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight discrepancy in terminology and scope. The Findings describe 'Apparent cardiomegaly... accentuated by low lung volumes', implying the enlargement may be artifactual/positional. The Impression states 'Borderline cardiomegaly without heart failure'. While not a direct contradiction, the Impression asserts a diagnosis ('without heart failure') that is not explicitly supported by the Findings (which only note volume status and lack of acute pulmonary disease). Additionally, the shift from 'Apparent' to 'Borderline' changes the certainty level slightly.",
+      "evidence": "Findings: 'Apparent cardiomegaly at partially accentuated by low lung volumes.' Impression: 'Borderline cardiomegaly without heart failure.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('without heart failure') to rule out a clinical condition that cannot be definitively excluded on a plain radiograph alone, especially when the Findings attribute the cardiomegaly to low lung volumes. A more appropriate hedge would be 'no radiographic signs of acute heart failure' or similar, rather than a categorical exclusion.",
+      "evidence": "Impression: 'Borderline cardiomegaly without heart failure.'"
+    }
+  ]
+}

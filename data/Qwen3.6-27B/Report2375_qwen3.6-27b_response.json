@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary findings' but omits the specific finding of 'healed granulomatous disease' mentioned in the Findings. While this is a chronic/incidental finding, it is a distinct positive observation that distinguishes this study from a completely normal one. Omitting it entirely reduces the completeness of the summary compared to a report that would note 'No acute cardiopulmonary process; incidental healed granulomatous disease.'",
+      "evidence": "Findings: 'There is evidence of healed granulomatous disease in the right hemithorax.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly identify a positive finding ('evidence of healed granulomatous disease'), whereas the Impression uses a blanket negative statement ('No acute cardiopulmonary findings'). While 'acute' technically excludes chronic changes, the phrasing creates a slight disconnect where the Impression implies a completely unremarkable study, ignoring the documented chronic abnormality.",
+      "evidence": "Findings: 'There is evidence of healed granulomatous disease...' vs Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

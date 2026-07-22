@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding. A 6 mm calcified granuloma is a specific, actionable finding that should be explicitly mentioned in the Impression to ensure it is not overlooked, rather than being broadly subsumed under a general negative statement.",
+      "evidence": "Findings: \"There is a 6 mm calcified granuloma at the medial right lung base.\" Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's blanket statement does not naturally encompass the specific positive finding detailed in the Findings, creating a slight disconnect between the two sections.",
+      "evidence": "Findings: \"6 mm calcified granuloma\" vs Impression: \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

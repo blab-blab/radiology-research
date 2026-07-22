@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of a 'minimal sclerotic change overlying the midthoracic spine' from the Findings, which is a clinically relevant finding that requires further evaluation.",
+      "evidence": "Findings: 'There is minimal sclerotic change overlying the midthoracic spine the lateral view.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily vague and wordy, such as 'vague increased sclerotic focus' and 'Although this may be artifact or a pulmonary density', which could slow clinical interpretation.",
+      "evidence": "Impression: 'Vague increased sclerotic focus overlying the posterior spine on lateral, from prior study. Although this may be artifact or a pulmonary density, a sclerotic focus within the thoracic cannot be excluded.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a bone scan is appropriate, but the phrasing is somewhat vague and lacks specificity about the urgency or timing of the follow-up.",
+      "evidence": "Impression: 'Bone scan would be helpful to evaluate for metastatic disease to the bone.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'vague increased sclerotic focus' and 'cannot be excluded' introduces unnecessary hedging that may not be warranted for a finding that is not clearly uncertain.",
+      "evidence": "Impression: 'Vague increased sclerotic focus... a sclerotic focus within the thoracic cannot be excluded.'"
+    }
+  ]
+}

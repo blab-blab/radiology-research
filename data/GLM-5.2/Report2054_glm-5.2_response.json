@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects the detailed observations. The Findings and Impression cannot be meaningfully separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The final sentence of the Impression is abruptly truncated, leaving the comparison reference incomplete.",
+      "evidence": "compared with the image from."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies potential infection or atypical pulmonary edema but fails to recommend any specific next steps, such as clinical correlation, laboratory workup, or follow-up imaging, which would be warranted for these findings.",
+      "evidence": "may be compatible with infection, differential diagnosis includes atypical pulmonary edema, inflammation."
+    }
+  ]
+}

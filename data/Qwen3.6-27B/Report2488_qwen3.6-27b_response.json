@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks a proper descriptive body.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is incoherent and contains severe grammatical errors, missing words, and nonsensical phrases that prevent clear clinical interpretation.",
+      "evidence": "It is unchanged compared to a for the abdomen CT scan from. The 40% of the nodule is on the upper portion of the film."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The report claims comparison to an 'abdomen CT scan' but describes lung findings (granuloma, hilar lymph). An abdominal CT typically does not cover the mid-lung or upper lung zones adequately for such comparisons, creating a logical contradiction regarding the scope of the prior study.",
+      "evidence": "2 cm calcified granuloma in the right midlung... unchanged compared to a for the abdomen CT scan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the incoherent nature of the report, no appropriate next steps or clinical implications can be derived. The statement about '40% of the nodule' is unclear and offers no actionable guidance.",
+      "evidence": "The 40% of the nodule is on the upper portion of the film."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents definitive statements ('Heart size is normal', 'No other nodules') without supporting findings text, and includes confusing, uncalibrated language regarding the nodule's position/size that introduces ambiguity rather than resolving it.",
+      "evidence": "The 40% of the nodule is on the upper portion of the film."
+    }
+  ]
+}

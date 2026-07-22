@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant grammatical errors and typos that hinder readability and professional presentation. Specifically, 'There are mild degenerative changes and thoracic spine' is missing a preposition (likely 'of'), and 'The of lateral view and limits evaluation' is incoherent.",
+      "evidence": "\"There are mild degenerative changes and thoracic spine.\" ... \"The of lateral view and limits evaluation for an effusion or the patellofemoral joint space.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the severity grading of the left knee osteoarthritis between the Findings and the Impression. The Findings describe 'joint space loss most prominent in the medial compartment' (which typically implies moderate or variable severity, certainly not explicitly severe without further qualification), whereas the Impression escalates this to 'Severe medial compartment degenerative changes.' This escalation is unsupported by the specific descriptive language in the findings.",
+      "evidence": "Findings: \"Left knee: There is joint space loss most prominent in the medial compartment.\" vs Impression: \"Left knee: Severe medial compartment degenerative changes.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to mention the limitation of evaluation for the left knee noted in the Findings ('limits evaluation for an effusion or the patellofemoral joint space'). While not a positive finding, omitting a stated technical limitation can be clinically relevant if the patient has symptoms related to those specific structures.",
+      "evidence": "Findings: \"...limits evaluation for an effusion or the patellofemoral joint space.\" Impression: [Omitted]"
+    }
+  ]
+}

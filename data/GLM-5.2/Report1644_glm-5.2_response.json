@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary but clinically relevant positive findings mentioned in the Findings, specifically the calcified lymph nodes and spinal degenerative changes.",
+      "evidence": "Calcified lymph are present. Degenerative changes are present in the spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Calcified lymph' is missing the word 'nodes', making it slightly non-standard phrasing.",
+      "evidence": "Calcified lymph are present."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No evidence of active disease', which slightly contradicts the presence of degenerative changes in the spine, which are a chronic but active disease process.",
+      "evidence": "Degenerative changes are present in the spine. ... No evidence of active disease."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'right basilar airspace disease is unchanged' and does not explicitly address the clinical significance of 'stable cardiomegaly' or 'improved aeration in the left lung base'.",
+      "evidence": "'Right basilar airspace disease is unchanged.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the 'right basilar airspace disease' and 'stable cardiomegaly', which may require clinical correlation or further imaging.",
+      "evidence": "'Right basilar airspace disease is unchanged.'"
+    }
+  ]
+}

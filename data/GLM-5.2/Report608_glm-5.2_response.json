@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While the old healed rib fracture is not an acute issue, it is a distinct positive finding that should be reflected in the Impression to fully summarize the radiological observations.",
+      "evidence": "Findings: \"There is an old healed fracture through the right 8th rib.\" Impression: \"1. No acute cardiopulmonary disease.\""
+    }
+  ]
+}

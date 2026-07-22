@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No evidence of active disease') is a broad summary that subsumes the negative findings but fails to explicitly mention the positive incidental finding of 'degenerative changes in the spine' or the borderline cardiac size. While these are often non-acute, omitting them entirely from the impression when they are explicitly listed in the findings makes the impression less complete than ideal, as it does not reflect *everything* raised in the findings.",
+      "evidence": "Findings: 'Degenerative changes are present in the spine.' Impression: '1. No evidence of active disease.'"
+    }
+  ]
+}

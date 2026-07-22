@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (elevation of the left hemidiaphragm) and fails to clearly distinguish between findings and impression.",
+      "evidence": "Findings: 'There is elevation of the left hemidiaphragm.' Impression: '1. No active cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, particularly in the description of the left humeral head position.",
+      "evidence": "Impression: 'Left humeral head is positioned anterior and inferior to the glenoid, concerning for anterior shoulder subluxation.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'This is related to the muscular dystrophy and decreased shoulder muscles support' introduces a causal relationship not clearly supported by the findings.",
+      "evidence": "Impression: 'This is related to the muscular dystrophy and decreased shoulder muscles support.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the concerning finding of anterior shoulder subluxation.",
+      "evidence": "Impression: '2. Left humeral head is positioned anterior and inferior to the glenoid, concerning for anterior shoulder subluxation.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'concerning for' is appropriately hedged for an uncertain finding, but the phrase 'related to the muscular dystrophy' introduces an assumption not supported by the findings.",
+      "evidence": "Impression: 'This is related to the muscular dystrophy and decreased shoulder muscles support.'"
+    }
+  ]
+}

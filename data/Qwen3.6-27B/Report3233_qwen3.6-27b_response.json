@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the main pathology (emphysema) and correctly states no acute findings, but it omits specific mention of the 'minimal scarring or atelectasis' noted in the Findings. While this is a minor chronic/incidental finding often subsumed under general statements, its explicit omission makes the summary slightly less precise than ideal for a score of 4.",
+      "evidence": "Findings: 'There is minimal scarring or atelectasis in the left lung base.' Impression: 'Chronic changes of emphysema. No acute findings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Coarsened interstitial testes' contains a significant typo ('testes' instead of 'textures' or 'patterns'). This is confusing and unprofessional language that risks misreading, although the context ('compatible with emphysema') clarifies the intent.",
+      "evidence": "Findings: 'Coarsened interstitial testes appear chronic...'"
+    }
+  ]
+}

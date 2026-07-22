@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'left base opacity' which is clinically significant and should be addressed in the summary.",
+      "evidence": "Findings: 'There is a left base opacity.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for further evaluation of the left base opacity, which is an abnormal finding that may require follow-up.",
+      "evidence": "Impression: '1. Left base airspace disease. 2. Left venous catheter with tip in the right atrium.'"
+    }
+  ]
+}

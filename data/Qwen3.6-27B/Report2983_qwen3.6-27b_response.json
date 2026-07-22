@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific chronic findings (right lower lobe scarring and granulomas) identified in the Findings. While these are not acute, they are clinically significant historical markers that should be acknowledged or summarized (e.g., 'chronic changes') rather than ignored entirely under a blanket 'no acute abnormalities' statement.",
+      "evidence": "Findings: 'There is right lower lobe scarring... Granulomas present.' Impression: '1. No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormalities,' which directly contradicts the Findings that explicitly identify 'right lower lobe scarring' and 'granulomas.' While these are not *acute*, they are *abnormalities*. Stating there are no abnormalities is factually incorrect based on the provided findings; it should state there are no *acute* abnormalities while acknowledging the chronic ones, or simply list the chronic findings.",
+      "evidence": "Findings: 'There is right lower lobe scarring... Granulomas present.' Impression: '1. No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

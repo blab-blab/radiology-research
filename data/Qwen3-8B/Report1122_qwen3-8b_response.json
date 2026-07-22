@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the thoracic spine appearance, which is mentioned in the Findings but not reflected in the Impression.",
+      "evidence": "Findings: 'The thoracic spine appears intact.' Impression: '1. No acute intrathoracic abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for a finding that, while not clearly abnormal, could warrant further evaluation (e.g., follow-up imaging or clinical correlation).",
+      "evidence": "Impression: '1. No acute intrathoracic abnormality.'"
+    }
+  ]
+}

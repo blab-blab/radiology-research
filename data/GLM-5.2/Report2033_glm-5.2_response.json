@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, but clinically relevant, positive findings mentioned in the Findings. Specifically, the mild tortuosity of the descending thoracic aorta and the mild degenerative endplate changes are not reflected at all.",
+      "evidence": "Impression: No acute cardiopulmonary findings."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute cardiopulmonary findings, which is consistent with the Findings, but it completely ignores the documented aortic tortuosity. While 'acute' excludes chronic degenerative changes, failing to mention the aortic finding in the summary creates a slight disconnect between the detailed Findings and the final conclusion.",
+      "evidence": "There is mild tortuosity of the descending thoracic aorta... Impression: No acute cardiopulmonary findings."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding present in the Findings. The Findings explicitly identify 'Left lower lobe density representing atelectasis,' but the Impression only states 'No focal lung consolidation.' While atelectasis is distinct from consolidation, it is an abnormality that should be reflected in the summary to ensure the clinician is aware of the lung status. Omitting it entirely creates a gap where the report implies normal lungs when there is actually atelectasis.",
+      "evidence": "Findings: 'Left lower lobe density representing atelectasis.' Impression: 'No focal lung consolidation.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the summary Impression. The Findings describe a specific abnormality (atelectasis), while the Impression focuses solely on the absence of consolidation. While not a direct contradiction (one can have atelectasis without consolidation), the Impression fails to capture the positive finding described in the body, leading to an incomplete picture of the patient's status.",
+      "evidence": "Findings mention 'Left lower lobe density representing atelectasis' while Impression only notes absence of consolidation."
+    }
+  ]
+}

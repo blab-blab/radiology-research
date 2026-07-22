@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a tortuous and ectatic aorta. While 'No acute cardiopulmonary findings' correctly summarizes the lack of pneumonia, effusion, or pneumothorax, it fails to reflect the chronic but clinically relevant vascular abnormality identified in the Findings. A complete impression should acknowledge this incidental/chronic finding rather than implying total normalcy.",
+      "evidence": "Findings: 'The aorta is tortuous and ectatic.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad summary in the Impression. The Findings explicitly note an abnormality (ectatic aorta), while the Impression states 'No acute cardiopulmonary findings,' which, while technically true regarding acuity, creates a slight disconnect by not acknowledging the presence of non-acute pathology described earlier.",
+      "evidence": "Findings: 'The aorta is tortuous and ectatic.' Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

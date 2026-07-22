@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is slightly wordy and non-standard ('Considering technical factors heart size within normal limits'), which could be more concise (e.g., 'Heart size is normal, accounting for low lung volumes'). The Impression lists differential diagnoses explicitly rather than summarizing the likely benign nature first, adding slight verbosity.",
+      "evidence": "Considering technical factors heart size within normal limits."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'Clinical correlation is recommended' is generic. While appropriate for an equivocal finding like interstitial markings that could be edema vs. infection, a more specific suggestion (e.g., 'correlate with clinical signs of heart failure or infection') would be higher quality. However, it is not unreasonable, so it scores a 3 rather than lower.",
+      "evidence": "Clinical correlation is recommended."
+    }
+  ]
+}

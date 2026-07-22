@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('Negative for acute abnormality') omits specific chronic/incidental findings mentioned in the Findings (calcified granulomas, old clavicle fracture). While these are not acute, a score of 4 requires that clinically significant or notable findings be reflected. Omitting them entirely makes the report less complete than ideal, as the reader must look back at the findings to know these stable conditions exist. However, it is not a 1 because 'acute abnormality' is correctly addressed.",
+      "evidence": "Findings: 'Calcified left hilar lymph /granulomas... Old fracture, right mid clavicle.' Impression: 'Negative for acute abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly list positive observations (granulomas, old fracture), while the Impression states 'Negative for acute abnormality.' While clinically consistent in that these are not acute, the phrasing 'Negative' can sometimes imply a completely normal study to a hurried reader, whereas the findings were not entirely negative. A more precise impression would be 'No acute cardiopulmonary process. Incidental note of calcified granulomas and old clavicle fracture.'",
+      "evidence": "Findings: 'Calcified left hilar lymph /granulomas... Old fracture...' vs Impression: 'Negative for acute abnormality.'"
+    }
+  ]
+}

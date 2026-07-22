@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' which effectively summarizes the negative findings and the minimal scarring (chronic). However, it omits the finding of 'dextrocurvature within the spine'. While this is an incidental musculoskeletal finding and not strictly cardiopulmonary, a score of 4 requires that *every* clinically significant finding be reflected. Omitting a structural spinal abnormality entirely from the summary, even if deemed non-urgent, means the Impression is not a complete reflection of the Findings section. It is a 3 because the main clinical question (acute cardiopulmonary disease) is answered correctly, but a secondary finding is buried/omitted rather than just condensed.",
+      "evidence": "Findings: 'There is dextrocurvature within the spine.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

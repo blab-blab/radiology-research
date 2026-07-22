@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a calcified granuloma. While often benign, noting it as 'unchanged' is clinically relevant for stability and should be reflected in the summary to confirm no new pathology, especially since 'hyperexpanded lungs' is the only item listed.",
+      "evidence": "Findings: 'There is a small right lower lobe calcified granuloma that is unchanged from prior examinations.' Impression: '1. Hyperexpanded lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression lists only one finding ('Hyperexpanded lungs') while the Findings section describes multiple distinct observations (normal heart, clear lungs, stable granuloma, no acute bone issues). While negatives can be condensed, omitting the explicit mention of the stable nodule/granuloma creates a slight disconnect where the reader might wonder if it was missed or deemed irrelevant without context.",
+      "evidence": "Findings describe 'calcified granuloma... unchanged'. Impression does not mention it."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings raised in the Findings, specifically the elevated right hemidiaphragm and the questionable dilation of the pulmonary arteries.",
+      "evidence": "Findings: \"There is questionable dilation of the pulmonary arteries. ... Elevated right hemidiaphragm.\" Impression: \"1. Marked cardiomegaly. 2. Low lung volumes.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An equivocal finding ('questionable dilation of the pulmonary arteries') is dropped from the Impression without any recommendation for clinical correlation or comparison to prior imaging to resolve the uncertainty.",
+      "evidence": "Findings: \"There is questionable dilation of the pulmonary arteries.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'questionable' is slightly non-standard and less precise than typical radiology terminology (e.g., 'possible', 'cannot exclude', or 'may represent'), though it does not severely impact clinical interpretation.",
+      "evidence": "Findings: \"There is questionable dilation of the pulmonary arteries.\""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of calcific aortic disease, which is a clinically significant abnormality that may require further evaluation.",
+      "evidence": "Findings: 'Calcific aortic disease is present.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and repetitive, particularly in the chest section, which could slow clinical interpretation.",
+      "evidence": "Impression: '1. Chest. No change right upper lobe scar. No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the calcific aortic disease, which is a significant finding that may require further evaluation.",
+      "evidence": "Findings: 'Calcific aortic disease is present.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No change right upper lobe scar' is unnecessarily wordy and could be simplified to 'No acute change in right upper lobe scar' for clarity.",
+      "evidence": "Impression: '1. Chest. No change right upper lobe scar. No acute disease.'"
+    }
+  ]
+}

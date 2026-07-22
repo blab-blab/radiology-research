@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'stable enlargement of the heart' (cardiomegaly). While routine negatives are correctly condensed, a known or stable abnormality like cardiomegaly is clinically significant and should be explicitly mentioned in the impression to confirm stability or presence, rather than being subsumed under 'no acute process'.",
+      "evidence": "Findings: 'There is stable enlargement of the heart.' Impression: '1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly state there is 'stable enlargement of the heart', while the Impression states 'No acute radiographic cardiopulmonary process'. While not a direct contradiction (cardiomegaly can be chronic/non-acute), the phrasing in the impression could be misinterpreted as implying normal cardiac size if the reader does not cross-reference the findings, creating a slight disconnect between the specific positive finding and the general negative summary.",
+      "evidence": "Findings: 'stable enlargement of the heart' vs Impression: 'No acute radiographic cardiopulmonary process'"
+    }
+  ]
+}

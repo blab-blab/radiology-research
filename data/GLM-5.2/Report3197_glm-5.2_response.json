@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects all clinically significant findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression begins with the word 'Comparison,' which is a non-standard and confusing way to introduce the findings. It reads as a misplaced section header or an incomplete thought rather than a concise summary statement.",
+      "evidence": "Impression: Comparison, Bilateral calcified granulomas..."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is blank, the Impression is entirely unsupported by the preceding text in the report.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects the imaging observations. The Findings and Impression cannot be meaningfully separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'pulmonary appear normal' is missing a noun (likely 'vasculature'), resulting in a grammatical error that slightly impedes readability.",
+      "evidence": "Heart size and pulmonary appear normal"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is blank, the Impression is entirely unsupported by the preceding text.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An indeterminate finding (possible cyst, scarring, or pneumonia) is identified but no specific follow-up, clinical correlation, or further imaging is recommended.",
+      "evidence": "possibly cyst, scarring, or pneumonia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'possibly' for a differential including pneumonia is acceptable, though the broad differential (cyst vs scarring vs pneumonia) suggests a highly uncertain finding that might warrant slightly more specific hedging or description.",
+      "evidence": "possibly cyst, scarring, or pneumonia."
+    }
+  ]
+}

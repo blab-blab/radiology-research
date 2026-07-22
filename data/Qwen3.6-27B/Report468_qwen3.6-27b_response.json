@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of lung hyperexpansion (suggestive of COPD/emphysema), which is a clinically significant chronic finding mentioned in the Findings. While 'Chronic findings as discussed below' covers it broadly, specific mention of hyperinflation is often relevant for clinical management.",
+      "evidence": "Findings: 'Lungs are hyperexpanded.' Impression: '3.Chronic findings as discussed below.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Further evaluation chest should be considered' is grammatically awkward and non-standard. It lacks a preposition (e.g., 'of the chest') and uses passive, vague language ('should be considered') rather than a direct recommendation.",
+      "evidence": "Impression: 'Further evaluation chest should be considered to exclude the possibility of pulmonary malignancy.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The description of the nodule in the Findings is imprecise ('10 nodule' likely means 10mm, but units are missing), and the Impression fails to specify the size or location details provided in the findings, reducing clarity.",
+      "evidence": "Findings: 'There is a 10 nodule...' Impression: 'right apical nodule.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague ('should be considered'). For a 10mm indeterminate nodule, standard guidelines (e.g., Fleischner) suggest specific follow-up intervals or biopsy consideration. A more concrete recommendation (e.g., 'CT chest with contrast' or 'PET/CT') would be more actionable.",
+      "evidence": "Impression: 'Further evaluation chest should be considered...'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language 'exclude the possibility of pulmonary malignancy' is slightly alarmist for an indeterminate nodule without further characterization. While appropriate to flag concern, phrasing it as a definitive exclusion goal rather than characterizing the lesion's nature is slightly off-calibration.",
+      "evidence": "Impression: '...to exclude the possibility of pulmonary malignancy.'"
+    }
+  ]
+}

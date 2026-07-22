@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, non-acute findings mentioned in the Findings. While 'No acute cardiopulmonary abnormality' is an accurate summary of the acute negatives, it fails to reflect the calcified granuloma and the degenerative changes in the thoracic spine.",
+      "evidence": "Impression: No acute cardiopulmonary abnormality."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings explicitly document two non-acute abnormalities (calcified granuloma, degenerative changes), but the Impression states 'No acute cardiopulmonary abnormality', which implies a completely normal study if read in isolation without the Findings.",
+      "evidence": "Findings: Calcified granuloma right midlung... Degenerative changes in the thoracic spine. Impression: No acute cardiopulmonary abnormality."
+    }
+  ]
+}

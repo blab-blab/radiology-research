@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report uses redundant section headers ('Chest.', 'Ribs.') within the text body rather than standard formatting, and repeats the specific negative findings for ribs in the Impression which could be condensed into a general statement of no acute abnormality, though this is minor.",
+      "evidence": "Findings: 'Chest. Lungs are clear... Ribs. There are no displaced rib fractures...' Impression: 'Chest. No acute cardiopulmonary abnormality. Ribs. No displaced rib fractures...'"
+    }
+  ]
+}

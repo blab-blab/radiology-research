@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (aortic tortuosity) and does not address the degenerative disc disease in the thoracic spine, which may be relevant in the context of cardiovascular or spinal pathology.",
+      "evidence": "Findings: 'Aorta is somewhat tortuous. Degenerative disc disease is present in the thoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for abnormal findings such as cardiomegaly, pulmonary venous hypertension, and aortic tortuosity, which are potentially significant and require further evaluation.",
+      "evidence": "Impression: 'Cardiomegaly and pulmonary venous hypertension'"
+    }
+  ]
+}

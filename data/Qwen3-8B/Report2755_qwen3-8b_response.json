@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of the left shoulder rotator bone anchor, which is a clinically relevant finding that may require follow-up or clarification.",
+      "evidence": "Left shoulder rotator bone anchor noted."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Irregularity of the right fifth and sixth ribs stable since at and postsurgical/post traumatic in.' is unnecessarily wordy and ambiguous, making it difficult to interpret the exact nature of the finding.",
+      "evidence": "Irregularity of the right fifth and sixth ribs stable since at and postsurgical/post traumatic in."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report does not provide any specific next steps or recommendations for the left shoulder rotator bone anchor, which may be a clinically relevant finding.",
+      "evidence": "Left shoulder rotator bone anchor noted."
+    }
+  ]
+}

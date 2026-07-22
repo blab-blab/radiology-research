@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific laterality noted in the Findings ('right greater than left'). While 'bilateral' is stated, losing the asymmetry detail reduces clinical precision regarding the severity or distribution of the edema.",
+      "evidence": "Findings: 'Diffuse, right greater than left...'; Impression: 'Bilateral interstitial opacities'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is grammatically awkward and redundant. It lists 'central vascular congestion' and then immediately appends 'interstitial edema' without a conjunction or clear syntactic relationship, making it read like a run-on list rather than a cohesive summary.",
+      "evidence": "Impression: 'Bilateral interstitial opacities and central vascular congestion interstitial edema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies findings consistent with pulmonary edema (interstitial opacities, vascular congestion), which is a clinically significant condition often requiring management or correlation with clinical status. The Impression provides no recommendation for clinical correlation, comparison with prior studies, or follow-up, despite the abnormality.",
+      "evidence": "Impression: 'Bilateral interstitial opacities and central vascular congestion interstitial edema.' (No next steps provided)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents the findings as definitive ('interstitial edema') without acknowledging that other causes of interstitial opacities (e.g., fibrosis, atypical infection) exist, though in the context of vascular congestion, this is a reasonable clinical inference. However, the lack of any qualifier or suggestion for correlation leaves the certainty level slightly uncalibrated for a non-specific finding.",
+      "evidence": "Impression: '...interstitial edema.'"
+    }
+  ]
+}

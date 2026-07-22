@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding mentioned in the Findings. While acute negatives are correctly summarized, the calcified granuloma is a positive finding that should be reflected in the Impression.",
+      "evidence": "Findings: 'Calcified granuloma in the left midlung.' vs Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no cardiopulmonary findings, which slightly contradicts the Findings that identify a calcified granuloma in the lung. While the granuloma is not an acute process, it is technically a pulmonary finding.",
+      "evidence": "Findings: 'Calcified granuloma in the left midlung.' vs Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

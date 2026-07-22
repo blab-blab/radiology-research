@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant abnormal finding noted in the Findings. While routine negatives are appropriately condensed, the large bilateral hilar calcified granulomas are not mentioned, which could be clinically relevant depending on the patient's history.",
+      "evidence": "Findings: \"Large bilateral hilar calcified lymph /granulomas.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings explicitly identify a chronic abnormality (calcified granulomas), but the Impression states there is no cardiopulmonary abnormality at all, rather than specifying no *acute* abnormality.",
+      "evidence": "Findings: \"Large bilateral hilar calcified lymph /granulomas.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

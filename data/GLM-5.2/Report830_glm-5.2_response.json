@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains no actual findings ('nan'), making it impossible to separate the detailed observations from the summary. The Impression is forced to carry the entire burden of the report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An air collection with an air-fluid level in the pleural space postoperatively is an actionable finding (e.g., suggesting empyema, bronchopleural fistula, or abscess) that lacks any specific recommendation for clinical correlation or further imaging (such as CT).",
+      "evidence": "Air collection with air-fluid level is seen in the right medial apical region projecting into the level of thoracic inlet, within the pleural space."
+    }
+  ]
+}

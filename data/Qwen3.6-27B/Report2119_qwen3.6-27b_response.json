@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of calcified right hilar lymph node and right granuloma. While these are likely benign/chronic, they are distinct findings mentioned in the Findings section. More critically, it fails to address the clinical significance or next steps for the 1 cm nodule beyond a vague suggestion, effectively ignoring the primary diagnostic challenge presented by the new finding.",
+      "evidence": "Findings: 'There is a calcified right hilar lymph node and right granuloma.' Impression: [Does not mention these findings]"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a 1 cm pulmonary nodule is inadequate. A 1 cm nodule requires specific follow-up (e.g., CT chest with contrast or dedicated lung protocol CT) to characterize and determine malignancy risk per Fleischner Society guidelines. Suggesting 'imaging correlation with abdomen study' is clinically inappropriate as an abdominal study does not adequately evaluate a lung base nodule seen only on lateral view, nor does it replace the need for thoracic imaging.",
+      "evidence": "Impression: 'Consider imaging correlation with abdomen study, if available.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in laterality. The Findings specify the nodule is in 'one of the lung bases' (unspecified side), while the Impression repeats 'lung base' without specifying which side, despite the lateral view limitation making side determination difficult but still requiring acknowledgment of the uncertainty or attempt at localization if possible. More importantly, the Impression ignores the benign findings (granuloma) present in the Findings, creating an incomplete picture.",
+      "evidence": "Findings: '1 cm nodule within one of the lung bases' vs Impression: '1 cm nodule within the lung base'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses confident language ('There is a 1 cm nodule') for a finding that is technically uncertain due to being seen only on one view (lateral). It should hedge more regarding the true nature/size/location until confirmed by orthogonal views or CT, rather than stating it as a definitive fact without qualification.",
+      "evidence": "Findings: 'There is a 1 cm nodule... seen only on the lateral view.'"
+    }
+  ]
+}

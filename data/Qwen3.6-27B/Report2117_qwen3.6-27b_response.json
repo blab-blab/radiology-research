@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the main clinical question (no disease progression) but omits specific stable findings mentioned in the Findings section, such as the elevation of the left hemidiaphragm and minimal spondylosis. While these are chronic/stable, a score of 4 requires every clinically significant finding to be reflected; omitting the diaphragmatic elevation entirely from the summary is slightly less precise than ideal, though not dangerous.",
+      "evidence": "Findings: 'Stable elevation of left hemidiaphragm... Minimal spondylosis'. Impression: 'Stable appearance of chest without active process evident...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant non-clinical padding and unprofessional phrasing at the end of the Impression. The sentence 'If one would like to discuss this case further, please. at. Thanks.' is grammatically broken ('please. at.') and adds no clinical value, violating the principle of concision.",
+      "evidence": "Impression: '...without evidence of progression of disease in patient with history of Hodgkin's lymphoma. If one would like to discuss this case further, please. at. Thanks.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (the right clavicle fracture) that was explicitly identified in the Findings.",
+      "evidence": "Findings: \"Displaced fracture of the mid one-third of the right clavicle.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression references a 'previously identified small right pneumothorax' which is not mentioned anywhere in the Findings, making it unsupported by the current report text.",
+      "evidence": "Impression: \"Previously identified small right pneumothorax is not visualized on today's exam.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A displaced fracture is an actionable finding but lacks any recommendation for clinical correlation or orthopedic follow-up.",
+      "evidence": "Findings: \"Displaced fracture of the mid one-third of the right clavicle.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use slightly vague phrasing ('a few opacities') without attempting to characterize them, though the Impression appropriately hedges by offering a differential.",
+      "evidence": "Findings: \"There are a few opacities in the lung bases bilaterally.\""
+    }
+  ]
+}

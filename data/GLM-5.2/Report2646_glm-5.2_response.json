@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The stable right lateral thoracic osteophytes mentioned in the Findings are not reflected in the Impression. While routine negatives are correctly condensed, positive findings (even if stable/incidental) should be acknowledged in the summary.",
+      "evidence": "Findings: 'There are prominent lateral osteophytes along the right aspect of the mid thoracic spine which are stable.' vs Impression: 'No acute pulmonary disease.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of right humeral internal fixation. While this is likely an incidental chronic finding, it is a distinct positive observation in the Findings that is not captured by the summary 'No evidence of active disease'. A score of 2 is assigned because the main pulmonary findings are covered, but a secondary clinically relevant detail (orthopedic hardware) is omitted entirely from the summary.",
+      "evidence": "Findings: 'Right humeral internal fixation is noted.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly note 'scattered calcified granulomas' and 'internal fixation', which are positive findings. The Impression states 'No evidence of active disease'. While clinically consistent (granulomas are inactive), the phrasing creates a slight disconnect where specific positive findings in the body are not acknowledged in the summary, potentially leading a reader to wonder if they were missed or ignored, rather than just deemed inactive.",
+      "evidence": "Findings: 'scattered calcified granulomas... Right humeral internal fixation' vs Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

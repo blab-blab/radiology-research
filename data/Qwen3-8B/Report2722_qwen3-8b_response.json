@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, such as the degenerative changes in the spine and the low lung volumes, which are important for a complete clinical picture.",
+      "evidence": "Findings: 'Overall low lung volumes. ... Degenerative changes in the spine.' Impression: '1. Cardiomegaly. 2. Pleural thickening...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise, though it remains understandable.",
+      "evidence": "Impression: '1. Cardiomegaly. 2. Pleural thickening along the inferior left lateral chest wall stable since the prior examination.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the cardiomegaly or pleural thickening, which are potentially significant findings that may require further evaluation.",
+      "evidence": "Impression: '1. Cardiomegaly. 2. Pleural thickening... stable since the prior examination.' No recommendation or follow-up is provided."
+    }
+  ]
+}

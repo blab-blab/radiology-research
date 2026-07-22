@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings such as the moderate cardiac enlargement, diffuse interstitial opacities, bibasilar consolidation, and pleural effusions, which are explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'The cardiac silhouette is moderately enlarged... Diffuse coarse interstitial opacity seen throughout the lungs... right greater than left bibasilar consolidation. There are small pleural effusions...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise, though it remains understandable.",
+      "evidence": "Impression: 'Enlarged cardiac silhouette with coarse perihilar and lower lobe interstitial opacities may be due to diffuse infection or heart failure. Small pleural effusions.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a significant finding such as moderate cardiac enlargement and diffuse interstitial opacities, which could suggest heart failure or infection.",
+      "evidence": "Impression: 'Enlarged cardiac silhouette with coarse perihilar and lower lobe interstitial opacities may be due to diffuse infection or heart failure. Small pleural effusions.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may be due to' is slightly over-hedged for a finding that could be more definitively interpreted in the context of the overall clinical presentation.",
+      "evidence": "Impression: 'Enlarged cardiac silhouette with coarse perihilar and lower lobe interstitial opacities may be due to diffuse infection or heart failure.'"
+    }
+  ]
+}

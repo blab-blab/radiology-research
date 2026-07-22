@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (mild degenerate change of the thoracic spine) and fails to address the stable cholecystectomy clips, which may be relevant in the context of a prior surgical history.",
+      "evidence": "Findings: 'Mild degenerate change of the thoracic spine. Stable cholecystectomy clips in the right upper quadrant.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the mild degenerate change of the thoracic spine, which may require further evaluation or monitoring.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

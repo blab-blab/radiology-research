@@ -1,0 +1,42 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the documented biapical fibronodular pleural thickening/scarring, which is a clinically significant finding that should be carried forward from the Findings.",
+      "evidence": "Findings: \"Biapical fibronodular pleural thickening/scarring.\" Impression: [No mention of this finding]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'like deformity' in the Findings is non-standard and grammatically awkward, likely intended to be 'plate-like' or 'buckle-like'. Additionally, the phrase 'if high energy was localized to this region' in the Impression is wordy and awkward.",
+      "evidence": "Findings: \"There is a like deformity of the anterior cortex...\" Impression: \"...if high energy was localized to this region.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a stray, uncapitalized word ('chest') awkwardly appended to the end of the Impression, making the final sentence grammatically incorrect.",
+      "evidence": "Impression: \"Correlate with focal tenderness. chest, if warranted.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency regarding the cortical deformity. The Findings describe a 'like deformity' while the Impression refers to a 'Buckling deformity'.",
+      "evidence": "Findings: \"like deformity\" vs Impression: \"Buckling deformity\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for clinical correlation is appropriate, but the phrasing is slightly generic and awkwardly constructed.",
+      "evidence": "Impression: \"Correlate with focal tenderness. chest, if warranted.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The conditional phrasing regarding the fracture is slightly awkward and over-hedged, making the clinical takeaway slightly less direct than ideal.",
+      "evidence": "Impression: \"Fracture is possible, if high energy was localized to this region.\""
+    }
+  ]
+}

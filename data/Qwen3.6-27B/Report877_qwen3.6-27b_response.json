@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the context of prior cardiac surgery (sternotomy, clips, mitral valve replacement) and low lung volumes. While these are chronic/incidental, omitting them entirely from the summary means the reader must look back at findings to understand the patient's baseline status, which is slightly less precise than ideal for a complete clinical picture.",
+      "evidence": "Findings mention 'sternotomy appear intact... Mitral valve replacement seen. Low lung volumes.' Impression only lists edema and effusion."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies findings suggestive of heart failure (interstitial edema, small effusion) in a patient with known valvular disease but provides no recommendation for clinical correlation or follow-up. Given the potential clinical significance of acute decompensation, a statement such as 'Clinical correlation recommended' is warranted.",
+      "evidence": "Impression lists 'interstitial edema' and 'small effusion' but ends without any suggestion for clinical evaluation or comparison with prior studies."
+    }
+  ]
+}

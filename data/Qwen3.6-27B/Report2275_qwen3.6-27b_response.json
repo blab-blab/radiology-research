@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the clinically significant finding of a right middle lobe nodule. While routine negatives are condensed appropriately, an indeterminate or specific pulmonary nodule must be addressed in the impression to ensure clinical follow-up.",
+      "evidence": "Findings: 'There is a right middle lobe nodule...'; Impression: '1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is 'No acute radiographic cardiopulmonary process,' which contradicts the Findings that explicitly identify a pulmonary nodule. A nodule is a pulmonary finding; stating no process exists ignores this positive finding.",
+      "evidence": "Findings: 'right middle lobe nodule'; Impression: 'No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a pulmonary nodule but provides no recommendation for characterization, comparison with prior imaging, or follow-up. This is a significant omission for an actionable finding.",
+      "evidence": "Findings: 'right middle lobe nodule'; Impression: [No mention of the nodule or next steps]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The description of the nodule is grammatically confusing and ambiguous, making it difficult to determine if the nodule is calcified (benign) or dense/indeterminate. 'denser than adjacent is most calcified' is not standard phrasing.",
+      "evidence": "Findings: 'nodule which is denser than adjacent is most calcified'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive negative language ('No acute... process') despite the presence of an uncertain finding (the nature of the nodule). This creates false certainty that no pulmonary pathology exists.",
+      "evidence": "Impression: 'No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

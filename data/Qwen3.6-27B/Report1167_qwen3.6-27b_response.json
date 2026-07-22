@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of aortic atherosclerotic vascular calcification. While often incidental, it is a distinct positive finding listed in the Findings section that is not subsumed by the general negative summary or the specific pulmonary/cardiac conclusions. It is a minor omission as it rarely changes acute management, but strictly speaking, not all clinically significant (documented) findings are reflected.",
+      "evidence": "Findings: 'There is aortic atherosclerotic vascular calcification.' Impression: [Does not mention aorta or calcification]"
+    }
+  ]
+}

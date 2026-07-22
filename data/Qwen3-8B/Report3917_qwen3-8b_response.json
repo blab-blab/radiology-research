@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'no evidence of focal consolidation, pneumothorax, or pleural effusion' from the Findings, which are routine but clinically relevant negatives that should be summarized in the Impression.",
+      "evidence": "Findings: 'The lungs are clear bilaterally. Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the mild cardiomegaly, which may be a secondary finding that could warrant further evaluation, especially if the cardiomegaly is of uncertain etiology.",
+      "evidence": "Impression: 'Mild cardiomegaly without acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Intact. Stable position of the epicardial.' is grammatically incomplete and awkward, missing a noun (e.g., 'epicardial leads' or 'epicardial pacing wires').",
+      "evidence": "Intact. Stable position of the epicardial."
+    }
+  ]
+}

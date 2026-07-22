@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error and sentence fragment in the Findings section. The phrase 'and curvilinear densities...' is a fragment attached to the previous sentence with a period, creating awkward syntax.",
+      "evidence": "The visualized osseous structures appear intact. and curvilinear densities over the breast shadows compatible with piercings."
+    }
+  ]
+}

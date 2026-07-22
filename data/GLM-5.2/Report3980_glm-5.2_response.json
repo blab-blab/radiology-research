@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings mention right hemidiaphragm eventration, but this secondary finding is omitted entirely from the Impression.",
+      "evidence": "Right hemidiaphragm eventration noted."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The second impression item is a run-on sentence that lacks standard punctuation, making it slightly wordy and less readable.",
+      "evidence": "Streaky and patchy bibasilar opacities may be compatible with atelectasis versus consolidation, aspiration, clinical correlation recommended"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Clinical correlation is recommended for the bibasilar opacities, but no follow-up imaging is suggested for the newly described small left pleural effusion versus pleural thickening.",
+      "evidence": "small left pleural effusion versus pleural thickening"
+    }
+  ]
+}

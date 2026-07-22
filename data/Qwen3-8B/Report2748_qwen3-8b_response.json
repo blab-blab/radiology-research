@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of a suspicious pulmonary mass or nodule, which is a key finding in a chest radiograph.",
+      "evidence": "Findings: 'No suspicious pulmonary mass or nodule is identified.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that could be of clinical significance, such as an indeterminate nodule or mass, even though the report states 'no suspicious pulmonary mass or nodule is identified.'",
+      "evidence": "Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

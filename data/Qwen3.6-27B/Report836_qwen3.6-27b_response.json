@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to summarize the findings. It is grammatically incoherent and does not clearly state whether acute disease is present or absent, nor does it mention the incidental calcified granuloma found in the Findings.",
+      "evidence": "Impression: 'No evidence of acute thoracic. chest radiograph is recommended if is not.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unintelligible due to severe grammatical errors and missing words, making the report ambiguous and confusing.",
+      "evidence": "'No evidence of acute thoracic.' (missing noun); 'chest radiograph is recommended if is not.' (incomplete conditional clause)"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings. The Findings explicitly state 'No focal consolidation, pleural effusion, or pneumothorax identified' (implying no acute disease), but the Impression is nonsensical and appears to suggest a recommendation for further imaging ('chest radiograph is recommended') without clear indication, creating a disconnect.",
+      "evidence": "Findings: 'No focal consolidation...'; Impression: 'chest radiograph is recommended if is not.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is incoherent and clinically inappropriate. It suggests a chest radiograph (which was just performed) based on an incomplete condition ('if is not'), providing no actionable guidance for the patient or clinician.",
+      "evidence": "'chest radiograph is recommended if is not.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report fails to convey certainty about the negative findings due to broken syntax. It does not confidently rule out acute disease as the Findings do, instead leaving the conclusion ambiguous.",
+      "evidence": "'No evidence of acute thoracic.'"
+    }
+  ]
+}

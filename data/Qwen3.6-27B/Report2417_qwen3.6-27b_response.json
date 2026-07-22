@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Minimal bibasilar airspace disease' being the only acute/active process, but fails to explicitly address or dismiss other findings like the calcified granuloma or degenerative changes. While routine negatives can be condensed, the presence of a specific chronic finding (granuloma) and degenerative changes in the Findings should ideally be acknowledged as stable/incidental in the Impression if they are not the primary concern, or at least the Impression should clarify that these are unchanged/stable to reassure the clinician. However, the main issue is that 'Minimal bibasilar airspace disease' is the only finding carried forward, implying it is the sole clinical takeaway. The omission of the stability of the cardiomediastinal silhouette and the nature of the granuloma (benign/chronic) leaves the reader unsure if these were evaluated for change. More critically, 'Minimal bibasilar airspace disease' is often non-specific; without context on whether this is new or stable, the Impression is incomplete regarding clinical significance.",
+      "evidence": "Findings: 'Stable cardiomediastinal silhouette. Calcified granuloma... Minimal bibasilar airspace disease.' Impression: 'Minimal bibasilar airspace disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the cardiomediastinal silhouette as 'Stable', implying a comparison with prior studies. The Impression does not mention stability or change, which creates a minor disconnect in conveying the longitudinal context provided in the Findings. While not a direct contradiction, it loses the nuance of 'stable' vs 'new'.",
+      "evidence": "Findings: 'Stable cardiomediastinal silhouette.' Impression: [Does not mention stability]"
+    }
+  ]
+}

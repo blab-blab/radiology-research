@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of the right-sided chest catheter and postoperative changes (mastectomy/clips). While these may be known to the clinical team, they are explicitly detailed in the Findings. A score of 4 requires every clinically significant finding to be reflected; omitting hardware status entirely from the summary is a slight deficiency in completeness, though not critical if the primary question was pulmonary.",
+      "evidence": "Findings: 'Right-sided chest catheter tip is at the lower SVC... postoperative changes of right mastectomy.' Impression: 'No acute findings. Biapical opacities, scarring.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction between the uncertainty expressed in the Findings and the certainty in the Impression. The Findings describe the biapical opacities as 'possibly scarring' (indicating uncertainty/differential), whereas the Impression states 'Biapical opacities, scarring' as a definitive fact. This removes the necessary hedge regarding the nature of the opacity.",
+      "evidence": "Findings: 'biapical opacities, possibly scarring.' Impression: 'Biapical opacities, scarring.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report shifts from appropriate hedging ('possibly') in the Findings to false certainty in the Impression. By stating 'scarring' definitively in the Impression, it implies a confirmed diagnosis rather than a radiological impression of likely etiology, which could mislead the clinician into thinking malignancy or active infection has been ruled out with higher confidence than the image quality allows.",
+      "evidence": "Findings: 'possibly scarring' vs Impression: 'scarring'"
+    }
+  ]
+}

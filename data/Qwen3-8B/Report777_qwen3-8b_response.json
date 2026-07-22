@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (thoracic aorta tortuosity) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'The thoracic aorta is tortuous.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'cardiomediastinal silhouette is within normal limits for appearance' is unnecessarily wordy and could be more concise.",
+      "evidence": "Findings: 'The cardiomediastinal silhouette is within normal limits for appearance.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend further evaluation for the thoracic aorta tortuosity, which may require clinical correlation or imaging follow-up.",
+      "evidence": "Impression: '1. No acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not address the mild degenerative changes and osteopenia of the thoracic spine, which may be relevant in the context of the patient's clinical history.",
+      "evidence": "Findings: 'Mild degenerative changes and osteopenia of the thoracic spine.'"
+    }
+  ]
+}

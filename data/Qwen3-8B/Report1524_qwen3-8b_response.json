@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of residual granulomatous infection, which may have important implications for the patient's clinical management.",
+      "evidence": "Findings: 'There residual to prior granulomatous infection.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'cannot exclude ascending aortic aneurysm' is slightly wordy and could be more concise without losing meaning.",
+      "evidence": "Impression: 'Tortuous aorta, cannot exclude ascending aortic aneurysm.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for further evaluation of the uncertain finding of a tortuous aorta and possible ascending aortic aneurysm.",
+      "evidence": "Impression: 'Tortuous aorta, cannot exclude ascending aortic aneurysm.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'cannot exclude' is appropriate for an uncertain finding, but the report could have used more precise language to reflect the level of uncertainty.",
+      "evidence": "Impression: 'Tortuous aorta, cannot exclude ascending aortic aneurysm.'"
+    }
+  ]
+}

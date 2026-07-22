@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings from the Findings section, including the tortuous and dilated aorta, chronic interstitial markings, and scattered degenerative changes.",
+      "evidence": "Tortuous and dilated aorta. Chronic interstitial markings. Scattered degenerative changes throughout the thoracic spine."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report notes a left base opacity and translates it to airspace disease, but provides no recommendation for clinical correlation or follow-up imaging (e.g., CT) to characterize the finding or exclude an underlying mass.",
+      "evidence": "Left base opacity. [...] Impression: Left basilar airspace disease."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression states 'airspace disease' with false certainty. The Findings only mention a 'left base opacity,' which could be due to airspace disease, but in the context of chronic interstitial markings, could represent atelectasis, scarring, or a mass. The language should be hedged or more descriptive.",
+      "evidence": "Left base opacity. [...] Impression: Left basilar airspace disease."
+    }
+  ]
+}

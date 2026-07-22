@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (i.e., the normal size and contour of the heart and mediastinum).",
+      "evidence": "Findings: 'Heart and mediastinum of normal size and contour.' Impression: 'No focal lung opacity, pleural effusion of pneumothorax.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a grammatical error and is unnecessarily vague, making it less clear and concise.",
+      "evidence": "Impression: 'No focal lung opacity, pleural effusion of pneumothorax.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression fails to mention the normal size and contour of the heart and mediastinum, which are explicitly stated in the Findings.",
+      "evidence": "Findings: 'Heart and mediastinum of normal size and contour.' Impression: 'No focal lung opacity, pleural effusion of pneumothorax.'"
+    }
+  ]
+}

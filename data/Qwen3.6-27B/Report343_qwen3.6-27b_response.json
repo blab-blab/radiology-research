@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of osteopenia mentioned in the Findings. While not an acute emergency, it is a distinct clinical finding that should be reflected or explicitly excluded from the summary if deemed irrelevant, but its total absence creates a gap between findings and impression.",
+      "evidence": "Findings: '...are osteopenic.' Impression: [Does not mention bone density]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors, typos, and incoherent phrasing that make it difficult to interpret. Phrases like 'is not diffuse interstitial prominence' (likely meant 'no') and 'Two airspace consolidation or effusion' (likely meant 'No') are ambiguous and unprofessional.",
+      "evidence": "'is not diffuse interstitial prominence', 'Two airspace consolidation or effusion'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the description of the interstitial findings. The Findings state there is 'no' (implied by 'is not') diffuse interstitial prominence, yet the Impression states there is 'Mild interstitial prominence'. While this may be a correction of the typo in the findings, as written, they contradict each other.",
+      "evidence": "Findings: 'is not diffuse interstitial prominence' vs Impression: 'Mild interstitial prominence'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge in the Impression ('could reflect early pulmonary edema') is appropriate given the uncertainty, but the Findings use the phrase 'Cannot exclude', which is slightly stronger than the Impression's 'could reflect'. This is a minor calibration issue but acceptable.",
+      "evidence": "Findings: 'Cannot exclude early pulmonary edema.' Impression: '...could reflect early pulmonary edema.'"
+    }
+  ]
+}

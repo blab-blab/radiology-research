@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the 'significant degenerative change' of the lumbar spine noted in the Findings. While it may be a secondary chronic finding, it is a specific positive observation that is left out of the summary.",
+      "evidence": "Levocurvature of the lumbar spine with significant degenerative change is also noted."
+    }
+  ]
+}

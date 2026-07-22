@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The Findings section is empty, but the Impression includes 'Sternotomy and bypass grafting' which may be a finding that should be included in the Findings section for completeness and clarity.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not address the absence of Findings, which may be a technical error or omission. The lack of Findings section makes it impossible to assess whether all clinically significant findings are included in the Impression.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

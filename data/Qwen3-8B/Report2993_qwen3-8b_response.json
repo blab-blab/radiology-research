@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (i.e., the 'normal heart size'), which is a routine but potentially important finding in certain clinical contexts (e.g., assessing for cardiac enlargement in a patient with suspected heart failure or other cardiac pathology).",
+      "evidence": "Findings: 'Normal heart size.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal finding, which is appropriate, but the absence of any actionable language for a normal study may be misleading if the report is used for tracking or follow-up. However, the report is not penalized for this as it is a normal study.",
+      "evidence": "Impression: 'Negative for acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

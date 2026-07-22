@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains no supporting evidence or detailed description of the anatomy. A report cannot be considered complete if the primary descriptive section is missing entirely, as the reader cannot verify how the conclusions were reached.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Heart and pulmonary are normal' is grammatically incorrect and imprecise. 'Pulmonary' is an adjective; it should refer to 'pulmonary vasculature,' 'pulmonary arteries,' or simply state the lungs/mediastinum are normal. This non-standard phrasing creates slight ambiguity about what structures were evaluated.",
+      "evidence": "Heart and pulmonary are normal"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression characterizes the bibasilar opacities as pleural effusions with adjacent atelectasis, which is a specific diagnostic conclusion that is not explicitly supported or described in the Findings. The Findings only state 'bibasilar opacity' without mentioning effusion or atelectasis.",
+      "evidence": "Findings: 'Bibasilar opacity, left greater than right is appreciated.' vs Impression: 'Left pleural effusion with adjacent atelectasis. right effusion is also present.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There are minor typographical and capitalization errors in the Impression, including a lowercase 'right' following a period and the non-standard term 'Poly vasculature' in the Findings.",
+      "evidence": "with adjacent atelectasis. right effusion is also present."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "By definitively calling the bibasilar opacities pleural effusions and atelectasis in the Impression without using any hedging language (e.g., 'likely' or 'probably'), the report implies a level of diagnostic certainty that is not established in the Findings, where they are merely described as opacities.",
+      "evidence": "Impression: 'Left pleural effusion with adjacent atelectasis.'"
+    }
+  ]
+}

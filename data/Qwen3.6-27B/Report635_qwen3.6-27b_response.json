@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary descriptive detail in the Findings section to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression claims 'Right lung clear' but provides no corresponding description of the right lung in the Findings section. Furthermore, the Impression mentions 'left lower lobe atelectasis infiltrate and effusion' without any supporting text in the Findings to describe these abnormalities.",
+      "evidence": "Findings: nan ... Impression: Right lung clear. Persistent but decreased left lower lobe atelectasis infiltrate and effusion."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant pathology ('atelectasis infiltrate and effusion') but provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies to assess the stated 'decrease'.",
+      "evidence": "Persistent but decreased left lower lobe atelectasis infiltrate and effusion."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report asserts a change in status ('decreased') without providing the comparative evidence or baseline description in the Findings section, creating false certainty about the progression of disease.",
+      "evidence": "Persistent but decreased left lower lobe atelectasis infiltrate and effusion."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'atelectasis infiltrate' is ambiguous. It is unclear if this refers to atelectasis with superimposed infection (pneumonia), or if the radiologist is conflating the two terms. Standard phrasing would distinguish between collapse and consolidation/infiltrate.",
+      "evidence": "left lower lobe atelectasis infiltrate"
+    }
+  ]
+}

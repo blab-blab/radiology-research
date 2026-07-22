@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of a cardiac generator (pacemaker/ICD) and the mention of a pericardial effusion. While 'no acute cardiopulmonary findings' covers the lack of pneumonia/effusion, the presence of an implanted device is a significant finding that should be noted in the summary for clinical awareness, especially given the context of cardiomegaly.",
+      "evidence": "Findings: 'Cardiac generator projects over the left mid hemithorax...'; Impression: 'Cardiomegaly with central pulmonary vascular congestion and no acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and incoherent phrasing that make it difficult to read. Specifically, 'with a terminating in the right ventricle' is missing a noun (likely 'lead'), and 'on an abdominal CT in.' ends abruptly with a preposition, rendering the sentence nonsensical.",
+      "evidence": "'...with a terminating in the right ventricle.' ... '...pericardial effusion on an abdominal CT in.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency regarding the pericardial effusion. The Findings mention a pericardial effusion seen on prior imaging, but the Impression states 'no acute cardiopulmonary findings' without explicitly addressing whether this effusion is stable, resolved, or present. While not a direct contradiction if interpreted as 'no new acute process', it creates ambiguity about the status of the effusion mentioned in the text.",
+      "evidence": "Findings: '...pericardial effusion on an abdominal CT in.'; Impression: '...no acute cardiopulmonary findings.'"
+    }
+  ]
+}

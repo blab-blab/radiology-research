@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings mentioned in the Findings, including stable cardiomegaly, rightward tracheal deviation, and the exam limitation due to patient rotation.",
+      "evidence": "Findings: 'Exam limited by patient rotation. Mild rightward deviation of the trachea. Stable cardiomegaly.' vs Impression: '1. Right pleural effusion with adjacent atelectasis. 2. No definite findings of pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report notes a persistent right pleural effusion but provides no recommendation for clinical correlation or follow-up imaging (e.g., ultrasound or CT) to further characterize the effusion, especially given the exam is limited by rotation.",
+      "evidence": "Findings: 'Persistent right pleural effusion with adjacent atelectasis.'"
+    }
+  ]
+}

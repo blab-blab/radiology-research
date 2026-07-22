@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression includes a specific negative conclusion ('No radiographic evidence of tuberculosis') that is not explicitly stated in the Findings. While 'clear lungs' implies this, adding a specific disease exclusion in the impression without it being mentioned in the findings section is slightly non-standard phrasing and adds unnecessary specificity/wordiness to the summary.",
+      "evidence": "Findings: 'The lungs are clear.' Impression: 'No radiographic evidence of tuberculosis.'"
+    }
+  ]
+}

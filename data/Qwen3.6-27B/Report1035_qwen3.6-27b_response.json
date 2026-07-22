@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Right -A- is in' is non-standard and ambiguous radiology jargon (likely referring to a right atrial pacemaker lead or similar device), which reduces clarity for clinicians unfamiliar with this specific shorthand.",
+      "evidence": "Right -A- is in."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies findings that are 'slightly more prominent than on the previous study' and offers differential diagnoses (bronchiectasis vs. pneumonia) without providing a specific recommendation for clinical correlation, comparison with prior imaging beyond the vague reference, or follow-up. Given the potential for active infection (pneumonia), a suggestion for clinical correlation or short-interval follow-up is warranted.",
+      "evidence": "These are slightly more prominent than on the previous study... possibly focal areas of peribronchial pneumonia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' and 'possibly' is appropriate for uncertainty, but the report fails to distinguish between chronic changes (bronchiectasis) and acute pathology (pneumonia) with sufficient guidance on how to differentiate them clinically, leaving the level of concern ambiguous.",
+      "evidence": "Perihilar opacities which may represent changes due to bronchiectasis... possibly focal areas of peribronchial pneumonia."
+    }
+  ]
+}

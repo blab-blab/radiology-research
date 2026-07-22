@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (degenerative changes in the mid-lower thoracic spine).",
+      "evidence": "Findings: 'There are degenerative changes throughout the midlower thoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation or follow-up for the degenerative changes, which may be clinically relevant.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

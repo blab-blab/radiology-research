@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits mention of the sternotomy and right lung calcified granulomata. While these are chronic/expected findings, explicitly noting them or summarizing them as 'unchanged chronic findings' in the Impression would be slightly more precise given the post-surgical context.",
+      "evidence": "Findings: \"sternotomy are again seen. Right lung calcified granulomata are again seen.\" Impression: \"No acute cardiothoracic disease or significant interval change.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error in the Findings section: 'sternotomy' is singular but is paired with the plural verb 'are'.",
+      "evidence": "sternotomy are again seen."
+    }
+  ]
+}

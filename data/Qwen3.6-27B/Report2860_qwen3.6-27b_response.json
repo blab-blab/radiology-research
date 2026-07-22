@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant incidental findings present in the Findings section. Specifically, it fails to mention the 'tortuous and ectatic aorta' (a vascular abnormality that may require monitoring or further evaluation depending on severity), 'anterior cervical fusion' (surgical history relevant for future imaging interpretation), and 'surgical clips' (indicating prior cholecystectomy or other abdominal surgery). While 'degenerative changes' are often routine, the aortic finding is distinct from 'acute cardiopulmonary process' and its omission reduces the report's completeness.",
+      "evidence": "Findings: 'Tortuous and ectatic aorta. Anterior cervical fusion. Surgical clips...' Impression: 'No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency regarding the scope of the conclusion. The Findings explicitly describe an abnormality of the aorta ('Tortuous and ectatic'), which is part of the cardiovascular system. The Impression states 'No acute radiographic cardiopulmonary process.' While technically true that it is not *acute*, summarizing a study with a noted vascular abnormality as having 'no... process' without qualifying the chronic/incidental nature of the aortic finding creates a slight disconnect between the detailed findings and the broad negative summary.",
+      "evidence": "Findings: 'Tortuous and ectatic aorta.' Impression: 'No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

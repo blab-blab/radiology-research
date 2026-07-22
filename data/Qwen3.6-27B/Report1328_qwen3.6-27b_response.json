@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the study as having 'No acute cardiopulmonary disease' but omits mention of the resolved left-sided airspace disease. While the resolution is a positive clinical update relevant to the patient's trajectory (especially if this is a follow-up), its absence in the summary means the reader must look back at the findings to confirm improvement. This fits score 3: all significant *current* pathology is captured (none exists), but a clinically relevant change/status (resolution) is implied rather than stated outright in the impression.",
+      "evidence": "Findings: 'There has been resolution of the left-sided airspace disease.' Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of the stable sternotomy and mediastinal clips, which are clinically relevant secondary findings that provide important historical context (e.g., prior cardiac surgery).",
+      "evidence": "Findings: 'Stable sternotomy, several of which are interrupted, and mediastinal clips.' vs Impression: 'Stable cardiomegaly without heart failure.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'without heart failure', but the Findings do not explicitly mention or exclude pulmonary edema, vascular congestion, or other direct signs of heart failure. While the absence of consolidation and effusion supports this, the phrasing in the Impression introduces a slight logical leap.",
+      "evidence": "Findings: 'No focal consolidation, pneumothorax or large pleural effusion.' vs Impression: 'without heart failure.'"
+    }
+  ]
+}

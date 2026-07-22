@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The Impression itself is fragmented and incomplete.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and sentence fragments that render it confusing and unprofessional. 'lung volumes' is a fragment with no descriptor, and 'less' at the end of point 1 is an incomplete thought.",
+      "evidence": "2. lung volumes ... less."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression cannot be evaluated for consistency against Findings because the Findings are missing. Furthermore, the internal logic of the Impression is broken due to incomplete sentences.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No next steps or clinical recommendations are provided for a finding suggestive of pneumonia, which typically requires clinical correlation or follow-up imaging depending on severity. The report ends abruptly without guidance.",
+      "evidence": "Impression: ... 3. No pneumothorax"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The uncertainty is expressed through broken syntax ('less') rather than calibrated medical terminology. It is unclear what 'less' refers to (less likely? less severe?), creating ambiguity about the differential diagnosis.",
+      "evidence": "Aspiration or edema are also possible but less."
+    }
+  ]
+}

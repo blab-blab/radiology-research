@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'no suspicious appearing pulmonary nodules or masses' which is not reflected in the Impression.",
+      "evidence": "Findings: 'There are no suspicious appearing pulmonary nodules or masses.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that could be of clinical significance, such as the absence of suspicious pulmonary nodules, which may require further evaluation.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'low lung volumes' and does not explicitly summarize the negative findings (no effusion, no consolidation) into a general statement like 'no acute pulmonary disease'. While the main critical issues are present, the summary is incomplete regarding the overall clinical picture described in the Findings.",
+      "evidence": "Findings: 'There are low lung volumes... No large pleural effusion. No focal airspace consolidation.' Impression: [Omits these details entirely]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'No definite residual pneumothorax' (implying uncertainty or a negative finding that isn't absolute), but the Impression states 'No residual pneumothorax' as an absolute fact. More critically, the Findings describe 'Small amount of subdiaphragmatic free air' without attributing it to a cause, while the Impression asserts it is 'consistent with known colonic perforation'. This adds diagnostic interpretation not explicitly supported by the descriptive findings alone, creating a slight disconnect between observation and conclusion.",
+      "evidence": "Findings: 'No definite residual pneumothorax... Small amount of subdiaphragmatic free air.' Impression: 'No residual pneumothorax... consistent with known colonic perforation.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a chest tube tip projecting outside the thoracic cavity and residual pneumoperitoneum. These are clinically significant findings that typically require specific management recommendations (e.g., 'clinical correlation regarding chest tube repositioning' or 'surgical consultation'). The Impression provides no next steps, follow-up recommendations, or clinical correlation advice for these abnormal findings.",
+      "evidence": "Impression: '1. right-sided chest tube tip projects outside the thoracic cavity... 2. Small residual pneumoperitoneum...' [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('No definite residual pneumothorax'), but the Impression removes this hedge ('No residual pneumothorax'), presenting a potentially uncertain negative as a definitive fact. Additionally, the Impression asserts the free air is 'consistent with known colonic perforation' without qualifying language (e.g., 'likely', 'in keeping with') if the etiology wasn't explicitly confirmed in the image description itself.",
+      "evidence": "Findings: 'No definite residual pneumothorax.' Impression: 'No residual pneumothorax.'"
+    }
+  ]
+}

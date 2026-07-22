@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant findings. Specifically, the diffuse degenerative changes of the spine and the calcified granulomas are not reflected in the summary.",
+      "evidence": "Findings: \"There are several small calcified granulomas... There are diffuse degenerative changes of the spine.\" vs Impression: \"No evidence of active disease.\""
+    }
+  ]
+}

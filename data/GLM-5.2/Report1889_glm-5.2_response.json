@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of degenerative changes of the thoracic spine mentioned in the Findings.",
+      "evidence": "Findings: 'Degenerative changes of the thoracic spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor capitalization and punctuation errors; the Impression runs findings together without standard formatting.",
+      "evidence": "Impression: '1. atelectasis in the right lung base. Elevated right hemidiaphragm. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of an elevated right hemidiaphragm is abnormal and may warrant clinical correlation or comparison to prior imaging to determine chronicity, but no follow-up or correlation is recommended.",
+      "evidence": "Impression: 'Elevated right hemidiaphragm. No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

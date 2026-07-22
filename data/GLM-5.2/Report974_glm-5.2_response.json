@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary positive finding of 'mild congestion' and the chronic skeletal finding, failing to reflect all clinically significant details raised in the Findings.",
+      "evidence": "Findings: \"Mild congestion without edema... Redemonstrated are endplate depressions\" vs Impression: \"Stable chest with no acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'compatible with cell changes' is non-standard terminology in radiographic reporting and is slightly ambiguous.",
+      "evidence": "compatible with cell changes"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings noting a positive finding ('mild congestion') and the Impression summarizing with a completely negative statement ('no acute cardiopulmonary abnormality'). While 'no acute abnormality' is technically true if the congestion is chronic, it obscures the positive finding.",
+      "evidence": "Findings: \"Mild congestion\" vs Impression: \"no acute cardiopulmonary abnormality\""
+    }
+  ]
+}

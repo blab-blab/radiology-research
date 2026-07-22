@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No evidence of acute cardiopulmonary process' but omits the explicitly stated positive findings of 'Mild cardiomegaly' and 'Tortuous thoracic aorta with atherosclerosis'. While these are chronic/stable findings, they are clinically significant abnormalities that should be acknowledged in the summary to distinguish them from a completely normal study. The current impression implies a normal heart and aorta, which is inaccurate.",
+      "evidence": "Findings: 'Mild cardiomegaly. Tortuous thoracic aorta with atherosclerosis.' Impression: 'No evidence of acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings document specific structural abnormalities (cardiomegaly, aortic tortuosity), while the Impression uses a blanket negative statement ('No evidence of acute cardiopulmonary process') that fails to reflect these documented abnormalities. While 'acute' is the key qualifier, the phrasing creates a disconnect where the reader must look back at findings to realize the heart and aorta are not normal.",
+      "evidence": "Findings: 'Mild cardiomegaly... Tortuous thoracic aorta...' vs Impression: 'No evidence of acute cardiopulmonary process.'"
+    }
+  ]
+}

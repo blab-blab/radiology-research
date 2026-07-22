@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'chronic, coarse interstitial lung markings' and the 'peripheral opacity along the right mid lung' (scar vs loculated fluid). While 'No acute cardiopulmonary abnormality' covers the lack of pneumonia/effusion, it fails to summarize the chronic parenchymal changes identified in the Findings, which are clinically relevant for baseline characterization.",
+      "evidence": "Findings: 'are chronic, coarse interstitial lung markings. Peripheral opacity along the right mid lung reflects scar...' Impression: '1. No acute cardiopulmonary abnormality. 2. Emphysema.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors, missing words, and incoherent sentences that make the report difficult to read and interpret accurately. Phrases like 'are chronic', 'Hyperlucent lungs with apical', and 'reveals the to be' are nonsensical.",
+      "evidence": "'are chronic, coarse interstitial lung markings.' ... 'Hyperlucent lungs with apical.' ... 'Limited evaluation reveals the to be grossly intact.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in how the findings are synthesized. The Findings describe specific chronic changes (interstitial markings, peripheral opacity) and technical limitations (arm obscuration), but the Impression simplifies this to 'No acute cardiopulmonary abnormality' without acknowledging the chronic disease burden or the limited nature of the exam, creating a gap between the detailed (though poorly written) findings and the broad negative summary.",
+      "evidence": "Findings mention 'Evaluation is limited due to obscuration by the patient's arm' and specific chronic changes; Impression states 'No acute cardiopulmonary abnormality' without qualifying the limitation or summarizing the chronic disease."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('Emphysema') in the impression based on findings described as 'Hyperlucent lungs with apical [missing word, likely bullae/emphysema]'. While hyperlucency suggests emphysema, the phrasing in the findings is broken. More importantly, the peripheral opacity is described as 'scar or a small amount of loculated pleural fluid', but this uncertainty is not reflected in the impression at all, effectively hiding the diagnostic uncertainty regarding that specific finding.",
+      "evidence": "Findings: 'Peripheral opacity... reflects scar or a small amount of loculated pleural fluid...' Impression: Does not mention this opacity or its indeterminate nature."
+    }
+  ]
+}

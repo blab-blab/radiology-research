@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the specific finding of a 'small, nodular opacity' in the right upper lobe. While it concludes there are 'no acute findings,' it fails to mention the presence of the nodule/granuloma itself, which is a clinically significant abnormality that requires documentation and potential follow-up or comparison.",
+      "evidence": "Findings: 'Small, nodular opacity in the right upper lobe... more represents a granuloma.' Impression: 'No acute findings, no evidence for active TB.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a disconnect between the Findings and the Impression. The Findings explicitly identify a nodule (even if interpreted as benign), but the Impression states 'No acute findings' without acknowledging the presence of this chronic/incidental finding. This creates ambiguity about whether the nodule was seen or ignored.",
+      "evidence": "Findings describe a 'nodular opacity'; Impression says 'No acute findings' without referencing the nodule."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a pulmonary nodule (even if likely benign) but provides no recommendation for comparison with prior imaging or follow-up. Standard practice for any identified nodule, even one suspected to be a granuloma, is to recommend comparison with old films to confirm stability or suggest routine surveillance if no priors exist. The complete absence of guidance on how to manage this finding is a significant omission.",
+      "evidence": "Impression: 'No acute findings, no evidence for active TB.' (No mention of comparing with prior studies or follow-up for the RUL nodule)."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'more represents a granuloma' is slightly informal and implies a level of diagnostic certainty that may not be fully supported by a single view without comparison, though it is an acceptable interpretation. However, the Impression's definitive statement 'no evidence for active TB' is appropriate given the lack of acute infiltrates, but the lack of nuance regarding the nodule's nature (benign vs. indeterminate) in the summary contributes to the low actionability score.",
+      "evidence": "Findings: 'more represents a granuloma.' Impression: 'no evidence for active TB.'"
+    }
+  ]
+}

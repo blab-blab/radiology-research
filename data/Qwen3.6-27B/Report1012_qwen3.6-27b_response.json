@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'low lung volumes' and the presence of 'shunt tubing'. While low lung volumes can sometimes be subsumed under general descriptions, the shunt tubing is a significant medical device that should ideally be acknowledged or at least not ignored if it impacts interpretation. More critically, the phrasing in Findings is disjointed.",
+      "evidence": "Findings: 'Lung volumes are low... Shunt tubing traverses the entire image...' Impression: 'Bibasilar airspace disease and bilateral pleural fluid.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and incomplete sentences that render it confusing and unprofessional. Specifically, 'Pulmonary normal' is not standard phrasing (likely meant 'pulmonary vasculature'), and the sentence regarding the shunt tubing cuts off abruptly ('from top to.').",
+      "evidence": "'Pulmonary normal. Shunt tubing traverses the entire image from top to.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor terminology shift between 'consolidation' in Findings and 'airspace disease' in Impression. While clinically similar, 'consolidation' is more specific. Additionally, the Findings state 'Heart size normal' but this is not explicitly contradicted or supported in the Impression, which is acceptable brevity, but the lack of mention of the shunt in the impression creates a slight disconnect regarding what was deemed reportable.",
+      "evidence": "Findings: 'Bibasilar consolidation' vs Impression: 'Bibasilar airspace disease'"
+    }
+  ]
+}

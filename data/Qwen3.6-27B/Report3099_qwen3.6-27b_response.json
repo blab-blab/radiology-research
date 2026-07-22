@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states the study is 'Negative for acute cardiopulmonary abnormality' but omits the specific finding of 'Calcified left hilar' noted in the Findings. While calcified hilar lymph nodes are often benign/chronic, they are a distinct positive finding that should be acknowledged or explicitly subsumed (e.g., 'with stable calcified hilar lymphadenopathy') rather than ignored entirely, which risks implying a completely normal study.",
+      "evidence": "Findings: 'Calcified left hilar.' Impression: 'Negative for acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings, which identify a specific positive finding (calcified left hilar node), and the Impression, which declares the study entirely negative for abnormality. While clinically the calcification may not be 'acute,' the phrasing creates a disconnect where the Impression does not accurately reflect the presence of any findings, however chronic.",
+      "evidence": "Findings: 'Calcified left hilar.' Impression: 'Negative for acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

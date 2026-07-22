@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, it fails to mention the 'loculated' nature of the effusion (which implies complexity/possible infection or malignancy requiring different management than a simple effusion) and completely ignores the 'right lower lobe atelectasis'.",
+      "evidence": "Findings: 'Moderate sized right loculated pleural effusion with right lower lobe atelectasis.' Impression: '1. Moderate right pleural effusion.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a noticeable inconsistency in the description of the primary finding. The Findings specify the effusion is 'loculated', while the Impression describes it merely as a 'pleural effusion'. This omission changes the clinical characterization from complex/organized to potentially simple, which is a meaningful discrepancy.",
+      "evidence": "Findings: 'right loculated pleural effusion' vs Impression: 'Moderate right pleural effusion'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a moderate, loculated pleural effusion with associated atelectasis. This is an abnormal finding that typically warrants clinical correlation or further evaluation (e.g., thoracentesis if symptomatic, ultrasound guidance for drainage, or CT to evaluate underlying cause). The Impression provides no recommendation or next step, leaving the clinician without guidance on how to manage this significant pathology.",
+      "evidence": "Impression: '1. Moderate right pleural effusion.' (No follow-up or clinical correlation suggested)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language is appropriately confident for the findings described, but the omission of the word 'loculated' in the impression creates a false sense of simplicity regarding the pathology. While not a hedge error per se, the lack of precision reduces the utility of the certainty provided.",
+      "evidence": "Impression states 'Moderate right pleural effusion' without qualifying the loculated nature noted in findings."
+    }
+  ]
+}

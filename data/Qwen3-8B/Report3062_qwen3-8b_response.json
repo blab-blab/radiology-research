@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the minimal blunting of the left costophrenic angle.",
+      "evidence": "Findings: 'Minimal blunting of the left costophrenic.' Impression: 'No acute pulmonary abnormalities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that may require further evaluation, such as minimal blunting of the costophrenic angle.",
+      "evidence": "Findings: 'Minimal blunting of the left costophrenic.' Impression: 'No acute pulmonary abnormalities.'"
+    }
+  ]
+}

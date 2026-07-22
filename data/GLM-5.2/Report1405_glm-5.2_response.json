@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings mentioned in the Findings, specifically the right lung scarring with surgical clips (indicating prior surgery) and the atherosclerotic changes of the aorta.",
+      "evidence": "Findings: \"There is scarring in the right mid and upper lung zone with surgical clips identified as well... There are atherosclerotic changes of the aorta.\" Impression: \"No acute pulmonary disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's summary of 'No acute pulmonary disease' ignores the presence of scarring and surgical clips, which are pulmonary findings. A more consistent summary would acknowledge the chronic pulmonary findings.",
+      "evidence": "Findings: \"scarring in the right mid and upper lung zone with surgical clips\" vs Impression: \"No acute pulmonary disease.\""
+    }
+  ]
+}

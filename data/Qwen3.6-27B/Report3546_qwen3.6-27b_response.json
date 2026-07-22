@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to mention the 'patchy retrocardiac opacity' identified in the Findings. While it summarizes the interstitial prominence, omitting a specific focal opacity (which could represent atelectasis or pneumonia) is a meaningful omission of a clinically relevant detail.",
+      "evidence": "Findings: 'There is patchy retrocardiac opacity.' Impression: 'Unchanged appearance of the chest with interstitial prominence...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language in the Impression is grammatically broken and confusing. The phrase 'the differential of which is but could include' is nonsensical and contains a typo or editing error that obscures meaning.",
+      "evidence": "'...interstitial prominence the differential of which is but could include interstitial edema, infectious process or interstitial disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'Unchanged appearance of the chest', but the Findings describe a specific new or persistent finding ('patchy retrocardiac opacity') that is not explicitly accounted for in the summary. While 'unchanged' might refer to the overall chronic state, the lack of mention of the opacity creates a disconnect between the detailed findings and the summary.",
+      "evidence": "Findings: 'There is patchy retrocardiac opacity.' Impression: 'Unchanged appearance of the chest...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'patchy retrocardiac opacity' and 'interstitial prominence' with a differential including infection or edema, but provides no recommendation for clinical correlation, comparison with prior studies (beyond stating 'unchanged'), or further workup. Given the potential for acute pathology (infection/edema), a lack of guidance is inappropriate.",
+      "evidence": "Impression: '...differential of which is but could include interstitial edema, infectious process or interstitial disease.' [No follow-up recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report lists a broad differential (edema, infection, interstitial disease) for the findings but fails to use appropriate hedging language to guide clinical urgency. By stating 'Unchanged appearance' while listing acute possibilities like infection without clarifying if this is a chronic stable finding or an acute change, it creates ambiguity about the clinical significance.",
+      "evidence": "'Unchanged appearance of the chest with interstitial prominence the differential of which is but could include... infectious process'"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely. The Findings section is empty, but the Impression includes a finding that is not supported by any Findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, particularly with the phrase 'Calcified right paratracheal lymph calcified granuloma in the peripheral portion right upper lobe' which is redundant and unclear.",
+      "evidence": "Calcified right paratracheal lymph calcified granuloma in the peripheral portion right upper lobe"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings, which are missing entirely. The report is internally inconsistent because the Findings section is empty, yet the Impression contains findings that are not supported.",
+      "evidence": "Impression: Heart size is normal. Calcified right paratracheal lymph calcified granuloma in the peripheral portion right upper lobe. No arteriographic evidence of tuberculosis."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or follow-up language for a finding that may have clinical implications, such as a granuloma or potential tuberculosis, which could require further investigation.",
+      "evidence": "Calcified right paratracheal lymph calcified granuloma in the peripheral portion right upper lobe. No arteriographic evidence of tuberculosis."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is completely missing, which prevents the Impression from being evaluated for completeness or accuracy. This is a critical structural issue.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

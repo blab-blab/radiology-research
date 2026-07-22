@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression ends with a preposition and no object, making the statement incomplete.",
+      "evidence": "\"No gross interval change from.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'upward retraction of the [apices/hila implied]' while the Impression describes 'hilar retraction'. While likely referring to the same pathology (TB sequelae), the specific anatomical descriptor changes without clarification, and the Findings text is too broken to confirm exact alignment.",
+      "evidence": "Findings: \"upward retraction of the...\" vs Impression: \"hilar retraction\""
+    }
+  ]
+}

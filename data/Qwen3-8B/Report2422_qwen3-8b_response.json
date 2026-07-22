@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (i.e., the patchy infiltrate in the right lower lobe).",
+      "evidence": "Findings: 'A patchy infiltrate is also present in the right lower lobe.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No recommendation is provided for a significant finding (consolidation and infiltrate), which is required for actionable language.",
+      "evidence": "Impression: 'Bibasilar pneumonia.'"
+    }
+  ]
+}

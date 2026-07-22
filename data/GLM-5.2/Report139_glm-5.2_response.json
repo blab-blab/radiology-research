@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error in the Impression section.",
+      "evidence": "Contrast-enhanced examination would to further evaluate if clinically indicated."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for contrast-enhanced imaging is appropriate but lacks specificity regarding the modality (e.g., CT chest with contrast) and is phrased somewhat generically.",
+      "evidence": "Contrast-enhanced examination would to further evaluate if clinically indicated."
+    }
+  ]
+}

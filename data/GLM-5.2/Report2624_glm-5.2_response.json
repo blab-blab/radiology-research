@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error: 'indeterminant' is used instead of the correct 'indeterminate'.",
+      "evidence": "Age indeterminant grade 1 anterior wedge deformity of L1."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency: The Findings describe the wedge deformity as 'mild', while the Impression describes it as 'grade 1'. While clinically equivalent, the descriptors do not match exactly.",
+      "evidence": "Findings: 'mild anterior wedge deformity' vs Impression: 'grade 1 anterior wedge deformity'"
+    }
+  ]
+}

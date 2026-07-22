@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, specifically the 'degenerative changes in the spine' and the 'stable heart and mediastinum with normal sized heart'.",
+      "evidence": "Findings: 'Degenerative changes in the spine. heart and mediastinum are stable with normal sized heart.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for the 'degenerative changes in the spine', which may be relevant for the patient's management.",
+      "evidence": "Impression: 'Clear lungs.'"
+    }
+  ]
+}

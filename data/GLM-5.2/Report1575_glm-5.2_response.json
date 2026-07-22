@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no detailed radiographic observation to support the Impression. The Impression cannot be evaluated for completeness against the Findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is missing, the Impression is entirely unsupported by the preceding text. It is impossible to verify if the Impression follows directly from the observations.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression runs together multiple distinct anatomical regions and findings without punctuation or clear separation, making it difficult to read.",
+      "evidence": "Heart size is normal lungs are clear. Calcified left lung and left hilar granulomas. Left shoulder. No fractures and no dislocations."
+    }
+  ]
+}

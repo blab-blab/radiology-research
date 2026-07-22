@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding regarding the left chest catheter, which is a clinically significant and actionable finding that requires documentation in the summary.",
+      "evidence": "Findings: \"There is a left chest with tip projecting over the lower SVC.\" | Impression: \"Clear lungs. deformities within the midthoracic spine.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings regarding the catheter is awkward and non-standard, missing the noun (e.g., 'left chest catheter' or 'PICC'). Additionally, the Impression has a capitalization error.",
+      "evidence": "\"There is a left chest with tip projecting over the lower SVC.\" and \"Clear lungs. deformities...\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor grammatical inconsistency between Findings and Impression regarding the spinal finding (singular 'deformity' vs. plural 'deformities').",
+      "evidence": "Findings: \"deformity within the midthoracic spine\" vs Impression: \"deformities within the midthoracic spine\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report notes a catheter tip projecting over the lower SVC but provides no assessment of its appropriateness or recommendation for clinical correlation/follow-up, which is warranted for line tip evaluations.",
+      "evidence": "\"There is a left chest with tip projecting over the lower SVC.\""
+    }
+  ]
+}

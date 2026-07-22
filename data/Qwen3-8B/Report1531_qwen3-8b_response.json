@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of aortic ectasia/tortuosity and previous granulomatous process, which are important for clinical management and follow-up.",
+      "evidence": "Findings: 'Heart size within normal limits, stable mediastinal contours with aortic ectasia/tortuosity. Left hilar and left lower lobe calcifications indicate a previous granulomatous process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend any follow-up or clinical correlation for aortic ectasia/tortuosity or granulomatous process, which are potentially significant findings that may require further evaluation.",
+      "evidence": "Impression: 'No acute findings'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is the 'subtle airspace density within the medial right lung base' that is linked to a possible diagnosis of focal right lower lobe pneumonia. This finding is not explicitly reflected in the Impression, despite being a key point in the Findings.",
+      "evidence": "Findings: 'Subtle airspace density within the medial right lung base, not obscuring the right heart. This may represent focal right lower lobe pneumonia given history.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, despite the presence of a potentially significant finding (subtle airspace density possibly representing pneumonia). The absence of a recommendation for clinical correlation or further imaging is inappropriate for a finding that may have clinical relevance.",
+      "evidence": "Impression: 'Heart size and mediastinal contour are normal. Pulmonary vascularity is normal. Subtle airspace density within the medial right lung base, not obscuring the right heart. This may represent focal right lower lobe pneumonia given history. Left lung clear. No effusions. No pneumothorax. Skeletal structures unremarkable.'"
+    }
+  ]
+}

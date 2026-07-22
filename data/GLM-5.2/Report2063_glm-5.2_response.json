@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no documented basis for the Impression. This violates the fundamental structure of a radiology report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains redundant phrasing, specifically repeating the finding of normal heart size twice.",
+      "evidence": "Heart size is normal. ... Heart size normal."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A 5 mm granuloma is mentioned, but because no Findings are provided to confirm it is calcified or stable, it stands as an indeterminate nodule. There is no recommendation for follow-up or comparison with prior imaging.",
+      "evidence": "5 mm left lower lobe granuloma."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The finding is definitively labeled a 'granuloma', which implies a benign, calcified lesion. Without Findings to confirm calcification or stability, this may represent false certainty for what could be an indeterminate nodule.",
+      "evidence": "5 mm left lower lobe granuloma."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a grammatical error ('than' instead of 'then') and an incomplete sentence fragment regarding the date of the prior film ('from / from'), which detracts from professional polish and clarity.",
+      "evidence": "If prior images are not available than further evaluation... Old chest film from / from was reviewed"
+    }
+  ]
+}

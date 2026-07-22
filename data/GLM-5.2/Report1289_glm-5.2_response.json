@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severely truncated, non-standard phrasing that makes it difficult to read. It appears words are missing (e.g., 'One are low' likely means 'Costophrenic angles are blunted', and 'Pulmonary are normal' likely means 'Pulmonary vasculature is normal').",
+      "evidence": "One are low. Both costophrenic are blunted. Pulmonary are normal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the costophrenic angles as 'blunted', which typically indicates a small or moderate pleural effusion, but the Impression characterizes them as 'large' pleural effusions without describing a larger volume of fluid in the Findings.",
+      "evidence": "Findings: Both costophrenic are blunted. vs Impression: Bilateral large pleural effusion"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a finding of bilateral large pleural effusions, there is no recommendation for clinical correlation (e.g., oxygenation status, thoracentesis) or follow-up imaging, which would be warranted for an actionable finding of this size.",
+      "evidence": "Impression: Bilateral large pleural effusion, possibly from pleuritis or sympathetic from the known pancreatitis."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The etiologies provided for the effusion are speculative. While 'sympathetic from the known pancreatitis' is a reasonable differential, 'pleuritis' is presented as a possibility without being clearly linked to the patient's clinical context, making the hedge slightly imprecise.",
+      "evidence": "possibly from pleuritis or sympathetic from the known pancreatitis"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits significant musculoskeletal findings present in the Findings. While 'Chronic lung disease' covers the pulmonary aspects, the report explicitly notes 'Marked degenerative change', 'status post remote right humerus fracture', and 'deformity of a midthoracic vertebral body'. These are clinically relevant incidental findings that should be acknowledged in the Impression to ensure the referring clinician is aware of them, rather than being completely subsumed under a vague 'without acute findings' which primarily addresses the lungs.",
+      "evidence": "Findings: 'Marked degenerative change... deformity of a midthoracic vertebral body'. Impression: 'Chronic lung disease without acute findings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and fragmented sentences that reduce clarity. Specifically, the sentence regarding the humerus fracture is broken by a period in the middle of a clause ('change of the, status post...'), making it difficult to parse whether the degenerative change refers to the spine or the arm, although context suggests both are mentioned separately.",
+      "evidence": "Findings: 'Marked degenerative change of the, status post remote right humerus fracture.'"
+    }
+  ]
+}

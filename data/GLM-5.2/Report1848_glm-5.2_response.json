@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant positive finding (calcific granulomas) mentioned in the Findings, burying it entirely under a general statement of normality.",
+      "evidence": "Findings: \"...small round calcific density nodules consistent with prior granulomatous disease bilaterally...\" vs Impression: \"No acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically true that granulomas are not acute, the Impression's blanket statement of 'No acute cardiopulmonary abnormalities' does not explicitly acknowledge the presence of the chronic finding detailed in the Findings, creating a slight disconnect.",
+      "evidence": "Findings: \"...consistent with prior granulomatous disease...\" vs Impression: \"No acute cardiopulmonary abnormalities.\""
+    }
+  ]
+}

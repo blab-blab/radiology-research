@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical awkwardness and non-standard phrasing in the description of the aorta and bones. 'Stable unfolding the thoracic aorta' is syntactically incorrect (should be 'unfolding of'), and 'unremarkable appearance' is slightly wordy compared to standard 'unremarkable'.",
+      "evidence": "Stable unfolding the thoracic aorta... Visualized osseous structures are unremarkable appearance."
+    }
+  ]
+}

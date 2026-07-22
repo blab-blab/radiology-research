@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section. Specifically, 'extensive vascular calcifications' and 'mild degenerative changes of the spine' are not mentioned. While routine negatives (effusion, pneumothorax) can be condensed, significant incidental findings like extensive vascular disease often warrant mention in the impression for clinical awareness, especially regarding cardiovascular risk.",
+      "evidence": "Findings: 'There are extensive vascular calcifications.' Impression: 'Cardiomegaly without acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in severity description. The Findings describe the heart size as 'mildly enlarged,' whereas the Impression uses the broader term 'Cardiomegaly.' While not contradictory, the Impression loses the specific qualifier ('mild') provided in the detailed findings.",
+      "evidence": "Findings: 'Heart size is mildly enlarged.' Impression: 'Cardiomegaly...'"
+    }
+  ]
+}

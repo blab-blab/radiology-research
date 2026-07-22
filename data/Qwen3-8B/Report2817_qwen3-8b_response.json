@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the peripheral opacity along the right mid lung, which could represent scar or loculated pleural fluid.",
+      "evidence": "Findings: 'Peripheral opacity along the right mid lung reflects scar or a small amount of loculated pleural fluid or thickening.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains awkward phrasing and grammatical errors that reduce clarity and conciseness.",
+      "evidence": "Findings: 'are chronic, coarse interstitial lung markings.' and 'Negative for pneumothorax or pleural effusion. Limited evaluation reveals the to be grossly intact.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'emphysema' without clear correlation to findings, which may be a misinterpretation or an unsupported conclusion.",
+      "evidence": "Impression: '2. Emphysema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the peripheral opacity, which could represent a clinically relevant finding.",
+      "evidence": "Impression: '1. No acute cardiopulmonary abnormality. 2. Emphysema.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'emphysema' as a definitive finding without clear evidence or hedging, which may be overconfident in an uncertain diagnosis.",
+      "evidence": "Impression: '2. Emphysema.'"
+    }
+  ]
+}

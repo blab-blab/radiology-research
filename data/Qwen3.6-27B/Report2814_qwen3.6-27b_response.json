@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report structure is fundamentally broken as there are no detailed findings to support the impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression lists specific pathological findings (cardiomegaly, effusions, congestion) but there is no Findings section to support them. The report lacks the necessary internal structure where findings lead to an impression.",
+      "evidence": "Findings: nan ... Impression: There is cardiomegaly..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant acute pathology (cardiomegaly, vascular congestion, suspected effusions) suggestive of heart failure or fluid overload but provides no clinical correlation, recommendation for comparison with prior studies, or suggestion for further evaluation/management.",
+      "evidence": "Impression: There is cardiomegaly. ... small bilateral pleural effusions suspected. There is central vascular congestion."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the impression is slightly disjointed and informal ('Lateral view somewhat limited however...'). While understandable, it lacks the professional polish of standard radiology reporting.",
+      "evidence": "Lateral view somewhat limited however small bilateral pleural effusions suspected."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'suspected' for the effusions is appropriate given the limitation noted ('Lateral view somewhat limited'). However, 'cardiomegaly' and 'central vascular congestion' are stated with high certainty despite the lack of supporting descriptive findings in the text.",
+      "evidence": "small bilateral pleural effusions suspected"
+    }
+  ]
+}

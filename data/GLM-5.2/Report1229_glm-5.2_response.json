@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a significant grammatical error where a sentence is abruptly cut off and merged with the next, creating a confusing run-on structure.",
+      "evidence": "There is no pleural effusion or The heart is normal."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'COPD' definitively, which is supported by the finding of hyperinflation, but the secondary finding of atherosclerotic changes in the aorta is omitted from the Impression. While routine negatives are correctly condensed, this incidental positive finding is not carried forward.",
+      "evidence": "There are atherosclerotic changes of the aorta."
+    }
+  ]
+}

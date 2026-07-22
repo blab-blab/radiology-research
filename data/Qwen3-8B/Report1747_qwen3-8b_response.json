@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The impression omits the key finding of a 3.5 cm ovoid opacity in the retrocardiac area, which is explicitly mentioned in the findings. The impression only vaguely refers to an 'ovoid opacity' without specifying its size or location, which is critical for clinical decision-making.",
+      "evidence": "Findings: 'There is an ovoid opacity 3.5 cm in the retrocardiac area on AP view, not well-seen on the lateral view, a dedicated scan is recommended.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The impression is unnecessarily wordy and repetitive, with the phrase 'could be projectional or solid mass' which is vague and not clinically precise. A more concise and specific phrasing would improve clarity.",
+      "evidence": "Impression: 'An ovoid opacity in the left retrocardiac area, could be projectional or solid mass, further study is recommended.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'further study' is too vague and lacks specificity. The report should recommend a dedicated CT scan as per the findings, rather than a generic 'further study' which is not actionable.",
+      "evidence": "Impression: 'An ovoid opacity in the left retrocardiac area, could be projectional or solid mass, further study is recommended.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'could be projectional or solid mass' introduces unnecessary uncertainty without clinical justification. The report should avoid speculative language and instead focus on the need for further imaging.",
+      "evidence": "Impression: 'An ovoid opacity in the left retrocardiac area, could be projectional or solid mass, further study is recommended.'"
+    }
+  ]
+}

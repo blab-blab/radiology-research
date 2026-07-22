@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. Surgical clips in the right upper quadrant are mentioned in the Findings but not reflected in the Impression. While often incidental, noting prior surgery is typically carried forward in the summary.",
+      "evidence": "Findings: \"Surgical clips are seen the right upper quadrant.\" | Impression: \"1. No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error/typo in the Findings that creates a minor ambiguity.",
+      "evidence": "The are grossly normal."
+    }
+  ]
+}

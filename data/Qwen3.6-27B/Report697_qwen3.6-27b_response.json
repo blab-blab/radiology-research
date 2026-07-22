@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the critical limitation regarding the lateral view. The Findings explicitly state the lateral view is 'limited by rotation' and that the finding was 'not identified' on it, which significantly impacts the certainty of the diagnosis. By stating 'Left basilar airspace disease' as a definitive conclusion without acknowledging this diagnostic uncertainty or the technical limitation, the Impression fails to fully reflect the nuanced clinical picture presented in the Findings.",
+      "evidence": "Findings: 'This is not identified in the lateral view, which is limited by rotation.' Impression: 'Left basilar airspace disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The recommendation contains a typo ('x-') and awkward phrasing ('to document resolution for better characterization'). Documenting resolution confirms the process was transient (likely atelectasis or resolving pneumonia), but it does not inherently provide 'better characterization' of the underlying pathology if it persists. The phrasing is imprecise.",
+      "evidence": "Recommend follow up chest x- to document resolution for better characterization."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is somewhat generic and lacks specificity regarding timing or modality. While a follow-up CXR is reasonable, the justification 'for better characterization' is vague. A more actionable report would specify a timeframe (e.g., 'in 4-6 weeks') or clarify that resolution supports atelectasis vs. pneumonia. It borders on being non-specific where specificity was achievable.",
+      "evidence": "Recommend follow up chest x- to document resolution for better characterization."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('suggesting', 'not identified... limited by rotation'), but the Impression drops these hedges entirely, stating 'Left basilar airspace disease' as a fact. Given the conflicting views (obscuration on PA, not seen on limited lateral), the diagnosis remains uncertain. The Impression should reflect this uncertainty (e.g., 'Probable left basilar airspace disease' or 'Findings suggestive of...') rather than asserting it definitively.",
+      "evidence": "Findings: 'suggesting left retrocardiac airspace disease.' Impression: 'Left basilar airspace disease.'"
+    }
+  ]
+}

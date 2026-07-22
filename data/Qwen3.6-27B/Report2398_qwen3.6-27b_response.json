@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'low lung volumes'. While not always critical, low lung volumes are a specific technical/physiologic observation that can affect interpretation (e.g., crowding of vessels mimicking pathology). The Impression summarizes 'no acute findings' but fails to explicitly capture the volume status which was highlighted in the Findings.",
+      "evidence": "Findings: 'Low lung volumes with elevated hemidiaphragms...'; Impression: 'Cardiomegaly with elevated right hemidiaphragms and no acute findings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error or incomplete sentence ('This is identified on a thoracic study from as well.') which creates ambiguity and reduces clarity. It is unclear what 'this' refers to (likely the elevated diaphragm) and the phrase 'from as well' is nonsensical without context.",
+      "evidence": "Findings: 'This is identified on a thoracic study from as well.'"
+    }
+  ]
+}

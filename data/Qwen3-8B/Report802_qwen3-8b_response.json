@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings (which are absent), and fails to clearly distinguish between technical artifacts and actual pathologic findings.",
+      "evidence": "Exam quality limited by very low lung volumes on the frontal view and rotation. Cardiomediastinal silhouette accentuated by technical factors, heart size mildly enlarged."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more precise, particularly in distinguishing between technical factors and actual findings.",
+      "evidence": "Marked bronchovascular crowding, indistinct vascular margination may be secondary to crowding, mild pulmonary edema, interstitial infiltrates difficult to exclude."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No specific next steps or recommendations are provided for uncertain findings such as 'mild pulmonary edema' or 'interstitial infiltrates difficult to exclude'.",
+      "evidence": "No definite pleural effusion seen. Osseous demineralization and exaggerated kyphosis, VP shunt tubing noted."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'difficult to exclude' for interstitial infiltrates is appropriately hedged, but the phrase 'mild pulmonary edema' is presented with false certainty despite the lack of clear evidence.",
+      "evidence": "mild pulmonary edema, interstitial infiltrates difficult to exclude."
+    }
+  ]
+}

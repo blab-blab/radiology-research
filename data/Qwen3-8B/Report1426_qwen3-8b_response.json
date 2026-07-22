@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, which are not provided. Without Findings, it is impossible to assess whether all clinically important findings are included.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, particularly with the phrase 'Comparison, Scoliosis as before' which is unclear and unnecessary.",
+      "evidence": "Comparison,. Scoliosis as before."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No actionable recommendation is provided for any abnormal or uncertain findings, despite the report suggesting a stable chest and no acute abnormalities. This is appropriate for a normal finding, but the lack of any follow-up language for a potentially stable condition is not ideal.",
+      "evidence": "No acute cardiopulmonary abnormality identified. Stable chest."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report lacks Findings section, making it impossible to determine whether all clinically significant findings are included in the Impression.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

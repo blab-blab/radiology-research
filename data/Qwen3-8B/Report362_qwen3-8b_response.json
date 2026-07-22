@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The report includes 'Right aortic with probable aberrant left subclavian artery' in the Impression, but the Findings section is empty, making it impossible to verify the presence of this finding.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Right aortic with probable aberrant left subclavian artery' is vague and lacks clarity. The term 'right aortic' is ambiguous and could be misinterpreted.",
+      "evidence": "Impression: Right aortic with probable aberrant left subclavian artery"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'This is a normal variant seen in one of 200 patients' is inconsistent with the rest of the report, which lacks Findings. This statement implies a finding that is not supported by any actual findings in the report.",
+      "evidence": "Impression: This is a normal variant seen in one of 200 patients"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the 'probable aberrant left subclavian artery' finding, which is a clinically relevant anomaly that may require further evaluation.",
+      "evidence": "Impression: Right aortic with probable aberrant left subclavian artery. This is a normal variant seen in one of 200 patients. No evidence of tuberculosis"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probable' is inconsistent with the lack of supporting findings. The term 'probable' implies uncertainty, but the absence of Findings makes this statement misleading and over-hedged.",
+      "evidence": "Impression: Right aortic with probable aberrant left subclavian artery"
+    }
+  ]
+}

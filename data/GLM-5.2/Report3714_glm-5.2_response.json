@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of mildly low lung volumes, which can be clinically relevant (e.g., indicating poor inspiratory effort or underlying restrictive physiology).",
+      "evidence": "Findings: \"Mildly low lung volumes.\" Impression: \"No acute cardiopulmonary disease.\""
+    }
+  ]
+}

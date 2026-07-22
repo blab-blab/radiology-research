@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary but clinically relevant findings mentioned in the Findings, specifically the calcified granuloma and spine degenerative changes.",
+      "evidence": "Calcified granuloma are present. Degenerative changes are present in the spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error in the Findings section.",
+      "evidence": "Calcified granuloma are present."
+    }
+  ]
+}

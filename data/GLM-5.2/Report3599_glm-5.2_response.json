@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant secondary findings mentioned in the Findings, specifically the intact sternotomy/CABG postsurgical changes and the mild thoracic spine degenerative changes. While routine negatives can be condensed, positive findings should be reflected in the summary.",
+      "evidence": "Findings: 'There are intact midline sternotomy and postsurgical changes of prior CABG... There are mild degenerative changes in the thoracic spine.' vs Impression: 'No acute cardiopulmonary finding.'"
+    }
+  ]
+}

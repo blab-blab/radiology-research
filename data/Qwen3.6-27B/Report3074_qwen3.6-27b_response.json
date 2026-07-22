@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Sequelae of old granulomatous disease' and 'Degenerative changes in the spine'. While these are chronic/incidental, omitting the granulomatous disease entirely when it is listed as a primary finding in the Findings section creates a gap. More critically, for a potential pneumonia, the Impression fails to summarize the negative findings (no effusion/pneumothorax) which are clinically relevant context for ruling out complications.",
+      "evidence": "Findings: 'Sequelae of old granulomatous disease... Degenerative changes in the spine.' Impression: [Does not mention these]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression adds information ('given patient's history') that is not present in the Findings section. The Findings state the opacity 'may represent early pneumonia' based on imaging appearance, but the Impression attributes this likelihood to clinical history which was not provided in the text of the report.",
+      "evidence": "Impression: '...given patient's history.' (This phrase appears nowhere in the Findings)"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a finding that 'may represent early pneumonia' but provides no recommendation for clinical correlation, follow-up imaging, or treatment discussion. For an uncertain/abnormal finding like this, a lack of next-step guidance is a significant omission.",
+      "evidence": "Impression: 'Vague patchy opacity in the right midlung which may represent an early pneumonia given patient's history.' [No recommendation follows]"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of hyperexpansion with mild diaphragm flattening, which is a clinically significant finding that should be reflected in the summary.",
+      "evidence": "Findings: 'There is hyperexpansion with mild flattening of diaphragm.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease. 2. Emphysematous changes 3. Retained contrast within the renal collecting.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the emphysematous changes and retained contrast, which may require further evaluation or follow-up.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease. 2. Emphysematous changes 3. Retained contrast within the renal collecting.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The term 'emphysematous changes' is used in the Impression without being clearly linked to the hyperexpansion and diaphragm flattening in the Findings, which could lead to confusion.",
+      "evidence": "Findings: 'There is hyperexpansion with mild flattening of diaphragm.' Impression: '2. Emphysematous changes'"
+    }
+  ]
+}

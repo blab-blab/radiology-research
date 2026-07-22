@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (bilateral breast prostheses) that is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'Bilateral breast prostheses are noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A clinically relevant finding (bilateral breast prostheses) is not addressed in the Impression, which could impact clinical management or follow-up.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

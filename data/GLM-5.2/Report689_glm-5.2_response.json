@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error ('The and mediastinum') and the Impression contains fragmented, garbled phrasing at the end ('approximately hours,.') which slows clinical interpretation.",
+      "evidence": "The and mediastinum appear normal. ... approximately hours,."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states the findings are 'consistent with neoplasm', which is a definitive diagnosis, whereas the Findings section merely describes the nodules without asserting malignancy. This creates a disconnect between the objective observations and the diagnostic conclusion.",
+      "evidence": "Findings: Three noncalcified lung nodules... Impression: ...consistent with neoplasm."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "False certainty is applied to an uncertain finding. Multiple lung nodules have a broad differential diagnosis (including infection, inflammation, and benign neoplasms), but the report falsely concludes they are definitively 'consistent with neoplasm' without appropriate hedging.",
+      "evidence": "consistent with neoplasm."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a contrasted CT of the chest, abdomen, and pelvis is reasonable for metastatic workup, but the phrasing 'could be initiated' is slightly non-specific and lacks a definitive timeframe.",
+      "evidence": "Further workup could be initiated with contrasted CT of the chest, abdomen, and pelvis."
+    }
+  ]
+}

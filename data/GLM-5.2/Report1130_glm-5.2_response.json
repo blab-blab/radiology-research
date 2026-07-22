@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The exact is unclear' is grammatically incorrect and awkward, missing a noun such as 'etiology' or 'nature'.",
+      "evidence": "The exact is unclear."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While recommending follow-up for a new, ill-defined opacity is appropriate, specifying the modality (e.g., follow-up chest radiograph vs. CT chest) and a general timeframe would make the recommendation more clinically actionable.",
+      "evidence": "Followup exam is suggested to confirm clearing or stability."
+    }
+  ]
+}

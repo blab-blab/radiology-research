@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, which is 'minimal basilar infiltrate left base'. This finding is not reflected in the Impression, which only mentions 'Heart size normal. Tortuous dilated aorta'.",
+      "evidence": "Findings: nan\nImpression: Heart size normal. Tortuous dilated aorta. Minimal basilar infiltrate left base"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the 'minimal basilar infiltrate left base' finding, which is a potentially significant finding that may require further evaluation.",
+      "evidence": "Findings: nan\nImpression: Heart size normal. Tortuous dilated aorta. Minimal basilar infiltrate left base"
+    }
+  ]
+}

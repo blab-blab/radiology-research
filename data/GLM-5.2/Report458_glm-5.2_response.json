@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary, uncertain finding regarding the potential for an obscured pulmonary nodule in the lung apices, stating only a general negative conclusion.",
+      "evidence": "Findings: \"Bony overlap in the lung apices could obscure a small pulmonary nodule.\" Impression: \"No acute cardiopulmonary disease\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor omission in the Findings; the word 'vasculature' is missing after 'pulmonary', resulting in a slightly non-standard phrase.",
+      "evidence": "The heart and pulmonary are normal."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An equivocal finding (potential obscured nodule) lacks any follow-up recommendation or statement of limitation, where a general mention of clinical correlation or comparison to prior imaging would have been warranted.",
+      "evidence": "Bony overlap in the lung apices could obscure a small pulmonary nodule."
+    }
+  ]
+}

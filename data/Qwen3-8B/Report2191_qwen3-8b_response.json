@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (borderline cardiac enlargement) and misrepresents the left basilar retrocardiac opacity as 'airspace disease' without addressing the possibility of other etiologies.",
+      "evidence": "Findings: 'Borderline enlargement of the heart. Left basilar retrocardiac opacity.' Impression: 'Findings consistent with left base airspace disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by attributing the left basilar opacity to 'airspace disease' without considering other possibilities, such as a mass, calcification, or non-urgent finding.",
+      "evidence": "Findings: 'Left basilar retrocardiac opacity.' Impression: 'Findings consistent with left base airspace disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a potentially significant finding (left basilar opacity), despite the lack of specificity in the Impression.",
+      "evidence": "Impression: 'Findings consistent with left base airspace disease.' No recommendation for further imaging or clinical correlation."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mischaracterizes the 'borderline enlargement of the heart' as 'airspace disease,' which is unrelated and inconsistent with the findings.",
+      "evidence": "Findings: 'Borderline enlargement of the heart.' Impression: 'Findings consistent with left base airspace disease.'"
+    }
+  ]
+}

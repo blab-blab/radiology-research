@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (hyperinflation) and fails to address the presence of bilateral breast prostheses, which may be relevant in the context of imaging.",
+      "evidence": "Findings: 'There is hyperinflation of the lungs but they are clear. The heart and mediastinum are normal. The skeletal structures are normal. There are bilateral breast prostheses.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides no actionable recommendation for the hyperinflation, which may be a sign of underlying obstructive lung disease such as COPD, and lacks any guidance for further evaluation.",
+      "evidence": "Impression: 'COPD.'"
+    }
+  ]
+}

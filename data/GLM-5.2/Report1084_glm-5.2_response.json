@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is entirely missing, making it impossible to summarize or conclude the findings.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Impression is missing, it cannot align with or follow from the Findings.",
+      "evidence": "Impression: nan"
+    }
+  ]
+}

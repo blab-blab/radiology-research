@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains incomplete sentences and apparent typographical/voice-recognition errors that make it ambiguous and difficult to interpret.",
+      "evidence": "Lung volumes are. opacities are present in the angulate."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'opacities' (plural) in the 'angulate', but the Impression attributes a single focal opacity to the lingula. While likely a transcription error for 'lingula', the mismatch in laterality/phrasing creates a minor inconsistency.",
+      "evidence": "opacities are present in the angulate. vs. lingular focal atelectasis"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of a calcified left perihilar granuloma, which is explicitly mentioned in the Findings and may be significant for TB or other granulomatous disease.",
+      "evidence": "Calcified left perihilar granuloma redemonstrated."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'chest if warranted clinically given recent onset of dyspnea' is vague and lacks clarity, making it difficult to determine the intended next step.",
+      "evidence": "chest if warranted clinically given recent onset of dyspnea."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'emphysema with interstitial thickening' but does not clearly connect this to the hyperexpansion and flattening of the hemidiaphragms, which are more suggestive of emphysema.",
+      "evidence": "The cardiomediastinal silhouette is within normal limits for appearance. The lungs are hyperexpanded with flattening of the bilateral hemidiaphragms."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is overly vague and lacks specificity, failing to provide a clear next step for the patient with recent dyspnea.",
+      "evidence": "chest if warranted clinically given recent onset of dyspnea."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'could be due to edema superimposed on emphysema or pneumonitis or fibrosis' introduces unnecessary uncertainty without clear clinical justification, potentially leading to over-interpretation.",
+      "evidence": "This could be due to edema superimposed on emphysema or pneumonitis or fibrosis."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (the calcified left hilar lymph node), which could be important for follow-up or differential diagnosis.",
+      "evidence": "Findings: 'Calcified left hilar.' Impression: 'Negative for acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the calcified left hilar lymph node, which may be clinically relevant depending on context, despite being a non-urgent finding.",
+      "evidence": "Impression: 'Negative for acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

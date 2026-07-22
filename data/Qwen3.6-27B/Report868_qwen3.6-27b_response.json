@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report structure is fundamentally broken as there are no detailed observations to support the summary.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report ends with a nonsensical fragment ('From.'), indicating a transcription error or incomplete generation. The language is not clear or professional due to this artifact.",
+      "evidence": "From."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the empty Findings section and the detailed Impression. An Impression cannot be consistent with non-existent findings.",
+      "evidence": "Findings: nan ... Impression: Heart size normal..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression identifies uncertain findings ('may represent pleural reaction or small pulmonary nodules') and mentions prior atelectasis/scarring, but provides no recommendation for follow-up imaging (e.g., CT comparison) or clinical correlation. Given the uncertainty expressed, a lack of next steps is a significant omission.",
+      "evidence": "Stable peripheral right lower lobe opacities... may represent pleural reaction or small pulmonary nodules."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "While the hedge 'may represent' is used for the nodules, the overall report quality prevents proper calibration assessment. However, stating findings are 'Stable' without referencing a specific prior study in the text (only mentioning 'old CT scans' vaguely) creates uncertainty about whether stability was actually confirmed or assumed.",
+      "evidence": "Stable peripheral right lower lobe opacities... on old CT scans."
+    }
+  ]
+}

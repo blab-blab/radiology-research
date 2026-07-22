@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings present in the Findings section. Specifically, 'mild degenerative changes of the thoracic spine' and 'prominence of superior mediastinal structures' are not addressed. While 'no acute cardiopulmonary process' covers the lung/heart negatives, it fails to account for the skeletal finding or the ambiguous mediastinal description, which may require clarification or correlation.",
+      "evidence": "Findings: 'Mild degenerative changes of the thoracic spine... Prominence of superior mediastinal, superimposed structures.' Impression: '1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency regarding the mediastinum. The Findings note 'Prominence of superior mediastinal, superimposed structures,' which suggests an abnormality or uncertainty requiring comment. The Impression states 'No acute radiographic cardiopulmonary process,' implicitly dismissing this prominence as non-acute/normal without explicitly stating that it is benign or stable, creating a slight disconnect between the descriptive finding and the summary conclusion.",
+      "evidence": "Findings: 'Prominence of superior mediastinal, superimposed structures.' Impression: 'No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

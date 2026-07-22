@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The Findings section is marked as 'nan' (not a number), indicating no findings were provided, yet the Impression appears to be based on an assumed normal study. This creates a disconnect between the Findings and the Impression, and the absence of actual findings makes it impossible to assess whether all clinically significant findings are included.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

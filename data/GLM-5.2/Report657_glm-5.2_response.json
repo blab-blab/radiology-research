@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant detail. The Findings specifically note that the heart is at the upper limits of normal size, but the Impression simply states there is no acute cardiopulmonary abnormality, burying this borderline finding.",
+      "evidence": "Heart is at the upper limits of normal size. ... Impression: No acute cardiopulmonary abnormality."
+    }
+  ]
+}

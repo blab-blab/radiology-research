@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to explicitly address the negative findings (clear lungs elsewhere, no effusion/pneumothorax, normal heart size) which are clinically relevant for ruling out acute pathology. While 'No evidence of active tuberculosis' is stated, it does not fully substitute for a general statement like 'no acute cardiopulmonary process' to reassure the clinician about the rest of the exam.",
+      "evidence": "Findings: 'Lungs otherwise appear clear. No pleural effusion or pneumothorax. Heart size is as is within normal limits.' Impression: '1. No evidence of active tuberculosis. 2. left upper lobe opacities...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The second point in the Impression is grammatically fragmented and lacks a verb, making it difficult to read quickly. It reads like a note-to-self rather than a professional conclusion.",
+      "evidence": "'2. left upper lobe opacities. The appearance subsegmental atelectasis or scarring.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'left upper lobe opacities' and offers a differential (atelectasis vs scarring) but provides no recommendation for follow-up, comparison with prior imaging, or clinical correlation. Given that LUL opacities can represent infection, malignancy, or other pathologies, simply stating the appearance without suggesting next steps (e.g., 'compare with prior studies' or 'clinical correlation recommended') is a significant omission in actionability.",
+      "evidence": "Impression: '2. left upper lobe opacities. The appearance subsegmental atelectasis or scarring.' [No follow-up recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents a differential diagnosis ('atelectasis or scarring') in the Impression but fails to use appropriate hedging language (e.g., 'likely', 'suggestive of') to indicate that this is an interpretation rather than a definitive diagnosis. Furthermore, stating 'No evidence of active tuberculosis' is a strong negative claim that may be overconfident if the opacities are indeterminate; usually, one would say 'findings are not specific for active TB' or similar, unless the study was explicitly requested to rule it out and the radiologist is confident. The lack of hedging on the differential makes the uncertainty handling poor.",
+      "evidence": "'The appearance subsegmental atelectasis or scarring.'"
+    }
+  ]
+}

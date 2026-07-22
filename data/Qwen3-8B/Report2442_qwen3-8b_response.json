@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the stable degenerative changes of the thoracic spine and shoulder abnormalities, which may have clinical implications for musculoskeletal assessment.",
+      "evidence": "Findings: 'Stable degenerative changes of the thoracic spine with scattered deformities. Stable postsurgical changes of the left shoulder and marked degenerative changes of the right shoulder.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend any follow-up or clinical correlation for the shoulder abnormalities, which may require further evaluation or specialist input, especially given the marked degenerative changes of the right shoulder.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

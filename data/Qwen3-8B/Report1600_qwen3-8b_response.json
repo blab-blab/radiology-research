@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, including the mildly ectatic thoracic aorta and the old right clavicular fracture.",
+      "evidence": "Findings: 'Heart size is at the upper limits of normal. Thoracic aorta is mildly ectatic, stable. Old right clavicular fracture is again noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (mildly ectatic thoracic aorta) is not addressed with any recommendation or follow-up, which is clinically inappropriate.",
+      "evidence": "Impression: 'Clear lungs.'"
+    }
+  ]
+}

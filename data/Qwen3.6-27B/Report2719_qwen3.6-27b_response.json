@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of a 1 cm nodular opacity in the right costophrenic angle that has increased since comparison. While it summarizes the general increase in opacities, failing to mention a discrete, measurable nodule (which may require different management or characterization than diffuse interstitial changes) is a meaningful omission of a clinically relevant detail.",
+      "evidence": "Findings: 'There is a 1 cm nodular opacity in the right costophrenic, increased since comparison examination.' Impression: '...increased interstitial and nodular opacities...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe specific radiological observations (heart size, opacities, nodule, cyst) but do not mention the patient's diagnosis of Cystic Fibrosis. The Impression introduces 'Findings of cystic fibrosis' as a definitive conclusion derived from the images alone, which is an unsupported addition to the Findings section. Radiological findings describe anatomy/pathology; they do not typically diagnose the underlying genetic disease without clinical context provided in the history.",
+      "evidence": "Findings: 'Heart size within normal limits... Prominent interstitial and nodular opacities...' Impression: 'Findings of cystic fibrosis...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant interval worsening ('increased since comparison') and a specific enlarging nodule. However, it provides no recommendation for clinical correlation, further imaging (e.g., CT to characterize the nodule), or infectious workup. Given the acute exacerbation claim, some guidance on next steps is warranted.",
+      "evidence": "Impression: '...representing acute exacerbation on chronic changes of cystic fibrosis.' [No follow-up recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('representing acute exacerbation') to interpret the cause of the increased opacities. While likely in a CF patient, radiology reports should generally hedge diagnostic conclusions about etiology (e.g., 'consistent with' or 'suggestive of') unless there is pathognomonic evidence, especially when distinguishing between infection, inflammation, or other causes.",
+      "evidence": "Impression: '...representing acute exacerbation on chronic changes of cystic fibrosis.'"
+    }
+  ]
+}

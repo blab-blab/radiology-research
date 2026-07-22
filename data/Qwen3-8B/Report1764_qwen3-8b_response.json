@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (old left rib fractures) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'old left rib fractures.' Impression: 'Lungs are clear without suspicious pulmonary nodules or masses.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A clinically significant finding (old left rib fractures) has no recommendation or follow-up language, which is inappropriate for a potentially relevant finding.",
+      "evidence": "Findings: 'old left rib fractures.' Impression: 'Lungs are clear without suspicious pulmonary nodules or masses.'"
+    }
+  ]
+}

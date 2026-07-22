@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding mentioned in the Findings: the 'closure device demonstrated projecting over the right heart'. This is a significant finding that may have clinical implications and should be addressed in the Impression.",
+      "evidence": "Findings: 'closure device demonstrated projecting over the right heart.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or follow-up for the closure device, which may require further evaluation or intervention. This is a significant oversight for a potentially actionable finding.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

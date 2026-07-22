@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several findings mentioned in the Findings section. While 'Otherwise clear' adequately summarizes the negative pulmonary findings, it fails to mention the aortic calcification (distinct from prominence), the incidental azygos lobe variant, and the degenerative spinal changes. Although some of these are incidental, omitting the specific characterization of the aorta (calcified vs just prominent) reduces completeness.",
+      "evidence": "Findings: 'The thoracic aorta is prominent with calcification... Azygos lobe is noted... Degenerative changes noted in the spine.' Impression: 'Prominent transverse aorta. Otherwise clear.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in the description of the aorta. The Findings describe it as 'prominent with calcification', while the Impression only states 'Prominent transverse aorta'. While not a direct contradiction, the Impression drops the detail regarding calcification which was explicitly noted in the findings.",
+      "evidence": "Findings: 'prominent with calcification' vs Impression: 'Prominent transverse aorta'"
+    }
+  ]
+}

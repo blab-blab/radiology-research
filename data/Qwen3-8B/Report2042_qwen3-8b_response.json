@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing due to 'nan' (not a number) in the Findings field. The report fails to address the full clinical context.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that may require clinical correlation, especially given the presence of minimal fibronodular scarring.",
+      "evidence": "Impression: The heart size is normal. There is minimal fibronodular scarring right apex, otherwise lungs clear"
+    }
+  ]
+}

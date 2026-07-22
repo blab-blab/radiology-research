@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the normal cardiac and mediastinal findings, which are clinically relevant and should be included to provide a complete summary.",
+      "evidence": "Findings: 'Cardiomediastinal silhouettes are within normal limits.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains grammatical errors and awkward phrasing, such as 'The there is a diffuse reticulonodular pattern the lungs bilaterally' and 'The this may represent...', which impede clarity and concision.",
+      "evidence": "Findings: 'The there is a diffuse reticulonodular pattern the lungs bilaterally.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression includes a vague and incomplete statement about the cause of the reticulonodular pattern, which is not fully supported by the Findings.",
+      "evidence": "Impression: 'The this may represent heart failure, opportunistic infection, or idiopathic interstitial pneumonitis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the diffuse reticulonodular pattern, which is an abnormal finding that warrants further evaluation.",
+      "evidence": "Impression: 'of chest for further characterization.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses vague language ('may represent') without appropriate hedging, which could be misleading if the findings are not clearly uncertain.",
+      "evidence": "Impression: 'The this may represent heart failure, opportunistic infection, or idiopathic interstitial pneumonitis.'"
+    }
+  ]
+}

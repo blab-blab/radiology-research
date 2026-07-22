@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a 'left base opacity' (a descriptive term), while the Impression interprets this as 'airspace disease' (a diagnostic conclusion). While clinically related, the Impression adds a specific pathological interpretation not explicitly stated in the Findings, creating a minor wording inconsistency where the descriptor changes from observation to diagnosis without explicit bridging language.",
+      "evidence": "Findings: 'left base opacity' vs Impression: 'Left base airspace disease'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a central venous catheter with the tip in the right atrium. This is generally considered malpositioned (ideal position is the cavoatrial junction or lower SVC) and carries risks of arrhythmia or perforation. The Impression lists this finding but provides no recommendation for repositioning, clinical correlation, or confirmation, which is a missed opportunity for actionable guidance on an abnormal device placement.",
+      "evidence": "Impression: '2. Left venous catheter with tip in the right atrium.' (No follow-up instruction provided)"
+    }
+  ]
+}

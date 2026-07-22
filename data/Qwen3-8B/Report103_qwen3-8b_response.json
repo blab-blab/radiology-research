@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'mild degenerative changes of the thoracic spine' and does not explicitly address the 'lungs are clear without evidence of focal airspace disease' and 'no evidence of pneumothorax or large pleural effusion', which are routine but important negatives that could be summarized in the Impression.",
+      "evidence": "Findings: 'The lungs are clear without evidence of focal airspace disease. There is no evidence of pneumothorax or large pleural effusion. The cardiac contour is within normal limits. Compared to prior exam, there is prominence of the mediastinal contour near the right hilum. This may represent the ascending aorta or mediastinal lymphadenopathy. CT chest with contrast may be helpful for further evaluation. There are mild degenerative changes of the thoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'CT chest with contrast may be helpful for further evaluation' is somewhat vague and lacks specificity. A more precise recommendation, such as 'consider CT chest with contrast for further evaluation of the mediastinal prominence,' would be more actionable.",
+      "evidence": "Impression: 'prominence of the mediastinal contour near the right hilum possibly representing the ascending aorta or mediastinal lymphadenopathy. CT chest with contrast may be helpful for further evaluation.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute disease') omits the specific findings of left hemidiaphragm elevation and subsegmental atelectasis. While these may be chronic or incidental, they are distinct positive findings in the Findings section that are not captured by the generic negative summary, potentially leading a clinician to miss relevant anatomical details.",
+      "evidence": "Findings: 'slight elevation of left hemidiaphragm with left basilar subsegmental atelectasis.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency between the detailed positive findings in the body and the blanket negative conclusion in the impression. The presence of atelectasis and diaphragm elevation constitutes 'disease' or 'abnormality,' even if not 'acute' in the sense of pneumonia or pneumothorax. A more precise phrasing like 'No acute cardiopulmonary process; incidental left basilar atelectasis' would align better.",
+      "evidence": "Findings describe specific abnormalities; Impression states 'No acute disease' without qualifying the presence of non-acute abnormalities."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a right cervical rib, which is a distinct anatomical abnormality documented in the Findings.",
+      "evidence": "Findings: \"...right cervical rib.\" vs Impression: \"1. Stable chronic lung changes without acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a fragmented and nonsensical phrase in the Findings that appears to be a typo or dictation error, making the report ambiguous.",
+      "evidence": "\"Limited evaluation reveals the are grossly intact.\""
+    }
+  ]
+}

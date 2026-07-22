@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute process') omits the presence of a cardiac valve replacement. While this is likely a chronic finding, it is a significant structural abnormality explicitly noted in the Findings. A high-quality report should acknowledge known hardware or major surgical changes in the impression to ensure clinical awareness, rather than subsuming them entirely under 'no acute process' without mention.",
+      "evidence": "Findings: 'Cardiac valve replacement.' Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in descriptive precision. The Findings explicitly identify specific abnormalities (valve replacement, spondylosis), while the Impression provides only a generic negative summary ('No acute process'). While not a direct contradiction, the Impression fails to reflect the positive findings present in the text, creating a disconnect between the detailed observations and the final conclusion.",
+      "evidence": "Findings: 'Cardiac valve replacement. Thoracic spondylosis.' Impression: 'No acute process.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of pulmonary metastatic disease, which is explicitly mentioned in the Findings but not reflected in the Impression.",
+      "evidence": "Findings: 'No x- evidence of pulmonary metastatic disease.' Impression: 'No x- evidence of pulmonary metastatic disease. Stable appearance of the chest.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical implications for the findings, even though the report is of a follow-up or surveillance nature. The absence of a recommendation for further evaluation or monitoring is inappropriate for a potentially significant finding.",
+      "evidence": "Impression: 'No x- evidence of pulmonary metastatic disease. Stable appearance of the chest.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary but clinically relevant findings mentioned in the Findings, specifically the scattered calcified granulomas and the degenerative changes of the spine.",
+      "evidence": "Findings: \"There are scattered calcified granulomas... There are degenerative changes of the spine.\" vs Impression: \"No evidence of active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's statement of 'No evidence of active disease' is a broad conclusion that does not explicitly acknowledge the presence of the documented benign abnormalities, making the alignment between Findings and Impression slightly imprecise.",
+      "evidence": "Impression: \"No evidence of active disease.\""
+    }
+  ]
+}

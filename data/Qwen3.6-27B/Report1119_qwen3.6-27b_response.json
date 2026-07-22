@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Stable severe L1 deformity'. While this is a musculoskeletal finding and not cardiopulmonary, it is explicitly stated in the Findings as 'severe' and 'stable', making it a clinically significant observation that should be acknowledged or at least noted as stable/incidental in the summary to ensure completeness of the exam report.",
+      "evidence": "Findings: 'Stable severe L1 deformity.' Impression: 'Low lung volumes with bronchovascular crowding, no acute cardiopulmonary finding.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings explicitly mention 'Sequela of prior granulomatous disease', which is a positive (albeit chronic) finding. The Impression summarizes this as 'no acute cardiopulmonary finding'. While technically true that it is not acute, omitting the mention of the granulomatous sequelae entirely from the impression creates a slight disconnect where the reader might assume the lungs are completely normal aside from volume loss, whereas they have specific chronic changes.",
+      "evidence": "Findings: 'Sequela of prior granulomatous disease.' Impression: 'no acute cardiopulmonary finding.'"
+    }
+  ]
+}

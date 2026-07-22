@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'opacities in the lung bases' mentioned in the Findings. While the impression states 'No evidence of acute parenchymal abnormality,' this contradicts or ignores the specific positive finding of basal opacities, which requires clarification (e.g., atelectasis vs. pneumonia) rather than being swept under a blanket negative.",
+      "evidence": "Findings: 'opacities in the lung bases.' Impression: 'No evidence of acute parenchymal abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains significant grammatical errors and fragmented sentences that make it difficult to read. Specifically, 'opacities in the lung bases' is a sentence fragment lacking a verb. The description of fragments is also syntactically confusing ('fragments overlying... and fragments in...').",
+      "evidence": "Findings: 'The lungs are grossly clear. opacities in the lung bases. There are fragments overlying the posterior left chest, right neck base and fragments in the left costophrenic.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction between the Findings and the Impression regarding the lung parenchyma. The Findings explicitly note 'opacities in the lung bases,' but the Impression concludes there is 'No evidence of acute parenchymal abnormality.' Opacities are, by definition, parenchymal abnormalities; stating they do not exist in the impression while noting them in the findings is inconsistent.",
+      "evidence": "Findings: 'opacities in the lung bases.' Impression: 'No evidence of acute parenchymal abnormality.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('No evidence of acute parenchymal abnormality') despite the presence of uncharacterized 'opacities in the lung bases.' Without further characterization (e.g., describing them as atelectasis or noting they are likely chronic), asserting no acute abnormality is potentially under-hedged if those opacities represent early pneumonia or edema.",
+      "evidence": "Findings: 'opacities in the lung bases.' Impression: 'No evidence of acute parenchymal abnormality.'"
+    }
+  ]
+}

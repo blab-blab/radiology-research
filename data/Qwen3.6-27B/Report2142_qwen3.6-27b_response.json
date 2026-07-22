@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Probable DISH of the thoracic spine'. While this is a chronic/degenerative finding and not an acute cardiopulmonary emergency, it is a distinct positive finding identified in the Findings section. A score of 4 requires every clinically significant finding to be reflected; omitting a specific musculoskeletal diagnosis entirely from the summary reduces completeness, though it does not rise to the level of a critical omission (score 1) because the primary cardiopulmonary status is clear.",
+      "evidence": "Findings: 'Probable DISH of the thoracic spine.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings explicitly identify a spinal abnormality (DISH), but the Impression limits its conclusion strictly to 'cardiopulmonary' status, effectively ignoring the non-cardiopulmonary finding mentioned in the text. While not a direct contradiction of facts, it creates a disconnect where the summary does not fully encompass the reported observations.",
+      "evidence": "Findings mention spinal pathology; Impression only addresses cardiopulmonary disease."
+    }
+  ]
+}

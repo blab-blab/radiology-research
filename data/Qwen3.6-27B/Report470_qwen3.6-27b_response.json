@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'Stable appearance of the chest', which implies a comparison with prior imaging. However, the Findings section does not mention any prior studies for comparison, nor does it explicitly state that prior images were reviewed. This creates a minor inconsistency where the conclusion assumes data (prior comparison) not explicitly presented in the findings text.",
+      "evidence": "Impression: 'Stable appearance of the chest.' vs Findings: [No mention of prior imaging or comparison]"
+    }
+  ]
+}

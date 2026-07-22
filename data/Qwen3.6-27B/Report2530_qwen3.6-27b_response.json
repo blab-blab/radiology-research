@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the findings regarding the aorta (prominent ascending, tortuous descending) and heart size. While these may be chronic/stable, they are explicitly described in the Findings. A score of 2 is assigned because the main pulmonary finding is captured, but secondary vascular details present in the text are dropped without being subsumed into a general 'stable' statement.",
+      "evidence": "Findings: 'The ascending aorta is prominent and descending thoracic aorta is is tortuous.' Impression: Does not mention aorta."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The opening sentence of the Impression is grammatically incoherent and meaningless ('This is since the previous study'). It fails to convey any clinical information and obscures the actual summary points that follow.",
+      "evidence": "Impression: 'This is since the previous study.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a singular 'oblong density' suggesting an 'old rib fracture' (singular), while the Impression states 'Apparent old rib fractures' (plural). This is a minor inconsistency in number/specificity.",
+      "evidence": "Findings: 'an oblong density... suggests an old rib fracture.' Impression: 'Apparent old rib fractures'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('Appearance suggests'), but the Impression states 'Apparent old rib fractures' as a definitive conclusion. While 'apparent' is a hedge, it is slightly less precise than acknowledging the projectional nature of the finding mentioned in the findings ('projecting over'). However, this is a minor calibration issue.",
+      "evidence": "Findings: 'Appearance suggests an old rib fracture.' Impression: 'Apparent old rib fractures'"
+    }
+  ]
+}

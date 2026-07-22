@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression assigns a laterality of 'left' to the retrocardiac opacity, but the Findings section does not specify a side.",
+      "evidence": "Findings: 'Small focal retrocardiac lung opacity.' vs Impression: 'Small left retrocardiac opacity'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An indeterminate lung opacity is an uncertain finding that typically warrants at least a recommendation for clinical correlation or follow-up imaging to ensure resolution, but none is provided.",
+      "evidence": "Impression: 'Small left retrocardiac opacity, may represent minimal atelectasis or small focus of airspace disease.'"
+    }
+  ]
+}

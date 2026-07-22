@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant detail. The finding regarding heart size being at the upper limits of normal with a predominantly left ventricular contour is not mentioned in the Impression.",
+      "evidence": "Heart size upper limits of normal, predominantly left ventricular contour ( visualized on lateral projection)"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor spacing/typographical error with a space preceding the parenthesis, which slightly detracts from standard formatting.",
+      "evidence": "contour ( visualized on lateral projection)"
+    }
+  ]
+}

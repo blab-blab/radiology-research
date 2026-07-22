@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (calcified granuloma in the right perihilar region) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There are numerous calcified granuloma in the right perihilar region.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (calcified granuloma) is not addressed with any recommendation or clinical correlation, despite being potentially relevant to the patient's history or follow-up.",
+      "evidence": "Findings: 'There are numerous calcified granuloma in the right perihilar region.' Impression: 'No acute cardiopulmonary finding.'"
+    }
+  ]
+}

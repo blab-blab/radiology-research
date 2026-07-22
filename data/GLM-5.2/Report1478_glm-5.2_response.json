@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant positive findings detailed in the Findings, specifically the mediastinal calcifications suggesting a previous granulomatous process and the apical scarring.",
+      "evidence": "Findings: \"mediastinal calcifications suggest a previous granulomatous process. Apical irregularities also present on the previous exam suggestive of scarring.\" vs Impression: \"No acute findings\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'No acute findings' technically encompasses the chronic findings described, the Impression does not explicitly acknowledge them, creating a slight disconnect between the detailed Findings and the overly generalized summary.",
+      "evidence": "Findings detail chronic granulomatous changes and scarring, but Impression simply states: \"No acute findings\""
+    }
+  ]
+}

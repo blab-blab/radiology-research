@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is 'no overt edema'. This is a routine negative finding, but it is not clearly subsumed into the overall impression, and the impression does not explicitly address the absence of edema.",
+      "evidence": "Findings: 'No overt edema.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'low lung volumes and left basilar bandlike opacities suggestive of scarring or atelectasis' is somewhat vague and could be more precise. The use of 'suggestive of' introduces unnecessary hedging without clear clinical justification.",
+      "evidence": "'low lung volumes and left basilar bandlike opacities suggestive of scarring or atelectasis'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report does not provide a specific next step for the 'question small right pleural effusion versus pleural thickening' finding. A recommendation for further imaging or clinical correlation is warranted but missing.",
+      "evidence": "'Question small right pleural effusion versus pleural thickening.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'question' to describe the pleural finding is appropriate, but the phrase 'suggestive of scarring or atelectasis' introduces unnecessary uncertainty without clear clinical basis, which may over-hedge a potentially significant finding.",
+      "evidence": "'low lung volumes and left basilar bandlike opacities suggestive of scarring or atelectasis'"
+    }
+  ]
+}

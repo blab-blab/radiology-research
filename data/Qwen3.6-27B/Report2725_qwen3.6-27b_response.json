@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute findings') fails to reflect clinically significant chronic findings explicitly stated in the Findings, specifically 'Emphysematous changes', 'Deformed right ribs', and 'Thoracic spondylosis'. While these are not acute, omitting them entirely from the summary leaves the clinician unaware of established pathology that may require management or correlation.",
+      "evidence": "Findings: 'Emphysematous changes are present. Deformed right ribs. Thoracic spondylosis.' Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a noticeable inconsistency between the detailed positive findings in the body and the blanket negative summary in the impression. The Findings describe specific structural abnormalities (emphysema, rib deformity), while the Impression suggests a completely normal study by stating 'No acute findings' without qualifying that chronic changes are present. This creates ambiguity about whether the radiologist missed the findings or considers them irrelevant to the summary.",
+      "evidence": "Findings: 'Emphysematous changes... Deformed right ribs.' vs Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Deformed right ribs' and 'Emphysematous changes' but provides no guidance. For rib deformities, it is unclear if this represents old trauma or a new fracture requiring clinical correlation. For emphysema, while often chronic, noting its presence usually warrants comparison with prior studies to assess progression. The complete absence of recommendation language for these specific findings is a deficiency.",
+      "evidence": "Findings: 'Deformed right ribs.' Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'Deformed right ribs' is ambiguous regarding acuity. It could imply old healed fractures or new traumatic injury. The report does not hedge appropriately (e.g., 'likely chronic deformity' vs 'acute fracture') nor does it clarify the nature of the deformity, leaving the clinical significance uncertain.",
+      "evidence": "Findings: 'Deformed right ribs.'"
+    }
+  ]
+}

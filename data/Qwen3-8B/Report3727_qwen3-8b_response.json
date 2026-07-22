@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (the indwelling catheter tip at the superior position).",
+      "evidence": "Findings: 'An indwelling catheter from the left has its tip at the superior.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Heart and pulmonary normal' is vague and non-standard, which could lead to misinterpretation.",
+      "evidence": "Findings: 'Heart and pulmonary normal.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for the indwelling catheter tip position, which may be clinically relevant.",
+      "evidence": "Impression: 'Hypoinflation with no visible active cardiopulmonary disease.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'improved mediastinal widening' is vague and lacks standard radiology phrasing.",
+      "evidence": "'improved mediastinal widening'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No specific next steps or clinical recommendations are provided for a borderline finding, which is clinically warranted.",
+      "evidence": "Borderline heart size, improved mediastinal widening. No focal alveolar consolidation, no definite pleural effusion seen. Mild hypoventilation, bronchovascular crowding without typical findings of pulmonary edema."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'borderline heart size' is appropriately hedged, but 'improved mediastinal widening' lacks clarity and may be over-hedged or misinterpreted.",
+      "evidence": "'improved mediastinal widening'"
+    }
+  ]
+}

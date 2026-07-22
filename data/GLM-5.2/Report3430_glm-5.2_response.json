@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of the dual-lumen catheter near the caval atrial junction, which is a clinically significant and actionable finding that should be carried forward from the Findings.",
+      "evidence": "Findings: 'distal tip dual-lumen catheter near the caval atrial junction.' Impression: '1. Mild to moderate cardiomegaly. 2. Vascular redistribution without definite findings of pulmonary edema'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits clinically significant findings present in the Findings section. Specifically, it fails to mention 'severe degenerative change' and 'mild anterior wedging at approximately T12'. While 'No acute cardiopulmonary findings' covers the lung/heart status, vertebral wedging is a potentially acute or subacute fracture that requires explicit reporting and clinical correlation, not omission.",
+      "evidence": "Findings: '...severe degenerative change at the thoracolumbar junction with mild anterior wedging at approximately T12.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a notable inconsistency between the Findings and the Impression. The Findings describe 'mild anterior wedging' at T12, which can represent a compression fracture (an acute or subacute process). The Impression states 'No acute cardiopulmonary findings,' which implicitly suggests no acute pathology overall. This creates a contradiction where a potentially acute bony finding is ignored in the summary conclusion.",
+      "evidence": "Findings: 'mild anterior wedging at approximately T12' vs Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation for the vertebral wedging. Anterior wedging of a vertebra, especially in the context of degenerative changes, raises concern for osteoporotic fracture or other pathology. Standard practice requires recommending clinical correlation (e.g., history of trauma, pain) or further imaging (e.g., MRI if acute fracture is suspected) to determine acuity. The complete absence of guidance for this finding is a significant oversight.",
+      "evidence": "Findings: 'mild anterior wedging at approximately T12' ... Impression: [No mention of spine or follow-up]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language in the Impression is overly definitive ('No acute...') given that the Findings describe a finding (vertebral wedging) whose acuity is uncertain without clinical context. By omitting this finding entirely, the report presents a false certainty of normalcy regarding the patient's overall status.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and incoherent phrasing that render parts of the text nonsensical or ambiguous. Specifically, 'Lungs are clear airspace disease' is contradictory (clear vs disease), and 'Negative for pneumothorax or pleural effusion. are grossly intact.' is a sentence fragment with dangling subject.",
+      "evidence": "Lungs are clear airspace disease. Negative for pneumothorax or pleural effusion. are grossly intact."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings section is syntactically broken, making it difficult to definitively confirm that the lungs are normal. The phrase 'Lungs are clear airspace disease' could be interpreted as a typo for 'clear of airspace disease' or an error implying disease exists. While the Impression states 'No acute cardiopulmonary abnormality,' the Findings do not clearly support this due to the garbled text.",
+      "evidence": "Findings: ... Lungs are clear airspace disease. ... Impression: 1. No acute cardiopulmonary abnormality."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression captures the primary finding but omits the explicit statement of negative findings (normal cardiomediastinal silhouette, no acute bony abnormality, no large effusion/pneumothorax). While these are routine negatives, a score of 4 requires that the overall conclusion clearly outlines them or subsumes them into a general statement like 'no acute cardiopulmonary process'. The current impression is too brief to confirm the absence of other significant pathology without re-reading the findings.",
+      "evidence": "Findings: 'Cardiomediastinal silhouette within normal limits... No large effusion or pneumothorax.' Impression: 'atelectasis/airspace disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('opacities, atelectasis versus airspace disease') which implies potential pneumonia or other pathology. However, the Impression provides no recommendation for clinical correlation, comparison with prior studies, or follow-up imaging. For a finding that distinguishes between benign atelectasis and active airspace disease (pneumonia), some guidance on next steps is warranted.",
+      "evidence": "Findings: 'There are opacities, atelectasis versus airspace disease.' Impression: 'atelectasis/airspace disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge the nature of the opacities ('atelectasis versus airspace disease'). The Impression repeats this uncertainty but does so in a way that feels slightly less calibrated than the findings. It presents the differential as a definitive label rather than maintaining the investigative tone or suggesting which is more likely based on morphology (if possible) or simply stating 'Indeterminate opacities, likely atelectasis vs infection'. The shift from descriptive uncertainty to a bare label is a minor calibration issue.",
+      "evidence": "Findings: 'atelectasis versus airspace disease' vs Impression: 'atelectasis/airspace disease.'"
+    }
+  ]
+}

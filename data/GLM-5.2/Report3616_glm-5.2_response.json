@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of an atherosclerotic aorta mentioned in the Findings. While potentially secondary, it is a clinically significant finding that should be reflected in the summary.",
+      "evidence": "Findings: \"The aorta is atherosclerotic.\" | Impression: \"Emphysema with increased lung markings...\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a typographical error with a duplicated word in the Impression.",
+      "evidence": "Impression: \"...markings markings, possibly...\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression introduces the possibility of 'fibrosis' or 'chronic lung disease' but provides no recommendation for clinical correlation or comparison with prior imaging to further evaluate this uncertain finding.",
+      "evidence": "Impression: \"...possibly superimposed chronic lung disease/fibrosis.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'possibly' is slightly non-specific. The Findings describe 'increased interstitial markings' which could be stated more definitively as representing the chronic lung disease/fibrosis, or hedged more precisely (e.g., 'likely representing').",
+      "evidence": "Impression: \"...possibly superimposed chronic lung disease/fibrosis.\""
+    }
+  ]
+}

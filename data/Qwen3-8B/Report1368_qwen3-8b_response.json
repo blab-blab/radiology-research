@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the presence of a non-urgent but potentially actionable finding (e.g., a small nodule or subtle abnormality not mentioned in the Findings). However, in this case, the Findings are entirely normal, so the Impression is technically complete for the given data. The issue is that the report lacks the depth to capture subtle or secondary findings that may be present but not explicitly stated.",
+      "evidence": "Findings: The heart is normal in size. The mediastinum is unremarkable. The lungs are clear."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is overly brief and fails to capture the full clinical context, especially if the study was performed for a specific reason (e.g., follow-up for a known lesion, or evaluation of a specific symptom). The phrase 'No acute disease' is too vague and does not reflect the full scope of the findings, which are all normal.",
+      "evidence": "Impression: No acute disease."
+    }
+  ]
+}

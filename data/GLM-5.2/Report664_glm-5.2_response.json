@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the right nipple ring, which is a specific foreign body finding noted in the Findings. While not an acute cardiopulmonary process, it is an abnormal finding that should be reflected in the summary to ensure it is not overlooked by the referring clinician.",
+      "evidence": "Findings: \"Right nipple ring noted.\" | Impression: \"No acute radiographic cardiopulmonary process.\""
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for further evaluation of the prominent right paratracheal opacities, which may represent adenopathy, a potentially significant finding that warrants clinical correlation or imaging follow-up.",
+      "evidence": "Impression: 1. Clear lungs. 2. Prominent right paratracheal opacities representing adenopathy."
+    }
+  ]
+}

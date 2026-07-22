@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of 'Strandy scarring in the left lower lobe is unchanged', which is a secondary but important detail that should be reflected in the summary.",
+      "evidence": "Strandy scarring in the left lower lobe is unchanged."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The heart and lungs have in the interval' is vague and lacks clarity, making it difficult to understand the exact nature of the findings.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No active disease' without addressing the presence of 'Strandy scarring', which may be a chronic finding but could still be relevant in the context of follow-up or progression.",
+      "evidence": "Strandy scarring in the left lower lobe is unchanged. Heart and mediastinum normal."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides no actionable language or recommendation for the presence of 'Strandy scarring', which may require follow-up or clarification, especially if it is a new or changing finding.",
+      "evidence": "No active disease."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'No active disease' is overly definitive without any hedging, despite the presence of a chronic finding that may require monitoring.",
+      "evidence": "No active disease."
+    }
+  ]
+}

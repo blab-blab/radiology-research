@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the stable left abdominal surgical clips, which is a clinically relevant finding that may impact follow-up or correlate with prior history.",
+      "evidence": "Stable left abdominal surgical clips."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a potentially significant finding (bibasilar atelectasis versus scarring), which may require clinical correlation or further imaging.",
+      "evidence": "Bibasilar atelectasis versus scarring."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The are intact' is grammatically incorrect and may cause confusion.",
+      "evidence": "The are intact."
+    }
+  ]
+}

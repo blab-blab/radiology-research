@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the Impression. A complete radiology report must distinguish between detailed observations (Findings) and the summary conclusion (Impression). Without Findings, the Impression cannot be verified or clinically contextualized.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Very mild right apex curvature' is anatomically ambiguous and non-standard. It is unclear whether this refers to the lung apex, the clavicle, or a rib. Additionally, 'upper thoracic spine is nonspecific' is grammatically incomplete; it likely intends to say 'findings regarding the upper thoracic spine are nonspecific,' but as written, it is vague.",
+      "evidence": "Very mild right apex curvature and upper thoracic spine is nonspecific."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'nonspecific' is used for the spinal finding without clarifying what specific finding is being described (e.g., degenerative change, alignment issue). While 'nonspecific' is a valid hedge, its application here is weak because the antecedent noun phrase is unclear.",
+      "evidence": "upper thoracic spine is nonspecific"
+    }
+  ]
+}

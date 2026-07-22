@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of a right-sided chest tube (central line/chest drain) and the elevated right hemidiaphragm. While 'No acute abnormality' covers the lack of pneumonia/effusion, the presence of an indwelling device is a clinically significant finding that should be explicitly stated in the impression for safety and verification purposes. The elevated hemidiaphragm is also a specific anatomical finding distinct from general low lung volumes.",
+      "evidence": "Findings: 'There is a right-sided chest identified whose distal tip projects over the SVC... elevated right hemidiaphragm.' Impression: 'Low lung volumes. No acute abnormality'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe specific abnormalities (right-sided chest tube, elevated right hemidiaphragm) while the Impression states 'No acute abnormality'. While these findings may not be 'acute' in the sense of immediate life-threatening pathology like a pneumothorax, stating 'No acute abnormality' without qualifying it or mentioning the device creates a slight disconnect. The reader must infer that the device and diaphragm elevation are chronic or non-urgent, which is a minor inconsistency in phrasing precision.",
+      "evidence": "Findings: 'right-sided chest identified... elevated right hemidiaphragm' vs Impression: 'No acute abnormality'"
+    }
+  ]
+}

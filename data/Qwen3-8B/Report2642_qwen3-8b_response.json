@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits or understates a secondary clinically relevant detail from the Findings.",
+      "evidence": "Findings mention 'ill-defined 2.5 cm x 1.9 cm irregular density in the left lower lung' with concern for nodule, but the Impression does not clearly reflect this concern or the recommendation for further evaluation."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, which could slow clinical interpretation.",
+      "evidence": "The phrase 'A message was left with doctor ' service at 142 pm /11.' is unclear and irrelevant to the clinical content."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a noticeable inconsistency in the description of the pleural effusion and lung hyperinflation.",
+      "evidence": "Findings state 'Mild bilateral costophrenic blunting due to small bilateral pleural effusions versus due to the degree of lung hyperinflation.' The Impression does not clarify this ambiguity."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A borderline finding lacks a general mention of follow-up where at least a general mention was warranted.",
+      "evidence": "The 'ill-defined 2.5 cm x 1.9 cm irregular density' is described with concern for nodule, but the recommendation is not clearly stated or specific."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "Hedge word choice is slightly off calibration, with 'concern is for nodule' being more definitive than warranted.",
+      "evidence": "'Concern is for nodule' implies a higher level of uncertainty than the language suggests, which could mislead clinical interpretation."
+    }
+  ]
+}

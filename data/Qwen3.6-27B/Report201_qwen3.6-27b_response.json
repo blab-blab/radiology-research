@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary findings,' which omits the specific finding of right middle lobe airspace opacity/atelectasis. While atelectasis can be non-acute, it is a positive radiological finding that distinguishes this study from a completely normal one. A score of 2 is assigned because the main negative conclusion is present, but a secondary clinically relevant detail (the specific location and nature of the opacity) is understated/omitted in the summary.",
+      "evidence": "Findings: 'minimal airspace opacity in the right middle lobe, atelectasis.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a noticeable inconsistency between the Findings and the Impression. The Findings explicitly identify an abnormality (RML opacity/atelectasis), whereas the Impression declares no acute cardiopulmonary findings. While atelectasis may not be 'acute' in the sense of pneumonia or pneumothorax, stating 'no... findings' contradicts the presence of a documented finding. A more consistent impression would acknowledge the atelectasis while ruling out acute disease.",
+      "evidence": "Findings: 'minimal airspace opacity in the right middle lobe, atelectasis.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error/typo ('calcification of the aortic') which is slightly non-standard and requires inference to understand it refers to the aorta. This does not risk major misreading but detracts from precision.",
+      "evidence": "Findings: '...atherosclerotic calcification of the aortic.'"
+    }
+  ]
+}

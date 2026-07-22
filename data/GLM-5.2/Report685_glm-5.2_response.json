@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant secondary findings mentioned in the Findings, specifically the presence of coronary artery stents and the mild degenerative changes of the thoracic spine.",
+      "evidence": "Tubular densities overlying the heart are coronary artery stents... Lateral view reveals mild degenerative changes of the thoracic spine."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression accurately summarizes the acute pulmonary findings, it does not reflect the chronic/incidental findings detailed in the Findings section, making the summary slightly incomplete rather than perfectly aligned.",
+      "evidence": "Findings: Tubular densities overlying the heart are coronary artery stents... Impression: No acute cardiopulmonary abnormalities."
+    }
+  ]
+}

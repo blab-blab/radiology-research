@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of an unfolded aorta, which is a clinically significant observation that should be carried forward from the Findings.",
+      "evidence": "Findings: 'Unfolded aorta.' Impression: 'Moderate hiatal hernia. No definite pneumonia.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces the phrase 'No definite pneumonia', which is a slight wording inconsistency from the Findings' 'Lungs are relatively clear'. While clinically similar, it adds a specific negative that wasn't explicitly stated in the Findings.",
+      "evidence": "Findings: 'Lungs are relatively clear.' Impression: 'No definite pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'relatively' in the Findings is slightly non-standard for describing clear lungs, though it does not significantly alter clinical interpretation.",
+      "evidence": "Findings: 'Lungs are relatively clear.'"
+    }
+  ]
+}

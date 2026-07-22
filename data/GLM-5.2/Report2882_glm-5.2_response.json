@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the degenerative changes of the thoracic spine mentioned in the Findings.",
+      "evidence": "Findings: \"Degenerative changes of the thoracic spine.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states the cardiomegaly is 'stable', but there is no mention of prior imaging or stability in the Findings to support this assertion.",
+      "evidence": "Impression: \"Mild cardiomegaly, stable.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings state the heart size is 'slightly enlarged', but the Impression uses 'mild cardiomegaly'. While clinically similar, this is a slight mismatch in descriptor calibration.",
+      "evidence": "Findings: \"Heart size slightly enlarged.\" vs Impression: \"Mild cardiomegaly\""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of an embolization in the left upper quadrant. While this may be incidental (e.g., IVC filter or coil), it is a distinct radiological finding mentioned in the Findings section that should ideally be acknowledged or explicitly dismissed as incidental in the summary to ensure completeness.",
+      "evidence": "Findings: 'There is an embolization overlying left upper quadrant.' Impression: [Does not mention embolization]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains significant grammatical errors and typos that render parts of the report confusing or nonsensical. Specifically, 'The are unremarkable' is missing a subject (likely bones/soft tissues), and 'embolization overlying left upper quadrant' is vague regarding anatomy.",
+      "evidence": "Findings: 'The are unremarkable.' Findings: 'There is an embolization overlying left upper quadrant.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency in terminology. The Findings describe 'opacities' (a descriptive term), while the Impression interprets them as 'airspace disease or edema' (diagnostic terms). While this is standard interpretation, the lack of clarity in the Findings regarding the nature of the opacities makes the jump to specific etiologies slightly unsupported without more detail on distribution or texture.",
+      "evidence": "Findings: 'bilateral opacities' vs Impression: 'representing airspace disease or edema'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies bilateral lower lobe opacities representing airspace disease or edema, which are clinically significant findings potentially indicating pneumonia or heart failure. However, the Impression provides no recommendation for clinical correlation, comparison with prior studies, or follow-up imaging, despite the ambiguity between infection and edema.",
+      "evidence": "Impression: 'Bilateral opacities most prominent in the lower lobes representing airspace disease or edema.' [No next steps provided]"
+    }
+  ]
+}

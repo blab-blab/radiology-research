@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains 'nan' (not a number/null value), meaning there is no separate Findings section. The Impression is forced to act as both the detailed findings and the summary, making them impossible to distinguish as required.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report mentions 'coiled artifacts' and questions a prior embolization procedure, which is an uncertain finding that warrants at least a recommendation for clinical correlation to confirm the patient's history.",
+      "evidence": "Right upper abdominal coiled artifacts, question prior embolization procedure."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'question prior embolization procedure' is slightly non-standard and awkwardly phrased for conveying uncertainty.",
+      "evidence": "question prior embolization procedure"
+    }
+  ]
+}

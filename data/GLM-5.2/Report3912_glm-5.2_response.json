@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the heart size as 'upper limits normal', but the Impression characterizes it as 'mild cardiomegaly'. This is a slight wording inconsistency that shifts the meaning from a high-normal finding to a mild disease state.",
+      "evidence": "Findings: 'Heart size upper limits normal' vs Impression: 'Stable mild cardiomegaly'"
+    }
+  ]
+}

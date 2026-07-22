@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific sizes and locations of the nodules, which are critical clinical details for staging, surgical planning, and follow-up. It also fails to condense or mention the routine negatives.",
+      "evidence": "At 2 right lung pulmonary nodules concerning for<BR>metastatic disease"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain awkward, non-standard phrasing and grammatical errors. The Impression contains a raw HTML line break tag and starts with a typo ('At 2').",
+      "evidence": "Two nodules are noted in the right measuring 13 mm... if a full evaluation for lung nodules is desired consider for further evaluation. / At 2 right lung pulmonary nodules concerning for<BR>metastatic disease"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state one nodule is in the right upper lobe and the other is in the left lower lobe, but the Impression labels both as 'right lung' nodules.",
+      "evidence": "The smaller one appears to be within the right upper lobe and the large appears to be within the left lower lobe. / At 2 right lung pulmonary nodules"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for further evaluation is warranted but is phrased awkwardly and lacks specificity regarding the modality (e.g., CT chest).",
+      "evidence": "However, if a full evaluation for lung nodules is desired consider for further evaluation."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('appears to be'), but the Impression's use of 'concerning for metastatic disease' is slightly strong given the lack of clinical history or prior malignancy provided in the report.",
+      "evidence": "concerning for<BR>metastatic disease"
+    }
+  ]
+}

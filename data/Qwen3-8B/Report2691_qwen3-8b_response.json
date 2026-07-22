@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity.",
+      "evidence": "Exam quality limited by hypoinflation and rotation. Considering technical factors heart size mildly enlarged, aortic calcifications and ectasia/tortuosity, mediastinal calcifications suggest a previous granulomatous process."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No specific next steps or clinical recommendations are provided for uncertain or abnormal findings, which is inappropriate for a report with potential clinical significance.",
+      "evidence": "No focal alveolar consolidation, no definite pleural effusion seen. Bronchovascular crowding without typical findings of pulmonary edema."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'suggest' and 'considering technical factors' may over-hedge findings that could be more confidently stated, potentially downplaying the clinical significance.",
+      "evidence": "Considering technical factors heart size mildly enlarged, aortic calcifications and ectasia/tortuosity, mediastinal calcifications suggest a previous granulomatous process."
+    }
+  ]
+}

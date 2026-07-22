@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant positive finding (granulomatous calcifications) that was specifically mentioned in the Findings.",
+      "evidence": "Findings: \"Granulomatous calcifications and mediastinum.\" Impression: \"No acute findings.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain a grammatical error/omission making the sentence slightly non-standard, likely missing a word such as 'in' before 'mediastinum'.",
+      "evidence": "\"Granulomatous calcifications and mediastinum.\""
+    }
+  ]
+}

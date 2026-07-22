@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant positive finding. 'Mild lung hyperexpansion' is an abnormal finding noted in the Findings section, but it is entirely excluded from the Impression.",
+      "evidence": "Findings: 'Mild lung hyperexpansion.' vs Impression: 'No acute abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings identify a mild abnormality (hyperexpansion), which slightly contradicts the absolute statement 'No acute abnormality' in the Impression, though 'acute' may be intended to exclude chronic/obstructive changes.",
+      "evidence": "Findings: 'Mild lung hyperexpansion.' vs Impression: 'No acute abnormality.'"
+    }
+  ]
+}

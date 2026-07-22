@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, but clinically relevant, chronic findings mentioned in the Findings. While 'No acute abnormality seen' appropriately summarizes the acute negatives, it entirely ignores the mild aortic tortuosity and lumbar levoscoliosis.",
+      "evidence": "Findings: \"Mild tortuosity of the aorta... Mild levoscoliosis of the lumbar spine.\" Impression: \"No acute abnormality seen.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute abnormality, which is supported by the Findings, but it fails to acknowledge the presence of the non-acute abnormalities (aortic tortuosity, scoliosis) that were explicitly identified.",
+      "evidence": "Findings mention \"Mild tortuosity of the aorta\" and \"Mild levoscoliosis\" vs Impression of \"No acute abnormality seen.\""
+    }
+  ]
+}

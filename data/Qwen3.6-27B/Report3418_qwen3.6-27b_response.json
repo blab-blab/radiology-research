@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report asserts a specific diagnosis ('bronchiolitis') for a non-specific finding ('prominent interstitial markings') with false certainty. Prominent interstitial markings are non-specific and can represent chronic changes, edema, fibrosis, or infection; they do not definitively diagnose bronchiolitis without further clinical context or imaging features (like air trapping).",
+      "evidence": "Impression: 'Prominent interstitial markings, represent bronchiolitis.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a logical disconnect between the Findings and Impression. The Findings describe 'prominent interstitial markings' but do not provide evidence to support the specific diagnosis of 'bronchiolitis' made in the Impression. The Impression introduces a new diagnostic conclusion unsupported by the descriptive text.",
+      "evidence": "Findings: 'Prominent interstitial markings.' vs Impression: 'represent bronchiolitis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report provides a definitive diagnosis for an uncertain/non-specific finding without offering any clinical correlation or next steps. If the radiologist is unsure if this represents acute bronchiolitis vs chronic change, they should recommend clinical correlation. By stating it 'represents' bronchiolitis definitively, they bypass the need for actionability language, but since the diagnosis is likely incorrect/overconfident, the lack of hedging or recommendation for correlation is a failure in handling uncertainty/actionability.",
+      "evidence": "Impression: 'Prominent interstitial markings, represent bronchiolitis.' (No recommendation for clinical correlation provided despite non-specific nature of finding)."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the impression is slightly awkward and grammatically loose ('markings, represent...'), though understandable. It lacks the precision expected in a diagnostic summary.",
+      "evidence": "Impression: 'Prominent interstitial markings, represent bronchiolitis.'"
+    }
+  ]
+}

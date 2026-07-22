@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While routine negatives are correctly subsumed, the mild tortuosity of the thoracic aorta is an abnormal finding that should be reflected in the summary.",
+      "evidence": "Findings: \"There is mild tortuosity of the thoracic aorta.\" | Impression: \"No acute abnormality identified.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Impression states 'No acute abnormality', which implicitly contradicts the positive finding of aortic tortuosity in the Findings. While aortic tortuosity is not an acute process, phrasing it as 'No acute abnormality' without mentioning the aorta creates a slight disconnect.",
+      "evidence": "Findings: \"mild tortuosity of the thoracic aorta\" vs Impression: \"No acute abnormality identified.\""
+    }
+  ]
+}

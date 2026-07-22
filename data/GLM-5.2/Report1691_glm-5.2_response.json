@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings mentioned in the Findings, specifically the persistent low lung volumes, the stable cardiomediastinal contour, and the left-sided rib fractures.",
+      "evidence": "Findings: 'There are persistent low lung volumes.' / 'Stable cardiomediastinal contour.' / 'Left-sided rib fractures are better appreciated on the chest comparison.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the airspace disease as being in the 'left lower lobe', but the Impression localizes it to the 'left basilar' region. While clinically similar, this is a slight inconsistency in terminology.",
+      "evidence": "Findings: 'stable streaky left lower lobe airspace disease' vs Impression: 'Stable streaky left basilar airspace disease'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report notes a 'probable residual left pneumothorax' alongside 'persistent low lung volumes', which may warrant clinical correlation or follow-up imaging to ensure resolution, but no recommendations or next steps are provided.",
+      "evidence": "Impression: '1. Probable residual left pneumothorax.'"
+    }
+  ]
+}

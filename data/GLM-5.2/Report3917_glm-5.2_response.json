@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No active infectious/tuberculous process' is slightly wordy and non-standard compared to the typical phrasing used in the Findings. 'No focal consolidation' already covers the lack of active infection radiographically, making the specification of 'tuberculous' slightly unnecessary unless clinically indicated.",
+      "evidence": "No active infectious/tuberculous process."
+    }
+  ]
+}

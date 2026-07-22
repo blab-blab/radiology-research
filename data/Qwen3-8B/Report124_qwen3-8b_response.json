@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (the large left pleural effusion) and fails to clearly distinguish between findings and impression, making it difficult to assess the full clinical context.",
+      "evidence": "Impression: Large left pleural effusion with minimal residual left lung aeration. Small right pleural effusion."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, particularly in the description of the right lung findings, which could lead to misinterpretation.",
+      "evidence": "Right lung bronchovascular crowding and indistinct vascular margination which may be secondary to crowding, infiltrates or pulmonary edema."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'which may be secondary to crowding, infiltrates or pulmonary edema' introduces uncertainty not clearly supported by the Findings, creating a minor inconsistency.",
+      "evidence": "Right lung bronchovascular crowding and indistinct vascular margination which may be secondary to crowding, infiltrates or pulmonary edema."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the identified pleural effusions or the indistinct vascular findings, which are clinically significant.",
+      "evidence": "Impression: Large left pleural effusion with minimal residual left lung aeration. Small right pleural effusion. Right lung bronchovascular crowding and indistinct vascular margination which may be secondary to crowding, infiltrates or pulmonary edema. Limited assessment of heart size due to obscured heart."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may be secondary to' introduces unnecessary uncertainty without clear supporting evidence, which could affect clinical decision-making.",
+      "evidence": "Right lung bronchovascular crowding and indistinct vascular margination which may be secondary to crowding, infiltrates or pulmonary edema."
+    }
+  ]
+}

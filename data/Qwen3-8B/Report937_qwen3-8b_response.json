@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'negative for acute osseous deformity' and 'thoracic spine has a normal appearance'. These are not reflected in the Impression, which only states 'Unremarkable 2 views of the chest'.",
+      "evidence": "Findings: 'Negative for acute osseous deformity. The thoracic spine has a normal appearance.'"
+    }
+  ]
+}

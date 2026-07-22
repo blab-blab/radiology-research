@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding mentioned in the Findings.",
+      "evidence": "Findings: 'Degenerative changes of the thoracic spine.' vs Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically true that degenerative spine changes are not cardiopulmonary, the Impression functions as an incomplete summary of the radiographic findings rather than a fully consistent reflection of them.",
+      "evidence": "Findings mention 'Degenerative changes of the thoracic spine' which is unaccounted for in the 'No acute cardiopulmonary abnormality' Impression."
+    }
+  ]
+}

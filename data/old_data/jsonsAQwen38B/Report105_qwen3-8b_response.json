@@ -1,0 +1,31 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 5,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 5
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings from the Findings section, including normal heart size, stable catheter position, and no focal airspace disease, which are important for clinical context.",
+      "evidence": "Findings: Heart size within normal limits. Stable position of left subclavian central venous catheter. No focal airspace disease. No pneumothorax. Mild blunting of the costophrenic bilaterally."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by stating 'bilateral effusions' while the Findings explicitly state 'no large pleural effusion' and only mention 'mild blunting of the costophrenic bilaterally', which is not equivalent to effusion.",
+      "evidence": "Findings: No large pleural effusion. Impression: bilateral effusions."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to provide any actionable language or clinical correlation for the finding of 'bilateral effusions', which is a significant and potentially actionable finding.",
+      "evidence": "Impression: bilateral effusions."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not align with the Findings, which do not mention effusions at all, leading to a contradiction in the report.",
+      "evidence": "Findings: No large pleural effusion. Impression: bilateral effusions."
+    }
+  ]
+}

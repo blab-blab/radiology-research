@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely. The Findings section is blank, but the Impression only partially reflects the content, and the report lacks a complete summary of findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat vague and lacks precision, particularly with the phrase 'Persistent partial middle lobe atelectasis and infiltrate seen on the lateral' which is not clearly defined or contextualized.",
+      "evidence": "Persistent partial middle lobe atelectasis and infiltrate seen on the lateral"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings section, which is blank, making it impossible to determine whether the findings in the Impression are supported or not. This creates a lack of alignment between the Findings and Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or next step provided for any abnormal or uncertain findings, despite the presence of 'persistent partial middle lobe atelectasis and infiltrate' which may require clinical correlation or follow-up.",
+      "evidence": "Persistent partial middle lobe atelectasis and infiltrate seen on the lateral"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses confident language for findings that may require further clarification, but since the Findings section is missing, it is unclear whether the language is appropriately hedged or not.",
+      "evidence": "Heart size is normal. Left midlung small calcified granulomas unchanged. Persistent partial middle lobe atelectasis and infiltrate seen on the lateral"
+    }
+  ]
+}

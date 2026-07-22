@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'mildly flattened posterior diaphragm' which is a key finding in hyperinflation and should be included in the summary.",
+      "evidence": "Findings: 'Hyperinflated lungs with mildly flattened posterior diaphragm.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'air trapping versus inspiratory' is vague and non-standard, potentially leading to confusion about the exact nature of the finding.",
+      "evidence": "Impression: 'Hyperinflated lungs, air trapping versus inspiratory.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for a potentially significant finding (hyperinflation with diaphragm flattening), which may indicate obstructive lung disease or other treatable conditions.",
+      "evidence": "Impression: 'Hyperinflated lungs, air trapping versus inspiratory.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'versus inspiratory' introduces unnecessary ambiguity without clear justification, which could mislead clinical interpretation.",
+      "evidence": "Impression: 'Hyperinflated lungs, air trapping versus inspiratory.'"
+    }
+  ]
+}

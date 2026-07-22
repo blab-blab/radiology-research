@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings, specifically mild cardiomegaly and calcified hilar lymph nodes, failing to reflect them in the summary.",
+      "evidence": "Findings: \"Mild cardiomegaly... Calcified hilar.\" Impression: \"No evidence of active tuberculosis.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain grammatically incorrect and incomplete phrasing, which slows clinical interpretation.",
+      "evidence": "\"Calcified hilar.\" and \"Soft tissues and showed unremarkable.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is unsupported by the Findings. While calcified hilar lymph nodes can suggest prior granulomatous disease (such as old TB), concluding specifically 'No evidence of active tuberculosis' is an overreach not explicitly supported by the Findings, and it ignores the active finding of cardiomegaly.",
+      "evidence": "Findings mention \"Mild cardiomegaly\" and \"Calcified hilar\" but Impression concludes solely \"No evidence of active tuberculosis.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no follow-up or clinical correlation recommended for the finding of mild cardiomegaly, which typically warrants at least clinical correlation.",
+      "evidence": "Findings: \"Mild cardiomegaly.\" Impression: \"No evidence of active tuberculosis.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses false certainty to definitively exclude active tuberculosis based solely on calcified hilar lymph nodes and clear lungs, without acknowledging that active disease cannot be entirely excluded on a single radiograph without clinical correlation.",
+      "evidence": "Impression: \"No evidence of active tuberculosis.\""
+    }
+  ]
+}

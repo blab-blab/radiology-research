@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the only positive finding in the report (moderate thoracic dextroscoliosis). While it is noted as similar to prior imaging, it is still a clinically significant finding that should be reflected in the summary.",
+      "evidence": "Findings: \"Moderate thoracic dextroscoliosis, similar to prior imaging.\" Impression: \"No acute changes from prior imaging.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression references changes from prior imaging, but the Findings only explicitly state that the scoliosis is similar to prior imaging. The remainder of the Findings does not mention prior comparisons, making the broad statement in the Impression slightly unsupported.",
+      "evidence": "Findings: \"...similar to prior imaging.\" Impression: \"No acute changes from prior imaging.\""
+    }
+  ]
+}

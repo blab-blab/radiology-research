@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of lucency across the 10th left posterior rib, which is the main finding in the Findings section. The Impression only mentions a 'question of posterior 10 rib fracture' without explicitly stating the lucency finding, which is the basis for the uncertainty.",
+      "evidence": "Findings: 'Lucency crosses the 10th left posterior rib.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise. The phrase 'Question of posterior 10 rib fracture' is unnecessarily vague and could be phrased more clearly as 'Possible posterior 10th rib fracture' or similar.",
+      "evidence": "Impression: 'Question of posterior 10 rib fracture, correlate with tenderness.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up. While the finding is uncertain, the Impression does not suggest a clear next step such as imaging or clinical correlation, which is needed for actionable management.",
+      "evidence": "Impression: 'Question of posterior 10 rib fracture, correlate with tenderness.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'Question of' is slightly over-hedged for a finding that is not clearly uncertain. The lucency across the rib is a specific finding that may or may not represent a fracture, but the language could be more precise and less vague.",
+      "evidence": "Impression: 'Question of posterior 10 rib fracture, correlate with tenderness.'"
+    }
+  ]
+}

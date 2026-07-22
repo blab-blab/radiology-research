@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute cardiopulmonary disease') omits several clinically significant chronic findings detailed in the Findings, including severe degenerative spinal changes, aortic ectasia/tortuosity, and asymmetric pleural thickening. While these are not 'acute', they are actionable or relevant for clinical context (e.g., pain source, vascular risk) and should be reflected in the summary to ensure completeness.",
+      "evidence": "Findings: 'There are severe degenerative changes of the... The aorta is mildly tortuous and ectatic. There is asymmetric right apical smooth pleural thickening.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a severe grammatical error/incomplete sentence at the end of the Findings section, rendering that specific finding ambiguous and unprofessional. It is unclear what body part or structure has 'severe degenerative changes' due to the cutoff.",
+      "evidence": "Findings: 'There are severe degenerative changes of the.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression is overly broad given the specific abnormalities listed. The Findings explicitly note 'severe' pathology and vascular changes, yet the Impression reduces the entire study to 'No acute cardiopulmonary disease,' which technically ignores the non-acute but significant findings present.",
+      "evidence": "Findings: 'severe degenerative changes', 'aorta is mildly tortuous and ectatic'. Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

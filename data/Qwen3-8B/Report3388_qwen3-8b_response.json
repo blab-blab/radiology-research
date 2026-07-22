@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the stable calcification in the left upper lobe, which may be clinically relevant, especially if the patient has a history of tuberculosis or other granulomatous disease.",
+      "evidence": "Findings: 'Stable calcification in the left upper lobe, representing a granuloma.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation, despite the presence of a stable granuloma, which may require monitoring or further evaluation depending on clinical context.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormalities. No radiographic evidence of metastatic disease.'"
+    }
+  ]
+}

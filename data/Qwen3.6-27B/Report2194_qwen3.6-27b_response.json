@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the detailed description. The report lacks the necessary structural component (Findings) to support the summary.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic conclusions (e.g., 'Stable enlarged cardiomediastinal silhouette', 'Tortuous aorta') that are completely unsupported by the Findings section, which is empty. There is no basis to confirm these findings were actually observed.",
+      "evidence": "Findings: nan ... Impression: Stable enlarged cardiomediastinal silhouette."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an uncertain finding ('Question small right pleural effusion versus pleural thickening') but provides no recommendation for further evaluation (e.g., comparison with prior studies, ultrasound, or clinical correlation) to resolve the uncertainty.",
+      "evidence": "Question small right pleural effusion versus pleural thickening."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses confident language for stability ('Stable enlarged...') without providing the comparative data or findings that would justify this conclusion, especially given the empty Findings section. Additionally, the uncertainty regarding the pleural finding is noted but not managed with appropriate hedging or next steps.",
+      "evidence": "Stable enlarged cardiomediastinal silhouette."
+    }
+  ]
+}

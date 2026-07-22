@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of a small pleural effusion and incorrectly states 'small bilateral pleural effusions' when the Findings only mention 'small pleural effusion' (singular), suggesting a possible unilateral finding. The Impression also fails to mention the normal findings of clear lungs and normal cardiomediastinal silhouette, which are clinically relevant in the context of a small pleural effusion.",
+      "evidence": "Findings: 'The lungs are clear. The cardiomediastinal silhouette is within normal limits. Small pleural effusion is identified.' Impression: 'Small bilateral pleural effusions.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for the small pleural effusion, which is a finding that may require clinical correlation or further imaging depending on the clinical context.",
+      "evidence": "Impression: 'Small bilateral pleural effusions.' No recommendation or follow-up language is provided."
+    }
+  ]
+}

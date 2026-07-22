@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, specifically the mention of 'Negative for acute abnormality' which is not reflected in the Impression.",
+      "evidence": "Findings: 'Negative for acute abnormality.' Impression: 'Negative.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address the 'cardiomediastinal silhouette is normal in size and contour' which is a key finding and should be included in the summary.",
+      "evidence": "Findings: 'The cardiomediastinal silhouette is normal in size and contour.' Impression: 'Negative.'"
+    }
+  ]
+}

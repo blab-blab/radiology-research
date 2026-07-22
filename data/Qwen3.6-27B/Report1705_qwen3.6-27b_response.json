@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the study as having 'No acute cardiopulmonary abnormality' but fails to explicitly mention the incidental finding of 'Prominent rib cartilage'. While this is likely benign, omitting it entirely from the summary when it was noted in the findings creates a slight gap in completeness, though it does not constitute a major clinical omission since it is not an acute abnormality.",
+      "evidence": "Findings: 'Prominent rib cartilage of the anterior lower ribs seen on lateral view.' Impression: '1. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains significant grammatical errors and typos that hinder readability and professional tone. Specifically, 'Pulmonary vascular is unremarkable lungs are expanded' lacks punctuation/conjunctions, and 'Limited evaluation reveals the to be grossly intact' is missing a noun (likely 'bones' or 'spine'), making the sentence nonsensical.",
+      "evidence": "'Pulmonary vascular is unremarkable lungs are expanded...' and 'Limited evaluation reveals the to be grossly intact.'"
+    }
+  ]
+}

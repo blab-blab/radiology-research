@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces a new finding ('Persistent patchy left lung airspace disease') that is not explicitly described in the Findings section, while omitting mention of the endotracheal tube and central venous catheter positions.",
+      "evidence": "Findings: 'Interval improved aeration of the left lung compared to prior.' vs Impression: 'Persistent patchy left lung airspace disease is noted.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction between the Findings and Impression regarding the presence of airspace disease. The Findings describe improved aeration without specifically noting airspace disease, while the Impression explicitly states there is 'persistent patchy left lung airspace disease'.",
+      "evidence": "Findings: 'Interval improved aeration of the left lung compared to prior.' vs Impression: 'Persistent patchy left lung airspace disease is noted.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Interval improvement in aeration of left lung with interval reduction in size of left pleural effusion' is slightly wordy due to the repetition of 'interval'.",
+      "evidence": "Impression: 'Interval improvement in aeration of left lung with interval reduction in size of left pleural effusion.'"
+    }
+  ]
+}

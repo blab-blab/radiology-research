@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding entirely, and the Findings section is missing entirely, making it impossible to distinguish between findings and impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is ambiguous, confusing, and contains nonsensical or irrelevant statements that could mislead clinical interpretation.",
+      "evidence": "7 mm nodular opacity overlying the left lung most represents patient's nipple recommend nipple films as it may represent a lung nodule as well."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts and is unsupported by the Findings, which are missing entirely, leading to a complete lack of alignment.",
+      "evidence": "Patchy alveolar infiltrates in the right midlung probably within the anterior segment of the right upper lobe. 7 mm nodular opacity overlying the left lung most represents patient's nipple recommend nipple films as it may represent a lung nodule as well."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding is present but lacks any specific, clinically appropriate next step, and the report contains irrelevant or nonsensical recommendations.",
+      "evidence": "7 mm nodular opacity overlying the left lung most represents patient's nipple recommend nipple films as it may represent a lung nodule as well."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report contains false certainty about an uncertain finding and includes nonsensical or irrelevant statements that do not reflect appropriate hedging.",
+      "evidence": "Patchy alveolar infiltrates in the right midlung probably within the anterior segment of the right upper lobe."
+    }
+  ]
+}

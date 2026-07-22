@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The Impression contains specific anatomical observations (aortic arch variant) that should ideally be described in the Findings first.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'Heart size is normal and lungs are clear' but then immediately identifies a significant vascular anomaly ('Right aortic with probable aberrant left subclavian artery'). While not a direct contradiction, the initial summary phrase implies a completely normal study, which is inconsistent with the presence of a congenital vascular variant. Furthermore, without Findings text, there is no basis to check for consistency.",
+      "evidence": "Impression: Heart size is normal and lungs are clear. Right aortic with probable aberrant left subclavian artery."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Right aortic' is grammatically incomplete and non-standard radiological terminology; it should be 'Right-sided aortic arch'. Additionally, the statistic 'seen in one of 200 patients' is unnecessary padding that does not aid clinical decision-making.",
+      "evidence": "Right aortic with probable aberrant left subclavian artery. This is a normal variant seen in one of 200 patients."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probable' for the aberrant left subclavian artery is appropriate if the imaging was not definitive, but the report lacks context on why it is only probable. However, given the brevity, this is a minor calibration issue rather than a major error.",
+      "evidence": "probable aberrant left subclavian artery"
+    }
+  ]
+}

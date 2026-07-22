@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of the hiatal hernia being from a prior examination, which is clinically relevant for follow-up and understanding the significance of the finding.",
+      "evidence": "There is a large hiatal hernia seen projecting in the retrocardiac region. This is from prior examination."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression uses itemized listing rather than a concise summary, which is less efficient and less aligned with the clinical purpose of a radiology report.",
+      "evidence": "Impression: 1. large hiatal hernia. 2. Left base atelectasis."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation for the left base atelectasis, which is a potentially significant finding.",
+      "evidence": "No pleural effusion or pneumothorax is identified."
+    }
+  ]
+}

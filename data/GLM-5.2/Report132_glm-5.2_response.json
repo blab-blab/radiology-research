@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding mentioned in the Findings. While routine negatives are correctly summarized, the tortuosity of the thoracic aorta is an abnormal finding that is not reflected in the summary.",
+      "evidence": "Findings: \"Tortuosity of the thoracic aorta.\" | Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between Findings and Impression. The Findings explicitly note an abnormality (tortic aorta), which makes the blanket statement of 'No acute cardiopulmonary abnormality' slightly imprecise, even though the finding is chronic and non-acute.",
+      "evidence": "Findings: \"Tortuosity of the thoracic aorta.\" | Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

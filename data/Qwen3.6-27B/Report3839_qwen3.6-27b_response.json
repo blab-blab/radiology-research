@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section. Specifically, it fails to mention the elevated right hemidiaphragm and the streaky areas of atelectasis. While 'stable mediastinum' and 'calcified lymph nodes' are often benign chronic findings that can be condensed, the diaphragmatic elevation and atelectasis represent active or structural pulmonary/abdominal interface issues that should be summarized in the impression to ensure the clinician is aware of the full clinical picture.",
+      "evidence": "Findings: 'The right hemidiaphragm is again elevated. There are streaky areas of atelectasis.' Impression: [Omits these findings entirely]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Dual- left subclavian pacemaker' in the Findings is grammatically awkward and slightly confusing. It likely intends to describe a dual-chamber system or leads, but the phrasing 'Dual-' followed by a hyphen and then 'left subclavian' is non-standard. Additionally, the Impression states 'Interval left subclavian pacemaker placed', implying a new placement, whereas the Findings say 'is identified', which is more neutral. This slight discrepancy in tone (new vs existing) adds minor ambiguity.",
+      "evidence": "Findings: 'Dual- left subclavian pacemaker is identified' vs Impression: 'Interval left subclavian pacemaker placed'"
+    }
+  ]
+}

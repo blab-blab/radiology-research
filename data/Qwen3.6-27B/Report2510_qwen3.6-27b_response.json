@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of degenerative changes in the thoracic spine. While this is often an incidental/chronic finding, it is a positive observation present in the Findings section that is not reflected in the summary. Per the calibration note, routine negatives can be condensed, but positive findings (even if benign/degenerative) are generally expected to be acknowledged or explicitly excluded from the 'acute' summary if they are the only other content. Omitting it entirely makes the Impression incomplete relative to the Findings text.",
+      "evidence": "Findings: 'Degenerative changes in the thoracic spine.' Impression: 'Clear lungs.'"
+    }
+  ]
+}

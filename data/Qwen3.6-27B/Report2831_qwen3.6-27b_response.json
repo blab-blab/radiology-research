@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary descriptive detail in the Findings section to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression lists multiple distinct clinical entities (pneumothorax, effusion, enteric tube position, surgical clips, foreign body) without a corresponding Findings section to establish the basis for these observations. There is no logical flow or verification of data.",
+      "evidence": "Findings: nan ... Impression: Persistent 8mm pneumothorax... Enteric tube tip in the stomach..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'Persistent 8mm pneumothorax' and a 'small amount of pleural effusion'. These are clinically significant findings that typically require specific management recommendations (e.g., chest tube placement, observation, or follow-up imaging). The Impression states the findings but provides no guidance on next steps.",
+      "evidence": "Persistent 8mm pneumothorax with small amount of pleural effusion."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence structure in the Impression is fragmented and grammatically poor, particularly regarding the location of the clips and the bullet. 'Midline abdominal clips. in the right upper quadrant.' is disjointed.",
+      "evidence": "Midline abdominal clips. in the right upper quadrant."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('Persistent', 'normal') for findings that cannot be verified due to the missing Findings section. Additionally, a persistent pneumothorax is an acute/serious condition that usually warrants urgent action or specific characterization of stability, which is absent.",
+      "evidence": "Persistent 8mm pneumothorax"
+    }
+  ]
+}

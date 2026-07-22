@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Overall low lung lines' and 'Degenerative changes in the spine', which are clinically relevant, especially in the context of a chest radiograph. The 'scarring or subsegmental atelectasis' and 'left lower lobe pneumonia' are included, but the other findings are not.",
+      "evidence": "Findings: 'Overall low lung lines. There is scarring or subsegmental atelectasis at the right lung base. In the left lower lobe there is airspace disease consistent with pneumonia. No pneumothorax. Heart and mediastinum are stable given the lung volumes. Degenerative changes in the spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise. For example, 'minimal scarring or subsegmental atelectasis' is redundant and could be simplified to 'scarring or subsegmental atelectasis'.",
+      "evidence": "Impression: '1. Left lower lobe pneumonia and minimal scarring or subsegmental atelectasis in the right lung base.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the left lower lobe pneumonia, which is a clinically actionable finding. The absence of a recommendation for treatment or follow-up is inappropriate.",
+      "evidence": "Impression: '1. Left lower lobe pneumonia and minimal scarring or subsegmental atelectasis in the right lung base.'"
+    }
+  ]
+}

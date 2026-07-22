@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' but omits the significant chronic findings identified in the Findings: hyperexpanded lungs consistent with emphysema and a tortuous, calcified thoracic aorta. While these are not acute, they are clinically relevant conditions that should be acknowledged or summarized (e.g., 'Chronic changes of COPD/emphysema') rather than completely ignored by a blanket negative statement.",
+      "evidence": "Findings: 'The lungs are hyperexpanded, consistent with emphysema.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error/typo in the Findings section where a subject is missing ('The are unremarkable'), likely referring to bones or soft tissues. This creates ambiguity about what structures were evaluated.",
+      "evidence": "Findings: 'The are unremarkable.'"
+    }
+  ]
+}

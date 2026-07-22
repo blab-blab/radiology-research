@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is missing entirely (recorded as 'nan'), making it impossible to verify if the Impression accurately reflects all documented findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because there are no Findings to support the Impression, the Impression is entirely unsupported by the text of the report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is missing a concluding period, which is a minor typographical issue.",
+      "evidence": "Lungs clear"
+    }
+  ]
+}

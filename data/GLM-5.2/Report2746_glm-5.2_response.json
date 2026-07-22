@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant and actionable finding from the Findings section. The presence of a right central venous catheter is an important intervention that must be communicated in the summary, but it is entirely omitted in favor of a generic negative statement.",
+      "evidence": "Findings: 'Right chest is visualized with tip at cavoatrial junction.' vs Impression: 'No acute disease.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings such as calcified mediastinal lymph nodes, atherosclerotic changes of the aorta, and arthritic changes, which are explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'There are calcified mediastinal lymph. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides no actionable recommendation for findings that may have clinical significance, such as atherosclerotic changes or arthritic changes, which could warrant further evaluation or follow-up.",
+      "evidence": "Impression: 'No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'There are calcified mediastinal lymph' is grammatically incomplete and may cause confusion or misinterpretation.",
+      "evidence": "Findings: 'There are calcified mediastinal lymph.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical errors in the Findings section make the text slightly difficult to read.",
+      "evidence": "The heart and pulmonary appear normal. The pleural spaces are clear. These 't contours appear normal."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing regarding metastatic disease is grammatically awkward and incomplete, which slightly hinders readability despite the clinical meaning being inferable.",
+      "evidence": "Metastatic disease is possible, however given the nonsclerotic appearance, is not."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For an indeterminate vertebral fracture where metastatic disease is mentioned as a possibility, a more specific recommendation for advanced imaging (e.g., CT or MRI) would be clinically appropriate rather than just stating the lack of a comparison study.",
+      "evidence": "Without a comparison study, the age of this fracture is unknown. Metastatic disease is possible, however given the nonsclerotic appearance, is not."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language used to discuss metastatic disease is poorly calibrated and contradictory. Stating metastatic disease is 'possible' but immediately concluding 'is not' creates clinical confusion regarding the actual level of suspicion.",
+      "evidence": "Metastatic disease is possible, however given the nonsclerotic appearance, is not."
+    }
+  ]
+}

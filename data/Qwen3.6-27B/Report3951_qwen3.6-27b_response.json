@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address the negative findings regarding pneumothorax and pleural effusion, which are explicitly mentioned in the Findings. While routine negatives can be condensed, omitting them entirely when they were specifically evaluated creates an incomplete clinical picture.",
+      "evidence": "Findings: 'No pneumothorax or large pleural effusion.' Impression: [Does not mention absence of pneumothorax/effusion]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a severe grammatical error and fragmented sentence structure ('are grossly normal') that renders the text confusing and unprofessional. It is unclear what anatomical structures are being described as 'grossly normal' due to the missing subject.",
+      "evidence": "Findings: '...No pneumothorax or large pleural effusion. are grossly normal.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states the finding is 'Worsening', implying a comparison with prior studies. However, the Findings section does not mention any prior study for comparison, nor does it describe interval change. This creates an unsupported assertion in the summary.",
+      "evidence": "Impression: 'Worsening masslike opacification...' vs Findings: [No mention of prior imaging or interval change]"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant abnormality ('masslike opacification') and suggests serious pathology ('malignancy'). It fails to provide any recommendation for next steps, such as tissue biopsy, dedicated CT chest, or oncology referral. For a finding suggestive of malignancy, silence on management is a critical omission.",
+      "evidence": "Impression: '...suggesting worsening malignancy...' [No follow-up recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('Worsening') without establishing the baseline in the text. Additionally, while it offers a differential (malignancy vs pneumonia), it does not hedge appropriately regarding the certainty of the diagnosis given that this is likely a plain film or limited study description.",
+      "evidence": "Impression: 'Worsening masslike opacification... suggesting worsening malignancy'"
+    }
+  ]
+}

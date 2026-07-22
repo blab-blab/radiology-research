@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the biliary stent) and fails to address the scoliosis and degenerative changes of the thoracic spine, which may have clinical implications.",
+      "evidence": "Findings: 'Stent visualized in the right upper quadrant, biliary stent. Scoliosis and degenerative changes of the thoracic spine.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend follow-up or clinical correlation for the biliary stent, which may require further evaluation or management.",
+      "evidence": "Findings: 'Stent visualized in the right upper quadrant, biliary stent.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

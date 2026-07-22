@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant details from the Findings, particularly regarding the knee findings.",
+      "evidence": "Findings: 'Large osteophytes are present on the left femur and tibial lateral plateaus.' Impression: 'Advanced degenerative joint disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report is unnecessarily verbose and lacks precision in phrasing, with redundant and unclear structure.",
+      "evidence": "Findings: 'Chest. The heart and lungs have in the interval. Both lungs are clear and expanded. Heart and mediastinum normal. Left knee. The right total knee prosthesis remains in. The medial compartment is markedly narrow. Large osteophytes are present on the left femur and tibial lateral plateaus.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression uses a general term ('advanced degenerative joint disease') without directly referencing the specific findings (e.g., 'large osteophytes'), which could lead to misinterpretation.",
+      "evidence": "Findings: 'Large osteophytes are present on the left femur and tibial lateral plateaus.' Impression: 'Advanced degenerative joint disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendations for the knee findings, despite the presence of significant structural abnormalities.",
+      "evidence": "Findings: 'Large osteophytes are present on the left femur and tibial lateral plateaus.' Impression: 'Advanced degenerative joint disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains unnecessary and awkward phrasing, such as 'The heart and lungs have in the interval,' which is unclear and unprofessional.",
+      "evidence": "Findings: 'Chest. The heart and lungs have in the interval.'"
+    }
+  ]
+}

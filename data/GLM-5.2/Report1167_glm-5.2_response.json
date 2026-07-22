@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary but clinically relevant findings mentioned in the Findings, specifically the aortic atherosclerotic vascular calcification and degenerative changes of the spine.",
+      "evidence": "There is aortic atherosclerotic vascular calcification. There are degenerative changes of the spine."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression adds 'suggestive of emphysema' which is a slightly stronger assertion than the Findings support; the Findings only objectively note 'hyperexpanded' lungs without offering a specific underlying etiology.",
+      "evidence": "Hyperexpanded lungs, suggestive of emphysema."
+    }
+  ]
+}

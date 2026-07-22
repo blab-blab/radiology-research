@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a left chest port with tip projecting over the lower SVC. While routine negatives are condensed appropriately, an implanted medical device and its position are clinically significant findings that should be reflected in the summary to confirm proper placement or note presence.",
+      "evidence": "Findings: 'There is a left chest with tip projecting over the lower SVC.' Impression: 'Clear lungs. deformities within the midthoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a spinal deformity but provides no recommendation for clinical correlation or comparison with prior imaging to determine if this is acute (trauma) or chronic (degenerative/congenital). For an uncertain or potentially significant finding like 'deformity,' a suggestion to correlate clinically or compare with priors is standard and expected.",
+      "evidence": "Findings: 'There is deformity within the midthoracic spine.' Impression: 'deformities within the midthoracic spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings section contains a grammatical error or typo ('left chest with tip') which is slightly ambiguous (likely meant 'left chest port'), and the Impression uses lowercase starting letters, reducing professional polish, though meaning remains recoverable.",
+      "evidence": "Findings: 'There is a left chest with tip projecting...' Impression: 'Clear lungs. deformities...'"
+    }
+  ]
+}

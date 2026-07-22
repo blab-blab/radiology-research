@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild spine curvature, which is a clinically relevant detail that may have implications for the patient's overall condition.",
+      "evidence": "Findings: 'Mild spine curvature noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation or follow-up for the mild spine curvature, which may be a clinically relevant finding that warrants further evaluation.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings'"
+    }
+  ]
+}

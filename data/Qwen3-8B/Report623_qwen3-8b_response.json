@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the pleural based density in the right lung base) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There is again a pleural based density in the right lung base, related to subpleural fat.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a potentially significant finding (pleural based density), despite its stability and possible clinical relevance.",
+      "evidence": "Findings: 'There is again a pleural based density in the right lung base, related to subpleural fat. The appearance is stable from multiple previous studies.'"
+    }
+  ]
+}

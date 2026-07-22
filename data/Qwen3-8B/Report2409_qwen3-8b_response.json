@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of calcified granulomas and fails to mention the comparison to the previous CT scan, which is clinically relevant.",
+      "evidence": "Findings: 'Calcified granulomas are also identified. Compared to the previous CT scan, there has been no significant interval change.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is vague and lacks precision, particularly with the phrase 'Overall this is not to represent a significant change from,' which is unclear and redundant.",
+      "evidence": "Impression: 'Stable groundglass and interstitial markings at the lung bases. Overall this is not to represent a significant change from.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'Overall this is not to represent a significant change from' is inconsistent with the Findings, which mention calcified granulomas and a comparison to a prior scan, but the Impression does not reflect this.",
+      "evidence": "Findings: 'Calcified granulomas are also identified. Compared to the previous CT scan, there has been no significant interval change.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the calcified granulomas or the persistent interstitial opacities, which may require clinical correlation or follow-up.",
+      "evidence": "Impression: 'Stable groundglass and interstitial markings at the lung bases. Overall this is not to represent a significant change from.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses vague language ('Overall this is not to represent a significant change from') without appropriate hedging, which could mislead the reader about the clinical significance of the findings.",
+      "evidence": "Impression: 'Stable groundglass and interstitial markings at the lung bases. Overall this is not to represent a significant change from.'"
+    }
+  ]
+}

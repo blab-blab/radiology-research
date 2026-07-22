@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings: the interval resolution/disappearance of the previously seen right upper lobe mass lesion.",
+      "evidence": "Findings: \"The previously seen right upper lobe mass lesion is not seen in study.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's general statement does not clearly support or explain the specific resolution of the prior mass, leaving a slight disconnect between the detailed Findings and the summary.",
+      "evidence": "Findings: \"The previously seen right upper lobe mass lesion is not seen in study.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Given that a previously documented right upper lobe mass is no longer visible, a recommendation for clinical correlation or comparison with prior imaging to ensure accurate interpretation would be prudent, but is absent.",
+      "evidence": "Findings: \"The previously seen right upper lobe mass lesion is not seen in study.\""
+    }
+  ]
+}

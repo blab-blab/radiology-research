@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the tracheostomy tip finding, which is a clinically relevant detail in the context of a tracheostomy patient.",
+      "evidence": "Findings: 'Tracheostomy tip approximately 5 cm above the carina.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for follow-up, despite the presence of a tracheostomy tip, which may require monitoring or further clarification.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

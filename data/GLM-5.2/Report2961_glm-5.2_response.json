@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the small left pleural effusion, which was noted as a positive finding in the Findings.",
+      "evidence": "Findings: \"There is a small left pleural effusion.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'This is to be postprocedural' contains awkward, non-standard grammar that slightly impedes immediate reading.",
+      "evidence": "Impression: \"This is to be postprocedural due to the recent abdominal surgery.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states the free air is definitively postprocedural, which slightly contradicts the more uncertain tone in the Findings where it was described as something that 'may be present'.",
+      "evidence": "Findings: \"...a small amount of free intraperitoneal air may be present.\" vs Impression: \"This is to be postprocedural...\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Given the uncertainty in the Findings about whether free air is actually present, and the assumption that it is postprocedural, there is no recommendation for clinical correlation or follow-up imaging to ensure it is not a perforation, which would be a critical finding.",
+      "evidence": "Impression: \"Question small amount of free intraperitoneal air on the right. This is to be postprocedural due to the recent abdominal surgery.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings describe a 'curvilinear lucency that appears to be in the right hemidiaphragm' which is a vague way to describe potential pneumoperitoneum, making the subsequent uncertainty ('may be present') slightly muddled.",
+      "evidence": "Findings: \"There is a curvilinear lucency that appears to be in the right hemidiaphragm and a small amount of free intraperitoneal air may be present.\""
+    }
+  ]
+}

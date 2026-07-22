@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (hyperexpansion consistent with COPD) and fails to address the mild cardiomegaly and aortic calcifications, which are important for clinical management.",
+      "evidence": "Findings: 'The lungs are hyperexpanded, consistent with COPD. Mild cardiomegaly. No focal lung consolidation. No pneumothorax or pleural effusion. Pulmonary vascularity is within normal limits. Mild degenerative changes of the thoracic spine. Aortic calcifications consistent with atherosclerotic disease.' Impression: 'No focal lung consolidation. COPD.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the COPD and mild cardiomegaly, which are significant findings that may require further evaluation or management.",
+      "evidence": "Impression: 'No focal lung consolidation. COPD.'"
+    }
+  ]
+}

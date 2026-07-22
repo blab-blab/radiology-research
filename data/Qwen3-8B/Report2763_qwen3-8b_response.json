@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mild interstitial prominence, which may be significant depending on clinical context.",
+      "evidence": "Findings: 'There is mild prominence of the interstitial markings which are unchanged.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for a finding that may require clinical correlation, especially given the presence of interstitial prominence.",
+      "evidence": "Impression: '1. No evidence of acute disease.'"
+    }
+  ]
+}

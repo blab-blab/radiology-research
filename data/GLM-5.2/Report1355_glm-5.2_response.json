@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error creates a non-standard phrase that slightly impedes reading flow.",
+      "evidence": "bibasilar opacities due at in part to atelectasis"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The impression raises the possibility of pulmonary edema but provides no specific recommendation for clinical correlation or follow-up imaging to resolve this uncertainty.",
+      "evidence": "pulmonary edema difficult to entirely exclude."
+    }
+  ]
+}

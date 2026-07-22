@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings. The report mentions a 'stable 5 mm calcified right midlung nodule,' which is a significant finding that should be reflected in the Impression. The Impression only states 'Heart size normal. Lungs clear.' and does not mention the nodule, which is a clinically relevant finding that may require follow-up.",
+      "evidence": "Findings: nan\nImpression: Heart size normal. Lungs clear. Stable 5 mm calcified right midlung nodule"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the stable calcified nodule, despite its potential clinical significance. A stable calcified nodule is generally considered benign, but the absence of any follow-up or correlation language is inappropriate for a finding that may warrant monitoring or further evaluation.",
+      "evidence": "Impression: Heart size normal. Lungs clear. Stable 5 mm calcified right midlung nodule"
+    }
+  ]
+}

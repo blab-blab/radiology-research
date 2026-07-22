@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'stable hilar and mediastinal contours' and 'normal pulmonary vascularity', which could be important in certain clinical contexts (e.g., follow-up for known pathology or assessment of vascular abnormalities).",
+      "evidence": "Findings: 'The hilar and mediastinal contours are stable. Normal pulmonary vascularity.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that, while normal, may require further evaluation in certain clinical scenarios (e.g., if the patient has a known history of pulmonary disease or vascular pathology).",
+      "evidence": "Impression: 'No acute abnormality.'"
+    }
+  ]
+}

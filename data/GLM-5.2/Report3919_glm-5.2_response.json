@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no documentation of the specific radiographic observations that support the Impression. Findings and Impression cannot be meaningfully separated or evaluated for completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a noticeable contradiction regarding the ribs. The report states there are no rib abnormalities, but then immediately states the lower ribs are not adequately imaged to rule out pathology.",
+      "evidence": "No rib abnormalities are seen. The lower ribs are not adequately imaged to rule out pathology..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an inadequately imaged area that cannot exclude pathology, but fails to provide any specific recommendation for further imaging (e.g., dedicated rib views or clinical correlation) to resolve this limitation.",
+      "evidence": "The lower ribs are not adequately imaged to rule out pathology on the chest film"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrasing 'not adequately imaged to rule out pathology' is slightly awkward but correctly conveys diagnostic uncertainty. However, the preceding definitive statement 'No rib abnormalities are seen' undercuts this appropriate hedge by expressing false certainty about the ribs.",
+      "evidence": "No rib abnormalities are seen. The lower ribs are not adequately imaged to rule out pathology..."
+    }
+  ]
+}

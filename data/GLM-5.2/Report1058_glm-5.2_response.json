@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of scoliosis mentioned in the Findings. While routine negatives are correctly omitted, clinically significant positive findings should be carried forward.",
+      "evidence": "Findings: \"Scoliosis is present.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is 'no change' and describes the nodules as 'small', but the Findings do not mention prior comparison imaging, nor do they describe the size of the nodules.",
+      "evidence": "Impression: \"Continued innumerable bilateral small lung nodules. No change.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Innumerable bilateral lung nodules are a highly significant finding that typically warrants further characterization (e.g., CT) or at least clinical correlation, but no specific next step is recommended.",
+      "evidence": "Impression: \"1. Continued innumerable bilateral small lung nodules. No change.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (limited degenerative change of the spine), which may be relevant in the context of evaluating for metastases or other systemic conditions.",
+      "evidence": "Findings: ... Limited degenerative change of the spine. Impression: No radiographic evidence for thoracic metastases."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks a specific recommendation for follow-up or clinical correlation, despite the presence of a potentially relevant finding (limited spinal degenerative change) that may warrant further investigation.",
+      "evidence": "Impression: No radiographic evidence for thoracic metastases."
+    }
+  ]
+}

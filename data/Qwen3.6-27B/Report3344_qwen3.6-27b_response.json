@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report structure is fundamentally broken.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a severe grammatical error and incomplete sentence ('seen scan from'), rendering the language ambiguous and confusing. It is unclear what prior study is being referenced.",
+      "evidence": "corresponding with residual mass/nodularity seen scan from."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression identifies a specific abnormality ('Ill-defined opacity... residual mass/nodularity') but concludes with 'No acute cardiopulmonary abnormality identified.' While chronic masses are not 'acute,' the presence of a mass is a significant cardiopulmonary finding that contradicts the blanket statement of no abnormality without qualification.",
+      "evidence": "Ill-defined opacity... No acute cardiopulmonary abnormality identified."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'residual mass/nodularity' but provides no recommendation for follow-up, comparison with specific prior dates (which are missing), or further characterization. This is a significant finding that requires clinical correlation or next steps.",
+      "evidence": "Ill-defined opacity projecting over midthoracic spine... [no recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('corresponding with') to link a current finding to a prior scan, but the reference is incomplete ('seen scan from'). This creates false certainty about the nature of the finding while failing to provide the necessary context (date/source) to validate that certainty.",
+      "evidence": "corresponding with residual mass/nodularity seen scan from."
+    }
+  ]
+}

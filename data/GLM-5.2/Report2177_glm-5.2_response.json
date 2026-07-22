@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the enlarged heart silhouette mentioned in the Findings, which is a clinically significant finding.",
+      "evidence": "Findings: 'There is enlarged heart silhouette.' vs Impression omitting any mention of the heart."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains obvious typographical errors and missing words, including a truncated final sentence, which reduces clarity.",
+      "evidence": "'and lateral chest examination was obtained.' and 'Degenerative changes of the bilateral.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains awkward, non-standard phrasing and a grammatical error.",
+      "evidence": "'Bibasilar airspace opacities seen on lateral be atelectasis or possibly pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For an uncertain finding like bibasilar airspace opacities that could represent pneumonia, there is no recommendation for clinical correlation or follow-up imaging to resolve the ambiguity.",
+      "evidence": "Impression: '...be atelectasis or possibly pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrasing used to express uncertainty is awkward and slightly imprecise, though it conveys the differential diagnosis.",
+      "evidence": "'...be atelectasis or possibly pneumonia.'"
+    }
+  ]
+}

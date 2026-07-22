@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings. The Findings mention 'no effusions, pneumonia, nodules or masses,' but the Impression only states 'Cardiomegaly with interstitial edema' without explicitly addressing the routine negatives, which are important for clinical context.",
+      "evidence": "Findings: 'no effusions, pneumonia, nodules or masses.' Impression: 'Cardiomegaly with interstitial edema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next steps for the abnormal finding of cardiomegaly with interstitial edema, which could be clinically significant and may require further evaluation.",
+      "evidence": "Impression: 'Cardiomegaly with interstitial edema. No effusions, pneumonia, nodules or masses.'"
+    }
+  ]
+}

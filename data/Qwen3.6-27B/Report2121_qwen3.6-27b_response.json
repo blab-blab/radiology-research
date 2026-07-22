@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary findings' but omits several chronic/structural abnormalities noted in the Findings (aortic ectasia/tortuosity, calcified hilar lymph nodes, irregular calcific density). While these are not acute, they are clinically significant structural findings that should be summarized or acknowledged to ensure the clinician is aware of the patient's baseline anatomy and potential incidental findings. Omitting them entirely creates a gap between the detailed findings and the summary.",
+      "evidence": "Findings: 'ectasia/tortuosity of the thoracic aorta. Calcified hilar lymph... Irregular calcific density...' vs Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings explicitly describe structural abnormalities (aortic ectasia, calcifications), yet the Impression broadly declares 'No acute cardiopulmonary findings.' While technically true that they are not *acute*, the phrasing risks implying a completely normal study to a hurried reader, burying the positive structural findings. It is not a direct contradiction of fact, but a mismatch in descriptive completeness.",
+      "evidence": "Findings describe 'ectasia/tortuosity' and 'calcific density'; Impression says 'No acute cardiopulmonary findings' without qualifying that chronic changes are present."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an 'Irregular calcific density projecting over the left lower lobe' which is described as 'stable since and may represent mitral annular calcifications.' This is an uncertain finding ('may represent'). The Impression provides no guidance on this uncertainty. For a finding that is not definitively characterized (even if stable), standard practice often suggests confirming stability with prior comparison or noting the likely benign nature more explicitly to reassure the clinician. More critically, the complete lack of any comment on the 'irregular' density in the impression leaves the clinical implication ambiguous. Is it definitely MAC? Does it need further workup? The silence is problematic for an uncertain finding.",
+      "evidence": "Findings: 'Irregular calcific density... may represent mitral annular calcifications.' Impression: [Silent on this specific finding]."
+    }
+  ]
+}

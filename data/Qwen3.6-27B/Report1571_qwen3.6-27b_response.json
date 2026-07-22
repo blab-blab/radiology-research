@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings section. Specifically, it fails to mention right lung atelectasis, spinal osteopenia/deformities, and surgical clips. While routine negatives are condensed appropriately, omitting active pathology like atelectasis and structural spine changes reduces the completeness of the clinical summary.",
+      "evidence": "Findings: 'Some of right lung atelectasis are noted. Osteopenia and deformities are present in the spine.' Impression: [Only lists mass, effusion, hernia]"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant abnormality (3.2 cm lung mass) but provides no recommendation for next steps. Standard of care requires specific guidance such as further characterization with CT, biopsy referral, or comparison with prior imaging. The absence of any actionable language for a potential malignancy is a critical omission.",
+      "evidence": "Findings: 'A mass density is present in the left midlung zone. This measures approximately 3.2 cm in diameter.' Impression: '1. Left midlung mass.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings section contains minor grammatical awkwardness ('Some of right lung atelectasis are noted') which is slightly non-standard, though understandable.",
+      "evidence": "Findings: 'Some of right lung atelectasis are noted.'"
+    }
+  ]
+}

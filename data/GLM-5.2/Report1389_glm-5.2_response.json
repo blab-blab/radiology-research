@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no detailed radiographic observation to support the Impression. The Findings and Impression cannot be meaningfully separated or evaluated against one another.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a missing comma in the final sentence, which causes a minor disruption in standard phrasing and readability.",
+      "evidence": "No nodules masses or effusions"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of emphysema is a significant clinical diagnosis that lacks any recommendation for clinical correlation or further imaging (such as a chest CT) to characterize the disease.",
+      "evidence": "Overexpanded lungs suggests emphysema."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "There is a minor grammatical mismatch in hedging: the singular subject 'Overexpanded lungs' is paired with the plural verb 'suggests', which slightly undercuts the diagnostic confidence of the statement.",
+      "evidence": "Overexpanded lungs suggests emphysema."
+    }
+  ]
+}

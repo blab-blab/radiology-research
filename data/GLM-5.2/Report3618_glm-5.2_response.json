@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces a significant finding (emphysematous changes) that is entirely absent from the Findings section.",
+      "evidence": "Findings: 'The lungs are clear.' vs Impression: 'Emphysematous changes of the lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression directly contradicts the Findings; stating the lungs are clear contradicts the presence of emphysematous changes.",
+      "evidence": "Findings: 'The lungs are clear.' vs Impression: 'Emphysematous changes of the lungs.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Large calcified granulomas in the right hilum'. While these are likely benign chronic findings, they are explicitly described as 'large' and distinct from the general lung parenchyma. A score of 4 requires every clinically significant or notable finding to be reflected; omitting a specific anatomical abnormality (even if incidental) in favor of a generic 'no acute findings' statement is a meaningful understatement of the report's content.",
+      "evidence": "Findings: 'Large calcified granulomas in the right hilum.' Impression: 'No acute pulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the summary Impression. The Findings explicitly identify specific abnormalities (granulomas, prior fusion), while the Impression states 'No acute pulmonary findings' without acknowledging these chronic/incidental positives. While not a direct contradiction (since granulomas are not acute), the Impression fails to align with the full scope of the Findings by ignoring the positive observations entirely.",
+      "evidence": "Findings mention 'Large calcified granulomas' and 'Prior anterior cervical fusion', but Impression only says 'No acute pulmonary findings'."
+    }
+  ]
+}

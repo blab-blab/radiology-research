@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the 'questionable thin-walled cavitary lesion' described in the Findings. While routine negatives are condensed, a potentially significant abnormality (even if uncertain) must be addressed in the summary to ensure clinical safety.",
+      "evidence": "Findings: 'Questionable thin-walled cavitary lesion...'; Impression: '1. No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings describe a specific questionable lesion, while the Impression states there are 'No acute cardiopulmonary findings,' effectively denying the existence or significance of the finding just described.",
+      "evidence": "Findings: 'Questionable thin-walled cavitary lesion...'; Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an uncertain finding ('questionable... may represent artifact') but provides no recommendation for further evaluation (e.g., comparison with prior studies, follow-up imaging, or clinical correlation). This leaves the clinician without guidance on how to manage the uncertainty.",
+      "evidence": "Findings: 'Questionable thin-walled cavitary lesion...'; Impression: [No mention of the lesion or next steps]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge the finding as 'questionable' and 'may represent artifact.' However, the Impression resolves this uncertainty with false certainty by stating 'No acute cardiopulmonary findings,' ignoring the ambiguity present in the detailed description.",
+      "evidence": "Findings: 'Questionable... may represent artifact'; Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

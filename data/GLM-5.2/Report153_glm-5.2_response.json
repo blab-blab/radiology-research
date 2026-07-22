@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding documented in the Findings: the right IJ central venous catheter. Lines and tubes are important actionable findings that should be reflected in the Impression.",
+      "evidence": "Findings: \"There is a right IJ central venous catheter with tip overlying the inferior SVC.\" vs Impression: \"right pleural effusion.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report documents a central venous catheter but provides no assessment of its positioning (e.g., satisfactory, needs repositioning) or any follow-up recommendation, which is clinically warranted when describing catheter placement.",
+      "evidence": "Findings: \"There is a right IJ central venous catheter with tip overlying the inferior SVC.\""
+    }
+  ]
+}

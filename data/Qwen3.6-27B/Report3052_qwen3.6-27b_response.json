@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' but omits the finding of 'Moderate degenerative disc disease with osteophyte formation bridging'. While this is a musculoskeletal/incidental finding, it is explicitly noted in the Findings. A score of 2 is assigned because while it may not be 'cardiopulmonary', omitting a clearly stated moderate abnormality from the summary can lead to clinical oversight, especially if the referring clinician relies solely on the Impression for actionable items.",
+      "evidence": "Findings: 'Moderate degenerative disc disease with osteophyte formation bridging.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language in the Findings is grammatically broken and ambiguous, making it difficult to interpret. The phrase 'Density surrounding superior mediastinum reflex combination of vascular, osseous common pleural structures' is nonsensical as written. It appears to be a garbled attempt to describe normal anatomical variants or artifacts (e.g., 'reflects a combination...'), but the current phrasing is confusing and unprofessional.",
+      "evidence": "Findings: 'Density surrounding superior mediastinum reflex combination of vascular, osseous common pleural structures.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings describe specific abnormalities (mediastinal density description, degenerative disc disease), while the Impression broadly declares 'No acute cardiopulmonary abnormality'. While the mediastinal finding is likely deemed non-acute/normal variant by the radiologist, the phrasing in the findings ('Density...') sounds potentially pathological to a lay reader or junior clinician, creating a disconnect between the descriptive text and the reassuring conclusion. However, since the impression correctly identifies the lack of *acute* disease, it is not a direct contradiction, hence a 3.",
+      "evidence": "Findings: 'Density surrounding superior mediastinum...' vs Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

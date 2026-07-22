@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a 'right basilar' opacity, which anatomically corresponds to the right lower lobe. However, the Impression diagnoses pneumonia in both the 'Right middle lobe and lower lobe'. The addition of the Right Middle Lobe (RML) in the impression is not supported by the findings text, creating a contradiction regarding the extent/location of the disease.",
+      "evidence": "Findings: 'right basilar air space opacity' vs Impression: 'Right middle lobe and lower lobe pneumonia'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'upper limits of normal' is slightly non-standard and wordy compared to the more concise 'top-normal' or 'borderline enlarged'. While understandable, it adds unnecessary syllables.",
+      "evidence": "Heart size is upper limits of normal."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The impression states 'pneumonia' with high certainty based on a single finding of 'air space opacity'. While likely, air space opacities can also represent atelectasis or other pathologies. A slight hedge (e.g., 'consistent with pneumonia') would be more calibrated for a non-specific opacity without clinical context, though the current phrasing is common and not severely misleading.",
+      "evidence": "Impression: Right middle lobe and lower lobe pneumonia."
+    }
+  ]
+}

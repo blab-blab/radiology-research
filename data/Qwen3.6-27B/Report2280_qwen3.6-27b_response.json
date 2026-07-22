@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report lacks a proper structure where observations are detailed before being summarized.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is non-standard and slightly confusing. 'A low KV film demonstrate these are probably calcified' is grammatically awkward ('demonstrate' vs 'demonstrates') and mixes technical acquisition details with interpretation in a way that obscures the final conclusion. It is unclear if this refers to a specific view taken during the exam or a general statement about the nature of the nodules.",
+      "evidence": "A low KV film demonstrate these are probably calcified."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While the report identifies multiple 4mm nodules, it concludes they 'most represent calcified small granulomas' without explicitly stating that no further follow-up is required. For benign-appearing calcified granulomas, a clear statement of stability or lack of need for follow-up is preferred over just describing their likely nature, to avoid ambiguity about whether surveillance is needed.",
+      "evidence": "These most represent calcified small granulomas."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probably' regarding the calcification is slightly weak given the preceding statement that they 'most represent' granulomas (which implies a high degree of confidence). However, it is not a severe error as it acknowledges the limitation of plain film in definitively proving calcification without CT.",
+      "evidence": "These most represent calcified small granulomas... probably calcified."
+    }
+  ]
+}

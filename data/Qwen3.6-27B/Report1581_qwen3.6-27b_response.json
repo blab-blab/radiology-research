@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression ends with the word 'Recommend.' followed by a period, which is grammatically incomplete and semantically empty. It fails to specify what is being recommended (e.g., follow-up CT, biopsy, comparison), rendering the sentence ambiguous and confusing.",
+      "evidence": "Impression: Right upper lobe lung nodules. Recommend."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A 12 mm pulmonary nodule is a significant finding that requires specific management guidance (e.g., comparison with prior imaging, PET-CT, or biopsy depending on risk factors). The report states 'Recommend.' without specifying the action, providing no clinical utility. This constitutes a failure to provide necessary next steps for an abnormal finding.",
+      "evidence": "Findings: ...largest measuring approximately 12 mm. Impression: ... Recommend."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report identifies a 12 mm nodule but uses no hedging or characterization language (e.g., 'indeterminate', 'suspicious', 'benign features') in the impression. While not explicitly contradictory, the lack of any descriptive qualifier for a lesion of this size creates false certainty about its nature or leaves the clinical significance entirely undefined.",
+      "evidence": "Impression: Right upper lobe lung nodules."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of the PICC line tip location in the right atrium. While not always an emergency, a malpositioned central line is a clinically significant finding that often requires repositioning or clinical awareness to prevent complications like arrhythmia or perforation. It is not subsumed by 'acute pneumonia'.",
+      "evidence": "Findings: 'PICC line catheter tip in the right atrium.' Impression: '...findings are strongly suggestive of acute pneumonia...'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild lung under-expansion. While less critical than the line position, it is a distinct finding from pneumonia/effusion that contributes to the overall clinical picture (e.g., atelectasis vs consolidation).",
+      "evidence": "Findings: 'Lungs are mildly under expanded.' Impression does not mention under-expansion or atelectasis."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe patchy densities in *both* the left lower lung and right mid/lower lungs. The Impression focuses heavily on 'acute pneumonia' (implying the consolidation) but only explicitly mentions the 'right-sided pleural effusion'. It fails to acknowledge the bilateral nature of the parenchymal disease, potentially misleading the clinician into thinking the pathology is unilateral.",
+      "evidence": "Findings: 'small areas of patchy density in the left lower lung. There is a larger area... in the right mid and lower lungs'. Impression: '...acute pneumonia with right-sided pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a PICC line tip in the right atrium, which is generally considered malpositioned (ideal position is cavoatrial junction). There is no recommendation to reposition the line or notify the referring provider. Additionally, for 'strongly suggestive' pneumonia with effusion, while treatment is clinical, noting the need for follow-up imaging to ensure resolution of the effusion/consolidation is often standard practice, though the missing line recommendation is the primary failure here.",
+      "evidence": "Findings: 'PICC line catheter tip in the right atrium.' Impression lacks any comment on line position or recommendation for repositioning."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'strongly suggestive' is used. While pneumonia is a likely diagnosis given the densities and effusion, radiologists typically use more definitive language like 'consistent with' or 'findings compatible with' when the appearance is classic, or specific hedges if atypical. 'Strongly suggestive' is slightly non-standard phrasing that implies a high degree of certainty without being diagnostic. More importantly, it doesn't account for the differential (e.g., aspiration, infarction) as clearly as 'consistent with pneumonia' would.",
+      "evidence": "Impression: 'findings are strongly suggestive of acute pneumonia'"
+    }
+  ]
+}

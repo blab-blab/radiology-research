@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific findings mentioned in the Findings section. While 'No active disease' covers the clear lungs and normal heart, it fails to mention the 'basilar focal atelectasis' and 'calcified right hilar [nodes]'. Although these are often benign/incidental, a score of 4 requires every clinically significant finding (including those that might need clinical correlation or documentation) to be reflected. Omitting them entirely reduces completeness.",
+      "evidence": "Findings: 'Basilar focal atelectasis is present in the lingula... Calcified right hilar are present' vs Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad Impression. The Findings explicitly note atelectasis and calcifications, while the Impression states 'No active disease'. While not a direct contradiction (atelectasis/calcifications are not necessarily 'active disease'), the Impression does not fully align with the descriptive content of the Findings, creating a slight disconnect in clinical meaning regarding what was actually seen.",
+      "evidence": "Findings describe specific abnormalities; Impression summarizes only as negative for active disease."
+    }
+  ]
+}

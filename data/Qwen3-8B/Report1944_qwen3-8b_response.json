@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of a calcific density in the right upper lung, which is the main finding in the Findings section.",
+      "evidence": "Findings: 'Calcific density measuring approximately 25 mm projecting over right upper lung, seen well on PA view only.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and vague, with multiple speculative possibilities that do not add clarity.",
+      "evidence": "Impression: 'This may represent residua of a healed rib fracture, possibly an osteocartilaginous lesion, or conceivably a granuloma which is difficult to see on the lateral view.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to 'follow up in 6 months' is vague and lacks specificity, especially for a calcific density that may not require active follow-up.",
+      "evidence": "Impression: 'This could be followed up in 6 months to confirm stability.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent', 'possibly', and 'conceivably' over-hedges the uncertainty, which may lead to unnecessary concern or underestimation of the finding's significance.",
+      "evidence": "Impression: 'This may represent residua of a healed rib fracture, possibly an osteocartilaginous lesion, or conceivably a granuloma which is difficult to see on the lateral view.'"
+    }
+  ]
+}

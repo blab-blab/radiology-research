@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence 'The heart and lungs have in the interval' is grammatically incomplete and semantically ambiguous. It appears to be a typo for 'have not changed in the interval' or similar, but as written, it lacks a verb/predicate describing the state of change, rendering the finding unclear.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the incomplete phrasing in the Findings ('have in the interval') and the definitive negative conclusion in the Impression ('No active disease'). While the rest of the findings support the impression, the primary sentence describing the main organs is broken, making the logical flow from finding to impression slightly disjointed.",
+      "evidence": "Findings: 'The heart and lungs have in the interval.' vs Impression: 'No active disease.'"
+    }
+  ]
+}

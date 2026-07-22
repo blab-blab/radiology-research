@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely fails to address multiple clinically significant findings present in the Findings section, including cardiomegaly, tortuous aorta, post-sternotomy status, axillary surgical clips, and eventration of the right hemidiaphragm. It only implicitly covers the negative lung findings.",
+      "evidence": "Findings: 'Cardiomegaly is present... Thoracic aorta is tortuous... Patient is status post sternotomy... Surgical clips are present in the left axilla... eventration of the right hemidiaphragm.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings explicitly state 'Cardiomegaly is present' and note other structural abnormalities, while the Impression states 'No evidence of active disease,' which ignores these positive findings entirely.",
+      "evidence": "Findings: 'Cardiomegaly is present.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report provides no guidance or acknowledgment for significant chronic findings (cardiomegaly, aortic tortuosity) that may require clinical correlation or comparison with prior studies to assess stability or progression. The omission of these findings from the impression prevents any actionable next steps.",
+      "evidence": "Impression: 'No evidence of active disease.' (Missing mention of cardiomegaly/aorta which often warrant comparison)."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty by declaring 'No evidence of active disease' while ignoring clear structural abnormalities. This creates a misleading impression of a completely normal study, potentially causing the clinician to miss important chronic conditions.",
+      "evidence": "Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (the opacities in the left lower lobe and costodiaphragmatic region, which could represent scarring or atelectasis).",
+      "evidence": "Findings: 'opacities are seen in the left lower lobe and left costodiaphragmatic, which could represent scarring or atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant or uncertain finding (the opacities in the left lower lobe and costodiaphragmatic region) has no recommendation or follow-up language, which is inappropriate.",
+      "evidence": "Impression: '1. No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

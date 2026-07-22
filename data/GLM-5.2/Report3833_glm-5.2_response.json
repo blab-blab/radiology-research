@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the left apical opacity consistent with radiation change, which was explicitly noted in the Findings. While it may be a chronic/known finding, it is a distinct abnormality that should be carried forward into the Impression.",
+      "evidence": "Findings: 'Opacity in the left apex consistent with radiation change seen on prior CT.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces 'no radiographic evidence of aspiration' which is not directly addressed in the Findings. While it may be answering a specific clinical question, it represents a slight disconnect between the two sections.",
+      "evidence": "Impression: 'Specifically, no radiographic evidence of aspiration.'"
+    }
+  ]
+}

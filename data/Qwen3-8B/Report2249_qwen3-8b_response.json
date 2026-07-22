@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'enlarging right hilar adenopathy' from the Findings section, which is explicitly mentioned in the Findings. This creates a disconnect between the Findings and the Impression.",
+      "evidence": "Findings: 'PA and lateral views of the chest show enlarging right hilar adenopathy.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily verbose and includes a long list of possible differential diagnoses without clear prioritization or conciseness.",
+      "evidence": "FINDINGS COULD REPRESENT RESOLVING HISTOPLASMOSIS INFECTION, SARCOIDOSIS, OR MALIGNANCY AS LYMPHOMA OR PRIMARY LUNG CANCER."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'COULD REPRESENT' to describe the differential diagnoses, which is overly hedging for a finding that is not uncertain but rather a possible clinical consideration.",
+      "evidence": "FINDINGS COULD REPRESENT RESOLVING HISTOPLASMOSIS INFECTION, SARCOIDOSIS, OR MALIGNANCY AS LYMPHOMA OR PRIMARY LUNG CANCER."
+    }
+  ]
+}

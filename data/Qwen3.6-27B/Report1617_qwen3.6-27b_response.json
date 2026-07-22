@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits multiple clinically significant findings listed in the Findings section, including emphysema, aortic calcification/tortuosity, apical scarring, and thoracic spondylosis. It fails to summarize these chronic conditions, providing only a generic negative statement.",
+      "evidence": "Findings: 'Calcified tortuous thoracic aorta. Emphysema. Mild apical scarring. Thoracic spondylosis.' Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a noticeable inconsistency between the detailed positive findings in the body and the blanket negative conclusion in the impression. While 'no acute process' may be technically true regarding acute pathology, it contradicts the presence of documented chronic abnormalities by implying a completely normal study.",
+      "evidence": "Findings list multiple abnormalities; Impression states only 'No acute process' without acknowledging the listed chronic findings."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies emphysema and apical scarring but provides no recommendation for clinical correlation or comparison with prior studies to assess stability or progression. For a finding like 'mild apical scarring' (which can mimic malignancy or infection if new), lack of any guidance on follow-up is a significant omission.",
+      "evidence": "Findings: 'Emphysema. Mild apical scarring.' Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'No acute process' creates false certainty by implying the study is essentially normal aside from acute issues, ignoring the established chronic pathology. It under-hedges the significance of the findings by dismissing them entirely rather than characterizing them as stable chronic changes.",
+      "evidence": "Impression: 'No acute process.'"
+    }
+  ]
+}

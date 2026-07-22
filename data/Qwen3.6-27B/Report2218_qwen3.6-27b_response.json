@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of significant gastric distension mentioned in the Findings. While potentially incidental, it is a distinct anatomical observation that was explicitly noted as present and stable, yet completely absent from the summary.",
+      "evidence": "Findings: 'There is a large amount of distending the stomach...'; Impression: [No mention of stomach]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and incoherent phrasing that obscure meaning. Specifically, 'There is elevation of the left hemidiaphragm is stable' is syntactically broken, and 'sternotomy are again noted' lacks a subject (e.g., 'wires'). Additionally, 'large amount of distending the stomach' is unclear phrasing for gastric distension.",
+      "evidence": "Findings: 'There is elevation of the left hemidiaphragm is stable. ... sternotomy are again noted. There is a large amount of distending the stomach...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the opacity as 'stable from prior exam,' implying chronicity, but the Impression characterizes it as 'atelectasis/scarring.' While likely consistent clinically, the Impression introduces a specific etiology (scarring) not explicitly confirmed in the Findings text, which only noted stability. This is a minor inconsistency in descriptor precision.",
+      "evidence": "Findings: 'opacity... appears stable'; Impression: 'represents atelectasis/scarring'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('represents') for the basilar opacity, whereas the Findings only state it is 'stable.' Stability does not definitively prove scarring vs. chronic atelectasis or other stable pathology; a hedge like 'likely' or 'consistent with' would be more calibrated.",
+      "evidence": "Impression: 'Left basilar opacity represents atelectasis/scarring'"
+    }
+  ]
+}

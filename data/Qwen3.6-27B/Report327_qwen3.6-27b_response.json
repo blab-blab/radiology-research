@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression uses the vague phrase 'Stable chronic changes' which subsumes specific findings like cardiomegaly and surgical clips. While acceptable for routine negatives, omitting the specific mention of cardiomegaly (a potentially clinically relevant finding depending on context) in favor of a generic label reduces precision compared to explicitly stating 'Stable mild cardiomegaly'.",
+      "evidence": "Findings: 'stable, mild cardiomegaly' ... Impression: 'Stable chronic changes.'"
+    }
+  ]
+}

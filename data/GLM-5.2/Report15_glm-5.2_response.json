@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding mentioned in the Findings. While routine negatives are correctly summarized, the evidence of prior granulomatous disease is an abnormal finding that should be reflected in the Impression.",
+      "evidence": "Findings: \"Evidence of prior granulomatous disease.\" Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute cardiopulmonary findings, which is consistent with the Findings, but it completely ignores the presence of the chronic/inactive finding (prior granulomatous disease) rather than summarizing it alongside the acute negatives.",
+      "evidence": "Findings: \"Evidence of prior granulomatous disease.\" Impression: \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

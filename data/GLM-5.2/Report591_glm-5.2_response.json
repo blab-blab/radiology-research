@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a deep sulcus sign on the right, which is a clinically significant and actionable finding that warrants communication and follow-up.",
+      "evidence": "Findings: \"There is suggestion of a deep sulcus sign on the right.\" | Impression: \"1. No acute cardiopulmonary process.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The suggestion of a deep sulcus sign is an uncertain but potentially emergent finding (concerning for pneumothorax) that lacks any recommendation for clinical correlation, further imaging (e.g., CT), or direct communication in the Impression.",
+      "evidence": "Findings: \"There is suggestion of a deep sulcus sign on the right. No definite pleural line of pneumothorax visualized.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression states 'No acute cardiopulmonary process', which may falsely reassure the clinician and understate the uncertainty regarding the suspected deep sulcus sign mentioned in the Findings.",
+      "evidence": "Findings: \"There is suggestion of a deep sulcus sign on the right.\" | Impression: \"1. No acute cardiopulmonary process.\""
+    }
+  ]
+}

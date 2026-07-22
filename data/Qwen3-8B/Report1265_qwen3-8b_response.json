@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (calcified right lower lobe granuloma) and fails to clearly summarize the key findings from the Findings section.",
+      "evidence": "Findings: 'Calcified right lower lobe granuloma.' Impression: 'Circumscribed structure in the AP could represent...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and unnecessarily wordy, with unclear phrasing such as 'study performed in is not available for review at this time.'",
+      "evidence": "Findings: 'study performed in is not available for review at this time.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a 'circumscribed structure in the AP' without clear reference to the Findings, which mention a 'round density in the AP.' This creates a disconnect between the Findings and the Impression.",
+      "evidence": "Findings: 'There is a round density in the AP.' Impression: 'Circumscribed structure in the AP could represent...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for a potentially significant finding (round density in the AP), despite the lack of prior imaging for comparison.",
+      "evidence": "Impression: 'As prior chest x- are not available online at this should be considered.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses vague language ('could represent') without appropriate hedging for a potentially significant finding, which could lead to misinterpretation.",
+      "evidence": "Impression: 'Circumscribed structure in the AP could represent lymphadenopathy, mass, pulmonary arterial abnormality as aneurysm, or enlargement of the left atrial appendage.'"
+    }
+  ]
+}

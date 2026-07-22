@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of right pleural thickening and does not address the blunting of the right pleural space, which may be due to effusion or scarring.",
+      "evidence": "Findings: 'Again noted and is blunting of the right pleural space, a effusion or scarring. Opacity in the right lung base also appears unchanged, scarring.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, such as 'Again noted and is blunting' which is unclear and redundant.",
+      "evidence": "Findings: 'Again noted and is blunting of the right pleural space, a effusion or scarring.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not fully align with the Findings, as it omits the blunting of the pleural space and the effusion/scarring, which are key findings.",
+      "evidence": "Findings: 'Again noted and is blunting of the right pleural space, a effusion or scarring.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a potentially significant finding of pleural thickening or effusion, which may require further evaluation.",
+      "evidence": "Impression: 'Stable right basilar scarring and right pleural thickening'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'again noted' which implies prior knowledge but does not clarify whether this is a new or recurring finding, potentially leading to misinterpretation.",
+      "evidence": "Findings: 'Again noted and is blunting of the right pleural space, a effusion or scarring.'"
+    }
+  ]
+}

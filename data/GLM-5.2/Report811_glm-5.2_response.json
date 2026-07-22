@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The stable rib fracture is mentioned in the Findings but is not reflected at all in the Impression.",
+      "evidence": "Findings: \"stable irregularity of the posterior left 6th rib which represents an old fracture\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically true that an old fracture is not an 'acute cardiopulmonary abnormality', the Impression's blanket negative statement does not explicitly account for the one positive finding present, creating a minor disconnect between the sections.",
+      "evidence": "Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

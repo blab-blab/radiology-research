@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant incidental findings present in the Findings section. Specifically, 'tortuous thoracic aorta' and 'mild degenerative changes/osteopenia of the thoracic spine' are not mentioned. While these may be chronic/incidental, omitting them entirely from the summary when they are explicitly noted in the findings reduces the completeness of the report's clinical picture.",
+      "evidence": "Findings: 'The thoracic aorta is tortuous... Mild degenerative changes and osteopenia of the thoracic spine.' Impression: '1. No acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings describe specific anatomical observations (tortuosity, degenerative changes), while the Impression provides a broad negative summary ('No acute cardiopulmonary process') that does not explicitly account for or dismiss the non-acute findings mentioned. While not a direct contradiction, the Impression fails to bridge the gap between the specific positive findings and the general negative conclusion.",
+      "evidence": "Findings note 'tortuous' aorta and 'degenerative changes', but Impression only states 'No acute cardiopulmonary process' without acknowledging these chronic changes."
+    }
+  ]
+}

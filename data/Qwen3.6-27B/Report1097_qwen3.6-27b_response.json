@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a vertebral compression fracture (T11) with indeterminate age. While the impression correctly notes the uncertainty, it fails to provide any recommendation for clinical correlation or further evaluation (e.g., comparison with prior imaging, bone scan, or MRI if acute symptoms are present). For an uncertain finding that could represent acute pathology requiring treatment, a generic 'no follow-up' is insufficient; at minimum, suggesting comparison with priors or clinical correlation is standard practice.",
+      "evidence": "Impression: 2. Mild age indeterminate anterior wedging at the T11 level."
+    }
+  ]
+}

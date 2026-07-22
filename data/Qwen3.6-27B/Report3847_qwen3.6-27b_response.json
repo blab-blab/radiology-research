@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a 'pleural or collection' (ambiguous between fluid and air) that has decreased. The Impression definitively labels it as 'pleural air collection' (pneumothorax). This is an unsupported addition/contradiction because the findings did not confirm the presence of air, only a collection that could be pleural (fluid) or otherwise. If it were fluid, calling it air is a significant error; if it were air, the findings failed to characterize it as such.",
+      "evidence": "Findings: 'A small pleural or collection...'; Impression: 'right apical pleural air collection'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('pleural air collection') in the impression for a finding described with uncertainty/ambiguity ('pleural or collection') in the findings. There is no hedging (e.g., 'likely', 'possible') to reflect that the nature of the collection was not definitively established as air in the descriptive section.",
+      "evidence": "Findings: 'A small pleural or collection'; Impression: 'pleural air collection'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'pleural or collection' in the findings is grammatically awkward and ambiguous. It likely intends to say 'pleural effusion or collection' or 'pleural-based collection', but as written, it is unclear what type of pathology is being described.",
+      "evidence": "Findings: 'A small pleural or collection is present'"
+    }
+  ]
+}

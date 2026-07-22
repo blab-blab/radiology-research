@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings explicitly described in the Findings, specifically the biapical bullous emphysema and the thoracic spine degenerative changes.",
+      "evidence": "Findings: \"There is right greater than left biapical bullous emphysema.\" / Impression: \"No evidence of acute cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression's conclusion of no acute process is technically supported by the lack of acute findings in the Findings, it fails to acknowledge the presence of chronic abnormalities, making the summary incomplete rather than a direct, comprehensive reflection of the Findings.",
+      "evidence": "Findings: \"...right greater than left biapical bullous emphysema... degenerative changes...\" vs Impression: \"No evidence of acute cardiopulmonary process.\""
+    }
+  ]
+}

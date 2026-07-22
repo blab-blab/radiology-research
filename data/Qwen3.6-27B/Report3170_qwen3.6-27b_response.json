@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Endplate sclerotic changes' in the thoracic spine. While this is often an incidental degenerative finding, it is a distinct positive observation listed in the Findings that is not subsumed by 'No acute cardiopulmonary abnormality'. A score of 2 is assigned because while the main cardiopulmonary status is captured, a secondary clinically relevant detail (spine) is omitted entirely from the summary.",
+      "evidence": "Findings: 'Endplate sclerotic changes are present in the thoracic spine.' Impression: 'Ectatic aorta. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence fragment 'Pleural effusions or pneumothorax' in the Findings is grammatically incomplete and ambiguous. It lacks a verb (e.g., 'No pleural effusions...') which forces the reader to infer the negative finding based on context, rather than stating it explicitly.",
+      "evidence": "Findings: 'Pleural effusions or pneumothorax.'"
+    }
+  ]
+}

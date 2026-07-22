@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (degenerative changes of thoracic spine), which may be relevant to the patient's overall condition.",
+      "evidence": "Findings: 'Degenerative changes of thoracic spine.' Impression: 'No acute cardiopulmonary abnormality, specifically no evidence for acute tuberculosis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the degenerative changes of the thoracic spine, which may be relevant to the patient's management.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality, specifically no evidence for acute tuberculosis.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, including the normal heart size, stable mediastinum, atherosclerotic aorta, and surgical clips overlying the right breast.",
+      "evidence": "Findings: 'The heart is normal in size. The mediastinum is stable. The aorta is atherosclerotic. airspace disease within the left lower lung. The remainder of the lungs are clear. There is no pleural effusion or pneumothorax. Surgical clips overlying the right breast.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for the airspace disease, which is a clinically significant finding that may require further evaluation.",
+      "evidence": "Impression: 'left lower lobe airspace disease.'"
+    }
+  ]
+}

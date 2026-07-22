@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of a 1 cm right middle lobe nodular opacity in the Findings section, which is only mentioned in the Impression without being clearly linked to the rest of the report.",
+      "evidence": "Findings: nan; Impression: 'Approximately 1 cm right middle lobe nodular opacity.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and repetitive, with redundant phrasing such as 'No lobar consolidation, pleural effusion' which could be more concise.",
+      "evidence": "Impression: 'No lobar consolidation, pleural effusion. No pneumothorax.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'followup of the chest for characterization' is vague and lacks specificity, which could delay appropriate management.",
+      "evidence": "Impression: 'Consider followup of the chest for characterization.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'consider' is slightly over-hedged for a 1 cm nodule, which may suggest uncertainty where the finding is not clearly benign.",
+      "evidence": "Impression: 'Consider followup of the chest for characterization.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the accessory azygos fissure, which is a clinically relevant anatomical finding documented in the Findings.",
+      "evidence": "Findings: \"An accessory azygos fissure is noted.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression lists atelectasis as a definitive finding, whereas the Findings section only describes the imaging appearance ('streaky opacities') without assigning a specific etiology.",
+      "evidence": "Findings: \"Mild streaky opacities are present...\" vs Impression: \"Mild streaky left basilar airspace disease, atelectasis.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression states 'atelectasis' with false certainty. Because the Findings only mention 'streaky opacities', the Impression should either use a hedge (e.g., 'likely atelectasis') or simply describe the finding as 'opacity' or 'airspace disease'.",
+      "evidence": "Impression: \"...airspace disease, atelectasis.\""
+    }
+  ]
+}

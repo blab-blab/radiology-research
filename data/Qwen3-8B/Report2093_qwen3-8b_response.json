@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the presence of a right-sided Mediport catheter) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'A right-sided Mediport catheter is noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A clinically relevant finding (the presence of a Mediport catheter) is not addressed in the Impression, and no recommendation is made for a potentially important clinical follow-up.",
+      "evidence": "Impression: 'No focal lung infiltrates.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'stable heart size' which is clinically relevant, especially in the context of interstitial opacities that may suggest a chronic or stable process.",
+      "evidence": "Findings: 'Stable heart size. Diffuse bilateral interstitial opacities. No pneumothorax. No effusions. No acute bony abnormalities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'CT may be helpful to further characterize' is vague and lacks specificity. A more concrete recommendation, such as 'follow-up CT scan in 6-12 months' or 'consider CT if symptoms persist,' would be more actionable.",
+      "evidence": "Impression: 'Stable bilateral interstitial opacities, could represent scarring or infiltrate. CT may be helpful to further characterize.'"
+    }
+  ]
+}

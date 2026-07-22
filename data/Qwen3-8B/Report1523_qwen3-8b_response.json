@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the presence of a non-specific finding that may be actionable or require follow-up.",
+      "evidence": "Findings: 'Heart size, cardiomediastinal silhouette, and pulmonary vasculature are within normal limits. There are no infiltrates, effusions, or pneumothorax.' Impression: 'No acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that, while negative, may have been incidental or non-specific and could warrant further evaluation in certain clinical contexts.",
+      "evidence": "Impression: 'No acute cardiopulmonary process.'"
+    }
+  ]
+}

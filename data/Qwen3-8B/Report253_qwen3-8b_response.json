@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key clinical detail of the 'moderate left pneumothorax' being unchanged from comparison, which is a significant finding that should be explicitly mentioned in the Impression.",
+      "evidence": "Findings: 'Redemonstration of moderate left pneumothorax which is unchanged from comparison.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, despite the presence of a moderate pneumothorax, which may require clinical correlation or intervention.",
+      "evidence": "Impression: 'No change in moderate left pneumothorax with left pleural drainage catheter again seen overlying the left upper lung.'"
+    }
+  ]
+}

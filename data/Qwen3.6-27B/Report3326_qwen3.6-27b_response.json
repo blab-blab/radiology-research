@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks a distinct descriptive body. All clinical observations are crammed into the 'Impression' section, violating the structural requirement that Findings and Impression be distinguishable.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is grammatically awkward and non-standard. 'Considering technical factors heart size at mildly enlarged' is a sentence fragment that lacks a verb and clear syntactic structure, making it harder to read than standard radiology prose.",
+      "evidence": "Considering technical factors heart size at mildly enlarged."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'no definite pleural effusion' which is an appropriate hedge given the limited quality, but the phrasing 'heart size at mildly enlarged' is ambiguous. It is unclear if this is a definitive finding of cardiomegaly or a suspicion due to technical limits. While not false certainty, the calibration between the technical limitation and the diagnostic conclusion is slightly muddy.",
+      "evidence": "Exam quality limited by hypoventilation... heart size at mildly enlarged."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (right paratracheal calcifications suggesting a previous granulomatous process).",
+      "evidence": "Findings: 'Right paratracheal calcifications suggest a previous granulomatous process.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'No acute findings. Please note that fractures may not be demonstrated and consider additional imaging as clinically warranted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague and lacks specificity for a borderline finding (e.g., 'consider additional imaging as clinically warranted' is too general).",
+      "evidence": "Impression: 'Please note that fractures may not be demonstrated and consider additional imaging as clinically warranted.'"
+    }
+  ]
+}

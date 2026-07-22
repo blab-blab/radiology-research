@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of multiple foreign bodies overlying the left clavicle and midline in the posterior soft tissues, which may have clinical significance.",
+      "evidence": "Findings: 'Unchanged multiple foreign bodies overlying the left clavicle and midline in the posterior soft tissues.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a potentially significant finding of foreign bodies, which may require further evaluation or intervention.",
+      "evidence": "Impression: 'Negative for acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

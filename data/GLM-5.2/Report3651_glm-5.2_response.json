@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical and typographical errors that make the sentence slightly confusing to read on the first pass.",
+      "evidence": "The cardiomediastinal silhouette is within normal limits are in the pulmonary vasculature is normal."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The initial sentence describing the costophrenic blunting is missing a noun (such as 'angle') after costophrenic, which is slightly non-standard phrasing.",
+      "evidence": "Blunting of the costophrenic represents scarring."
+    }
+  ]
+}

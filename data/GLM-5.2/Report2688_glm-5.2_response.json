@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two clinically significant findings mentioned in the Findings: the heavily calcified and tortuous aorta (atherosclerotic disease) and the spinal osteopenia.",
+      "evidence": "Aorta is heavily calcified and tortuous... Osteopenia of the spine is identified."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Given the equivocal finding of diffuse interstitial opacities potentially representing pulmonary edema versus atypical infection, there is no recommendation for clinical correlation, comparison with prior imaging, or further workup to help differentiate these distinct etiologies.",
+      "evidence": "Findings may be secondary to pulmonary edema. Atypical infection is another consideration."
+    }
+  ]
+}

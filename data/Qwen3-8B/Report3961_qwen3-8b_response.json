@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (the streaky opacity in the right upper lobe), which is the key finding that supports the diagnosis of infiltrate.",
+      "evidence": "Findings: 'There is a streaky opacity within the right upper lobe.' Impression: 'Right upper lobe infiltrate consistent with pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks a specific recommendation for follow-up, which is needed for an infiltrate that may represent an acute process.",
+      "evidence": "Impression: 'Right upper lobe infiltrate consistent with pneumonia.' No recommendation for further imaging, clinical correlation, or follow-up."
+    }
+  ]
+}

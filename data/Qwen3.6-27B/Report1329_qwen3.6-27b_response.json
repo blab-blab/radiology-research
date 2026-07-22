@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to capture the specific locations and sizes of the nodules, which are critical for clinical management. It also omits the negative findings regarding consolidation, effusion, and pneumothorax, although a general summary is acceptable, the lack of detail on the primary abnormality makes it incomplete.",
+      "evidence": "Findings: 'Two nodules... measuring 13 mm and one measuring 16 mm... right upper lobe... left lower lobe.' Impression: 'At 2 right lung pulmonary nodules concerning for metastatic disease'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is grammatically broken and ambiguous. The phrase 'At 2 right lung pulmonary nodules' is nonsensical. Additionally, the Findings section contains contradictory statements about laterality ('Two nodules are noted in the right... large appears to be within the left lower lobe') which creates confusion rather than clarity.",
+      "evidence": "Impression: 'At 2 right lung pulmonary nodules concerning for<BR>metastatic disease'; Findings: 'Two nodules are noted in the right... large appears to be within the left lower lobe.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression regarding laterality. The Findings state one nodule is in the right upper lobe and the larger one (16mm) is in the left lower lobe. The Impression states '2 right lung pulmonary nodules', ignoring the left-sided finding entirely.",
+      "evidence": "Findings: 'smaller one... right upper lobe and the large appears to be within the left lower lobe.' Impression: 'At 2 right lung pulmonary nodules'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant findings (13mm and 16mm nodules) but provides no specific recommendation for next steps (e.g., biopsy, PET/CT, comparison with prior imaging). The Findings section contains a vague, passive suggestion ('consider for further evaluation') rather than a clear directive in the Impression.",
+      "evidence": "Impression: 'concerning for metastatic disease' [no follow-up recommendation provided]; Findings: 'if a full evaluation for lung nodules is desired consider for further evaluation.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('concerning for metastatic disease') without supporting evidence in the Findings (such as multiple bilateral nodules of varying sizes, known primary cancer history, or specific morphological features). Given only two nodules are described, this is a significant overreach and false certainty.",
+      "evidence": "Impression: 'concerning for metastatic disease'"
+    }
+  ]
+}

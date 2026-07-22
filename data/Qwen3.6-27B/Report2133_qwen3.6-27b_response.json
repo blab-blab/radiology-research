@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the conclusions in the Impression. The Impression cannot be evaluated for completeness relative to Findings because no Findings exist.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic conclusions (normal heart, no consolidation, mild scoliosis) that are completely unsupported by the Findings section, which is empty. There is a total disconnect between the two sections.",
+      "evidence": "Findings: nan ... Impression: The heart size and cardiomediastinal silhouette are within normal limits..."
+    }
+  ]
+}

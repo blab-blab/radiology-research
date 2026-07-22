@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence describing the rib deformities contains a grammatical error and fragmented phrasing ('from old. of mild dextroscoliosis'), which disrupts readability, although the clinical meaning (old trauma vs congenital/chronic change) remains inferable.",
+      "evidence": "There is redemonstration of right rib deformities from old. of mild dextroscoliosis of the thoracic spine."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings section contains a direct contradiction. It first states there is 'mild air space opacity' in the right lower lobe, but then immediately states 'No airspace disease'.",
+      "evidence": "There is mild air space opacity in that distribution. No airspace disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is somewhat ambiguous and wordy. 'Residual or recurrent' covers opposing clinical timelines without clear justification, and 'consider for further evaluation' is grammatically awkward and non-specific.",
+      "evidence": "mild residual or recurrent pneumonia... If there is no improvement consider for further evaluation."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up is appropriate, but the suggestion for 'further evaluation' if there is no improvement is generic and lacks specificity (e.g., suggesting CT chest).",
+      "evidence": "If there is no improvement consider for further evaluation."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression characterizes the mild residual opacity as 'pneumonia', which is a more specific and confident diagnosis than the imaging finding ('mild air space opacity') supports without clinical correlation.",
+      "evidence": "mild residual or recurrent pneumonia."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the absence of acute disease but omits specific mention of the chronic interstitial markings and degenerative spine changes noted in the Findings. While these are likely chronic/incidental, a score of 4 requires every clinically significant finding to be reflected; omitting them entirely from the summary is slightly less precise than ideal, though acceptable given they are non-acute.",
+      "evidence": "Findings: 'Chronically increased interstitial markings... Degenerative changes of the spine.' Impression: '1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency regarding the heart size. The Findings describe it as 'upper limits of normal but stable,' implying a specific observation of borderline enlargement that is unchanged. The Impression subsumes this under 'No acute... process,' which is clinically consistent but loses the specific descriptor of stability/borderline status present in the findings.",
+      "evidence": "Findings: 'Heart size is upper limits of normal but stable.' Impression: 'No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

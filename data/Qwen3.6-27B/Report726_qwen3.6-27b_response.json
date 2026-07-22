@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to mention the TIPS (Transjugular Intrahepatic Portosystemic Shunt), which is a significant clinical finding noted in the Findings. While 'No acute abnormality' covers the lungs/heart, omitting a major vascular intervention device from the summary is a meaningful omission of clinically relevant detail.",
+      "evidence": "Findings: 'TIPS noted.' Impression: '1. No acute abnormality of the chest. 2. Right hilar prominence...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and typos that render it confusing and unprofessional. Specifically, 'partially demonstrated abdomen and pelvis,.' is incoherent (likely meant 'on prior abdomen/pelvis CT'), and 'Consider of the chest' is missing a noun (likely 'CT').",
+      "evidence": "Findings: '...previously partially demonstrated abdomen and pelvis,.' Impression: '...partially demonstrated abdomen and pelvis,. Consider of the chest for further evaluation.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction between the statement 'No acute abnormality' and the identification of lymphadenopathy requiring further evaluation. While lymphadenopathy may not be 'acute' in the sense of trauma or infection, labeling it as part of a 'no acute abnormality' summary while simultaneously flagging it for workup creates ambiguity about whether the finding is benign/incidental or pathological.",
+      "evidence": "Impression: '1. No acute abnormality of the chest. 2. Right hilar prominence... Consider [CT] of the chest for further evaluation.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is incomplete due to a typo ('Consider of the chest'). It fails to specify the modality (e.g., CT Chest with contrast), making the next step ambiguous and difficult to act upon without clarification.",
+      "evidence": "Impression: 'Consider of the chest for further evaluation.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrasing 'consistent with lymphadenopathy' in findings suggests a confident diagnosis, but the impression treats it as an indeterminate prominence requiring workup. While not strictly contradictory, the lack of clarity on whether this is new or stable (despite mentioning prior imaging) leaves the clinical significance uncertain.",
+      "evidence": "Findings: 'Prominent right perihilar density consistent with lymphadenopathy...'"
+    }
+  ]
+}

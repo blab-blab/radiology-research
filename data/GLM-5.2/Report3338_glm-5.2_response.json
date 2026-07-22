@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank (recorded as 'nan'), meaning there is no underlying detail to support the Impression. The Findings and Impression cannot be meaningfully separated or evaluated for completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The first sentence is fragmented and lacks a noun, making it slightly awkward to read, though the clinical meaning (no prior comparison images available) is still recoverable.",
+      "evidence": "No comparison chest x-"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'multiple foreign bodies' described in the Findings. While these are noted as 'unchanged,' they are distinct, visible entities that differ from routine negative findings (like clear lungs). Omitting them entirely from the summary means a clinician skimming only the Impression might miss the presence of retained foreign material, which is clinically relevant for patient history and potential future complications.",
+      "evidence": "Findings: 'Unchanged multiple foreign bodies overlying the left clavicle...' vs Impression: 'Negative for acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly identify 'multiple foreign bodies,' which are physical abnormalities present in the patient. The Impression states the study is 'Negative for acute cardiopulmonary abnormality.' While the foreign bodies may not be 'acute' or 'cardiopulmonary' in origin, describing the overall impression as 'negative for abnormality' when abnormalities (foreign bodies) are clearly documented creates a slight contradiction between the detailed findings and the summary conclusion.",
+      "evidence": "Findings: 'Unchanged multiple foreign bodies...' vs Impression: 'Negative for acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

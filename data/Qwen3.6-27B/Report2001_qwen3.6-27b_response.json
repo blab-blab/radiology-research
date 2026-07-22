@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report structure is fundamentally broken.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence regarding the right hilar opacity contains a severe grammatical error/typo that merges two distinct thoughts ('This may be projectional' and 'followup films may be helpful') without punctuation, rendering it ambiguous and confusing.",
+      "evidence": "This may be projectional followup films may be helpful."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While a recommendation for follow-up is present, the phrasing is poor due to the grammatical error. Additionally, 'followup films' is somewhat generic; specifying 'PA and lateral views' or 'short-interval follow-up' would be more precise for an indeterminate opacity, though the intent is clear enough to avoid a score of 1.",
+      "evidence": "followup films may be helpful"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may be projectional' is an appropriate hedge for an indeterminate finding on a lordotic film, but the lack of punctuation obscures whether this uncertainty applies to the recommendation as well.",
+      "evidence": "This may be projectional followup films may be helpful."
+    }
+  ]
+}

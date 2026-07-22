@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (hyperaerated lungs with flattened hemidiaphragms and increased retrosternal airspace), which are significant and may indicate underlying pulmonary pathology.",
+      "evidence": "Findings: Hyperaerated lungs with flattened hemidiaphragms. Normal heart size. Increased retrosternal airspace. No focal infiltrate. No pneumothorax or pleural effusion."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or further evaluation for findings that may represent chronic or progressive lung disease, which could be clinically significant.",
+      "evidence": "Impression: No acute findings."
+    }
+  ]
+}

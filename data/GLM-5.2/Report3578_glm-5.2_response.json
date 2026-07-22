@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings and Impression are too brief and generic, lacking the necessary detail to be clinically useful. The Findings do not mention laterality, specific structures evaluated (like pleural spaces or bony structures), and the Impression does not clearly summarize the specific systems reviewed.",
+      "evidence": "Findings: The heart and lungs have in the interval. Both lungs are clear and expanded. Heart and mediastinum normal. Impression: No active disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The first sentence in the Findings is grammatically incomplete and ambiguous, missing a key verb that leaves the clinical meaning unclear.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No active disease', which is a broader and slightly less precise summary than the Findings support (which specifically mention normal heart, lungs, and mediastinum). While not a direct contradiction, it is a vague conclusion.",
+      "evidence": "Findings: Heart and mediastinum normal. Impression: No active disease."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant details from the Findings, such as the presence of bilateral effusion and a large calcified mediastinal adenopathy, which are important for clinical management.",
+      "evidence": "Findings: 'Moderate bilateral interstitial edema, with cardiomegaly and bilateral effusion consistent with moderate cardiac failure. A large calcified right mediastinal adenopathy, chronic fungal. No pneumothorax.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for a significant finding (moderate cardiac failure), which is a critical clinical condition requiring immediate management.",
+      "evidence": "Impression: 'Moderate congestive cardiac failure.'"
+    }
+  ]
+}

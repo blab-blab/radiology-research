@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "An acute, worsening pneumothorax with partial lobar collapse and suspected hemothorax is a significant clinical finding that warrants an explicit recommendation for immediate clinical correlation (e.g., urgent evaluation by thoracic surgery or interventional radiology). The report lacks any specific follow-up or actionability language.",
+      "evidence": "Increased size of left pneumothorax, with partial collapse of the left upper and lower lobes."
+    }
+  ]
+}

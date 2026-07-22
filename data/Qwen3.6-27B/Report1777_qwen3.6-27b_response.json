@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'exaggerated thoracic kyphosis' and fails to clarify that the 'lucency along the left ventricular' is a normal interface artifact, potentially leaving the reader uncertain if these were addressed. While routine negatives are condensed appropriately, the specific anatomical variant (kyphosis) noted in findings is absent from the summary.",
+      "evidence": "Findings: 'Exaggerated thoracic kyphosis.' Impression: [Omitted]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and typos that render it confusing. Specifically, 'followup chest x-' is an incomplete sentence/typo (likely meant 'x-ray'), and the Findings section lacks proper punctuation and capitalization ('lucency along...', 'Patchy right...').",
+      "evidence": "Impression: 'Consideration may be given for followup chest x-, following appropriate therapy.' Findings: 'lucency along the left ventricular related to interface...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression diagnoses 'Right upper lobe pneumonia' definitively, whereas the Findings describe 'Patchy right perihilar/upper lobe opacities'. While consistent in location, the Impression upgrades a descriptive finding ('opacities') to a specific diagnosis ('pneumonia') without explicitly stating that this is the radiological interpretation of those opacities, creating a slight disconnect in precision.",
+      "evidence": "Findings: 'Patchy right perihilar/upper lobe opacities' vs Impression: 'Right upper lobe pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague and contains a typo ('chest x-'). While follow-up for pneumonia is standard, the phrasing 'Consideration may be given for' is weak hedging for a clear diagnosis, and the incomplete instruction makes it difficult to act upon.",
+      "evidence": "Impression: 'Consideration may be given for followup chest x-, following appropriate therapy.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('Right upper lobe pneumonia') for findings described as 'Patchy... opacities'. While likely correct, radiology reports typically hedge slightly (e.g., 'consistent with pneumonia' or 'likely pneumonia') when describing patchy opacities to account for differential diagnoses like atelectasis or edema, unless the appearance is classic. The shift from descriptive to definitive without qualification is a minor calibration issue.",
+      "evidence": "Findings: 'Patchy right perihilar/upper lobe opacities' -> Impression: 'Right upper lobe pneumonia.'"
+    }
+  ]
+}

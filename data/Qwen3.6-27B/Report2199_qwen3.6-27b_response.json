@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to mention the specific finding of 'diffuse patchy airspace opacities' described in the Findings. While it summarizes the chronic changes as 'cystic fibrosis', omitting the active airspace disease (which may represent infection or exacerbation) is a meaningful understatement of clinically relevant details.",
+      "evidence": "Findings: 'diffuse patchy airspace opacities'; Impression: 'Similar exam with changes of cystic fibrosis. No focal abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings explicitly describe 'diffuse patchy airspace opacities', but the Impression states 'No focal abnormality'. Airspace opacities are abnormalities; stating there are none contradicts the presence of these opacities.",
+      "evidence": "Findings: 'diffuse patchy airspace opacities'; Impression: 'No focal abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No focal abnormality' is ambiguous and potentially misleading in the context of diffuse disease. It is unclear if this refers to masses/nodules or if it incorrectly negates the opacities mentioned earlier. Standard phrasing would distinguish between focal lesions and diffuse parenchymal changes.",
+      "evidence": "Impression: 'No focal abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the cardiac defibrillator and sternotomy from prior CABG) that may be important for clinical follow-up or understanding the patient's history.",
+      "evidence": "A single cardiac defibrillator projects over the right ventricle, in stable position. There are sternotomy and surgical clips from prior CABG."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a potentially significant finding (the cardiac defibrillator and surgical clips), which may require monitoring or further evaluation.",
+      "evidence": "No acute cardiopulmonary findings."
+    }
+  ]
+}

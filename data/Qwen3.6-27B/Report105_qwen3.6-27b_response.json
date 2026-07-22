@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the status of the central venous catheter and the absence of acute pulmonary disease (pneumonia/pneumothorax), which are clinically relevant findings in a patient with an indwelling line. While 'bilateral effusions' captures the main abnormality, ignoring the device position and clear lungs makes the summary incomplete for clinical decision-making.",
+      "evidence": "Findings: 'Stable position of left subclavian central venous catheter... No focal airspace disease. No pneumothorax.' Impression: 'bilateral effusions.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in severity characterization. The Findings describe 'Mild blunting of the costophrenic bilaterally,' which suggests small or trace effusions, whereas the Impression states 'bilateral effusions' without qualifying the size. While not a direct contradiction, it loses the nuance of 'mild' provided in the findings.",
+      "evidence": "Findings: 'Mild blunting...' vs Impression: 'bilateral effusions.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a new or persistent finding (effusions) but provides no guidance on clinical correlation, comparison with prior studies to determine acuity, or further workup. For a finding that may indicate heart failure, infection, or other pathology, the complete absence of recommendation language is a significant oversight.",
+      "evidence": "Impression: 'bilateral effusions.' (No follow-up or correlation suggested)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression presents 'bilateral effusions' as a definitive diagnosis without acknowledging the limited sensitivity of plain film for small effusions ('mild blunting') or the need to correlate with clinical status. It lacks appropriate hedging or context regarding the significance of this finding.",
+      "evidence": "Impression: 'bilateral effusions.'"
+    }
+  ]
+}

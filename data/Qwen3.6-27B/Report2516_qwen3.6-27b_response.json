@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute findings') omits clinically significant chronic/stable findings described in the Findings, specifically 'stable mild hyperinflation' and 'right apical pleural-parenchymal irregularities compatible with scarring'. While these are not acute, they are actionable for clinical context (e.g., COPD history, prior TB/infection) and should be summarized or acknowledged rather than completely erased by a blanket negative statement.",
+      "evidence": "Findings: 'Stable mild hyperinflation, right apical pleural-parenchymal irregularities compatible with scarring.' Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed positive findings in the body and the blanket negative summary in the impression. The phrase 'No acute findings' implies a completely normal study to a lay reader or hurried clinician, whereas the Findings explicitly note structural abnormalities (hyperinflation, scarring). While not a direct contradiction of fact (scarring is not acute), it creates a disconnect where the Impression fails to reflect the actual content of the Findings.",
+      "evidence": "Findings describe 'hyperinflation' and 'scarring'; Impression states 'No acute findings' without qualifying that chronic changes are present."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the study as having 'No acute cardiopulmonary abnormality' but omits mention of the stable chronic findings (eventration of the right hemidiaphragm and mild subsegmental atelectasis). While these are not acute, explicitly noting them or stating 'stable chronic changes' is preferred to ensure the reader knows they were evaluated and remain unchanged, rather than implying a completely normal study.",
+      "evidence": "Findings: 'Stable eventration of the right hemidiaphragm... mild subsegmental atelectasis'. Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence regarding pneumonia is grammatically broken and confusing. It contains a parenthetical fragment '(not seen on prior chest x-)' that cuts off abruptly, making the comparison logic difficult to parse.",
+      "evidence": "Pneumonia seen on CT examination dated, (not seen on prior chest x-) is not seen either on chest x-."
+    }
+  ]
+}

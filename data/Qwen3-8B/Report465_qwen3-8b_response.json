@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the small right pleural effusion mentioned in the Findings, which is a clinically relevant finding that should be addressed.",
+      "evidence": "Findings: 'Small right pleural effusion.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is unnecessarily wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Right middle and lower lobe patchy opacities, residual atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the small right pneumothorax and patchy opacities, which are actionable findings.",
+      "evidence": "Impression: 'Small right apical pneumothorax. 2. Right middle and lower lobe patchy opacities, residual atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Near-complete resolution of right-sided pleural effusion with residual' is unnecessarily wordy and could be more concise.",
+      "evidence": "Impression: 'Near-complete resolution of right-sided pleural effusion with residual.'"
+    }
+  ]
+}

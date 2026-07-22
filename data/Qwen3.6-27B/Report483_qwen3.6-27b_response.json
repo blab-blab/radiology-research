@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'prominent interstitial markings' and 'atherosclerotic institutions [calcifications]'. While these may be chronic/incidental, omitting them entirely from the summary when they are explicitly listed in findings reduces completeness. The impression focuses on COPD and heart size but ignores the vascular and interstitial notes.",
+      "evidence": "Findings: 'There are prominent interstitial markings... atherosclerotic institutions of the aorta.' Impression does not mention these."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'atherosclerotic institutions' is non-standard and likely a typo for 'calcifications' or 'plaque'. This creates ambiguity. Additionally, 'heart is of the first limits of normal size' in findings is awkward phrasing, though the impression clarifies it as 'borderline enlarged'.",
+      "evidence": "Findings: 'atherosclerotic institutions of the aorta'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings state the heart is at the 'first limits of normal size' (implying it is technically within normal limits, just at the upper bound), but the Impression labels it 'Borderline enlarged'. This shifts the certainty from 'normal' to 'abnormal/enlarged', which is a slight over-interpretation or inconsistency in hedging. However, clinically this is often treated similarly, so it is not a severe error.",
+      "evidence": "Findings: 'The heart is of the first limits of normal size.' Impression: 'Borderline enlarged heart.'"
+    }
+  ]
+}

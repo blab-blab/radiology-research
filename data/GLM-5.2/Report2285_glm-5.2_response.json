@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings and Impression sections are verbatim identical, making them impossible to meaningfully separate. The Impression acts as a transcript rather than a synthesized summary.",
+      "evidence": "Findings: sternotomy and mediastinal postsurgical changes... Impression: sternotomy and mediastinal postsurgical changes..."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report is understandable and uses standard phrasing, but the verbatim repetition of the Findings in the Impression is unnecessarily wordy and redundant.",
+      "evidence": "Crowded bronchovascular and interstitial markings related to low lung volumes and technique."
+    }
+  ]
+}

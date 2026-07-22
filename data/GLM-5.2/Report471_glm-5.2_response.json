@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While routine negatives are correctly subsumed under 'No acute disease', the mild pectus excavatum deformity is an anatomical abnormality that should be reflected in the summary.",
+      "evidence": "Findings: \"Mild pectus excavatum deformity is noted.\" Impression: \"No acute disease.\""
+    }
+  ]
+}

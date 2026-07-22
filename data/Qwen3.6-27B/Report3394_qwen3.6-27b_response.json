@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific chronic findings (scarring, spondylosis) that were explicitly noted in the Findings. While 'No acute preoperative process' correctly summarizes the absence of acute pathology, it fails to reflect the presence of the documented abnormalities, which may be relevant for surgical planning or baseline comparison.",
+      "evidence": "Findings: 'scarring left base. Thoracic spondylosis.' Impression: 'No acute preoperative process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings list specific positive observations (scarring, spondylosis), but the Impression provides only a negative summary ('No acute...'). While not a direct contradiction of fact, the Impression does not fully align with the content of the Findings by ignoring the positive findings entirely.",
+      "evidence": "Findings mention 'scarring' and 'spondylosis'; Impression mentions neither."
+    }
+  ]
+}

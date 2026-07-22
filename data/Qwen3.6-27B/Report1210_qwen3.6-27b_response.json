@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'mild degenerative changes of the thoracic spine'. While often incidental, it is a distinct positive finding mentioned in the Findings section that is not captured by the summary 'otherwise negative exam', which implies no other abnormalities were noted. This represents a slight lack of precision in capturing all non-negative findings.",
+      "evidence": "Findings: 'There mild degenerative changes of the thoracic spine.' Impression: '...otherwise negative exam.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a vertebral deformity that is 'age-indeterminate'. This is an uncertain finding with potential clinical significance (e.g., distinguishing between old trauma and acute fracture). Standard practice requires recommending comparison with prior imaging or clinical correlation to determine acuity. The Impression provides no recommendation, leaving the clinician without guidance on how to interpret the age of the injury.",
+      "evidence": "Findings: 'slight deformity of the lower thoracic body which is age-indeterminate.' Impression: 'Age-indeterminate lower thoracic slight deformity otherwise negative exam.'"
+    }
+  ]
+}

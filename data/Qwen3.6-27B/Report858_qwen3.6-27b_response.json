@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'previous granulomatous disease' mentioned in the Findings. While this is likely a chronic/incidental finding that does not require acute intervention, it is a distinct positive observation. The Impression's statement 'No acute or active... disease' implicitly covers it by exclusion, but explicitly noting the chronic changes (e.g., 'chronic granulomatous changes') would be more precise and complete, aligning better with a score of 4. As it stands, the specific finding is buried rather than stated outright.",
+      "evidence": "Findings: 'There is evidence of previous granulomatous disease.' Impression: 'No acute or active cardiac, pulmonary or pleural disease.'"
+    }
+  ]
+}

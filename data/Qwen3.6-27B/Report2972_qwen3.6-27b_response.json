@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'blunted costophrenic' is grammatically incomplete and slightly non-standard. It should be 'blunted costophrenic angles' or simply integrated into the description of the effusions. While understandable, it lacks the precision of standard radiological phrasing.",
+      "evidence": "Low lung volumes with blunted costophrenic, bilateral pleural effusions."
+    }
+  ]
+}

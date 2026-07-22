@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the calcified left lower lobe granuloma) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Calcified left lower lobe granuloma. No focal areas of consolidation. No pleural effusions. No pneumothorax. Degenerative changes noted of the thoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (calcified granuloma) is not addressed with any recommendation or clinical correlation, despite being a potentially relevant finding that may require follow-up or clarification.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

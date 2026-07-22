@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, specifically the atherosclerotic calcifications in the thoracic aorta and the chronic degenerative changes in the thoracic spine.",
+      "evidence": "Findings: 'Atherosclerotic calcifications are present within the thoracic aorta. Chronic degenerative changes are present in the thoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation or follow-up language for the stable cardiomegaly, which may require clinical correlation or further evaluation, especially if the cardiomegaly is of concern.",
+      "evidence": "Impression: 'Stable cardiomegaly without acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

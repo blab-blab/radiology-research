@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two clinically significant findings mentioned in the Findings: the elevated right hemidiaphragm and the tortuosity/ectasia of the aorta.",
+      "evidence": "Elevated right hemidiaphragm... tortuosity and ectasia of the aorta."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The term 'Generative changes' is a non-standard and likely erroneous phrasing for degenerative changes.",
+      "evidence": "Generative changes within the spine."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An age-indeterminate vertebral body wedge deformity is an equivocal finding that may represent an acute or chronic compression fracture, but the report provides no recommendation for clinical correlation or further imaging (e.g., CT or MRI) to characterize it.",
+      "evidence": "age-indeterminate wedge of a vertebral body"
+    }
+  ]
+}

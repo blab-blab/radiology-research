@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is the 'borderline enlarged cardiac silhouette' that was previously mentioned in the Findings. However, in this report, the Findings do not mention cardiac silhouette, so the issue is not applicable. The report is missing a key finding from the Findings section, which is the 'no acute pulmonary disease' which is implied but not explicitly stated.",
+      "evidence": "Findings: Mediastinal contours are normal. Lungs are clear. There is no pneumothorax or large pleural effusion. Impression: No acute cardiopulmonary abnormality."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that may require further evaluation, even though it is a normal finding. The absence of a recommendation is appropriate for a normal finding, but the report does not clearly state that no further action is needed.",
+      "evidence": "Impression: No acute cardiopulmonary abnormality."
+    }
+  ]
+}

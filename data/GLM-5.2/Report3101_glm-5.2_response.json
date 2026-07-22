@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple secondary but clinically relevant findings mentioned in the Findings, specifically the degenerative spine changes, abdominal stent, tortuous thoracic aorta, and calcified granulomas.",
+      "evidence": "Degenerative changes are present in the spine. Stent is noted in the abdomen. The thoracic aorta is tortuous. Calcified granuloma are noted."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No evidence of active disease', which is slightly inconsistent with the Findings noting a tortuous aorta and calcified granulomas. While these may not be 'active' acute processes, they are positive findings that make the sweeping negative statement slightly imprecise.",
+      "evidence": "Impression: 1. No evidence of active disease."
+    }
+  ]
+}

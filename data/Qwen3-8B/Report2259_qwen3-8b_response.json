@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of bilateral glenohumeral degenerative joint disease and scattered thoracic spine changes, which are clinically significant and should be reflected in the summary.",
+      "evidence": "Findings: 'Bilateral glenohumeral degenerative joint disease. Scattered degenerative changes of the thoracic spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'It is increased from most recent prior exam on. However, it appears similar compared to exams performed in.' is vague, repetitive, and lacks clarity, making it difficult to interpret the significance of the mediastinal soft tissue density change.",
+      "evidence": "'It is increased from most recent prior exam on. However, it appears similar compared to exams performed in.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'follow PA and lateral radiograph or CT thorax for further evaluation' is somewhat vague and lacks specificity regarding the urgency or type of follow-up needed for the mediastinal soft tissue density.",
+      "evidence": "'Recommend follow PA and lateral radiograph or CT thorax for further evaluation.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Focal opacity in the left upper lobe represents scarring or related to overlying rib opacity' is unnecessarily wordy and could be more concise without losing meaning.",
+      "evidence": "'Focal opacity in the left upper lobe represents scarring or related to overlying rib opacity.'"
+    }
+  ]
+}

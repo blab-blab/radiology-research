@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the abnormal finding of multiple slightly distended bowel loops, summarizing the abdomen merely as 'Negative.'",
+      "evidence": "Findings: 'Multiple slightly distended loops are present from stomach to rectum.' vs Impression: 'Abdomen. Negative.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Labeling the abdomen as 'Negative' directly contradicts the Findings, which describe an abnormality (distended loops).",
+      "evidence": "Findings: 'Multiple slightly distended loops are present...' vs Impression: 'Abdomen. Negative.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of multiple slightly distended loops of bowel warrants at least a recommendation for clinical correlation, but none is provided.",
+      "evidence": "Impression: 'Abdomen. Negative. No mechanical obstruction.'"
+    }
+  ]
+}

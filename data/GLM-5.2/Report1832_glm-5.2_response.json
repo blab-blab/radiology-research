@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression describes the cardiomegaly as 'stable', implying comparison to prior imaging, but the Findings section does not explicitly state that the cardiomegaly is stable or unchanged.",
+      "evidence": "Findings: \"Cardiomegaly.\" vs Impression: \"Cardiomegaly, stable.\""
+    }
+  ]
+}

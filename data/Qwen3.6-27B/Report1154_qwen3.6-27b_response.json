@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits all musculoskeletal findings (spine degeneration, prosthetic shoulder, left shoulder pathology) which are clinically significant and distinct from the pulmonary assessment. It fails to address the 'possible body' in the axilla.",
+      "evidence": "Findings: 'Degenerative this disease within the spine. Prosthetic right shoulder. Possible body in the axillary recess of the left shoulder.' Impression: 'No acute pulmonary findings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and nonsensical phrasing that render it ambiguous and unprofessional. 'Degenerative this disease' is incoherent, and 'Possible body' is vague and likely a transcription error for 'foreign body' or similar.",
+      "evidence": "'Degenerative this disease within the spine.' 'Possible body in the axillary recess of the left shoulder.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression claims only 'No acute pulmonary findings,' which contradicts the Findings section that lists multiple non-pulmonary abnormalities. The Impression does not align with the full scope of the Findings.",
+      "evidence": "Findings list spine and shoulder issues; Impression ignores them entirely."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is an uncertain finding ('Possible body in the axillary recess') that requires clarification or further imaging (e.g., ultrasound or CT) to rule out a foreign body or mass. No recommendation is provided.",
+      "evidence": "'Possible body in the axillary recess of the left shoulder.' Impression: 'No acute pulmonary findings.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'Possible body' indicates uncertainty about a potential foreign object or mass, but the report offers no hedging language regarding its nature or significance, nor does it suggest how to resolve this uncertainty. The incoherent phrasing prevents proper calibration of certainty.",
+      "evidence": "'Possible body in the axillary recess of the left shoulder.'"
+    }
+  ]
+}

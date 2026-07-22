@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The Findings section is empty, but the Impression includes findings that should be derived from the Findings, which are not present.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for findings that may require clinical correlation or further imaging, despite the presence of potentially significant findings such as 'right apical scarring as before' and 'right midlung granuloma'.",
+      "evidence": "Impression: Right apical scarring as before. Right midlung granuloma. No suspicious appearing nodules identified. Well-expanded and clear lungs. Mediastinal contour within normal limits. No acute cardiopulmonary abnormality identified."
+    }
+  ]
+}

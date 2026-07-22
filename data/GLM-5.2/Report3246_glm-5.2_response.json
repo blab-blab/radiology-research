@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of prominent pulmonary arteries, instead giving a generic 'No acute process' that fails to reflect this specific observation from the Findings.",
+      "evidence": "Findings: 'Prominent pulmonary arteries.' Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute process', which is slightly inconsistent with the finding of 'Prominent pulmonary arteries' (which could represent pulmonary arterial hypertension, an abnormality) and 'Thoracic spondylosis' (a chronic, though not acute, process).",
+      "evidence": "Findings: 'Prominent pulmonary arteries... Thoracic spondylosis.' Impression: 'No acute process.'"
+    }
+  ]
+}

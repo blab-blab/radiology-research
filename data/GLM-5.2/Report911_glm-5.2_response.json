@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces a highly specific diagnosis ('No active tuberculosis') that is entirely absent from the Findings. The Findings describe a completely normal chest radiograph, but the Impression fails to reflect this general assessment.",
+      "evidence": "Findings: 'Heart size within normal limits... Lungs are clear bilaterally.' vs Impression: 'No active tuberculosis.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is unsupported by the Findings. While clear lungs are consistent with the absence of tuberculosis, concluding specifically 'No active tuberculosis' without mentioning it in the Findings or addressing typical TB locations (e.g., apices) is a non sequitur.",
+      "evidence": "Impression: 'No active tuberculosis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "False certainty / inappropriate specificity. A normal chest X-ray does not definitively exclude active pulmonary tuberculosis, making this specific conclusion potentially misleading.",
+      "evidence": "Impression: 'No active tuberculosis.'"
+    }
+  ]
+}

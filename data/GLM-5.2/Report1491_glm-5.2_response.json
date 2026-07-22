@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding (the calcified granuloma) and the presence of low lung volumes, stating only a general negative.",
+      "evidence": "Impression: \"No acute cardiopulmonary abnormality.\" omits Findings: \"Calcific density in the right lung apex, compatible with calcified granuloma.\" and \"There are low lung volumes.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's statement of 'No acute cardiopulmonary abnormality' slightly understates the Findings by ignoring the explicitly stated low lung volumes, which can be a clinically relevant observation depending on the context.",
+      "evidence": "Findings: \"There are low lung volumes.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

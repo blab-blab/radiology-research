@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant grammatical errors and typos that hinder readability and professional tone. Specifically, the opening sentence is a fragment ('and lateral chest examination was obtained'), 'Aortic' is used as a plural noun without an article or correct form ('appears unremarkable' or 'aorta appears'), and the phrasing 'most pneumonia' is non-standard and awkward.",
+      "evidence": "Findings: and lateral chest examination was obtained... Aortic appear unremarkable. Lungs demonstrate left upper lobe airspace disease most pneumonia."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in terminology between the Findings and Impression. The Findings describe 'airspace disease' (a descriptive term) while the Impression diagnoses 'pneumonia' (an etiologic diagnosis). While clinically linked, the transition lacks the connective tissue usually found in high-quality reports to justify the specific diagnosis from the description.",
+      "evidence": "Findings: ...left upper lobe airspace disease... Impression: 1. Left upper lobe pneumonia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'most pneumonia' in the Findings is ambiguous. It likely intends to say 'consistent with pneumonia' or 'likely pneumonia', but as written, it is unclear whether this is a definitive diagnosis or a probabilistic assessment. The Impression resolves this by stating 'pneumonia' definitively, which may be slightly over-confident if the imaging was not classic, though acceptable for clear consolidation.",
+      "evidence": "Lungs demonstrate left upper lobe airspace disease most pneumonia."
+    }
+  ]
+}

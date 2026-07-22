@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The minimal blunting of the left costophrenic angle is an abnormal (or at least equivocal) finding that is not reflected in the Impression.",
+      "evidence": "Findings: \"Minimal blunting of the left costophrenic.\" vs Impression: \"No acute pulmonary abnormalities.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. While 'acute' might technically exclude a minimal effusion, stating there are no pulmonary abnormalities when a minor abnormality was described is slightly contradictory.",
+      "evidence": "Findings mention \"Minimal blunting...\" but Impression states \"No acute pulmonary abnormalities.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A borderline/equivocal finding (minimal blunting) lacks any clinical-correlation or follow-up language. At minimum, suggesting clinical correlation or a lateral decubitus view if clinically indicated would be warranted to ensure the small effusion is not overlooked.",
+      "evidence": "\"Minimal blunting of the left costophrenic.\""
+    }
+  ]
+}

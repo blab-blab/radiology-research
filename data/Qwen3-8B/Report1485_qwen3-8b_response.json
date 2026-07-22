@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the calcified right hilar granuloma and the curvilinear density in the right costophrenic sulcus, which are clinically relevant findings.",
+      "evidence": "There are calcified right hilar granuloma. There is a curvilinear density within and along the right costophrenic sulcus which most represents a skinfold."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains grammatical errors and awkward phrasing that reduce clarity and conciseness.",
+      "evidence": "There are degenerative changes of the. There there is no lobar pneumonia."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the calcified granuloma and the skinfold, which are non-urgent but may require follow-up.",
+      "evidence": "There are calcified right hilar granuloma. There is a curvilinear density within and along the right costophrenic sulcus which most represents a skinfold."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'most represents' for the curvilinear density, which is a slight over-hedge for a finding that is confidently identified as a skinfold.",
+      "evidence": "There is a curvilinear density within and along the right costophrenic sulcus which most represents a skinfold."
+    }
+  ]
+}

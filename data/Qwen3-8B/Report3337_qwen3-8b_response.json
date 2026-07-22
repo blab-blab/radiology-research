@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (calcified pleural plaque) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'A calcified pleural plaque in the right subpulmonic area has not since the abdomen CT.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains awkward phrasing and unnecessary repetition, such as 'Left and right knees., spaces, and soft tissues are normal.'",
+      "evidence": "Findings: 'Left and right knees., spaces, and soft tissues are normal.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings mention a calcified pleural plaque, but the Impression does not address it, creating a disconnect between the two sections.",
+      "evidence": "Findings: 'A calcified pleural plaque in the right subpulmonic area has not since the abdomen CT.' Impression: '1. Chest. No active disease. 2. Left and right knees negative.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the calcified pleural plaque, which may be of clinical relevance, especially if it is a new finding.",
+      "evidence": "Impression: '1. Chest. No active disease. 2. Left and right knees negative.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'has not since the abdomen CT' is unclear and grammatically incorrect, making the finding difficult to interpret.",
+      "evidence": "Findings: 'A calcified pleural plaque in the right subpulmonic area has not since the abdomen CT.'"
+    }
+  ]
+}

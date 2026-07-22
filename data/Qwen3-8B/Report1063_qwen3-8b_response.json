@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings: the absence of pneumothorax and normal heart size are not explicitly mentioned in the Impression, even though they are routine negatives that could be subsumed under a general statement.",
+      "evidence": "Findings: 'No pneumothorax.' Impression: 'Left base atelectasis. Lungs otherwise clear.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommended next step for a potentially significant finding (atelectasis), which may require clinical correlation or further imaging depending on the context.",
+      "evidence": "Impression: 'Left base atelectasis. Lungs otherwise clear.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of degenerative spine changes noted in the Findings. While routine negatives can be condensed, positive findings should generally be reflected in the Impression.",
+      "evidence": "Findings: \"Limited degenerative change of the spine\" vs Impression: \"No radiographic evidence for thoracic metastases.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a specific search for 'thoracic metastases' which is not explicitly mentioned in the Findings. While the clear lungs and normal bones in the Findings support this negative conclusion, the specific clinical indication is only inferred.",
+      "evidence": "Impression: \"No radiographic evidence for thoracic metastases.\""
+    }
+  ]
+}

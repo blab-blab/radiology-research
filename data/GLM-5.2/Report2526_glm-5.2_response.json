@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no underlying observation text to support the Impression. The report lacks the standard Findings/Impression structure.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is blank, the statements made in the Impression are completely unsupported by any documented observations in the report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There are minor grammatical errors in the Impression, specifically the phrase 'No of' which is used twice.",
+      "evidence": "No of pleural effusions. No of active cardiopulmonary disease."
+    }
+  ]
+}

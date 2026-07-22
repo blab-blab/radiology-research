@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'no focal areas of consolidation' and 'no suspicious pulmonary opacities' which are not explicitly reflected in the Impression.",
+      "evidence": "Findings: 'There are no focal areas of consolidation. No suspicious pulmonary opacities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal finding, which is appropriate, but the absence of any language for a normal finding is not a penalty. However, the report does not provide any actionable language for a normal finding, which is acceptable, but the lack of any language may be seen as a missed opportunity for clarity.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

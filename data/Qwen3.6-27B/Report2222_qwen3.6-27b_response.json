@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression focuses solely on the posterior mediastinal opacity. While this is the most critical finding, it omits mention of the calcified densities (granulomas) noted in the Findings. Although likely benign, omitting them entirely from the summary means the reader must rely on the Findings section for complete context, which slightly reduces the self-contained utility of the Impression.",
+      "evidence": "Findings: 'Calcified densities... may represent calcified granulomas.' Impression: [Only mentions the 2 cm opacity]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a significant grammatical error and fragmented sentence at the end ('are unremarkable'), which is confusing and unprofessional. It is unclear what anatomical structures are being referred to as unremarkable.",
+      "evidence": "Findings: '...within the posterior mediastinum. are unremarkable.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'may represent' for the calcified densities, which is appropriate hedging. However, for the 2 cm opacity, it simply states 'There is a round opacity' without characterizing its nature (e.g., cystic vs solid) or uncertainty in the Findings, though the Impression correctly identifies it as needing evaluation. The lack of descriptive certainty in the Findings regarding the opacity's characteristics makes the transition to the recommendation slightly abrupt, though not contradictory.",
+      "evidence": "Findings: 'There is a round opacity measuring 2 cm...'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the Impression. A complete radiology report must distinguish between detailed findings and the summary impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression claims 'Cardiomegaly stable' (implying comparison with prior studies) and specific negative findings ('No edema or effusions'), but the Findings section is empty. There is no textual basis in the provided text to verify these conclusions, creating a disconnect between evidence and conclusion.",
+      "evidence": "Findings: nan ... Impression: Cardiomegaly stable."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report asserts stability ('stable') without providing the comparative data or findings that establish this baseline. Without the Findings section, it is impossible to determine if the assessment of stability is supported by actual image review.",
+      "evidence": "Impression: Cardiomegaly stable."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents definitive conclusions ('Cardiomegaly', 'Lungs clear') without any supporting descriptive text. This creates false certainty because the reader cannot verify if these findings were actually observed or are merely boilerplate text inserted without review.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

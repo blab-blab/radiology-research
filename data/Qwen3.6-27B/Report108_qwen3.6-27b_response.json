@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'normal heart size' and 'mediastinum within normal limits'. While these are routine negatives, the prompt notes that structure completeness is scored 3 if phrasing is slightly less precise or ordering buries relevant points. More critically, the Findings state 'mild increase in perihilar markings' (general/bilateral implication), but the Impression specifies 'particularly in the left perihilar region'. This adds specificity not explicitly present in the findings text, creating a slight disconnect in precision.",
+      "evidence": "Findings: 'The heart is normal in size. The mediastinum is Within normal limits... mild increase in perihilar markings'; Impression: 'Low lung volumes with increased lung markings particularly in the left perihilar region'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error/run-on sentence that reduces clarity and professionalism. The phrase 'Within normal limits the lungs are hypoinflated' lacks proper punctuation or conjunction, making it awkward to read.",
+      "evidence": "The mediastinum is Within normal limits the lungs are hypoinflated."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in laterality/specificity. The Findings describe 'mild increase in perihilar markings' generally, while the Impression narrows this to 'particularly in the left perihilar region'. While not a direct contradiction, the Impression introduces specific lateralization not explicitly supported by the general description in the Findings.",
+      "evidence": "Findings: 'mild increase in perihilar markings'; Impression: 'increased lung markings particularly in the left perihilar region'"
+    }
+  ]
+}

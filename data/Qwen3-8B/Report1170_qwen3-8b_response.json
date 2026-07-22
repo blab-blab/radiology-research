@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, specifically the absence of pneumothorax, pleural effusion, or focal airspace disease, which are routine but important negatives that should be summarized in the Impression.",
+      "evidence": "Findings: No pneumothorax, pleural effusion, or focal airspace disease. Mild cardiomegaly. Cardio mediastinal silhouette unremarkable. Bony structures appear intact."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or next step for the finding of mild cardiomegaly, which may require further evaluation or follow-up, especially if the cardiomegaly is borderline or of uncertain etiology.",
+      "evidence": "Impression: Mild cardiomegaly."
+    }
+  ]
+}

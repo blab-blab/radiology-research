@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of dextroscoliosis, which is explicitly stated in the Findings section. While the routine negatives are included, the main abnormal finding is not reflected in the Impression, which reduces the clinical utility of the report.",
+      "evidence": "Findings: Dextroscoliosis of the thoracic spine. Clear lungs bilaterally. No pneumothorax or pleural effusion. No acute bony abnormalities. Impression: 1. Dextroscoliosis of the thoracic spine. 2.No evidence of acute bony abnormalities."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next steps for the dextroscoliosis, which is a clinically relevant finding that may require further evaluation or follow-up, especially if it is a new or progressive finding.",
+      "evidence": "Impression: 1. Dextroscoliosis of the thoracic spine. 2.No evidence of acute bony abnormalities."
+    }
+  ]
+}

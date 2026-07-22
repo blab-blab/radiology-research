@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no anatomical or pathological data provided to support the Impression. The report lacks basic structural completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression cannot be verified against the Findings because the Findings section is missing. It is impossible to determine if 'No active disease' is supported by the imaging data.",
+      "evidence": "Findings: nan\n\nImpression: No active disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "While concise, the phrase 'No active disease' is overly vague for a radiology report. It does not specify which organ system or body part was evaluated (e.g., 'No acute cardiopulmonary disease').",
+      "evidence": "No active disease."
+    }
+  ]
+}

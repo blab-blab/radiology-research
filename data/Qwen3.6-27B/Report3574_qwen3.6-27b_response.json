@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section ends with the single word 'Normal.' after listing specific negative findings and a suspected artifact. This is redundant and slightly non-standard phrasing, as the preceding sentences already established the normality of the structures examined. It adds no clinical value.",
+      "evidence": "Suspected artifact over the bilateral neck soft tissues and supraclavicular fossae. Normal."
+    }
+  ]
+}

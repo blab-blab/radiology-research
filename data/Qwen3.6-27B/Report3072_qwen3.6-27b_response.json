@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Left-sided medication injection' is non-standard and slightly ambiguous radiological terminology. It likely refers to a central venous catheter (e.g., PICC line or port) used for administering medications, but 'injection' typically refers to the act or the substance, not the device itself. A more precise term would be 'left-sided central venous catheter' or 'PICC line'.",
+      "evidence": "Left-sided medication injection has its tip projecting at the cavoatrial junction."
+    }
+  ]
+}

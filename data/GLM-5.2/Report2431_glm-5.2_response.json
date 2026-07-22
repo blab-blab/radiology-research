@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of a calcified lymph node mentioned in the Findings. While likely an incidental and benign finding, it is a positive finding that should be briefly reflected in the summary.",
+      "evidence": "Findings: \"Calcified lymph.\" | Impression: \"Clear lungs. No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Calcified lymph' is slightly non-standard and truncated, whereas 'calcified lymph node' is the standard radiology terminology.",
+      "evidence": "Calcified lymph."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding regarding 'Surgical remain in' (likely referring to surgical clips or hardware). While potentially incidental, it is a distinct positive finding mentioned in the Findings that is not addressed or summarized in the Impression.",
+      "evidence": "Findings: 'Surgical remain in.' Impression: [Omitted]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant grammatical errors and non-standard phrasing that hinder readability. 'Some scattered of right base atelectasis' is syntactically incorrect (should be 'scattered right basilar atelectasis'). 'Surgical remain in' is unclear and likely a typo for 'surgical clips remain' or similar.",
+      "evidence": "Findings: 'Some scattered of right base atelectasis are seen. Surgical remain in.' Impression: 'Scattered of right base atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression includes 'No pneumothorax is seen' as a distinct numbered point. Per calibration notes, routine negative findings should be condensed or omitted from the Impression if they do not change the clinical takeaway, especially when the main pathology (effusion/atelectasis) is present. Listing it separately adds verbosity without clinical value.",
+      "evidence": "Impression: '2. No pneumothorax is seen.'"
+    }
+  ]
+}

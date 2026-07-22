@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (the calcified right upper lobe nodule with granuloma), which is a stable but potentially significant finding that may require follow-up.",
+      "evidence": "Findings: 'Calcified right upper lobe nodule with a granuloma is again seen but unchanged.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a stable but potentially significant finding (the calcified nodule with granuloma), which may require clinical correlation or monitoring.",
+      "evidence": "Impression: 'No evidence of acute cardiopulmonary process.'"
+    }
+  ]
+}

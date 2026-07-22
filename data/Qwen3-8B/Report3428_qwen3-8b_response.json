@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (prominent calcified head to the right anterior first rib and tortuous aorta) that could have clinical significance, particularly in the context of vascular or bony abnormalities.",
+      "evidence": "Findings: 'There is a prominent calcified head to the right anterior first rib. The aorta is tortuous.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for findings that may have potential clinical relevance, such as a tortuous aorta or a prominent calcified rib head, which could be associated with underlying pathology.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

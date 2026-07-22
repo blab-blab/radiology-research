@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (calcified granulomas) and fails to clearly distinguish between findings and impression.",
+      "evidence": "Findings: 'Some calcified granulomas are seen with within the right lung.' Impression: 'There is a large masslike opacity in the right lung base which may represent a lung cancer. Additional evaluation advised. Right hilum appears prominent and may contain some enlarged lymph. Unremarkable mediastinal contour. No effusions.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'with within the right lung' is awkward and redundant, reducing clarity.",
+      "evidence": "'Some calcified granulomas are seen with within the right lung.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague and lacks specificity for the identified masslike opacity, which could be a lung cancer.",
+      "evidence": "'Additional evaluation advised.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent a lung cancer' is an over-hedge for a masslike opacity that could be malignant, potentially downplaying the urgency of further evaluation.",
+      "evidence": "'There is a large masslike opacity in the right lung base which may represent a lung cancer.'"
+    }
+  ]
+}

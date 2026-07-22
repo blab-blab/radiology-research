@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning no descriptive evidence is provided to support the conclusions in the Impression. The report fails to distinguish between observations and conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific clinical findings (elevated right diaphragm, stable heart size) that are completely unsupported by the empty Findings section. There is no logical link between the two sections.",
+      "evidence": "Findings: nan ... Impression: Stable normal heart size. Elevated right diaphragm."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an abnormality ('Elevated right diaphragm') but provides no recommendation for clinical correlation or further evaluation, despite the lack of context in the findings to rule out causes like phrenic nerve palsy or subpulmonic effusion.",
+      "evidence": "Impression: ... Elevated right diaphragm. Lungs are clear."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report asserts definitive findings ('Stable', 'Elevated') without any underlying descriptive data in the Findings section to justify this certainty or stability comparison.",
+      "evidence": "Findings: nan ... Impression: Stable normal heart size."
+    }
+  ]
+}

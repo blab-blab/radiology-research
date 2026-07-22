@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings present in the Findings section. Specifically, it fails to mention the presence of a gastrostomy tube and multiple air-filled loops of bowel. While 'Clear lungs' summarizes the negative pulmonary findings, the positive abdominal/device findings are entirely excluded from the summary, which is incomplete for a report that includes them.",
+      "evidence": "Findings: 'Multiple -filled loops of bowel are present. Gastrostomy is noted.' Impression: '1. Clear lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope between the Findings and Impression. The Findings describe both thoracic (heart, lungs) and abdominal/device (bowel, gastrostomy) observations, but the Impression only addresses the thoracic component. While not a direct contradiction of facts, it creates an incomplete picture where the Impression does not fully reflect the extent of the examination described in the Findings.",
+      "evidence": "Findings include abdominal details ('Gastrostomy is noted'), but Impression is limited to 'Clear lungs'."
+    }
+  ]
+}

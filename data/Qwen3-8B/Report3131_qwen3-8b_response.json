@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'grossly unremarkable' heart size and cardiomediastinal silhouette, which is a positive finding that should be reflected in the summary.",
+      "evidence": "Findings: 'The heart size and cardiomediastinal silhouette are grossly unremarkable.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical implications for a finding that is described as 'no acute cardiopulmonary findings,' which is a negative finding that does not require follow-up. However, the absence of any recommendation is not appropriate for a report that is otherwise negative but could have been more informative.",
+      "evidence": "Impression: '1. No acute cardiopulmonary findings.'"
+    }
+  ]
+}

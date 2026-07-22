@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the status of medical devices (tracheostomy tube and central line), which are clinically relevant for patient management and safety verification. While routine negatives can be condensed, device positioning is actionable information that should be reflected in the summary.",
+      "evidence": "Findings mention 'Tracheostomy tube remains in the trachea' and 'right central line has its tip at the superior', but Impression only lists 'Persistent cardiomegaly and patchy bibasilar interstitial disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains contradictory statements ('patchy... infiltrates' vs 'No infiltrates') and a grammatically incomplete sentence regarding the central line tip location, making the report confusing and ambiguous.",
+      "evidence": "'The patchy right lower lobe and left lower lobe interstitial infiltrates are largely unchanged... No infiltrates.' and 'A right central line has its tip at the superior.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction within the Findings section itself, stating both the presence of infiltrates and their absence. While the Impression aligns with the 'presence' interpretation, the internal logic of the report is flawed.",
+      "evidence": "'The patchy right lower lobe and left lower lobe interstitial infiltrates are largely unchanged... No infiltrates.'"
+    }
+  ]
+}

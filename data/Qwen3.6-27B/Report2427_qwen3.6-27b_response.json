@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the hiatal hernia, which is a specific positive finding identified in the Findings. While often incidental, it is a distinct anatomical abnormality that should be acknowledged or explicitly excluded from the 'no acute abnormalities' summary to avoid implying the study was entirely normal.",
+      "evidence": "Findings: 'There is hiatal hernia.' Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad summary in the Impression. The Findings explicitly identify a hiatal hernia, but the Impression states 'No acute cardiopulmonary abnormalities' without qualifying that this excludes non-acute incidental findings like the hernia. This creates a slight disconnect where the reader might assume 'no abnormalities' means 'no findings at all'.",
+      "evidence": "Findings: 'There is hiatal hernia.' Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

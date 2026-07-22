@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the presence of a left-sided coronary artery stent) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There is at one left-sided coronary artery stent.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for a stent, which is a clinically significant finding that may require follow-up or monitoring.",
+      "evidence": "Impression: 'No acute findings.'"
+    }
+  ]
+}

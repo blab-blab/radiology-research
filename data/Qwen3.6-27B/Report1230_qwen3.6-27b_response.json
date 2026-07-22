@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the conclusions in the Impression. A complete radiology report must distinguish between detailed observations (Findings) and the summary conclusion (Impression). Without Findings, the Impression cannot be verified or contextualized.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'Two air-fluid levels in the right hemithorax most representing hydropneumothorax' is slightly wordy and syntactically awkward. It could be more concise (e.g., 'Air-fluid levels suggestive of hydropneumothorax'). Additionally, listing findings as fragmented sentences ('Left lung clear. Slight cardiomegaly.') rather than a cohesive narrative reduces readability.",
+      "evidence": "Two air-fluid levels in the right hemithorax most representing hydropneumothorax."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'CT scan with IV contrast may be helpful' is somewhat vague. For a suspected empyema or bronchopleural fistula, a specific recommendation for urgent CT chest (often without contrast initially to assess air-fluid levels clearly, or with contrast if vascular involvement/abscess is suspected) would be more precise. However, it is not entirely unreasonable, so it scores a 3 rather than lower.",
+      "evidence": "CT scan with IV contrast may be helpful."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'most representing' is non-standard radiological hedging. Standard terms like 'consistent with,' 'suggestive of,' or 'likely represents' are preferred. While the intent is clear, the calibration of uncertainty language is slightly off.",
+      "evidence": "most representing hydropneumothorax"
+    }
+  ]
+}

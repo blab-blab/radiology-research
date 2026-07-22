@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (hiatal hernia) and misrepresents the nature of the opacities as 'focal atelectasis' without addressing the possibility of other causes.",
+      "evidence": "Findings: 'A hiatal hernia is present. Heart and pulmonary are normal.' Impression: 'Hypoinflation with bibasilar focal atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and imprecise, particularly with the term 'hypoinflation' which is not clearly defined or linked to the findings.",
+      "evidence": "Impression: 'Hypoinflation with bibasilar focal atelectasis.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not align with the Findings, as the hiatal hernia is not mentioned and the opacities are not clearly explained as atelectasis.",
+      "evidence": "Findings: 'A hiatal hernia is present. Heart and pulmonary are normal.' Impression: 'Hypoinflation with bibasilar focal atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No actionable recommendation is provided for the findings, which include a hiatal hernia and bibasilar opacities that may require further evaluation.",
+      "evidence": "Impression: 'Hypoinflation with bibasilar focal atelectasis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'focal atelectasis' is used without hedging, but the findings do not definitively support this conclusion, suggesting a possible overstatement.",
+      "evidence": "Impression: 'Hypoinflation with bibasilar focal atelectasis.'"
+    }
+  ]
+}

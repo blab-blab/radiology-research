@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and sentence fragments that render parts of the findings unintelligible or ambiguous. Specifically, 'Calcification is seen within the aortic' is an incomplete sentence (missing noun like 'arch' or 'wall'), and 'The are grossly normal' is missing the subject entirely.",
+      "evidence": "Calcification is seen within the aortic. interstitial opacities... The are grossly normal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction regarding laterality between the Findings and the Impression. The Findings state 'Bilateral costophrenic blunting, left worse than right,' but the Impression states 'Bilateral effusions and/or atelectasis, right worse than left.' This reverses the clinical significance of the findings.",
+      "evidence": "Findings: 'left worse than right' vs Impression: 'right worse than left'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to mention the stable calcified granulomas or the aortic calcification mentioned in the findings. While routine negatives can be condensed, omitting specific chronic findings (granulomas) and vascular findings (aortic calcification) when they are explicitly described in the findings reduces completeness, especially given the confusion caused by the garbled text.",
+      "evidence": "Findings mention 'Stable appearing right perihilar calcified granulomas' and 'Calcification is seen within the aortic', neither appears in Impression."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies cardiomegaly with interstitial opacities and effusions, which suggests potential heart failure or other pathology. However, it provides no recommendation for clinical correlation, comparison with prior studies (to assess stability of granulomas/effusions), or further workup. Given the ambiguity in the text, a suggestion to compare with priors is standard best practice.",
+      "evidence": "Impression lists findings but offers no next steps such as 'Clinical correlation recommended' or 'Compare with prior exams'."
+    }
+  ]
+}

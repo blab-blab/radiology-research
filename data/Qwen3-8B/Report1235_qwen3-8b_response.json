@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (e.g., 'opacities are present in the angulate') and fails to address the overall clinical context of the lung volumes.",
+      "evidence": "Findings: 'Lung volumes are. opacities are present in the angulate. No focal infiltrates. Heart size normal.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains grammatically incorrect and unclear phrasing, such as 'Lung volumes are.' and 'opacities are present in the angulate', which significantly impairs readability and clinical interpretation.",
+      "evidence": "Findings: 'Lung volumes are. opacities are present in the angulate.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not align with the Findings, as the presence of opacities is not addressed, and the term 'lingular focal atelectasis' is not supported by the Findings.",
+      "evidence": "Findings: 'No focal infiltrates. Heart size normal.' Impression: 'Hypoinflation with lingular focal atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next steps for the identified findings, which is inappropriate for a potentially significant finding such as atelectasis.",
+      "evidence": "Impression: 'Hypoinflation with lingular focal atelectasis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report does not use appropriate hedging for uncertain findings, and the language is overly definitive without supporting evidence.",
+      "evidence": "Impression: 'Hypoinflation with lingular focal atelectasis.'"
+    }
+  ]
+}

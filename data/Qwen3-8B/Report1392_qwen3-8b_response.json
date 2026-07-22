@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the left-sided positioning of the aortic, cardiac apex, and stomach, which may be clinically significant in certain contexts (e.g., gastric volvulus, aortic displacement, or cardiac malposition).",
+      "evidence": "Findings: 'The aortic, cardiac apex, and stomach are left-sided.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides no actionable recommendation for a finding that may require further evaluation, such as the left-sided positioning of the aortic, cardiac apex, and stomach, which could suggest an underlying anatomical abnormality.",
+      "evidence": "Impression: '1. No acute cardiopulmonary process.'"
+    }
+  ]
+}

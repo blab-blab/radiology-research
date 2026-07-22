@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error: 'heart' is not capitalized in the Findings section, which is a slight deviation from standard professional formatting.",
+      "evidence": "heart size is upper limits of normal."
+    }
+  ]
+}

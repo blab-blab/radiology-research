@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of a stable right upper lobe calcified granuloma mentioned in the Findings. While it is a benign, routine finding, it is the primary positive observation and ideally should be briefly acknowledged or explicitly subsumed under the general statement.",
+      "evidence": "Findings: Stable right upper lobe calcified granuloma... Impression: No acute cardiopulmonary abnormality."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error/stray text in the Findings section. The fragment '. are grossly intact.' appears to be a typo or an incomplete sentence, which slightly detracts from the clarity of the report.",
+      "evidence": "Normal heart size and pulmonary vasculature. are grossly intact."
+    }
+  ]
+}

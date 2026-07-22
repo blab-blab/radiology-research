@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and incomplete sentences that render the findings ambiguous or nonsensical. Phrases like 'have in the interval' and 'remains in' lack necessary predicates (e.g., 'unchanged', 'intact'), making it impossible to determine if there is stability, change, or hardware failure.",
+      "evidence": "\"The heart and lungs have in the interval.\" / \"The right total knee prosthesis remains in.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction regarding laterality. The Findings describe pathology on the 'left femur' ('Large osteophytes are present on the left femur'), but the Impression summarizes this as 'Advanced degenerative joint disease' without specifying side, while the preceding sentence in Findings discusses the 'right total knee prosthesis'. It is unclear if the impression refers to the right or left knee, or both. Additionally, the Findings mention a 'right total knee prosthesis' but then describe osteophytes on the 'left femur', creating confusion about which joint is being evaluated for degenerative disease.",
+      "evidence": "Findings: \"The right total knee prosthesis... Large osteophytes are present on the left femur\" vs Impression: \"2. The knee. Advanced degenerative joint disease.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to distinguish between the right and left knees, despite the Findings describing distinct entities (a prosthesis on the right and native bone osteophytes on the left). By lumping them into a single vague point 'The knee', it obscures whether the degenerative disease is in the prosthetic joint or the contralateral native joint.",
+      "evidence": "Impression: \"2. The knee. Advanced degenerative joint disease.\""
+    }
+  ]
+}

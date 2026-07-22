@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of 'granulomas' from the Findings section.",
+      "evidence": "Findings: 'Granulomas.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'approximately 4 months in' is vague and lacks specificity, making it unclear what the intended follow-up is.",
+      "evidence": "Recommend comparison with prior films or followup chest x- films to confirm stability and approximately 4 months in."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'approximately 4 months in' is inconsistent with the standard follow-up for hyperinflation and apical capping, which typically does not require such a specific time frame.",
+      "evidence": "Recommend comparison with prior films or followup chest x- films to confirm stability and approximately 4 months in."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation lacks specificity and is overly vague, making it difficult to determine the appropriate next steps.",
+      "evidence": "Recommend comparison with prior films or followup chest x- films to confirm stability and approximately 4 months in."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'approximately 4 months in' introduces unnecessary uncertainty and lacks a clear rationale for the proposed follow-up interval.",
+      "evidence": "Recommend comparison with prior films or followup chest x- films to confirm stability and approximately 4 months in."
+    }
+  ]
+}

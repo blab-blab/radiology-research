@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the actual findings from the radiograph, including the calcified granuloma, hyperexpanded lungs, stable cardiomediastinal silhouette, and degenerative changes. Instead, it introduces entirely new information not present in the Findings section.",
+      "evidence": "Impression: No suspicious pulmonary mass or nodule identified. However, given the presence of small nodules on the chest CT scan..."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by referencing 'small nodules on the chest CT scan' which was never mentioned or described in the Findings. The Findings explicitly state no suspicious nodules were identified.",
+      "evidence": "Findings: No suspicious pulmonary mass or nodule is identified. vs Impression: ...given the presence of small nodules on the chest CT scan..."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The recommendation is vague and lacks specificity, failing to name the type of scan recommended.",
+      "evidence": "recommend further evaluation with scan (unless already recently performed)."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is based on unverified external information rather than the current exam's findings, and the parenthetical caveat makes it non-committal and clinically unhelpful.",
+      "evidence": "recommend further evaluation with scan (unless already recently performed)."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report introduces significant uncertainty by referencing outside CT findings that may not exist or were not reviewed, creating confusion about the patient's actual imaging results.",
+      "evidence": "given the presence of small nodules on the chest CT scan"
+    }
+  ]
+}

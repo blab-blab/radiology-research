@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormalities' which effectively omits the positive findings of hyperexpanded lungs and scattered granulomas. While these may be chronic or incidental, they are clinically significant findings raised in the Findings section that should be acknowledged or summarized (e.g., 'Hyperinflation with scattered granulomas, likely chronic') rather than being subsumed under a blanket negative statement which implies a completely normal study.",
+      "evidence": "Findings: 'The lungs are hyperexpanded. Scattered granuloma.' Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error/typo in the Findings section ('The are intact') which renders that sentence fragment nonsensical and reduces clarity.",
+      "evidence": "Findings: 'The are intact.'"
+    }
+  ]
+}

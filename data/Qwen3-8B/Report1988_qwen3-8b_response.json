@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely in the report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat vague and could be more precise, particularly with terms like 'reticulonodular changes' and 'fibrotic appearing opacity' which lack specificity.",
+      "evidence": "Reticulonodular changes in left lung base and periphery of left lung most representing chronic inflammatory change. Also some peripheral fibrotic appearing opacity in the periphery the right upper lobe"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No specific recommendation is provided for the observed chronic changes or fibrotic opacity, despite the presence of potentially actionable findings.",
+      "evidence": "Stable appearing chest with low lung volumes. Reticulonodular changes in left lung base and periphery of left lung most representing chronic inflammatory change. Also some peripheral fibrotic appearing opacity in the periphery the right upper lobe, grossly stable. No acute airspace consolidation. Stable mediastinal contour."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'most representing chronic inflammatory change' introduces a degree of uncertainty that is not fully justified, and the language could be more precise.",
+      "evidence": "Reticulonodular changes in left lung base and periphery of left lung most representing chronic inflammatory change"
+    }
+  ]
+}

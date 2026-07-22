@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 
 # Set your folder path here
-FOLDER_PATH = "/path/to/folder"
+FOLDER_PATH = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\GLM-5.2"
 
 
 def process_file(path: Path) -> str:

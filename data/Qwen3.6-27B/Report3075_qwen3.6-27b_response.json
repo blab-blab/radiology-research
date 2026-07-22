@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the primary positive finding (mild cardiomegaly) and fails to address the unclear/abnormal finding in the colon. It presents a false negative summary.",
+      "evidence": "Findings: 'The heart is mildly enlarged.' ... Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Direct contradiction between Findings and Impression. The Findings explicitly state the heart is enlarged, while the Impression states there are no cardiopulmonary findings.",
+      "evidence": "Findings: 'The heart is mildly enlarged.' vs Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error or missing word that renders the sentence about the colon unclear and ambiguous.",
+      "evidence": "Findings: 'There is a mild amount of seen in the transverse colon.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or clarification for the unclear finding regarding the colon ('mild amount of seen'), nor does it address the cardiomegaly which might require clinical correlation depending on patient history.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.' (Silence on the colon finding and heart size)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive negative language ('No acute...') despite the presence of a positive finding (cardiomegaly) and an unclear/erroneous statement in the findings, creating false certainty.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

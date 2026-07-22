@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'minimal fibrosis in the right apex, may be due to radiation treatment'.",
+      "evidence": "Findings: 'Minimal fibrosis in the right apex, may be due to radiation treatment.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Bilateral nipple shadows seen overlying the anterior 6th ribs' is unnecessarily wordy and could be more concise.",
+      "evidence": "'Bilateral nipple shadows seen overlying the anterior 6th ribs'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the finding of 'minimal fibrosis in the right apex, may be due to radiation treatment', which could have clinical implications.",
+      "evidence": "'Minimal fibrosis in the right apex, may be due to radiation treatment.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'may be due to radiation treatment' introduces uncertainty that is not clearly justified, and the use of 'may' could be seen as over-hedging for a potentially significant finding.",
+      "evidence": "'Minimal fibrosis in the right apex, may be due to radiation treatment.'"
+    }
+  ]
+}

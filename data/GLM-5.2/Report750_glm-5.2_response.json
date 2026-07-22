@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While routine negatives are correctly summarized, the mild degenerative change in the midthoracic spine is a positive finding that should be reflected in the Impression.",
+      "evidence": "Findings: \"Mild degenerative change is seen within the midthoracic spine.\" vs. Impression: \"1. No acute radiographic cardiopulmonary process.\""
+    }
+  ]
+}

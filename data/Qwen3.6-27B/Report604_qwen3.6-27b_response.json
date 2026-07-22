@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence and position of the PICC line. While routine negatives are condensed appropriately, the location of an indwelling device is a clinically significant finding that must be reported in the impression for clinical safety (e.g., to confirm proper placement or identify malposition).",
+      "evidence": "Findings: 'PICC line is in. The tip is in the upper right atrium.' Impression: '1. No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a PICC line tip in the upper right atrium, which is generally considered malpositioned (ideal position is at the cavoatrial junction). There is no recommendation for repositioning or clinical correlation regarding this potentially unsafe placement. This constitutes a significant finding with no recommendation.",
+      "evidence": "Findings: 'The tip is in the upper right atrium.' Impression: '1. No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency where the Findings explicitly describe a device position ('tip is in the upper right atrium') that implies a specific clinical status (malposition), but the Impression summarizes the study as having 'No evidence of active disease' without acknowledging the device finding. While not a direct contradiction of pathology, it fails to align the positive finding with the summary.",
+      "evidence": "Findings: 'The tip is in the upper right atrium.' Impression: '1. No evidence of active disease.'"
+    }
+  ]
+}

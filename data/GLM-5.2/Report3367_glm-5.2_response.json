@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report contains no actual findings or impression, making it completely non-informative.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report consists entirely of null/placeholder text rather than standard radiology phrasing.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is no clinical content to establish consistency between findings and impression.",
+      "evidence": "Findings: nan Impression: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No clinical context or findings are provided to generate any actionable recommendations.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "No findings are presented, so uncertainty cannot be assessed or appropriately hedged.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

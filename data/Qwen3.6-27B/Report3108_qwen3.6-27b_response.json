@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression captures the main finding (pneumonia) but fails to explicitly summarize the negative findings regarding the heart, mediastinum, and other lung fields. While 'without acute pulmonary disease' is a common shorthand, simply stating 'The right lower lobe pneumonia' leaves the status of the rest of the chest ambiguous in the summary section, requiring the reader to re-read the Findings to confirm no cardiomegaly or effusion.",
+      "evidence": "Impression: The right lower lobe pneumonia"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is grammatically incomplete and lacks standard radiological phrasing. It reads as a fragment ('The right lower lobe pneumonia') rather than a complete diagnostic statement (e.g., 'Right lower lobe pneumonia'). Additionally, the Findings contain a typo ('pulmonary appear normal' likely meant 'pulmonary vasculature' or similar), which reduces clarity.",
+      "evidence": "Impression: The right lower lobe pneumonia"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant acute finding (pneumonia) but provides no clinical implication, follow-up recommendation, or suggestion for comparison with prior studies. For an acute infectious process, standard practice often includes recommending follow-up imaging to ensure resolution or suggesting clinical correlation if the diagnosis is uncertain.",
+      "evidence": "Impression: The right lower lobe pneumonia"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings describe 'airspace disease' (a descriptive term) but the Impression jumps to a definitive diagnosis of 'pneumonia' without acknowledging that other causes of airspace opacity (e.g., atelectasis, hemorrhage, edema) exist. While pneumonia is the most likely cause, the language lacks appropriate hedging or context (e.g., 'consistent with pneumonia') given that clinical correlation is usually required to distinguish infection from other etiologies.",
+      "evidence": "Findings: There is airspace disease... Impression: The right lower lobe pneumonia"
+    }
+  ]
+}

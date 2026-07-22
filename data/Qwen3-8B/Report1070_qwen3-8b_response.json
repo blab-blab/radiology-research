@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings, specifically the 'corticated bony density over the lateral aspect of the clavicle may reflect sequela of old remote' which is not addressed in the Impression.",
+      "evidence": "Findings: 'Corticated bony density over the lateral aspect of the clavicle may reflect sequela of old remote.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, particularly in the phrase 'There is abnormal separation of the right' which is incomplete and unclear.",
+      "evidence": "Findings: 'There is abnormal separation of the right.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'No acute cortical artery disease' which is not mentioned in the Findings, creating an inconsistency.",
+      "evidence": "Impression: 'No acute cortical artery disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides a recommendation for 'dedicated right shoulder films' but does not address the 'corticated bony density' which may be a significant finding requiring further evaluation.",
+      "evidence": "Impression: 'If indicated consider dedicated right shoulder films.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'question very acute versus chronic injury' is vague and lacks appropriate hedging for an uncertain finding, which could lead to misinterpretation.",
+      "evidence": "Impression: 'question very acute versus chronic injury.'"
+    }
+  ]
+}

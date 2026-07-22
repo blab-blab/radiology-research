@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary but clinically relevant findings mentioned in the Findings, specifically the aortic calcifications/tortuosity and thoracic spine degenerative changes.",
+      "evidence": "Findings: \"Aortic calcifications and tortuosity... Degenerative changes of the thoracic spine.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's focus on 'cardiopulmonary' findings does not explicitly account for the vascular and musculoskeletal findings noted, making the alignment slightly imprecise.",
+      "evidence": "Impression: \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

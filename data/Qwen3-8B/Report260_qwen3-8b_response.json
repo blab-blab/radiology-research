@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the 38 mm lucency in the right humeral head) and fails to clearly distinguish between findings and impression, despite the presence of a significant abnormality.",
+      "evidence": "Findings: 'There is a 38 mm lucency in the right humeral head with geographic 1A margins.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and contains grammatical errors, such as 'the electronic device any left anterior chest wall' which is unclear and unprofessional.",
+      "evidence": "Findings: 'There is a stable the electronic device any left anterior chest wall.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'a large geode is most' which is incomplete and grammatically incorrect, and does not align with the Findings which describe a '38 mm lucency' without specifying a geode.",
+      "evidence": "Impression: 'Considering the associated degenerative changes, a large geode is most.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the 38 mm lucency in the humeral head, despite its potential clinical significance, and instead suggests 'dedicated views of the shoulder' without specifying the urgency or type of follow-up.",
+      "evidence": "Impression: 'If further imaging is desired, dedicated views of the shoulder may be helpful for further characterization.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses vague and imprecise language ('a large geode is most') without proper hedging, which could mislead the reader about the nature of the lesion.",
+      "evidence": "Impression: 'Considering the associated degenerative changes, a large geode is most.'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of the cardiac generator (pacemaker/ICD) and its leads. While 'No acute cardiopulmonary finding' correctly summarizes the absence of pneumonia, effusion, or pneumothorax, it fails to acknowledge a significant hardware finding explicitly described in the Findings. In clinical practice, confirming the presence and position of implanted devices is often part of the report's utility, especially if this is an initial study or post-procedure check. Omitting it entirely from the summary makes the Impression less complete than ideal.",
+      "evidence": "Findings: 'There is a left chest wall cardiac generator with 2 leads...'; Impression: 'No acute cardiopulmonary finding.'"
+    }
+  ]
+}

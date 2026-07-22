@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'endplate changes in the spine'. While this is a musculoskeletal/incidental finding and not cardiopulmonary, it is a positive finding explicitly stated in the Findings section. A score of 4 requires every clinically significant or actionable finding to be reflected; omitting a noted abnormality entirely drops the completeness score. It is not a critical omission (hence not 1), but it fails to capture all raised findings.",
+      "evidence": "Findings: 'There are endplate changes in the spine.' Impression: 'Clear lungs. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency in scope. The Findings explicitly note spinal abnormalities, while the Impression concludes with 'No acute cardiopulmonary abnormality'. While technically true that the spine is not cardiopulmonary, the Impression phrasing implies a complete negative study for the regions evaluated, potentially misleading the reader into thinking no abnormalities were found anywhere on the exam. It does not contradict the facts, but it creates a slight disconnect between the detailed findings and the summary scope.",
+      "evidence": "Findings: 'There are endplate changes in the spine.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

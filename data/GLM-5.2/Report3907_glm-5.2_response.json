@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of suspected DISH in the thoracic spine. While often an incidental finding, it is a distinct diagnostic conclusion mentioned in the Findings that is not carried forward into the Impression.",
+      "evidence": "Findings: \"Degenerative changes of the thoracic spine possibly consistent with DISH.\""
+    }
+  ]
+}

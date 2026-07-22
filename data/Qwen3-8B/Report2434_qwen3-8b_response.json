@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (biapical scarring) that may have clinical significance, particularly in the context of chronic lung disease or prior infection.",
+      "evidence": "Findings: 'There is biapical scarring. The lungs are otherwise clear.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to mention any follow-up or clinical correlation for the biapical scarring, which may be a chronic finding but could still warrant further evaluation depending on the clinical context.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression condenses all findings into a single general statement. While this captures the overall clinical takeaway (no acute process), it omits specific secondary details mentioned in the Findings, such as the stable right upper lobe granuloma and degenerative spine changes, which may be relevant for tracking the patient's baseline.",
+      "evidence": "Impression: 1. Chronic changes without acute process"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains minor grammatical issues and awkward phrasing, including a missing period and a sentence fragment, which slightly reduces the professional quality of the report.",
+      "evidence": "Chronic appearing interstitial marking. Right upper lobe granuloma, stable The lungs are normally inflated and clear."
+    }
+  ]
+}

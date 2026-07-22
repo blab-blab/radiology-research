@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely in the report. The Findings section is blank, but the Impression mentions 'Calcified left hilar lymph' which is not supported by any findings.",
+      "evidence": "Findings: nan\nImpression: heart size is normal and lungs are clear. Calcified left hilar lymph."
+    }
+  ]
+}

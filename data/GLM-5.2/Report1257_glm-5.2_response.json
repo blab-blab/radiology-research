@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mild cardiomegaly and hypoinflation mentioned in the Findings. While hypoinflation is a routine negative/physiologic finding, mild cardiomegaly is a clinically significant positive finding that should be carried forward.",
+      "evidence": "Findings: 'Mild cardiomegaly. Hypoinflation of the lungs.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Stigmata of cell disease' is non-standard and confusing; it appears to be a typographical error for 'sickle cell disease'. Additionally, 'humeral bilateral' is awkwardly phrased.",
+      "evidence": "Impression: '2. Stigmata of cell disease.' Findings: 'Sclerosis of the humeral bilateral...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in number: Findings describe a singular 'Right basilar opacity', while the Impression refers to plural 'Right basilar opacities'.",
+      "evidence": "Findings: 'Right basilar opacity' vs Impression: 'Right basilar opacities'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge the right basilar opacity ('may represent atelectasis') and the gallstones ('may represent calcified gallstones'). The Impression appropriately maintains the hedge for the opacity ('favored to represent'), but states 'Cholelithiasis' as a definitive conclusion, slightly under-hedging the finding.",
+      "evidence": "Findings: 'may represent calcified gallstones' vs Impression: '3. Cholelithiasis.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains 'nan' (not a number/null value), meaning there is no separate Findings section. The Impression is forced to act as both the findings and the summary, making them impossible to distinguish.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There are typographical and grammatical errors, including a missing noun after 'aortic' and a duplicated phrase 'concerning for concern for'.",
+      "evidence": "calcifications involving the aortic. This is consistent with... concerning for concern for pulmonary arterial hypertension."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a concerning finding (possible pulmonary arterial hypertension) and an equivocal finding (possible infiltrate), but provides no specific recommendations for next steps, such as clinical correlation or a dedicated chest CT.",
+      "evidence": "this is concerning for concern for pulmonary arterial hypertension... A subtle infiltrate cannot be excluded."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency: the text states the heart is 'normal in size' initially, but later refers to it as 'not enlarged'. While clinically equivalent, it is a slight phrasing inconsistency.",
+      "evidence": "The cardiac silhouette is normal in size... Although the heart is not enlarged..."
+    }
+  ]
+}

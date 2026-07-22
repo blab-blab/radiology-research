@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error in the Findings section makes a phrase slightly non-standard.",
+      "evidence": "Heart and pulmonary are normal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'pleural fluid' definitively, whereas the Findings only describe 'costophrenic blunting', which is a radiographic sign rather than a direct visualization of fluid.",
+      "evidence": "Bilateral costophrenic blunting is present. ... Bilateral pleural fluid."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression is slightly overconfident in diagnosing pleural fluid based solely on costophrenic blunting, which can also be caused by pleural thickening or lung volume loss. A mild hedge (e.g., 'likely bilateral pleural effusions') would be better calibrated.",
+      "evidence": "Bilateral pleural fluid."
+    }
+  ]
+}

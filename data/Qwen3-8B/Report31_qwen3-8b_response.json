@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The report includes 'nan' in the Findings, which is likely an error or placeholder, but the actual findings are not present, making it impossible to assess whether all clinically significant findings are reflected.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for a potentially significant finding of 'slightly more prominent interstitial markings' which may represent bronchitic/bronchiolitis changes. No actionable next steps are provided for an uncertain finding.",
+      "evidence": "Impression: Suggestion of slightly more prominent interstitial markings, which may represent some bronchitic/bronchiolitis changes. No suspicious nodules, pneumonia, effusions, or CHF. Stable mediastinal contour."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' is appropriately hedged for an uncertain finding, but the lack of specificity in the nature of the interstitial markings could lead to under- or over-interpretation. The language is cautious but could be more precise.",
+      "evidence": "Impression: Suggestion of slightly more prominent interstitial markings, which may represent some bronchitic/bronchiolitis changes."
+    }
+  ]
+}

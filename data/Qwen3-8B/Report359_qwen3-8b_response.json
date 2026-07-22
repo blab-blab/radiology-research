@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'heart size is upper limits of normal' which is a borderline finding that should be reflected in the Impression.",
+      "evidence": "Findings: 'Heart size is upper limits of normal.' Impression: 'No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to provide any actionable recommendation for a borderline finding (heart size upper limits of normal), which could be clinically relevant in certain contexts.",
+      "evidence": "Impression: 'No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

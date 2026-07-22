@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence 'The are grossly normal' is grammatically incomplete and ambiguous. It lacks a subject (likely intended to be 'The bones' or 'The abdomen'), making it unclear what anatomical region is being described as normal.",
+      "evidence": "The are grossly normal."
+    }
+  ]
+}

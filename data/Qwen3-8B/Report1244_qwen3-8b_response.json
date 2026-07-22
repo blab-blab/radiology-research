@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of colonic interposition overlying the mediastinum, which is explicitly mentioned in the Findings section, and instead focuses only on the bibasilar airspace opacities. This omission reduces the completeness of the clinical summary.",
+      "evidence": "Findings: 'Redemonstration of colonic interposition overlying the mediastinum. There are increased bibasilar airspace opacities, left greater than right. No pneumothorax or large pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for the bibasilar airspace opacities, which may represent an actionable finding, especially given the asymmetry and the mention of 'increased' opacities.",
+      "evidence": "Impression: '1. Bibasilar airspace disease left greater than right. 2. Stable postsurgical changes with colonic interposition overlying the mediastinum.'"
+    }
+  ]
+}

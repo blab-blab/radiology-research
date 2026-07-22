@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No evidence of active disease') effectively summarizes the negative findings but omits explicit mention of the incidental positive findings (calcified granulomas and degenerative spinal changes). While these are often benign, a score of 4 requires that clinically significant or notable findings be reflected in the impression. Omitting them entirely makes the report slightly less precise than ideal, as the reader must look back at the Findings to see what was actually present versus just absent.",
+      "evidence": "Findings: 'Calcified granuloma are present. Degenerative changes are present in the spine.' Impression: '1. No evidence of active disease.'"
+    }
+  ]
+}

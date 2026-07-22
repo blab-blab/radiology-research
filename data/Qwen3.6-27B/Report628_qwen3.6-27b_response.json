@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 1,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and sentence fragments that render parts of the text incoherent. Specifically, 'The aortic is near 5 cm' is missing a noun (likely 'arch'), and the recommendation in the impression ends abruptly with 'as a.' without completing the thought.",
+      "evidence": "\"The aortic is near 5 cm in diameter.\" ... \"Chest CTA could be obtained as a.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy between the Findings and Impression regarding the specific anatomy involved. The Findings describe a 'retrocardiac left paraspinal bulge concerning for a descending thoracic aortic aneurysm' and separate 'tortuous ectatic aorta' (implying arch/ascending), but the Impression vaguely groups them as 'Stable aneurysmal enlargement of the and descending aorta,' omitting the specific concern about the descending segment bulge which was highlighted as 'concerning' in the findings.",
+      "evidence": "Findings: \"retrocardiac left paraspinal bulge concerning for a descending thoracic aortic aneurysm\" vs Impression: \"Stable aneurysmal enlargement of the and descending aorta.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "While the main vascular findings are addressed, the impression fails to explicitly mention the 'biapical scarring' or 'spine spondylitic changes' noted in the findings. While these may be considered chronic/incidental, the prompt notes that clinically significant findings should be reflected. More importantly, the broken syntax in the impression makes it difficult to determine if all points were intended to be covered.",
+      "evidence": "Findings mention \"biapical scarring\" and \"spine spondylitic changes\" which are absent from the Impression."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for further imaging is present but rendered useless by a grammatical error. The phrase 'Chest CTA could be obtained as a.' is incomplete, leaving the clinician unsure of the specific indication or timing intended.",
+      "evidence": "\"Chest CTA could be obtained as a.\""
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (the left axillary surgical clips).",
+      "evidence": "Findings: ... Left axillary surgical clips unchanged Visualized of the chest are within normal limits."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Visualized of the chest are within normal limits' is awkward and redundant.",
+      "evidence": "Findings: ... Visualized of the chest are within normal limits."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend follow-up for a surgical clip, which may be relevant in the context of a prior procedure or potential complication.",
+      "evidence": "Impression: No acute cardiopulmonary abnormality."
+    }
+  ]
+}

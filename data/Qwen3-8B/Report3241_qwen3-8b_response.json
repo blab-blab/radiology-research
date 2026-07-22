@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (focal airspace consolidation) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'The lungs focal airspace consolidation.' Impression: 'No focal airspace consolidation.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression directly contradicts the Findings by stating 'No focal airspace consolidation' when the Findings clearly state 'The lungs focal airspace consolidation.'",
+      "evidence": "Findings: 'The lungs focal airspace consolidation.' Impression: 'No focal airspace consolidation.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a focal airspace consolidation and left basilar atelectasis, which are potentially significant findings.",
+      "evidence": "Impression: 'Left basilar atelectasis. No focal airspace consolidation.' No recommendation for further imaging or clinical follow-up."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains unnecessary repetition and redundancy, such as stating 'No focal airspace consolidation' when the Findings already state the opposite.",
+      "evidence": "Impression: 'Left basilar atelectasis. No focal airspace consolidation.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The mention of 'Cervical vertebral is partially visible at the top of the radiographs' in the Findings is not addressed in the Impression, creating a disconnect between Findings and Impression.",
+      "evidence": "Findings: 'Cervical vertebral is partially visible at the top of the radiographs.' Impression: 'Left basilar atelectasis. No focal airspace consolidation.'"
+    }
+  ]
+}

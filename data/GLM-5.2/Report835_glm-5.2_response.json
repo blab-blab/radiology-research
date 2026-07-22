@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While routine negatives are correctly summarized, the chronic positive findings (right rib deformities and mild dextroscoliosis) are not mentioned in the Impression.",
+      "evidence": "Findings: \"There is redemonstration of right rib deformities from old. of mild dextroscoliosis of the thoracic spine.\" vs Impression: \"No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical/typographical error in the Findings section that slightly disrupts readability.",
+      "evidence": "deformities from old. of mild dextroscoliosis"
+    }
+  ]
+}

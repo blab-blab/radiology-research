@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, such as the absence of pneumothorax, normal lung appearance, and normal cardiac and vascular structures.",
+      "evidence": "Findings: 'No pneumothorax. The cardiomediastinal silhouette and vasculature are within normal limits for size and contour. The lungs are normally inflated and clear.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is vague and lacks specificity, failing to clearly convey the stability of the left axillary region and the absence of acute findings.",
+      "evidence": "Impression: 'Stable appearance of the left-sided without acute complicating features.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is slightly inconsistent with the Findings, as it refers to 'left-sided' without specifying which side the left axillary region is on, which could cause confusion.",
+      "evidence": "Impression: 'Stable appearance of the left-sided without acute complicating features.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical recommendations for a finding that is stable but may require follow-up, especially given the lack of specificity in the Impression.",
+      "evidence": "Impression: 'Stable appearance of the left-sided without acute complicating features.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses confident language for findings that are stable and non-urgent, which is appropriate given the lack of abnormal or uncertain findings.",
+      "evidence": "Impression: 'Stable appearance of the left-sided without acute complicating features.'"
+    }
+  ]
+}

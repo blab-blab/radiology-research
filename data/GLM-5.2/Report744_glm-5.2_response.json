@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain fragmented, non-standard, and confusing phrasing that interrupts clinical readability.",
+      "evidence": "Left -a- is in. ... Comparison to the from that exam shows this opacity to have decreased."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report notes an improving but persistent dense opacity and a history of consolidation, but provides no recommendation for follow-up imaging or clinical correlation to ensure complete resolution.",
+      "evidence": "Right upper lobe area of dense opacity is seen in the medial right apex."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression states the opacity 'appears improved', which is appropriately hedged given the lack of direct comparison films, but the Findings text states definitively that the opacity has 'decreased', creating a slight mismatch in the level of certainty.",
+      "evidence": "appears improved as compared to previous scan ... shows this opacity to have decreased"
+    }
+  ]
+}

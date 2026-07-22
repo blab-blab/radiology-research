@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding regarding the heart size being at the upper limits of normal, which is a clinically relevant detail that should be carried forward.",
+      "evidence": "heart size is upper limits of normal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings explicitly state the hyperexpansion is consistent with obstructive lung disease, but the Impression drops this diagnostic association, slightly understating the clinical context.",
+      "evidence": "Findings: \"consistent with obstructive lung disease\" vs Impression: \"Hyperexpanded but clear lungs.\""
+    }
+  ]
+}

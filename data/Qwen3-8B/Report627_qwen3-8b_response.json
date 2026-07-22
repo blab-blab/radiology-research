@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of thoracic aortic atherosclerotic calcifications, which is a clinically relevant detail.",
+      "evidence": "Findings: 'Thoracic aortic atherosclerotic calcifications are noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for follow-up, despite the presence of stable cardiomegaly and aortic calcifications, which may require monitoring.",
+      "evidence": "Impression: 'Cardiomegaly and pulmonary vascular congestion.'"
+    }
+  ]
+}

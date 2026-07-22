@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The impression lists several potential etiologies for the bilateral opacities (atelectasis, interstitial edema, atypical infection) but lacks any recommendation for clinical correlation or follow-up imaging to help narrow the differential diagnosis.",
+      "evidence": "Findings are nonspecific, but may represent subsegmental atelectasis versus mild interstitial edema or an atypical infectious process."
+    }
+  ]
+}

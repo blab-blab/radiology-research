@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of aortic tortuosity and ectasia with atherosclerotic calcifications, which was noted in the Findings.",
+      "evidence": "The aorta is tortuous and ectatic with atherosclerotic calcifications."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a garbled, incomplete phrase that makes the recommendation ambiguous and confusing.",
+      "evidence": "Consider of the neck and nasopharynx with intravenous contrast if there is no known potential."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a chronic elevation of the left hemidiaphragm, but the Impression upgrades this to a suspected paralysis, which is a specific etiology rather than a direct imaging observation.",
+      "evidence": "Findings: There is chronic left hemidiaphragm elevation. / Impression: Suspected left hemidiaphragm paralysis."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While a fluoroscopic evaluation is appropriately recommended, the secondary recommendation for a neck/nasopharynx CT is rendered generic and unactionable due to missing words.",
+      "evidence": "Consider of the neck and nasopharynx with intravenous contrast if there is no known potential."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'suspected' is slightly miscalibrated for a finding that was definitively described as 'chronic' in the Findings, as chronic elevation is often an incidental or longstanding finding rather than an acute paralysis requiring urgent workup.",
+      "evidence": "Suspected left hemidiaphragm paralysis."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report structure is fundamentally broken.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic conclusions (normal heart, calcified granuloma, no consolidation) that are not supported by any text in the Findings section. There is a complete disconnect between the two sections.",
+      "evidence": "Findings: nan ... Impression: The heart size and cardiomediastinal silhouette are within normal limits..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'Right lower lobe calcified granuloma'. While often benign, standard reporting practice usually includes a brief comment on stability or lack of concern if prior imaging is available, or simply stating it is likely benign. However, because the Findings are missing, we cannot assess if this was properly characterized in the body. More critically, without Findings, the actionability of the Impression cannot be validated against the observed data.",
+      "evidence": "Right lower lobe calcified granuloma."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents definitive conclusions in the Impression without any supporting descriptive evidence in the Findings. This creates false certainty because the reader cannot verify the basis for these statements.",
+      "evidence": "Impression: ...within normal limits... No pleural effusion..."
+    }
+  ]
+}

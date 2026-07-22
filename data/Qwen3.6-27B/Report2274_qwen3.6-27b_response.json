@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the assessment of the lung parenchyma and heart size, which are explicitly stated as normal in the Findings. While routine negatives can be condensed, omitting 'clear lungs' and 'normal heart size' entirely from the summary leaves the clinical picture incomplete regarding acute cardiopulmonary status.",
+      "evidence": "Findings: 'Lungs are free of infiltrates. Heart size normal.' Impression: 'Stable bilateral hilar adenopathy.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error or missing subject ('The left and right remain enlarged'), making it ambiguous what anatomical structures are being described until the Impression clarifies it as hilar adenopathy. This phrasing is confusing and non-standard.",
+      "evidence": "Findings: 'The left and right remain enlarged and unchanged.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While the finding is described as 'stable' (implying no acute change), for a patient with known hilar adenopathy, standard practice often includes a brief note on continued surveillance or comparison with prior studies if not already implied by 'unchanged'. However, given the explicit statement of stability, the lack of specific next-step language is acceptable but could be slightly more robust (e.g., 'Continue routine surveillance'). It is scored 3 rather than 4 because 'stable' findings in oncology/infectious contexts often benefit from a specific follow-up interval recommendation to avoid ambiguity about when to re-image.",
+      "evidence": "Impression: 'Stable bilateral hilar adenopathy.'"
+    }
+  ]
+}

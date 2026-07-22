@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error drastically changes the meaning of the sentence. 'No' was likely intended instead of 'Marrow', creating a confusing and alarming phrase.",
+      "evidence": "Marrow pneumothorax, focal lung consolidation or pleural effusions."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings text, taken literally, states there is a pneumothorax, consolidation, and effusion, which completely contradicts the Impression stating there is no acute cardiopulmonary abnormality.",
+      "evidence": "Findings: Marrow pneumothorax... Impression: No acute cardiopulmonary abnormality."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "Because the Findings are corrupted by a critical typo, the positive findings (pneumothorax, consolidation, effusion) are not addressed in the Impression, making the two sections impossible to reconcile.",
+      "evidence": "Marrow pneumothorax... vs. No acute cardiopulmonary abnormality."
+    }
+  ]
+}

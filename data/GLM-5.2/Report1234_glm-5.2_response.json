@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two clinically significant findings mentioned in the Findings: the thoracic aortic atherosclerotic calcifications and the status post sternotomy and CABG.",
+      "evidence": "Thoracic aortic atherosclerotic calcifications are present. There are finding status post sternotomy and CABG."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor grammatical error in the Findings section ('finding status post' instead of 'findings status post' or 'evidence of status post').",
+      "evidence": "There are finding status post sternotomy and CABG."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'atelectasis or scar' in the left midlung, but the Impression only states 'atelectasis', dropping the alternative consideration of scarring.",
+      "evidence": "Findings: atelectasis or scar is noted... Impression: Minimal left midlung atelectasis."
+    }
+  ]
+}

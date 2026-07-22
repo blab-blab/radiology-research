@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains fragmented and confusing sentence structures, including a dangling word and incomplete phrasing, which could slow clinical interpretation.",
+      "evidence": "8 mm left midlung nodule. since. Comparison to interval outside film would be helpful... If old films are not available, or if this is, chest CT scan could be to better define this."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While comparison to prior films is a highly appropriate recommendation, the suggestion for a chest CT is somewhat generic and lacks specificity regarding the clinical indication or timing.",
+      "evidence": "chest CT scan could be to better define this."
+    }
+  ]
+}

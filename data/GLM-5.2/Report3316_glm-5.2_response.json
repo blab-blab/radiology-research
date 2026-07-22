@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits clinically significant positive findings (emphysema and pleural scarring) documented in the Findings.",
+      "evidence": "Findings: \"Emphysema. Bibasilar pleural scarring.\" Impression: \"No acute cardiopulmonary finding.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no cardiopulmonary findings, which directly contradicts the presence of emphysema and pleural scarring detailed in the Findings.",
+      "evidence": "Findings: \"Emphysema. Bibasilar pleural scarring.\" vs Impression: \"No acute cardiopulmonary finding.\""
+    }
+  ]
+}

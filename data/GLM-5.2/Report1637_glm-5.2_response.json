@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of stable cardiomegaly and the secondary finding of mild thoracic spine degenerative changes, failing to reflect clinically significant details mentioned in the Findings.",
+      "evidence": "Findings: \"stable enlargement of the heart. Mild degenerative changes of the thoracic spine.\" Impression: \"1. No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary process, which is consistent with the pulmonary findings, but it ignores the documented cardiac enlargement, making the overall conclusion feel slightly disconnected from the Findings.",
+      "evidence": "Findings: \"stable enlargement of the heart\" vs Impression: \"No acute radiographic cardiopulmonary process.\""
+    }
+  ]
+}

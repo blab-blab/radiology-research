@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a moderate pneumothorax (3.3 cm) and rib fractures, which are acute, potentially life-threatening findings requiring immediate clinical intervention or specific management guidance (e.g., chest tube placement, admission, pain control). The Impression lists the findings but provides absolutely no recommendation for next steps, follow-up, or clinical correlation. Per the scoring rubric, a significant finding with no recommendation at all scores 1.",
+      "evidence": "Impression: 1. Moderate right-sided pneumothorax... 2. Minimally displaced right lateral 8th rib fracture..."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The second point in the Impression is grammatically awkward and lacks a conjunction or punctuation to separate the two distinct findings (the definite 8th rib fracture and the probable 7th rib fracture), making it slightly harder to parse quickly.",
+      "evidence": "2. Minimally displaced right lateral 8th rib fracture probable nondisplaced right lateral 7th rib fracture."
+    }
+  ]
+}

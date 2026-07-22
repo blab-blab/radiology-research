@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant secondary finding (right lower lobe atelectasis) that is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'Moderate sized right loculated pleural effusion with right lower lobe atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a moderate pleural effusion, which is a clinically significant finding that may require further evaluation.",
+      "evidence": "Impression: '1. Moderate right pleural effusion.'"
+    }
+  ]
+}

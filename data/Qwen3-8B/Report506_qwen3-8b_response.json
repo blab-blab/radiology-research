@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings. The report mentions 'Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact.' but the Impression only states 'No x- evidence of metastatic disease,' which does not reflect the full clinical context of the findings. The absence of a clear statement about the absence of metastatic disease in the context of the findings is misleading and incomplete.",
+      "evidence": "Findings: Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact. Impression: No x- evidence of metastatic disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical implications for the findings, which are all normal. The absence of a recommendation is appropriate for normal findings, but the Impression is overly vague and does not clearly communicate that no further action is needed. This could lead to confusion or unnecessary follow-up.",
+      "evidence": "Impression: No x- evidence of metastatic disease."
+    }
+  ]
+}

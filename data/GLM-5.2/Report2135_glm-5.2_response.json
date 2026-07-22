@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error/missing word in the Findings makes the sentence slightly awkward.",
+      "evidence": "Mild blunting of the posterior costophrenic represent small effusions."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the effusions are present ('represent small effusions'), but the Impression hedges by questioning their existence ('Question pleural effusions'). Additionally, the Impression states the cardiomegaly is 'unchanged', but there is no mention of prior comparisons in the Findings.",
+      "evidence": "Findings: \"...represent small effusions.\" vs Impression: \"Question pleural effusions.\" and \"Unchanged cardiomegaly.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a finding of small pleural effusions, no specific next step or clinical correlation is recommended, though a brief suggestion to correlate clinically or on follow-up imaging would be standard.",
+      "evidence": "Impression: 2. Question pleural effusions."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge in the Impression ('Question') is slightly misaligned with the more definitive phrasing in the Findings ('represent small effusions').",
+      "evidence": "Impression: \"Question pleural effusions.\""
+    }
+  ]
+}

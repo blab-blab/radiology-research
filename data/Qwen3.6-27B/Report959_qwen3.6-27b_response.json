@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('airspace disease... atelectasis or infiltrate') but provides no recommendation for clinical correlation or follow-up. While not a critical emergency, distinguishing between atelectasis and pneumonia typically warrants a suggestion for clinical correlation (e.g., 'correlate clinically' or 'follow up if symptoms persist') to guide management, rather than leaving the clinician with an unactionable differential.",
+      "evidence": "Impression: 1. Patchy right lower lobe airspace disease may be due to atelectasis or infiltrate."
+    }
+  ]
+}

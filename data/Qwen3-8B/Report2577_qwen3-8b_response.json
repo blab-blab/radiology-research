@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of opacities and atelectasis versus airspace disease, which are explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'There are opacities, atelectasis versus airspace disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is overly brief and lacks specificity, which could lead to misinterpretation of the nature of the abnormality.",
+      "evidence": "Impression: 'atelectasis/airspace disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation for further evaluation or follow-up for a potentially significant finding of opacities and atelectasis/airspace disease.",
+      "evidence": "Impression: 'atelectasis/airspace disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses a definitive statement ('atelectasis/airspace disease') without acknowledging the uncertainty in distinguishing between these two possibilities, which could affect clinical management.",
+      "evidence": "Impression: 'atelectasis/airspace disease.'"
+    }
+  ]
+}

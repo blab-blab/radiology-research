@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of middle lobe calcified granulomas, which is a clinically relevant detail that could have implications for the patient's diagnosis or follow-up.",
+      "evidence": "Findings: 'Middle lobe calcified granulomas. Normal.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for the calcified granulomas, which may be clinically relevant depending on the patient's history or context.",
+      "evidence": "Impression: 'Negative for acute abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'elevated left diaphragm' and 'two bullets overlie the left chest' which are not clearly addressed in the Impression.",
+      "evidence": "Findings: 'Elevated left diaphragm. Two bullets overlie the left chest. Heart size normal. Persistent 1.8 cm right midlung nodule without definite calcification. CT scan may be informative if patient is at high for lung cancer.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Two bullets overlie the left chest' is unclear and lacks specificity, which could lead to misinterpretation.",
+      "evidence": "'Two bullets overlie the left chest'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'CT scan may be informative if patient is at high for lung cancer' is inconsistent with the rest of the report, which does not mention the patient's risk for lung cancer.",
+      "evidence": "'CT scan may be informative if patient is at high for lung cancer'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague and lacks specificity, failing to provide a clear next step for the persistent nodule.",
+      "evidence": "'CT scan may be informative if patient is at high for lung cancer'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'CT scan may be informative' is unnecessarily hedged and does not reflect the clinical significance of the nodule, which is described as 'persistent' and 'without definite calcification'.",
+      "evidence": "'Persistent 1.8 cm right midlung nodule without definite calcification. CT scan may be informative if patient is at high for lung cancer'"
+    }
+  ]
+}

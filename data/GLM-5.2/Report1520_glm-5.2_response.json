@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of postsurgical changes of the cervical spine mentioned in the Findings. While routine negatives are correctly condensed, clinically significant incidental findings should be carried forward.",
+      "evidence": "Findings: \"Postsurgical changes of the cervical spine are present.\" Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor grammatical error/typo in the Findings section that slightly disrupts readability.",
+      "evidence": "\"Pulmonary vasculature and are normal.\""
+    }
+  ]
+}

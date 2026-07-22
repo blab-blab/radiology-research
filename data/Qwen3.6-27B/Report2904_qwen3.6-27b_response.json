@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute findings') omits clinically significant chronic/stable abnormalities noted in the Findings, specifically 'borderline heart size', 'aortic ectasia/tortuosity', and 'healed left rib fractures'. While these are not acute, they are actionable or relevant for clinical context (e.g., cardiovascular risk assessment, trauma history) and should be summarized in the Impression rather than ignored.",
+      "evidence": "Findings: 'borderline heart size and aortic ectasia/tortuosity... Healed left rib fractures'. Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed positive findings in the body (cardiomegaly, aortic ectasia) and the blanket negative summary in the Impression. While 'No acute findings' is technically true regarding acute pathology, it creates a disconnect by implying a completely normal study when chronic abnormalities are present.",
+      "evidence": "Findings describe specific structural abnormalities; Impression states only 'No acute findings' without acknowledging the presence of these stable conditions."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or context for the identified abnormalities. For 'borderline heart size' and 'aortic ectasia', clinical correlation or comparison with prior studies (if not already implied by 'stable') is standard. More importantly, omitting these findings from the Impression entirely prevents the clinician from seeing them at a glance, which is a failure of actionability in terms of information delivery.",
+      "evidence": "Impression: 'No acute findings' (fails to highlight or suggest follow-up/correlation for borderline cardiomegaly and aortic ectasia)"
+    }
+  ]
+}

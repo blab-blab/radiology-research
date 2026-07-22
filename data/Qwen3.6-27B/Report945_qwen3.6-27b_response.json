@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe two distinct abnormalities: 'consolidation' in the left upper lobe and an 'anterior segment opacity'. The Impression addresses the consolidation but fails to explicitly account for the second finding (anterior segment opacity), instead labeling it vaguely as 'focal atelectasis' without clear linkage to the specific location mentioned in the findings. This creates a disconnect where one of the two positive findings is not clearly mapped.",
+      "evidence": "Findings: 'consolidation has developed in the left upper lobe. Also, anterior segment opacity is present.' Impression: 'Developing left upper lobe consolidation and focal atelectasis...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies acute pathology ('developing consolidation', 'pneumonitis') but provides no recommendation for clinical correlation, follow-up imaging, or treatment discussion. For an acute infectious/inflammatory process, stating the diagnosis is insufficient; standard practice requires suggesting clinical correlation or follow-up to ensure resolution.",
+      "evidence": "Impression: 'Developing left upper lobe consolidation and focal atelectasis, consistent with pneumonitis.' (No next steps provided)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'consistent with pneumonitis' implies a level of diagnostic certainty that may be overstated based on imaging alone, especially without clinical context. While 'pneumonitis' is a reasonable differential for consolidation, the report presents it as a definitive conclusion rather than a likely etiology requiring clinical correlation.",
+      "evidence": "Impression: '...consistent with pneumonitis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The term 'focal atelectasis' in the impression is ambiguous regarding which finding it refers to. It is unclear if this refers to the 'anterior segment opacity' or a component of the LUL consolidation. This lack of specificity could lead to confusion about whether there are two separate issues or one complex issue.",
+      "evidence": "Impression: '...and focal atelectasis...'"
+    }
+  ]
+}

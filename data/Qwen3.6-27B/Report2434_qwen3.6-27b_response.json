@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute disease') is a broad summary that technically subsumes the negative findings but omits explicit mention of the positive finding 'biapical scarring'. While biapical scarring is often chronic and benign, it is a distinct radiological finding. A score of 4 requires every clinically significant finding to be reflected; here, the specific abnormality is buried under a general negative conclusion rather than being stated (e.g., 'Biapical scarring, likely chronic. No acute cardiopulmonary disease'). This fits the description for a 3: 'All clinically significant findings are captured [in the sense that no acute pathology is missed], but phrasing is slightly less precise... ordering buries a relevant point.'",
+      "evidence": "Findings: 'There is biapical scarring.' Impression: 'No acute disease.'"
+    }
+  ]
+}

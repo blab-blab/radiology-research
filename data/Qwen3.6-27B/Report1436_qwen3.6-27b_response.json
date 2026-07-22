@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of aortic calcifications and mild degenerative spinal changes. While these are often incidental, the prompt notes that 'Every clinically significant finding... is reflected'. More importantly, the Impression fails to explicitly state the absence of acute pathology (consolidation, effusion, pneumothorax) which was clearly ruled out in the Findings. The phrase 'without acute pulmonary disease' from the calibration example is missing here, leaving the reader to infer stability from the specific positive findings only.",
+      "evidence": "Findings: 'There are calcifications of the aortic... There are mild degenerative changes of the spine.' Impression does not mention these."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence in the Impression is grammatically broken and ambiguous. 'chest would be useful for further evaluation' is missing a noun (likely 'CT chest'). This creates confusion about what modality is being recommended.",
+      "evidence": "'These may be explained by overlapping structures, chest would be useful for further evaluation.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague due to the missing noun ('chest' instead of 'CT chest'). While a follow-up is warranted for an indeterminate nodule/haziness, the lack of specificity (modality) reduces actionability. It falls into the category of generic/non-specific where specificity was achievable.",
+      "evidence": "'chest would be useful for further evaluation'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings describe a '1.7 cm nodular density... not identified on the lateral view' and suggest it 'may represent a vessel on end'. The Impression labels this a 'questionable right middle lobe pulmonary nodule'. While 'questionable' is an appropriate hedge for an indeterminate finding, the shift from 'medial right lung base' (Findings) to 'right middle lobe' (Impression) introduces slight anatomical uncertainty without clear justification in the text, though this is minor.",
+      "evidence": "Findings: 'medial right lung base'; Impression: 'right middle lobe'"
+    }
+  ]
+}

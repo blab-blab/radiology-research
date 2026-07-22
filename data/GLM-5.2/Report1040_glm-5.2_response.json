@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains 'nan' (not a number/missing data), meaning there is no supporting documentation for the observations listed in the Impression. The Findings and Impression cannot be meaningfully separated, and the report lacks basic structural completeness.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

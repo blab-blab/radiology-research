@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of calcified mediastinal lymph nodes, which is a clinically relevant observation that should be carried forward from the Findings.",
+      "evidence": "Findings: \"There is calcified mediastinal lymph.\" | Impression: [No mention of lymph nodes]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a minor typographical error, missing the initial 'A' in the first word.",
+      "evidence": "Findings: \"and lateral chest examination was obtained.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency regarding the pulmonary edema; Findings describes it as 'bilateral pulmonary edema' while the Impression labels it as a 'bilateral interstitial edema pattern'.",
+      "evidence": "Findings: \"improvement in bilateral pulmonary edema\" vs Impression: \"Improving bilateral interstitial edema pattern\""
+    }
+  ]
+}

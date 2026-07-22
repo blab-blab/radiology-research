@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings, specifically the prominent interstitial markings, which are noted as similar to a prior examination.",
+      "evidence": "Findings: 'There are prominent interstitial markings, including focally in right upper lobe, which are similar from prior examination.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (prominent interstitial markings) lacks any recommendation or follow-up language, which is required for actionable findings.",
+      "evidence": "Impression: '1. No acute cardiopulmonary findings.'"
+    }
+  ]
+}

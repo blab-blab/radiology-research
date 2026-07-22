@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the possibility that the opacity may represent atelectasis or early infiltrate.",
+      "evidence": "Findings: 'There is opacity left lung base may represent atelectasis or early infiltrate.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise, though it remains understandable.",
+      "evidence": "Impression: 'opacity left lung base'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or next steps for an uncertain finding (opacity possibly representing atelectasis or early infiltrate), which is a significant omission.",
+      "evidence": "Impression: 'opacity left lung base'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('opacity left lung base') for a finding that is uncertain (may represent atelectasis or early infiltrate), which could lead to overconfidence in the diagnosis.",
+      "evidence": "Findings: 'There is opacity left lung base may represent atelectasis or early infiltrate.'"
+    }
+  ]
+}

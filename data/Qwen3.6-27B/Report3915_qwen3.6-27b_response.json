@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, it fails to mention the presence of the chest catheter (a device that requires verification of position) and the pulmonary vascular congestion/interstitial changes (which indicate chronic or acute-on-chronic cardiopulmonary status). While 'Stable cardiomegaly' covers the heart size, ignoring the lines/tubes and lung parenchymal status is a meaningful omission for clinical management.",
+      "evidence": "Findings: 'There is a in the left chest with catheter tip terminating in the superior... minimal pulmonary vascular congestion... stable mild interstitial lung changes'. Impression: 'Stable cardiomegaly. No acute infiltrate or effusion.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and missing words that render the sentence unintelligible. The phrase 'There is a in the left chest' is missing the noun (likely 'line', 'catheter', or 'tube'), and 'terminating in the superior' is missing the anatomical structure (likely 'SVC'). This makes the report ambiguous and potentially unsafe.",
+      "evidence": "Findings: 'There is a in the left chest with catheter tip terminating in the superior.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, there is a notable disconnect between the detailed description of pulmonary vascular congestion and interstitial changes in the Findings and the simplified 'No acute infiltrate' in the Impression. The Impression implies a clear lung field regarding acute pathology, whereas the Findings describe congestion and chronic changes that are clinically relevant to the patient's status (e.g., heart failure management).",
+      "evidence": "Findings: 'minimal pulmonary vascular congestion... stable mild interstitial lung changes'. Impression: 'No acute infiltrate or effusion.'"
+    }
+  ]
+}

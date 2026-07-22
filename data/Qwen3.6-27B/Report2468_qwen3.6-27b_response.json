@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report lacks the necessary structural component (Findings) to support the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression lists specific pathological findings (calcified aorta, eventration, scarring, spondylosis) but concludes with 'No acute findings.' While these may be chronic, the lack of Findings text means there is no evidence to support that these findings were actually observed or described in the image analysis. The Impression is unsupported by any preceding descriptive text.",
+      "evidence": "Findings: nan ... Impression: Stable normal heart size. Calcified aorta..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lists several chronic/incidental findings (scarring, spondylosis, eventration) but provides no guidance on whether these are new, stable compared to prior studies, or require follow-up. Without Findings text describing the extent or nature of these findings, and without explicit comparison language in the Impression beyond 'Stable' for heart size, the clinical utility is severely compromised.",
+      "evidence": "Scarring in the pulmonary apices... No acute findings."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report asserts specific diagnoses (Eventration right diaphragm, Scarring) with high certainty despite having no descriptive Findings to justify these conclusions. This represents false certainty as there is no evidentiary basis provided in the text.",
+      "evidence": "Findings: nan ... Impression: Eventration right diaphragm."
+    }
+  ]
+}

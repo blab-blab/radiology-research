@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings section. Specifically, it fails to mention the calcified granuloma (a benign but distinct finding), atherosclerotic changes of the aorta (relevant cardiovascular risk marker), and the presence of a stimulator (important for patient safety/identification). While 'No acute pulmonary disease' covers the lung parenchyma generally, omitting the specific incidental findings reduces the report's completeness.",
+      "evidence": "Findings: 'calcified granuloma on left', 'atherosclerotic changes of the aorta', 'A stimulator is seen'. Impression: 'No acute pulmonary disease. Multiple thoracic deformities due to osteoporosis.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression attributes the thoracic deformities specifically to 'osteoporosis', whereas the Findings only describe 'increased kyphosis... and multiple deformities' without explicitly diagnosing osteoporosis. While this is a reasonable clinical inference, it is a slight inconsistency in that the Impression adds a specific etiology not explicitly stated in the descriptive Findings.",
+      "evidence": "Findings: 'increased kyphosis of the thoracic spine and there are multiple deformities'. Impression: 'Multiple thoracic deformities due to osteoporosis.'"
+    }
+  ]
+}

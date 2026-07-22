@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, which are not provided. The report lacks a clear Findings section, making it impossible to assess whether all clinically important findings are addressed.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, making it difficult to interpret the exact nature of the findings.",
+      "evidence": "Comparison, right pleural opacity along the lower chest wall compatible with thickening and/or some loculated effusion, accompanied with some adjacent atelectasis / airspace disease within the right lung base."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The report contains inconsistent descriptions of findings, such as the round opacity being described as both a possible discoid atelectasis and fluid, which may confuse interpretation.",
+      "evidence": "Round opacity seen projecting adjacent to right hilum on PA view is on lateral view to represent some discoid atelectasis or fluid associated with the upper aspect of the fissure."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or next step provided for any abnormal or uncertain findings, which is inappropriate for a report with potential clinically significant findings.",
+      "evidence": "Stable mediastinal contour."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses vague language such as 'compatible with' and 'some loculated effusion' without clear hedging, which may imply false certainty about uncertain findings.",
+      "evidence": "Comparison, right pleural opacity along the lower chest wall compatible with thickening and/or some loculated effusion, accompanied with some adjacent atelectasis / airspace disease within the right lung base."
+    }
+  ]
+}

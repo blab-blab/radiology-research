@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the 'questionable small right midlung nodule' mentioned in the Findings. While routine negatives can be condensed, an indeterminate pulmonary nodule is a clinically significant finding that requires specific attention or follow-up recommendation, not omission.",
+      "evidence": "Findings: 'Questionable small right midlung nodule.' Impression: [Does not mention the nodule]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'thorax for further characterization' is grammatically incomplete and ambiguous. It lacks a verb (e.g., 'CT of the thorax') and does not specify what modality or action is being recommended, making it unclear to the clinician.",
+      "evidence": "Impression: '...thorax for further characterization.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the main finding (hilar mass) is consistent, the Impression fails to reflect the full scope of the Findings by ignoring the second positive finding (the nodule), creating a disconnect between the detailed observations and the summary.",
+      "evidence": "Findings lists two potential abnormalities; Impression only addresses one."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague and syntactically broken ('thorax for further characterization'). It does not specify the appropriate next step (e.g., 'CT chest with contrast' or 'PET/CT') for a suspected hilar mass, nor does it provide any guidance for the indeterminate nodule. This fails to provide clinically actionable next steps.",
+      "evidence": "Impression: 'thorax for further characterization.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'Suspected' and 'suggestive of' in the Impression appropriately mirrors the uncertainty expressed in the Findings ('suggestive of', 'Questionable'). No penalty applied here as the hedging is calibrated correctly for the findings provided.",
+      "evidence": "Findings: 'suggestive of hilar mass'; Impression: 'Suspected left hilar mass'"
+    }
+  ]
+}

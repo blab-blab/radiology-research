@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (right-sided pneumothorax) and fails to clearly distinguish between findings and impression, making it difficult to assess the full clinical context.",
+      "evidence": "Right-sided pneumothorax noted measuring approximately 1.8 cm from the right apex."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and repetitive, with unclear phrasing such as 'opacity right midlung, question fluid level, incompletely evaluated, no recent for comparison' which lacks precision and clarity.",
+      "evidence": "opacity right midlung, question fluid level, incompletely evaluated, no recent for comparison"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not clearly align with the Findings, particularly regarding the right-sided pneumothorax, which is mentioned in Findings but not clearly addressed in the Impression.",
+      "evidence": "Right-sided pneumothorax noted measuring approximately 1.8 cm from the right apex."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (right-sided pneumothorax) is not accompanied by any recommendation or follow-up, which is clinically inappropriate.",
+      "evidence": "Right-sided pneumothorax noted measuring approximately 1.8 cm from the right apex."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'question fluid level, incompletely evaluated' introduces unnecessary hedging without clear clinical justification, which could mislead interpretation.",
+      "evidence": "opacity right midlung, question fluid level, incompletely evaluated, no recent for comparison"
+    }
+  ]
+}

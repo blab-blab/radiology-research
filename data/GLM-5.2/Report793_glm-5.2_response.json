@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The sclerotic density projecting over the inferior right glenoid is mentioned in the Findings as being unchanged but is not reflected in the Impression at all.",
+      "evidence": "Oval sclerotic density projecting over the inferior right glenoid may represent synovial osteochondromatosis or cortical. This is unchanged 31 17."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain a truncated word and a non-standard date reference, making the text slightly ambiguous.",
+      "evidence": "synovial osteochondromatosis or cortical. This is unchanged 31 17."
+    }
+  ]
+}

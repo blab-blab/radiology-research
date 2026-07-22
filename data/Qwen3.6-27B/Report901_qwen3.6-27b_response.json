@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several stable but notable findings mentioned in the Findings section, specifically the sternotomy with fracture and degenerative spine changes. While 'stable cardiomegaly' is captured, the phrase 'without acute cardio pulmonary process' fails to acknowledge the presence of the sternal fracture or spinal degeneration, which are distinct structural findings rather than just negative lung parenchyma results. A score of 2 is assigned because while the main clinical concern (acute cardiopulmonary disease) is addressed, secondary clinically relevant details (sternal fracture status) are omitted from the summary.",
+      "evidence": "Findings: 'Stable sternotomy with fracture of the superior-most sternotomy... Degenerative endplate changes of the spine.' Impression: '1. Stable cardiomegaly without acute cardio pulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency regarding the scope of the negative findings. The Findings explicitly state 'no evidence of focal airspace disease, pleural effusion, or pneumothorax' (pulmonary/pleural negatives) and note stable cardiac size. The Impression summarizes this as 'without acute cardio pulmonary process'. While clinically acceptable as a broad summary, it slightly conflates the specific negative pulmonary findings with the cardiac status in a way that doesn't perfectly mirror the detailed breakdown, though it does not contradict the clinical meaning.",
+      "evidence": "Findings: 'Heart size is enlarged... lungs are normally inflated without evidence of focal airspace disease...' Impression: 'Stable cardiomegaly without acute cardio pulmonary process.'"
+    }
+  ]
+}

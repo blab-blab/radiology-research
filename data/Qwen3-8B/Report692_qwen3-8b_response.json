@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of calcified granulomas and endplate changes in the spine, which are clinically relevant and should be addressed.",
+      "evidence": "Findings: 'There are calcified granulomas. There are endplate changes in the spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend follow-up or clinical correlation for the endplate changes, which may be significant and warrant further evaluation.",
+      "evidence": "Impression: 'Clear lungs. No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

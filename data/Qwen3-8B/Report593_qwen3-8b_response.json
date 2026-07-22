@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, specifically the mildly enlarged heart, tortuous aorta, and aortic calcifications, which are important for clinical management.",
+      "evidence": "Findings: 'Mildly enlarged heart. Tortuous aorta. Aortic calcifications.' Impression: 'No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend follow-up or clinical correlation for findings such as a mildly enlarged heart, tortuous aorta, and aortic calcifications, which may have clinical significance.",
+      "evidence": "Impression: 'No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

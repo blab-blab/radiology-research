@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (the right upper lobe opacity) and fails to address the possibility of a non-infectious cause, such as a nodule or mass.",
+      "evidence": "Findings: 'There is a right upper lobe opacity. Cardiomediastinal silhouette is normal. Pulmonary vasculature and are normal. Osseous structures and soft tissues are normal.' Impression: 'Right upper lobe pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or further imaging for an opacity that could represent a non-infectious lesion, such as a nodule or mass, which may require additional evaluation.",
+      "evidence": "Impression: 'Right upper lobe pneumonia.'"
+    }
+  ]
+}

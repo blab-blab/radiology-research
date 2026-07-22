@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant positive finding (calcified lymph nodes suggesting prior histoplasmosis) that was specifically detailed in the Findings.",
+      "evidence": "Findings: \"There are densely calcified mediastinal and right hilar lymph which suggest prior histoplasmosis exposure.\" vs Impression: \"No acute abnormality identified.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical omission; the word 'nodes' is missing after 'lymph'.",
+      "evidence": "\"right hilar lymph which suggest\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'No acute abnormality' technically encompasses the chronic finding, the Impression does not explicitly reflect the notable chronic finding discussed in the Findings, making the alignment feel slightly incomplete rather than a direct summary.",
+      "evidence": "Findings mention \"densely calcified mediastinal and right hilar lymph\" but Impression only states \"No acute abnormality identified.\""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mid sternotomy finding entirely, which is a clinically relevant surgical change that helps establish the patient's baseline and context.",
+      "evidence": "Findings: \"Mid sternotomy again noted.\" Impression: \"1. No acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mildly low lung volumes. While this may be a chronic or expected baseline, it is a positive finding that is not explicitly accounted for in the Impression.",
+      "evidence": "Findings: \"Mildly low lung volumes.\" Impression: \"1. No acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings list positive observations (sternotomy, low lung volumes) which make the blanket statement of 'No acute cardiopulmonary abnormalities' slightly imprecise, even if the acute disease assessment is accurate.",
+      "evidence": "Findings: \"Mid sternotomy again noted. Mildly low lung volumes.\" Impression: \"1. No acute cardiopulmonary abnormalities.\""
+    }
+  ]
+}

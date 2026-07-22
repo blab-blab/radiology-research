@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the study as having 'No acute cardiopulmonary disease' but fails to explicitly mention the technical limitation noted in the Findings ('Bony overlap... could obscure a small pulmonary nodule'). While this is not an acute finding, it is a clinically relevant limitation of the exam that affects diagnostic confidence regarding nodules. Omitting it from the summary means the clinician might not realize the apices were partially obscured.",
+      "evidence": "Findings: 'Bony overlap in the lung apices could obscure a small pulmonary nodule.' Impression: 'No acute cardiopulmonary disease'"
+    }
+  ]
+}

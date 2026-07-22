@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The Findings section is empty, so it is unclear what findings were present, but the Impression does not reflect any findings that may have been present.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for findings that may have been present, even though the Impression suggests some findings (e.g., 'bronchovascular crowding without typical findings of pulmonary edema') that may require further evaluation.",
+      "evidence": "Impression: Heart size within normal limits. No focal alveolar consolidation, no definite pleural effusions seen. Bronchovascular crowding without typical findings of pulmonary edema."
+    }
+  ]
+}

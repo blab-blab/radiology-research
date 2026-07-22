@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (thoracic spondylosis) that is mentioned in the Findings.",
+      "evidence": "Findings: 'Thoracic spondylosis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A clinically relevant finding (thoracic spondylosis) is not addressed in the Impression, which lacks any recommendation or follow-up language for this finding.",
+      "evidence": "Impression: 'No acute process.'"
+    }
+  ]
+}

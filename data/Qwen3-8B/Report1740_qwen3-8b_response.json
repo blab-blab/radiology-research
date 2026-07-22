@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits key findings from the Findings section, including the chronic nature of the opacity and the absence of pleural effusion, which are clinically relevant.",
+      "evidence": "Findings: 'This appears chronic and may be due to scarring. There is no significant pleural effusion.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more precise, such as specifying 'chronic airspace opacity' rather than vague phrasing.",
+      "evidence": "Findings: 'This appears chronic and may be due to scarring.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is overly brief and lacks specificity, such as whether clinical correlation is needed or if further imaging is required.",
+      "evidence": "Impression: 'Please correlate clinically for pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may be due to scarring' introduces uncertainty that is not fully addressed in the Impression, which states a definitive diagnosis of 'airspace consolidation'.",
+      "evidence": "Findings: 'This appears chronic and may be due to scarring.'"
+    }
+  ]
+}

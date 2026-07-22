@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant musculoskeletal findings (levoscoliosis and AC joint widening) identified in the Findings. While these are not acute cardiopulmonary issues, they are distinct abnormalities that should be summarized or acknowledged to ensure the referring clinician is aware of them, rather than being completely buried under a generic 'no acute disease' statement.",
+      "evidence": "Findings: 'There is a mild levoscoliosis... widening of the right acromioclavicular joint'; Impression: '1. No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence describing the AC joint finding is grammatically incomplete and awkward, ending with a preposition without an object.",
+      "evidence": "...which may be postsurgical or posttraumatic in."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('widening of the right acromioclavicular joint which may be postsurgical or posttraumatic') but provides no recommendation for clinical correlation, comparison with prior imaging, or further evaluation. Given the uncertainty regarding etiology (surgical vs traumatic), a suggestion to correlate with history or priors is warranted.",
+      "evidence": "Findings: 'widening of the right acromioclavicular joint which may be postsurgical or posttraumatic'; Impression: [No mention of AC joint or recommendation]"
+    }
+  ]
+}

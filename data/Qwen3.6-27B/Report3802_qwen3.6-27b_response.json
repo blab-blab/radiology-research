@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the absence of acute disease but omits mention of chronic/incidental findings (tortuous aorta with calcification, degenerative spine) which are explicitly detailed in the Findings. While not strictly 'acute', these are clinically relevant observations that are often carried forward for completeness, especially when the report is otherwise brief.",
+      "evidence": "Findings: 'Tortuous aorta with atherosclerotic calcification... Degenerative spine.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence describing the left lung base density is grammatically broken and confusing, making it difficult to parse whether the density is artifactual or real. The phrasing 'with overlying or clothing there is this is thought to account for' is incoherent.",
+      "evidence": "There are multiple overlying leads at the level of the left lower chest, with overlying or clothing there is this is thought to account for mild increased density the left lung base on AP view, with correlate on lateral view."
+    }
+  ]
+}

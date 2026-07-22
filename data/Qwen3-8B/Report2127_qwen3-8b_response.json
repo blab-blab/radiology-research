@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of bilateral small pleural effusions being 'stable' and does not explicitly mention the 'intact' and 'stable position of the epicardial' which are clinically relevant post-operative findings.",
+      "evidence": "Findings: 'Changes post bilateral thoracotomy and sternotomy. Intact. Stable position of the epicardial. Mild cardiomegaly. The lungs are clear. Bilateral small pleural effusions.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation for the small pleural effusions, which may be clinically relevant in the post-operative setting.",
+      "evidence": "Impression: '1. Stable postop changes with mild cardiomegaly. 2. Small bilateral pleural effusions.'"
+    }
+  ]
+}

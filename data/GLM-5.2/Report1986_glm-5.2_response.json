@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the 8mm opacity overlying the sixth anterior rib, which is a clinically significant and actionable finding that requires follow-up or correlation.",
+      "evidence": "Findings: \"There is an approximately 8mm opacity overlying the sixth anterior rib.\" | Impression: \"No acute cardiopulmonary finding.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute cardiopulmonary findings, which broadly contradicts the presence of an 8mm opacity described in the Findings.",
+      "evidence": "Findings: \"There is an approximately 8mm opacity...\" | Impression: \"No acute cardiopulmonary finding.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An 8mm opacity overlying a rib is indeterminate and requires a specific recommendation (e.g., dedicated CT or comparison to prior imaging) to ensure a pulmonary nodule or bone lesion is not missed. The report provides no follow-up recommendation.",
+      "evidence": "Findings: \"There is an approximately 8mm opacity overlying the sixth anterior rib.\""
+    }
+  ]
+}

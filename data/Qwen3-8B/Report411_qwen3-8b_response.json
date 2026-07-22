@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of previous rotator repair and arthritic changes, which are clinically relevant historical findings that may impact clinical management.",
+      "evidence": "There is some arthritic changes of the skeletal structures and there has been previous rotator repair on the right."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation, despite the presence of a minimal opacity that may represent atelectasis or scarring, which could be clinically significant.",
+      "evidence": "Minimal left basilar opacity most representing atelectasis or chronic scarring."
+    }
+  ]
+}

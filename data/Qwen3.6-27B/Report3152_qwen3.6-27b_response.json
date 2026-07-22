@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section. Specifically, it fails to mention the 'stable scattered bilateral opacities' (distinct from the scarring mentioned later), the 'mildly tortuous thoracic aorta with atherosclerotic calcification', and 'degenerative changes of the spine'. While routine negatives are condensed appropriately, omitting chronic vascular and skeletal findings that were explicitly described in the body is a meaningful understatement of the report's completeness.",
+      "evidence": "Findings: 'Thoracic aorta is mildly tortuous... degenerative changes of the spine.' Impression: '1. No acute findings. 2. Emphysema. 3. Scattered of scarring...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the third point of the Impression is grammatically awkward and non-standard ('Scattered of scarring'). It should be 'Scattered scarring' or 'Scattered areas of scarring'. This minor error does not cause ambiguity but reduces professional polish.",
+      "evidence": "Impression: '3. Scattered of scarring, most notably in the left upper lobe.'"
+    }
+  ]
+}

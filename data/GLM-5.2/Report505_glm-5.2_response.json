@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The word 'definite' in front of pleural effusion introduces an unnecessary hedge. If a small effusion cannot be fully excluded but is not definitively present, standard phrasing like 'no large pleural effusion' or 'questionable tiny pleural effusion' is typically preferred to avoid implying clinical uncertainty about a routine negative finding.",
+      "evidence": "or definite pleural effusion"
+    }
+  ]
+}

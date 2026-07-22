@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant and actionable finding (the central venous catheter) that was explicitly described in the Findings.",
+      "evidence": "Findings: \"...central venous catheter tip overlying the high SVC.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression's summary of acute pulmonary disease is supported by the Findings, it fails to acknowledge the presence of the catheter, making the overall conclusion feel slightly disconnected from the specific positive finding.",
+      "evidence": "Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

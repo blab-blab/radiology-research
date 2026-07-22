@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces new findings (infiltrate, effusions) that were not mentioned or suggested in the Findings, and omits the stable fibrotic changes and granuloma mentioned in the Findings.",
+      "evidence": "Findings: \"Stable atelectatic/fibrotic changes... stable left-sided calcified granuloma.\" vs Impression: \"combination of atelectasis, infiltrate, effusions.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lists acute/active findings (infiltrate, effusions) but provides no specific follow-up recommendations or suggestion for clinical correlation.",
+      "evidence": "Impression: \"Obscuration of the bilateral lung bases, combination of atelectasis, infiltrate, effusions.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression states the presence of infiltrate and effusions as definitive facts, whereas the Findings only mention 'obscuration' and 'atelectatic/fibrotic changes' without characterizing the fluid or infiltrate, making the Impression falsely certain.",
+      "evidence": "Findings: \"obscuration of the bilateral lung bases\" vs Impression: \"combination of atelectasis, infiltrate, effusions.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the stable left-sided calcified granuloma and fibrotic changes noted in the Findings.",
+      "evidence": "Findings: \"Stable atelectatic/fibrotic changes... stable left-sided calcified granuloma.\""
+    }
+  ]
+}

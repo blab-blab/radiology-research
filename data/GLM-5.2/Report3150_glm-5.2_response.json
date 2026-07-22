@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces a new finding ('no infiltrates') and a specific differential exclusion (tuberculosis) that was not mentioned in the Findings. While routine negatives can be condensed, introducing a new specific clinical exclusion in the Impression that wasn't evaluated in the Findings is a disconnect.",
+      "evidence": "Impression: \"...no infiltrates that would suggest active tuberculosis.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor typographical error in the Findings section.",
+      "evidence": "\"The there are opacities...\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight wording inconsistency regarding the location of the atelectasis between the two sections.",
+      "evidence": "Findings mentions \"left lower lobe\" while Impression states \"Left base\"."
+    }
+  ]
+}

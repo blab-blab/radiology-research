@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a grammatical error and incomplete sentence structure ('tortuous' is an adjective lacking a noun), which creates ambiguity and requires the reader to infer the intended meaning (likely 'tortuous vessels/aorta'). This violates the standard for precise, unambiguous radiology phrasing.",
+      "evidence": "Maybe secondary to prominent mediastinal fat or tortuous."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'moderate cardiomegaly identified' as a definitive observation. The Impression introduces new uncertainty by stating it is 'Unclear whether this is secondary to cardiomegaly or pericardial effusion.' While clinically prudent to consider differential diagnoses, the shift from a definitive finding in the body to an uncertain etiology in the summary without explicit mention of effusion signs in the Findings section creates a minor disconnect in how the finding was characterized.",
+      "evidence": "Findings: 'moderate cardiomegaly identified' vs Impression: 'Unclear whether this is secondary to cardiomegaly or pericardial effusion.'"
+    }
+  ]
+}

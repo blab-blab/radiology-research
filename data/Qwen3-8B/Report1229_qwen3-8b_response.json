@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (hyperinflation) and fails to address the atherosclerotic changes of the aorta, which may have clinical implications.",
+      "evidence": "Findings: 'There is hyperinflation of the lungs appear to be clear. There is no pleural effusion or The heart is normal. There are atherosclerotic changes of the aorta.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'hyperinflation of the lungs appear to be clear' is grammatically incorrect and unclear, making the finding ambiguous.",
+      "evidence": "Findings: 'There is hyperinflation of the lungs appear to be clear.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute pulmonary disease' but does not explicitly address hyperinflation, which could be a sign of chronic obstructive pulmonary disease (COPD) and may be associated with acute exacerbations.",
+      "evidence": "Findings: 'There is hyperinflation of the lungs appear to be clear.' Impression: 'COPD. No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or further evaluation for the hyperinflation and atherosclerotic changes, which may require clinical correlation or monitoring.",
+      "evidence": "Impression: 'COPD. No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'COPD' in the Impression is definitive without any hedging, despite the lack of specific findings to support a definitive diagnosis of COPD, which may be premature.",
+      "evidence": "Impression: 'COPD. No acute pulmonary disease.'"
+    }
+  ]
+}

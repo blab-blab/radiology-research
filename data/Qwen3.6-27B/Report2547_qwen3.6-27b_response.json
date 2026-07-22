@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings section contains a direct logical contradiction. It states there is 'mild air space opacity' in the right lower lobe, but immediately follows with 'No airspace disease.' These statements cannot both be true simultaneously.",
+      "evidence": "\"There is mild air space opacity in that distribution. No airspace disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is confusing and redundant due to the contradiction mentioned above. The reader must guess whether 'No airspace disease' refers to other lobes or is a typo, which slows clinical interpretation.",
+      "evidence": "\"There is mild air space opacity in that distribution. No airspace disease.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'If there is no improvement consider for further evaluation' is vague and non-specific. It does not specify what type of further evaluation (e.g., CT chest, bronchoscopy) or a timeframe, which is less actionable than it could be for a persistent opacity.",
+      "evidence": "\"If there is no improvement consider for further evaluation.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression labels the finding as 'residual or recurrent pneumonia.' While 'pneumonia' is a clinical diagnosis, radiologists typically describe findings (e.g., 'airspace opacity') and suggest correlation. However, given the context of interval improvement, this is a reasonable clinical inference rather than a severe hedging error, but it slightly oversteps pure descriptive reporting without explicit clinical history provided in the text.",
+      "evidence": "\"Improved right lower lobe consolidation with mild residual or recurrent pneumonia.\""
+    }
+  ]
+}

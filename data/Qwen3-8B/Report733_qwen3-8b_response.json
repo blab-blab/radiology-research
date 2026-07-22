@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of a stable right upper lung lucency, which is explicitly mentioned in the Findings, and fails to summarize the overall stability of the mediastinal and cardiac structures.",
+      "evidence": "Findings: 'There is stable right upper lung lucency. The cardiopulmonary mediastinal silhouettes are stable.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a 'CT chest may be helpful to further characterize' is overly vague and lacks specificity, especially for a stable catheter tip position and no acute findings.",
+      "evidence": "Impression: 'CT chest may be helpful to further characterize.'"
+    }
+  ]
+}

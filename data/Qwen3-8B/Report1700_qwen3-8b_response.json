@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is absent in the report. The report lacks any Findings section, making it impossible to determine if all clinically significant findings are addressed.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for an uncertain finding (soft tissue density possibly representing a lipoma). No recommendation is made for further evaluation or correlation with clinical history.",
+      "evidence": "Impression: Heart size is normal and lungs are clear. Soft tissue density overlying the left lateral upper chest may represent the patient's lipoma."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'may represent' to describe a finding that is uncertain, which is appropriate. However, the lack of a Findings section prevents proper calibration of uncertainty across all findings.",
+      "evidence": "Impression: ...may represent the patient's lipoma."
+    }
+  ]
+}

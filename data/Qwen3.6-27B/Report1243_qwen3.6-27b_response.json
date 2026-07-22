@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of the left-sided central line mentioned in the Findings. While often incidental, noting the position/presence of indwelling devices is a standard part of a complete radiological assessment and its absence from the summary is a gap.",
+      "evidence": "Findings: 'There is left-sided central line with a lumen.' Impression: [Does not mention the line]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language in the Findings contains significant errors and non-standard phrasing that hinder clarity. 'Poly vasculature' is likely a typo for 'Pulmonary vasculature'. The phrase 'central line with a lumen' is awkward and imprecise (standard phrasing would be 'tip position' or simply 'in place').",
+      "evidence": "Findings: 'Poly vasculature is within normal limits. There is left-sided central line with a lumen.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in the description of the effusions. The Findings describe 'Bibasilar opacity, left greater than right', implying bilateral involvement but emphasizing the left. The Impression states 'Left pleural effusion... right effusion is also present.' While not a direct contradiction, the shift from describing opacities (which could be atelectasis or consolidation) to definitively labeling them as effusions in the impression without explicit confirmation of fluid levels in the findings creates a slight disconnect in descriptive precision.",
+      "evidence": "Findings: 'Bibasilar opacity... Impression: 'Left pleural effusion... right effusion is also present.'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No focal air is prominent consolidation' is non-standard and confusingly worded, likely a typographical error or dictation artifact attempting to state 'No focal airspace consolidation'.",
+      "evidence": "No focal air is prominent consolidation."
+    }
+  ]
+}

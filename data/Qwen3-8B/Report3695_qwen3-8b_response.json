@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'cardiac silhouette size at the upper limits of normal' being a borderline or abnormal finding, which is clinically relevant and should be reflected in the summary.",
+      "evidence": "Findings: 'The cardiac silhouette size is at the upper limits of normal.' Impression: 'Heart size at the upper limits of normal.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for a finding that is at the upper limits of normal, which may be clinically significant depending on context.",
+      "evidence": "Impression: 'Mild central vascular prominence, congestion. Heart size at the upper limits of normal.'"
+    }
+  ]
+}

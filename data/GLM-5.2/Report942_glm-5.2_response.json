@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the one positive finding mentioned in the Findings. While routine negatives are correctly condensed, clinically significant observations should be carried forward into the Impression.",
+      "evidence": "Findings: \"Vascular calcification is noted.\" vs Impression: \"1. No evidence of active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no evidence of active disease, which is acceptable phrasing for clear lungs, but it completely ignores the presence of the vascular calcification, making the overall summary slightly disconnected from the Findings.",
+      "evidence": "Findings mention \"Vascular calcification is noted\" but the Impression only states \"No evidence of active disease.\""
+    }
+  ]
+}

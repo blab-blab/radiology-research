@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings mentioned in the Findings, specifically the central vascular congestion, bilateral pleural effusions, and mildly low lung volumes.",
+      "evidence": "Findings: \"Central vascular congestion. Mildly low lung volumes bilaterally. Bibasilar and left perihilar airspace opacities. bilateral pleural effusions.\" vs Impression: \"1. Bilateral airspace disease. 2. Stable enlarged heart and prominent mediastinal contours.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies acute cardiopulmonary findings (central vascular congestion, pleural effusions, and airspace opacities) but provides no recommendation for clinical correlation or follow-up imaging, which is warranted given the acute nature of the findings.",
+      "evidence": "Impression: \"1. Bilateral airspace disease. 2. Stable enlarged heart and prominent mediastinal contours.\""
+    }
+  ]
+}

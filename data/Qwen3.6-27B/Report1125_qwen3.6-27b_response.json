@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, 'Borderline enlarged heart' (cardiomegaly) and 'Aortic calcifications' are not mentioned in the summary. While routine negatives can be condensed, positive structural findings like cardiomegaly should be included in the impression for clinical awareness.",
+      "evidence": "Findings: 'Borderline enlarged heart... Aortic calcifications.' Impression: '1. Pulmonary vascular congestion. 2. Emphysema. 3. Bibasilar streaky airspace opacities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the description of the lung opacities. The Findings describe them as 'Bilateral streaky opacities' (often implying atelectasis or interstitial changes), while the Impression labels them 'Bibasilar streaky airspace opacities'. While likely referring to the same finding, adding 'airspace' in the impression when it was not explicitly stated in the findings (which distinguished them from 'focal airspace disease') introduces a slight inconsistency in terminology and potential interpretation.",
+      "evidence": "Findings: 'Bilateral streaky opacities... No focal airspace disease.' Impression: '3. Bibasilar streaky airspace opacities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Pulmonary vascular congestion' and 'streaky opacities' which may represent acute decompensation (e.g., heart failure) or infection. However, the Impression provides no recommendation for clinical correlation, comparison with prior studies, or follow-up imaging. Given the potential acuity of pulmonary edema/congestion, a statement such as 'Clinical correlation recommended' or 'Compare with prior exams' is standard and expected to guide management.",
+      "evidence": "Impression: '1. Pulmonary vascular congestion... 3. Bibasilar streaky airspace opacities.' (No follow-up or correlation advice provided)."
+    }
+  ]
+}

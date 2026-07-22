@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary descriptive detail in the Findings section to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a severe grammatical error and incomplete sentence structure, rendering it ambiguous and unprofessional. The phrase 'in the setting of.' ends abruptly without specifying the clinical context.",
+      "evidence": "most consistent with atypical infectious process in the setting of."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a fundamental disconnect between the empty Findings section and the specific pathological conclusions in the Impression. The Impression claims findings that are not described or supported by any text in the Findings section.",
+      "evidence": "Findings: nan ... Impression: 1. interstitial airspace opacities..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant abnormality ('interstitial airspace opacities') but provides no recommendation for next steps (e.g., clinical correlation, follow-up imaging) due to the incomplete nature of the text.",
+      "evidence": "1. interstitial airspace opacities... [no further instruction]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language is contradictory and unclear. It uses 'most consistent with' (suggesting high confidence) but fails to complete the clinical context ('in the setting of'), leaving the level of uncertainty undefined.",
+      "evidence": "most consistent with atypical infectious process in the setting of."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the right middle lobe calcified granuloma) and fails to address the 'in the interval' statement, which may imply a comparison with prior studies.",
+      "evidence": "Findings: 'The heart and lungs have in the interval. Both lungs are clear and expanded. Right middle lobe calcified granuloma is unchanged. Heart and mediastinum unchanged. No change hiatus hernia.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'have in the interval' is unclear and lacks standard radiology phrasing, making the report ambiguous.",
+      "evidence": "Findings: 'The heart and lungs have in the interval.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'No change hiatus hernia' is awkwardly phrased and may imply a comparison with prior studies, but the Impression does not reflect this or address the interval change.",
+      "evidence": "Findings: 'No change hiatus hernia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression 'No active disease' lacks any recommendation for follow-up, despite the mention of a calcified granuloma and interval comparison, which may require clinical correlation.",
+      "evidence": "Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('No active disease') without hedging, despite the presence of a calcified granuloma and interval comparison, which may imply uncertainty.",
+      "evidence": "Impression: 'No active disease.'"
+    }
+  ]
+}

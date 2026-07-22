@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant grammatical errors and sentence fragments that impede readability. Specifically, the phrase 'from.' at the end of sentences is incomplete, missing the date or reference to the prior study. Additionally, there are spacing and punctuation errors ('opacity (4.3 x 2.8 ) a large left upper lobe') that make the description ambiguous.",
+      "evidence": "reflecting a superimposed aspergilloma-as more readily demonstrated on the previous CT chest study from."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The measurement of the opacity is incomplete and syntactically broken, lacking units (cm vs mm) and proper prepositional structure, making it difficult to parse quickly.",
+      "evidence": "Stable prominent ovoid opacity (4.3 x 2.8 ) a large left upper lobe"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the lesion as 'reflecting a superimposed aspergilloma' (indicative of a definitive interpretation), whereas the Impression hedges this to 'suspected... aspergilloma'. While not a direct contradiction, the shift from definitive description in findings to suspicion in impression creates minor inconsistency in diagnostic confidence.",
+      "evidence": "Findings: 'reflecting a superimposed aspergilloma' vs Impression: 'Stable suspected superimposed left upper lobe aspergilloma'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'suspected' in the impression for a finding described as 'reflecting' an aspergilloma in the findings is slightly inconsistent. If the radiologist believes it reflects an aspergilloma, 'stable appearance consistent with aspergilloma' would be more precise than 'suspected', which implies lower certainty than the findings suggest.",
+      "evidence": "Impression: 'Stable suspected superimposed left upper lobe aspergilloma'"
+    }
+  ]
+}

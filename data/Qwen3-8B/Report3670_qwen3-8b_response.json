@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mild biapical pleural thickening, which may be significant depending on context.",
+      "evidence": "Findings: 'There is mild biapical pleural thickening which is smooth.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend follow-up for a potentially significant finding (pleural thickening), despite the absence of any indication that it is incidental or non-actionable.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

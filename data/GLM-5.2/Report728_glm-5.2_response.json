@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical errors and fragmented sentences are present in the Findings, including a duplicated phrase and a truncated sentence in the Impression.",
+      "evidence": "Heart and pulmonary are normal. are normal. ... CT may be of further."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for CT is truncated and lacks specificity regarding the exact protocol or urgency, though recommending CT for a new 2cm noncalcified nodule is clinically appropriate.",
+      "evidence": "CT may be of further."
+    }
+  ]
+}

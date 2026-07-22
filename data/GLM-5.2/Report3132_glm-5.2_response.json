@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains obvious typographical errors/omissions that make the text slightly ambiguous, though the intended meaning is recoverable.",
+      "evidence": "The and soft tissue appear normal. The aortic is on the left."
+    }
+  ]
+}

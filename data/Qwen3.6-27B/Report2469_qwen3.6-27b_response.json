@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'mild opacification over both' is grammatically incomplete and slightly ambiguous. It likely refers to bilateral breast shadows or soft tissue attenuation, but the lack of a noun (e.g., 'over both hemithoraces') makes it less precise than standard radiology phrasing.",
+      "evidence": "There is mild opacification over both, secondary to soft tissue attenuation."
+    }
+  ]
+}

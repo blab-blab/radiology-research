@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'mildly increased streaky airspace disease in the right lung base' and instead uses 'atelectasis versus infiltrate' which is not a finding but a differential diagnosis. This creates ambiguity and fails to clearly reflect the finding from the Findings section.",
+      "evidence": "Findings: 'Compared with the prior study, there is mildly increased streaky airspace disease in the right lung base.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for a mildly increased airspace disease, which may represent a subtle but potentially significant finding that warrants further evaluation.",
+      "evidence": "Impression: 'Chronic asymmetric elevation of the right hemidiaphragm with mildly increased right basilar airspace disease, atelectasis versus infiltrate.'"
+    }
+  ]
+}

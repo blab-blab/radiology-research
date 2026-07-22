@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding (scoliosis and degenerative spine changes) that was explicitly documented in the Findings.",
+      "evidence": "Findings: \"Scoliosis and degenerative changes are present in the spine.\" vs Impression: \"1. No evidence of active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no active disease, which is slightly inconsistent with the Findings noting degenerative changes (an active, ongoing process, though chronic). The overall clinical takeaway is still recoverable, but the phrasing is a minor mismatch.",
+      "evidence": "Findings: \"degenerative changes are present\" vs Impression: \"No evidence of active disease\""
+    }
+  ]
+}

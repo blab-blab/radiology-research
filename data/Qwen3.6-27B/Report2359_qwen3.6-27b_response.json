@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding regarding the right acromioclavicular joint. While potentially incidental, it was explicitly described in the Findings ('mildly widened'), and its exclusion from the summary means not all raised points are addressed.",
+      "evidence": "Findings: 'The right acromioclavicular joint is mildly widened...' Impression: [Does not mention AC joint]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and incoherent phrasing that renders the text confusing and unprofessional. The sentence regarding the AC joint is syntactically broken and semantically nonsensical.",
+      "evidence": "'This is - and may be due to left osteoarthritis or a remote right mild.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the description of the pleural finding. The Findings state 'no retrocardiac pleural fluid collection is seen on the lateral view' (suggesting absence or ambiguity), while the Impression lists 'Left-sided small pleural effusion versus extrapleural fat'. While not a direct contradiction, the Findings lean towards exclusion of fluid on lateral view, whereas the Impression presents it as a primary differential without acknowledging the negative lateral view evidence more clearly.",
+      "evidence": "Findings: 'no retrocardiac pleural fluid collection is seen on the lateral view.' Impression: 'Left-sided small pleural effusion...'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedging in the Findings regarding the AC joint is poorly constructed ('remote right mild'), making it impossible to assess if the uncertainty was calibrated correctly. However, for the main findings (effusion vs fat), the Impression appropriately uses 'versus' to indicate differential diagnosis.",
+      "evidence": "'This is - and may be due to left osteoarthritis or a remote right mild.'"
+    }
+  ]
+}

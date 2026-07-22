@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is the 'very mild S-shaped curvature of the thoracic spine'. This finding is not reflected in the Impression, despite being a notable anatomical variation that may have clinical relevance, especially in the context of spinal deformity or associated symptoms.",
+      "evidence": "Findings: ... Very mild S-shaped curvature of the thoracic spine. ... Impression: ... No displaced, acute fractures are identified."
+    }
+  ]
+}

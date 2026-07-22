@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of multiple calcified granulomas, which may be significant depending on the clinical context (e.g., TB, sarcoidosis, or other granulomatous diseases).",
+      "evidence": "Findings: 'Multiple calcified granulomas identified bilaterally.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend further evaluation for the calcified granulomas, which may require clinical correlation, especially if the patient has a history suggestive of granulomatous disease.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

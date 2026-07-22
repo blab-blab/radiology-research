@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Left-sided rib deformities consistent with old fractures' and 'Mild degenerative changes'. While these are likely chronic/incidental, omitting them entirely from the summary when they are explicitly listed in the findings creates a gap between the detailed report and the summary. A score of 3 is assigned because the primary acute/uncertain finding (vertebral wedge) is captured, but secondary findings present in the text are not acknowledged or dismissed in the impression.",
+      "evidence": "Findings: 'Left-sided rib deformities consistent with old fractures. Mild degenerative changes...' Impression: Does not mention ribs or degenerative changes."
+    }
+  ]
+}

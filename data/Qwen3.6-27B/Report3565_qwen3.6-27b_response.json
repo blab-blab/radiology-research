@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'complete opacification' without volume loss, while the Impression labels it 'consolidation'. While often used interchangeably in casual speech, 'opacification' is a broader term that includes atelectasis. The absence of volume loss makes consolidation more likely than atelectasis, but the report does not explicitly bridge this logical step in the impression, creating a slight descriptive gap between the raw observation and the diagnostic label.",
+      "evidence": "Findings: 'complete opacification... no significant associated volume loss' vs Impression: 'Stable right middle lobe consolidation'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a stable but persistent complete opacification of the right middle lobe. While labeled as pneumonia, persistent RML opacity can also represent obstruction (e.g., mucus plug, foreign body, or malignancy) especially if it has been present for some time ('redemonstration'). The impression provides no recommendation for clinical correlation, follow-up imaging to ensure resolution, or consideration of alternative etiologies like bronchial obstruction. For a persistent abnormality, 'no recommendation' is insufficient.",
+      "evidence": "Impression: '1. Stable right middle lobe consolidation, most consistent with pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'most consistent with pneumonia' implies a differential diagnosis was considered but is not stated. Given that the finding is 'stable' and 'redemonstrated', there is inherent uncertainty regarding whether this is chronic scarring, unresolved infection, or obstructive pathology. The language is slightly over-confident in assigning a specific etiology (pneumonia) without acknowledging the ambiguity of a stable, complete opacification.",
+      "evidence": "Impression: 'most consistent with pneumonia'"
+    }
+  ]
+}

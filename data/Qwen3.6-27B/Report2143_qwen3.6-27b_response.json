@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report lacks the standard structure where Findings detail observations and Impression summarizes them.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic conclusions (emphysema, granulomatous disease) that are not supported by any text in the Findings section. There is a complete disconnect between the empty Findings and the detailed Impression.",
+      "evidence": "Findings: nan ... Impression: Lungs are hyperinflated suggesting underlying emphysema..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'scattered small calcified nodules compatible with old granulomatous disease' and 'hyperinflated lungs'. While these may be chronic/stable, the absence of Findings prevents assessment of stability or comparison to prior studies. Without Findings, it is unclear if follow-up is needed for the hyperinflation or if the nodules are truly incidental. The lack of context makes appropriate actionability impossible to determine.",
+      "evidence": "Couple scattered small calcified nodules compatible with old granulomatous disease."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('suggesting underlying emphysema', 'compatible with') in the Impression without any supporting descriptive evidence in the Findings section to justify this level of certainty or characterization.",
+      "evidence": "Lungs are hyperinflated suggesting underlying emphysema."
+    }
+  ]
+}

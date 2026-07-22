@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'seen on the lateral film' is unnecessarily wordy and adds no clinically relevant information.",
+      "evidence": "'Minimal subsegmental atelectasis in the left base, seen on the lateral film'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A stable granuloma is described without any recommendation for follow-up or clinical correlation, which is inappropriate for a finding that may require monitoring.",
+      "evidence": "'Stable left lower lobe 5 mm granuloma adjacent to the heart'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report lacks a Findings section, making it impossible to assess whether all clinically significant findings are included in the Impression.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains 'nan' (not a number/missing data), meaning there is no separate Findings section to support the Impression. The report fails to distinguish Findings from the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An uncertain finding suspicious for pneumonia lacks a specific recommendation for clinical correlation or follow-up imaging to ensure resolution.",
+      "evidence": "This may represent focal right lower lobe pneumonia given history."
+    }
+  ]
+}

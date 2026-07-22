@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits multiple clinically significant findings detailed in the Findings, including hyperexpanded lungs, degenerative spine changes, and the expansile right clavicular lesion.",
+      "evidence": "Findings: \"Lungs are overall hyperexpanded... degenerative changes within the spine. There are expansile changes within the right clavicle...\" vs Impression: \"Clear lungs.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'Clear lungs', which ignores the documented obstructive physiology (hyperexpansion) and the underlying malignancy, making the overall clinical takeaway misleading despite the lungs being clear of focal airspace disease.",
+      "evidence": "Findings: \"Lungs are overall hyperexpanded with flattening of the diaphragms.\" vs Impression: \"Clear lungs.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding of an expansile clavicular lesion consistent with multiple myeloma is presented without any recommendation for clinical correlation or further evaluation.",
+      "evidence": "Findings: \"There are expansile changes within the right clavicle... consistent with changes of multiple myeloma.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrasing 'consistent with changes of multiple myeloma' is slightly imprecise; stating 'consistent with multiple myeloma' or 'in keeping with the patient's known multiple myeloma' (if applicable) would be more standard.",
+      "evidence": "Findings: \"Findings are consistent with changes of multiple myeloma.\""
+    }
+  ]
+}

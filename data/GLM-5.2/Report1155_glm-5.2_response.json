@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a specific negative finding for tuberculosis that is not mentioned anywhere in the Findings.",
+      "evidence": "Impression: \"No radiographic evidence of tuberculosis.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses false certainty by stating there is 'no radiographic evidence of tuberculosis' based only on 'clear lungs'. A normal chest radiograph cannot entirely exclude tuberculosis (e.g., early or endobronchial TB), so this conclusion is an overstatement.",
+      "evidence": "Findings: \"The lungs are clear.\" Impression: \"No radiographic evidence of tuberculosis.\""
+    }
+  ]
+}

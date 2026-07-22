@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely fails to summarize the clinically significant findings identified in the Findings section (cardiomegaly, vascular congestion). It relies on a vague pointer ('see above') rather than providing a standalone summary of the pathology.",
+      "evidence": "Findings: 'Moderate cardiomegaly... Mild central vascular congestion.' Impression: 'No acute findings, see above.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings describe moderate cardiomegaly and vascular congestion (signs of potential heart failure or volume overload), while the Impression states 'No acute findings.' This creates confusion regarding whether the patient has an acute cardiac issue.",
+      "evidence": "Findings: 'Moderate cardiomegaly... Mild central vascular congestion.' Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies signs of potential heart failure (cardiomegaly, vascular congestion) but provides no clinical correlation or recommendation for follow-up. The phrase 'see above' is not an actionable next step.",
+      "evidence": "Impression: 'No acute findings, see above.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive negative language ('No acute findings') despite the presence of ambiguous or potentially significant findings (vascular congestion) that require clinical context to determine acuity. This represents false certainty.",
+      "evidence": "Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'see above' is poor radiology practice as it forces the clinician to re-read the entire report to determine the conclusion, reducing clarity and efficiency.",
+      "evidence": "Impression: 'No acute findings, see above.'"
+    }
+  ]
+}

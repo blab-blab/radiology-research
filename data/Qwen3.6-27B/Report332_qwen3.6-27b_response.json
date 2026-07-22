@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Contains a typo ('are are') and slightly wordy phrasing in the Findings section.",
+      "evidence": "There are are streaky retrocardiac left lower lobe opacities"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a finding that 'could represent pneumonia' but fails to provide any recommendation for clinical correlation, follow-up imaging, or comparison with prior studies. For an equivocal finding suggestive of infection, standard practice dictates suggesting clinical correlation or short-interval follow-up to confirm resolution or progression.",
+      "evidence": "Impression: Streaky left retrocardiac airspace opacities, in the correct clinical setting this could represent a pneumonia."
+    }
+  ]
+}

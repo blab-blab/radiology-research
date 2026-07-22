@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The right hilar calcifications are mentioned in the Findings but are not reflected or summarized in the Impression.",
+      "evidence": "Findings: \"Right hilar calcifications sequela of prior granulomatous disease.\" Impression: \"No acute cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's broad statement does not explicitly acknowledge the chronic finding detailed in the Findings, making the alignment slightly incomplete.",
+      "evidence": "Findings mention \"Right hilar calcifications\" but Impression only states \"No acute cardiopulmonary process.\""
+    }
+  ]
+}

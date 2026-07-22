@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, such as atherosclerotic vascular disease and degenerative changes in the thoracic spine, which are important for the patient's overall clinical picture.",
+      "evidence": "Findings: 'Atherosclerotic vascular disease. Degenerative changes in the thoracic spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and repetitive, with phrases like 'vague increased opacity' and 'may represent resolving or developing pneumonia' that lack precision and clarity.",
+      "evidence": "Findings: 'Vague increased opacity which appears to be within the left lower lobe. Question of this could be developing or resolving pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No specific recommendation is provided for the uncertain finding of possible pneumonia, despite the patient's history suggesting a need for further evaluation.",
+      "evidence": "Impression: 'This may represent resolving or developing pneumonia given the patient's history.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' is appropriate for an uncertain finding, but the phrase 'Question of this could be developing or resolving pneumonia' is unnecessarily vague and could be more precise.",
+      "evidence": "Findings: 'Question of this could be developing or resolving pneumonia.'"
+    }
+  ]
+}

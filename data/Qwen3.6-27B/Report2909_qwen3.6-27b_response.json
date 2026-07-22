@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, it fails to mention the 'Granulomatous mediastinal calcifications' (which may indicate prior granulomatous disease like TB or histoplasmosis) and the presence/position of the 'Right chest tip at SVC' (a medical device requiring confirmation of proper placement). While routine negatives are correctly condensed, these positive/incidental findings are actionable or relevant for clinical context and should be reflected in the summary.",
+      "evidence": "Findings: 'Granulomatous mediastinal calcifications. Right chest tip at SVC.' Impression: [Does not mention calcifications or catheter position]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the description of the effusion. The Findings state 'No significant effusion,' implying a small effusion might be present but is not clinically large. The Impression states 'without evidence of effusion,' which suggests a complete absence. While this does not drastically change management, it is a slight contradiction in descriptive precision.",
+      "evidence": "Findings: 'No significant effusion.' Impression: 'without evidence of effusion.'"
+    }
+  ]
+}

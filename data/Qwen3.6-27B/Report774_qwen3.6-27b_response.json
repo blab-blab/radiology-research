@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'degenerative changes in the thoracic spine'. While often incidental, it is a distinct positive finding mentioned in the Findings section that is not subsumed by 'without acute cardiopulmonary process' (which refers to heart/lungs). A score of 3 is given because the primary clinical question (acute cardiopulmonary disease) is answered, but a secondary finding is dropped.",
+      "evidence": "Findings: 'Degenerative changes in the thoracic spine.' Impression: 'Emphysema without acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight terminological inconsistency. The Findings describe the lungs as 'mildly hyperexpanded', whereas the Impression diagnoses 'Emphysema'. While hyperexpansion is a sign of emphysema, equating them directly without noting other signs (like bullae or attenuation) is a minor leap in descriptor precision, though clinically acceptable.",
+      "evidence": "Findings: 'Lungs are mildly hyperexpanded' vs Impression: 'Emphysema'"
+    }
+  ]
+}

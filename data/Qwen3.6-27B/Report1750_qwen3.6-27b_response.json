@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'cirrhotic calcification of the thoracic aorta' (atherosclerosis). While often incidental, vascular calcification is a clinically significant marker for cardiovascular risk and should ideally be acknowledged in the summary or explicitly subsumed under a broader statement like 'chronic vascular changes,' rather than being ignored entirely while other chronic findings are listed.",
+      "evidence": "Findings: 'After cirrhotic calcification of the thoracic aorta.' Impression: '1. No acute cardiopulmonary findings. 2. Chronic changes of emphysema and left basilar scarring.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'After cirrhotic calcification' is grammatically incorrect and non-standard radiology phrasing. It appears to be a typo for 'There is...' or 'Note of...'. This creates unnecessary confusion and reduces the professional quality of the report.",
+      "evidence": "Findings: 'After cirrhotic calcification of the thoracic aorta.'"
+    }
+  ]
+}

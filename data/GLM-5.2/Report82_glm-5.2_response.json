@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence regarding the left axillary surgical clips is missing a noun (e.g., 'Left axillary surgical clips are unchanged'), and the subsequent sentence is missing the word 'structures' or 'bones' after 'Visualized'.",
+      "evidence": "Left axillary surgical clips unchanged Visualized of the chest are within normal limits."
+    }
+  ]
+}

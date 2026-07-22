@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of pulmonary edema, focal consolidation, and pleural effusion, which are not reflected in the summary.",
+      "evidence": "Findings: 'There is no pulmonary edema. There is no focal consolidation. There are no of pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a normal finding, which is inappropriate for a report that is otherwise negative but could have been interpreted as normal without further clarification.",
+      "evidence": "Impression: 'No acute abnormality.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The phrase 'There are no of pleural effusion' contains a grammatical error that may confuse the reader and obscure the intended meaning.",
+      "evidence": "Findings: 'There are no of pleural effusion.'"
+    }
+  ]
+}

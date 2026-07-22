@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning no detailed observations are recorded. The Impression cannot address findings that were not documented, failing to reflect the clinical evaluation process.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states specific conclusions ('heart size is normal', 'lungs are clear') but there are no corresponding Findings to support these statements. The report lacks the necessary evidentiary basis in the text provided.",
+      "evidence": "Findings: nan ... Impression: ... heart size is normal and the lungs are clear."
+    }
+  ]
+}

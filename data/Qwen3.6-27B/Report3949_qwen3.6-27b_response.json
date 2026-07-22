@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits clinically significant findings present in the Findings section, specifically mild cardiomegaly and a dense left lower lung nodule. It reduces the entire report to 'No acute findings', failing to address chronic or stable abnormalities that require documentation.",
+      "evidence": "Findings: 'mild cardiomegaly... Dense left lower lung nodule'; Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings explicitly identify 'mild cardiomegaly' and a 'nodule', yet the Impression states 'No acute findings' without acknowledging these abnormalities, creating confusion about whether the study was normal or if abnormalities were ignored.",
+      "evidence": "Findings: 'stable cardiomediastinal silhouette with mild cardiomegaly'; Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any guidance for the identified abnormalities. While the nodule is described as likely granulomatous (benign), standard practice usually involves noting stability or recommending comparison with prior imaging if available, rather than ignoring it entirely in the summary. The cardiomegaly also warrants no specific action but should be acknowledged.",
+      "evidence": "Impression: 'No acute findings' (omits mention of nodule or cardiomegaly)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('No acute findings') which implies a completely normal study, whereas the Findings contain specific positive observations (cardiomegaly, nodule). This creates false certainty that no abnormalities exist, rather than clarifying that while there is no *acute* disease, chronic/stable findings are present.",
+      "evidence": "Impression: 'No acute findings' vs Findings: 'mild cardiomegaly', 'Dense left lower lung nodule'"
+    }
+  ]
+}

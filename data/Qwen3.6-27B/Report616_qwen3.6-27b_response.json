@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is incoherent and appears to be missing critical anatomical descriptors (e.g., 'broken' likely refers to ribs but lacks specification; 'Left-sided aortic' is incomplete). The Impression fails to address these potential abnormalities or the elevated hemidiaphragm, providing only a generic negative statement that ignores the fragmented positive findings.",
+      "evidence": "Findings: 'There are broken 1st and 3rd-5... Left hemidiaphragm is mildly elevated.' Impression: 'No acute pulmonary findings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors, sentence fragments, and missing words that render it unintelligible. Phrases like 'broken 1st and 3rd-5' and 'Central airways are.' lack necessary nouns or verbs to convey clinical meaning.",
+      "evidence": "'There are broken 1st and 3rd-5.', 'Left-sided aortic.', 'Central airways are.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute pulmonary findings,' which contradicts the Findings section that lists potential fractures ('broken...') and an elevated hemidiaphragm. Even if the fractures are osseous, the report is internally inconsistent because it acknowledges abnormalities in the text but denies them in the summary.",
+      "evidence": "Findings mention 'broken' structures and 'elevated' diaphragm; Impression claims 'No acute pulmonary findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the incoherent nature of the Findings (specifically the mention of 'broken' bones), no appropriate next steps are provided. If fractures are present, orthopedic evaluation or further imaging might be warranted; if the text is garbled, clarification is needed. The report provides no guidance.",
+      "evidence": "Impression: 'No acute pulmonary findings.' (No recommendation for clarification of 'broken' findings or follow-up for elevated diaphragm)."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty in the Impression ('No acute...') despite the Findings being riddled with uncertainty and errors. The language does not reflect the genuine ambiguity of the source text.",
+      "evidence": "Impression: 'No acute pulmonary findings.' vs Findings: 'There are broken 1st and 3rd-5.'"
+    }
+  ]
+}

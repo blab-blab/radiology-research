@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive findings of the prominent left ventricular contour and unfolding of the thoracic aorta, burying them entirely under a general negative statement.",
+      "evidence": "Findings: 'Normal heart size is prominent left ventricular contour. Unfolding of the thoracic aorta.' vs Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings section is grammatically awkward and non-standard, making it slightly ambiguous whether the heart size is normal with a separate contour finding, or if the prominence itself is the normal finding.",
+      "evidence": "Normal heart size is prominent left ventricular contour."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Missing prepositions and awkward syntax make the sentence structure difficult to read.",
+      "evidence": "Visualized osseous structures are unremarkable appearance."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically not a direct contradiction of 'acute' abnormalities, the Impression fails to reflect the chronic/structural abnormalities explicitly detailed in the Findings, creating a disconnect between the two sections.",
+      "evidence": "Findings mention aortic unfolding and LV contour prominence; Impression states 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

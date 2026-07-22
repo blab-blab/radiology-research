@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to mention the 'triangular density projected over the heart on the lateral view' described in the Findings. While this may be related to the bibasilar opacities, it is a distinct morphological description that warrants inclusion or explicit linkage in the summary to ensure completeness.",
+      "evidence": "Findings: 'triangular density projected over the heart on the lateral view'; Impression: 'Bibasilar opacities...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in laterality. The Findings describe 'bibasilar opacities' without specifying dominance, whereas the Impression states 'right greater than left'. This specific lateralization appears in the Impression but is not supported by the text of the Findings.",
+      "evidence": "Findings: 'Streaky and patchy bibasilar opacities'; Impression: 'Bibasilar opacities, right greater than left'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies findings suggestive of consolidation (pneumonia) and atelectasis. For a finding suggesting active infection or significant lung collapse, no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies is provided. This is a significant omission for an abnormal finding.",
+      "evidence": "Impression: 'features suggest a combination of consolidation and atelectasis' [End of report]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'Considering differences in technical factors stable cardiomediastinal silhouette' is awkwardly phrased. It mixes the assessment of stability (which implies comparison) with a disclaimer about technical factors, creating slight ambiguity about whether the heart size is definitively normal or just appears so due to technique.",
+      "evidence": "Considering differences in technical factors stable cardiomediastinal silhouette with normal heart size."
+    }
+  ]
+}

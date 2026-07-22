@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (low lung volumes and bronchovascular crowding) and fails to clearly distinguish between findings and impression.",
+      "evidence": "Findings: There are low lung volumes. There is bronchovascular crowding. Heart and mediastinal contours within normal limits. No focal infiltrate or effusion. No pneumothorax. Visualized osseous structures intact."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and unnecessarily wordy, with a non-sequitur phrase that does not contribute to clinical understanding.",
+      "evidence": "Impression: No acute abnormality. Low volumes for the opportunity to assist in the care of your patient."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not logically follow from the Findings, and the phrase 'low volumes for the opportunity to assist in the care of your patient' is inconsistent with standard radiology reporting.",
+      "evidence": "Impression: No acute abnormality. Low volumes for the opportunity to assist in the care of your patient."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the findings of low lung volumes and bronchovascular crowding, which may be clinically relevant.",
+      "evidence": "Impression: No acute abnormality. Low volumes for the opportunity to assist in the care of your patient."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses confident language for findings that may not be clearly defined (e.g., 'low lung volumes'), which could be appropriately hedged.",
+      "evidence": "Impression: No acute abnormality."
+    }
+  ]
+}

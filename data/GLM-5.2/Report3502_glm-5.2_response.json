@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary findings of central pulmonary vascular prominence and relative elevation of the left hemidiaphragm, which were noted in the Findings.",
+      "evidence": "Stable cardiomegaly and central pulmonary vascular prominence. ... Relative elevation of the left hemidiaphragm noted."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical errors and awkward phrasing slightly reduce clarity. 'All of the sternotomy are broken' is grammatically incorrect (should be 'sternotomy wires' or 'sternal sutures'), and 'appears to within' is missing a verb.",
+      "evidence": "All of the sternotomy are broken, and a fragment at a sternotomy appears to within the left posterior pleural space."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of a migrated sternal wire fragment in the pleural space is an actionable abnormality, but the report lacks any recommendation for clinical correlation or follow-up imaging (e.g., CT) to ensure no associated complication.",
+      "evidence": "a sternotomy fragment noted in the posterior left pleural space."
+    }
+  ]
+}

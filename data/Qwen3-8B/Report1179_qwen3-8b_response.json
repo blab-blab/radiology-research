@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the bandlike opacities representing scarring) and fails to address the surgical clips or degenerative changes, which may have clinical significance.",
+      "evidence": "Findings: 'A few bandlike opacities are present on the lateral view which appear to represent small areas of scarring. Surgical clips are present in the right upper quadrant of the abdomen. Degenerative changes are present in the spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides no actionable recommendation for the surgical clips or degenerative changes, which may require follow-up or clinical correlation, especially if the surgical clips are recent or the spinal changes are symptomatic.",
+      "evidence": "Impression: '1. No evidence of active disease.'"
+    }
+  ]
+}

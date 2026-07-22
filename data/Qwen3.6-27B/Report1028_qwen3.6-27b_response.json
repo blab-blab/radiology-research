@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a significant abnormal finding (severe acromioclavicular arthritis) identified in the Findings. While the report is labeled 'preoperative', severe degenerative changes are clinically relevant for surgical planning or baseline documentation and should be reflected in the summary, rather than being subsumed under 'no acute findings'.",
+      "evidence": "Findings: 'Acromioclavicular arthritis is present, severe.' Impression: 'No acute preoperative findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly identify a pathological condition (severe arthritis), while the Impression states there are 'no acute... findings'. While arthritis is chronic and not 'acute', stating 'no findings' implies normality or irrelevance, which contradicts the explicit identification of severe disease in the body text.",
+      "evidence": "Findings: 'Acromioclavicular arthritis is present, severe.' Impression: 'No acute preoperative findings.'"
+    }
+  ]
+}

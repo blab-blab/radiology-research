@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the cardiac silhouette is 'mildly enlarged' and 'mildly increased in size', which is definitive, but the Impression downgrades this to 'Probable mild cardiomegaly', creating a minor inconsistency in certainty.",
+      "evidence": "Findings: \"mildly enlarged and appears mildly increased\" vs Impression: \"Probable mild cardiomegaly\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'Probable' is slightly miscalibrated given that the finding was stated as a definitive observation in the Findings section.",
+      "evidence": "Impression: \"Probable mild cardiomegaly\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'appears mildly increased in size from the study' is slightly wordy and non-standard, missing a clear reference point (e.g., 'from the prior study').",
+      "evidence": "Findings: \"appears mildly increased in size from the study\""
+    }
+  ]
+}

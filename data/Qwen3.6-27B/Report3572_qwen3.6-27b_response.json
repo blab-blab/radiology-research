@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks a detailed description of the anatomy and pathology. The Impression contains descriptive details (e.g., 'infrahilar pulmonary markings appear slightly prominent') that should ideally be in the Findings, while the Impression itself mixes findings with conclusions. This violates the structural requirement for distinguishable Findings and Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'represents appearance for the patient' is grammatically awkward, vague, and non-standard. It is unclear whether this means 'normal variant for this patient' or 'consistent with prior studies'. This ambiguity slows interpretation.",
+      "evidence": "which represents appearance for the patient but difficult to completely exclude some reactive airway/bronchitic changes"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an uncertainty ('difficult to completely exclude some reactive airway/bronchitic changes') and explicitly notes the lack of comparison radiographs as a limiting factor. However, it fails to recommend obtaining prior studies for comparison or suggesting clinical correlation/follow-up imaging to resolve this uncertainty. While not a critical emergency, a specific recommendation (e.g., 'compare with prior exams if available' or 'clinical correlation suggested') would be more actionable than silence.",
+      "evidence": "difficult to completely exclude some reactive airway/bronchitic changes in the absence of comparison radiographs."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'difficult to completely exclude' is appropriate for the uncertainty, but the preceding phrase 'represents appearance for the patient' creates conflicting signals about whether this is a benign variant or pathology. The calibration is slightly off because it doesn't clearly distinguish between 'likely normal variant' and 'cannot rule out disease'.",
+      "evidence": "represents appearance for the patient but difficult to completely exclude some reactive airway/bronchitic changes"
+    }
+  ]
+}

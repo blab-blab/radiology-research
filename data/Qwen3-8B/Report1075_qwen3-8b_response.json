@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not fully reflect the clinically significant finding of 'interstitial changes of severe emphysema' from the Findings, which is a key diagnostic element.",
+      "evidence": "Findings: 'Lungs are hyperinflated with interstitial changes of severe emphysema.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and repetitive, with redundant phrasing such as 'irregular, pleural-parenchymal opacity' and 'irregular pleural-parenchymal scarring'.",
+      "evidence": "Impression: 'Irregular, pleural-parenchymal opacity in left upper lobe. This may irregular pleural-parenchymal scarring'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'short-term in 3 to 4 months' is vague and lacks specificity, and the suggestion to 'evaluate coronal and sagittal reformatted images' is not clearly tied to the clinical uncertainty.",
+      "evidence": "Impression: 'Recommend comparison with more remote outside imaging, if available to determine long-term stability. If none are available, recommend short-term in 3 to 4 months.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'cannot be confidently excluded' for a finding that is not clearly malignant is overly cautious and may lead to unnecessary anxiety or workup.",
+      "evidence": "Impression: 'Malignancy cannot be confidently excluded on the available images.'"
+    }
+  ]
+}

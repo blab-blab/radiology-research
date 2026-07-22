@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The Findings section is empty, so it is unclear if any findings were present, but the Impression only mentions 'Left lower lobe segment pneumonia' without addressing other potential findings or routine negatives.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next steps for the identified pneumonia, which is an abnormal finding. The absence of actionable language is inappropriate for a significant clinical finding.",
+      "evidence": "Impression: Left lower lobe segment pneumonia. Heart size normal. Lungs otherwise clear. No effusion"
+    }
+  ]
+}

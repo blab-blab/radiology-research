@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The description of the catheter tip is truncated and grammatically incomplete, leaving the sentence hanging.",
+      "evidence": "venous catheter tip in superior."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'areas of sclerosis throughout the thoracic and lumbar spine', which strongly supports the Impression's conclusion of 'Pathologic fractures'. However, the underlying diffuse sclerosis itself is a significant finding that is omitted from the Impression in favor of just labeling the fractures as pathologic.",
+      "evidence": "fracture seen at T5 and L2 with areas of sclerosis throughout the thoracic and lumbar spine."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Labeling fractures as 'pathologic' based on diffuse spinal sclerosis implies an underlying systemic process (e.g., metastatic disease or myelofibrosis) but provides no recommendation for further characterization (e.g., dedicated CT or MRI) or clinical correlation.",
+      "evidence": "Pathologic fractures seen at T5 and L2."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The conclusion that the fractures are definitively 'pathologic' is a strong assertion. While the diffuse sclerosis makes this highly likely, without prior imaging or clinical history explicitly noted, stating it as an absolute fact in the Impression slightly over-certifies the finding.",
+      "evidence": "Pathologic fractures seen at T5 and L2."
+    }
+  ]
+}

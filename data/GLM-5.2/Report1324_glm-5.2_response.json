@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (dextroscoliosis) that was explicitly documented in the Findings.",
+      "evidence": "Findings: \"there is an dextroscoliosis of the thoracic spine\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The opening sentence contains a typographical/grammatical error that makes the phrasing awkward and slightly confusing.",
+      "evidence": "\"No there is an dextroscoliosis of the thoracic spine.\""
+    }
+  ]
+}

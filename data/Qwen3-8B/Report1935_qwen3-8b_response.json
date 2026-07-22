@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of borderline cardiac size and mildly tortuous aorta, which are important for clinical management and follow-up.",
+      "evidence": "Findings: 'The heart is borderline in size. The aorta is mildly tortuous.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for follow-up on the borderline cardiac size and mildly tortuous aorta, which are potentially significant findings that may require further evaluation.",
+      "evidence": "Impression: 'Right IJ catheter tip in proximal right atrium. No pneumothorax.'"
+    }
+  ]
+}

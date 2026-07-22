@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Aortic calcifications' mentioned in the Findings. While often incidental, atherosclerotic changes are clinically relevant for cardiovascular risk stratification and should be included in the summary if noted in the findings, or explicitly excluded from the impression only if deemed entirely irrelevant (which is rare for vascular calcifications). The omission of this secondary finding lowers the score.",
+      "evidence": "Findings: 'Aortic calcifications.' Impression: [Does not mention aorta]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report uses lowercase letters for anatomical terms ('right upper lobe') in both Findings and Impression, which is non-standard professional formatting. Additionally, the phrasing 'scarring/atelectasis' is slightly ambiguous regarding whether these are distinct entities or a single indeterminate process, though this is common shorthand.",
+      "evidence": "Findings: 'right upper lobe scarring/atelectasis.' Impression: 'right upper lobe scarring/atelectasis.'"
+    }
+  ]
+}

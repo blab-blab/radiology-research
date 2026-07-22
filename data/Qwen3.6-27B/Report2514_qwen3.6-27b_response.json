@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the absence of acute disease but omits mention of the incidental findings (residuals of prior granulomatous infection and degenerative spinal changes). While these are chronic/stable, explicitly noting them or grouping them under 'chronic changes' in the impression is slightly more precise than implying they are irrelevant by total omission, though this is a minor issue as they do not require acute intervention.",
+      "evidence": "Findings: 'there are residuals of prior granulomatous infection... Degenerative changes in the thoracic spine.' Impression: 'No acute cardiopulmonary process.'"
+    }
+  ]
+}

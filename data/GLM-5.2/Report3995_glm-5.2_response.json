@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of minimal scarring or atelectasis in the right midlung.",
+      "evidence": "There is minimal scarring or atelectasis in the right midlung."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'chronic changes of emphysema', which is a slight overstatement of the Findings. The Findings describe hyperinflation with flattening of the diaphragms and expansion of the retrosternal clear space, which are standard radiographic signs of chronic obstructive lung disease/hyperinflation, but do not explicitly confirm parenchymal destruction (emphysema).",
+      "evidence": "Findings: \"The lungs are mildly hyperinflated with flattening of the diaphragms and expansion of the retrosternal clear space.\" vs Impression: \"Hyperinflation with chronic changes of emphysema.\""
+    }
+  ]
+}

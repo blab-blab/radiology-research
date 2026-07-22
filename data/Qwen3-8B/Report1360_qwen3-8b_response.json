@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (no pneumothorax is repeated, but the report fails to mention the heart size being upper limits of normal, which is a clinically relevant detail that could be relevant in the context of atelectasis).",
+      "evidence": "Findings: 'Heart size is upper limits of normal. No pneumothorax. No pneumothorax.' Impression: 'Bibasilar atelectasis. No pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for the atelectasis, which is a potentially reversible condition that may require clinical correlation or intervention.",
+      "evidence": "Impression: 'Bibasilar atelectasis. No pneumonia.'"
+    }
+  ]
+}

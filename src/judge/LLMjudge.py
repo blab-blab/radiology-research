@@ -9,45 +9,121 @@ import ollama
 
 INCLUDE_INSIGNIFICANT_ERRORS = True
 
+#Cloud model is smarter, but bigger bottleneck because has to connect to cloud and process request, parse etc. Local model is faster, but even locally still has delay when parsing and pushing and pulling from localhost, AND is less accurate.
 
-
-MODEL_NAME = "qwen3.6:27b"
+MODEL_NAME = "qwen3:8b"
 SIG_CSV_PATH   = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\RadEval_clinically_significant_errors.csv"
 INSIG_CSV_PATH = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\RadEval-clinically_insignificant_errors.csv"
 JSON_FOLDER    = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\jsonsRevised2"
 CLEAN_TABLE = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\done\clean_table.csv"
-OUTPUT_FOLDER = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\Qwen3.6-27B"
+OUTPUT_FOLDER = r"C:\Users\noobp\OneDrive\Desktop\radiology-research\data\Qwen3-8B"
 def build_prompt(findings_text, impression_text):
     return PROMPT_A.format(findings_text=findings_text, impression_text=impression_text)
 
 
-def grade_report(findings_text, impression_text, model=MODEL_NAME):
+import threading
+import msvcrt
+
+import requests
+import json
+
+def grade_report(findings_text, impression_text, model=MODEL_NAME, timeout=10):
     prompt = build_prompt(findings_text, impression_text) + "/no_think"
     print(len(prompt), "chars")
-    print("Built prompt")
-    response = ollama.chat(
-        model=model,
-        messages=[{"role": "user", "content": prompt}],
-        think=False,
-        options={"temperature": 0, "num_ctx": 4096},
-        format="json"  # ollama will attempt valid JSON output
-    )
-    # for chunk in ollama.chat(
-    #     model=MODEL_NAME,
-    #     messages=[{"role": "user", "content": prompt}],
-    #     options={"temperature": 0, "num_ctx": 4096},
-    #     stream=True
-    # ):
-    #     print(chunk["message"]["content"], end="", flush=True)
-    print("Received response!")
-    raw = response["message"]["content"]
-    print("RAW OUTPUT:\n", raw) 
+
+    payload = {
+        "model": model,
+        "messages": [{"role": "user", "content": prompt}],
+        "think": False,
+        "options": {"temperature": 0, "num_ctx": 4096, "num_predict": 512},
+        "format": "json",
+        "stream": False
+    }
+
+    session = requests.Session()
+    try:
+        resp = session.post(
+            "http://localhost:11434/api/chat",
+            json=payload,
+            timeout=timeout
+        )
+        resp.raise_for_status()
+        data = resp.json()
+    except requests.exceptions.Timeout:
+        print(f"Timed out after {timeout}s, skipping.")
+        session.close()  # closes the socket -> ollama detects disconnect and aborts generation
+        return None
+    except requests.exceptions.RequestException as e:
+        print(f"Request error: {e}")
+        return None
+    finally:
+        session.close()
+
+    raw = data["message"]["content"]
+    print("RAW OUTPUT:\n", raw)
     try:
         return json.loads(raw)
     except json.JSONDecodeError:
-        print("Decode error, trying again!")
         cleaned = raw.strip().strip("```json").strip("```").strip()
-        return json.loads(cleaned)
+        try:
+            return json.loads(cleaned)
+        except json.JSONDecodeError:
+            print("Still couldn't parse, skipping.")
+            return None
+
+
+# def grade_report(findings_text, impression_text, model=MODEL_NAME):
+#     prompt = build_prompt(findings_text, impression_text) + "If you get stuck for over 30 seconds, just skip it and return None, /no_think"
+#     print(len(prompt), "chars")
+#     print("Built prompt")
+
+#     result_container = {}
+
+#     def call_ollama():
+#         try:
+#             response = ollama.chat(
+#                 model=model,
+#                 messages=[{"role": "user", "content": prompt}],
+#                 think=False,
+#                 options={"temperature": 0, "num_ctx": 4096},
+#                 format="json"
+#             )
+#             result_container["response"] = response
+#         except Exception as e:
+#             result_container["error"] = e
+
+#     thread = threading.Thread(target=call_ollama, daemon=True)
+#     thread.start()
+
+#     print("Press any key to skip this report...")
+#     skipped = False
+#     while thread.is_alive():
+#         if msvcrt.kbhit():
+#             msvcrt.getch()  # consume the keypress
+#             print("Key pressed, skipping this report.")
+#             skipped = True
+#             break
+#         thread.join(timeout=0.1)
+
+#     if skipped:
+#         return None
+
+#     if "error" in result_container:
+#         print(f"Error during ollama.chat: {result_container['error']}")
+#         return None
+
+#     response = result_container["response"]
+#     print("Received response!")
+#     raw = response["message"]["content"]
+#     print("RAW OUTPUT:\n", raw)
+#     try:
+#         return json.loads(raw)
+#     except json.JSONDecodeError:
+#         print("Decode error, trying again!")
+#         cleaned = raw.strip().strip("```json").strip("```").strip()
+#         return json.loads(cleaned)
+    
+
 def get_row(df):
     inp = 999999999
     while int(inp) > len(df):
@@ -283,20 +359,28 @@ df = pd.read_csv(CLEAN_TABLE)
 
 
 
-for i in range(3600,4000):
+import os
+
+for i in range(len(df)):
     row = df.iloc[i]
     findings = row["findings"]
     impressions = row["impression"]
     report_number = row["report_id"]
 
-    result = grade_report(findings,impressions,MODEL_NAME)
-    # pprint.pprint(result) 
+    output_path = os.path.join(OUTPUT_FOLDER, f"Report{report_number}_Qwen3-8B_response.json")
 
-    if result is not None:
-        save_report_response(result,report_number,MODEL_NAME,OUTPUT_FOLDER)
+    if os.path.exists(output_path) or report_number==87:
+        print(f"Response {report_number} already exists, skipping.")
+        continue
     else:
-        print(f"Response {report_number} is None, not saving.")
+        #print(output_path + "is the path that")
+        result = grade_report(findings, impressions, MODEL_NAME)
+        # pprint.pprint(result)
 
+        if result is not None:
+            save_report_response(result, report_number, MODEL_NAME, OUTPUT_FOLDER)
+        else:
+            print(f"Response {report_number} is None, not saving.")
 
 
 

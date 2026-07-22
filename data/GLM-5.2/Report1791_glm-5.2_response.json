@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (the large calcified granuloma) that was specifically detailed in the Findings. While calcified granulomas are typically benign, a 'large' lesion is a notable abnormality that should be acknowledged in the summary to confirm it was reviewed and assessed as non-acute.",
+      "evidence": "Findings: \"There is large calcified granuloma within the medial right lung base.\" Impression: \"1. No acute radiographic cardiopulmonary process. 2. Mild hyperinflation.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain a minor grammatical error (missing the article 'a' before 'large calcified granuloma'), which slightly detracts from the precision of the text.",
+      "evidence": "There is large calcified granuloma within the medial right lung base."
+    }
+  ]
+}

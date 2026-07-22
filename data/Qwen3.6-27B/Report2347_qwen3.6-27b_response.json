@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'Negative for acute abnormality' but omits the incidental findings of aortic atherosclerosis and T-spine osteophytes. While these are chronic/degenerative, they are explicitly listed in the Findings. A score of 2 is assigned because the Impression captures the main negative conclusion but understates/omits secondary clinically relevant details (chronic vascular and skeletal changes) that were identified. However, it does not omit an acute or uncertain finding, preventing a score of 1.",
+      "evidence": "Findings: 'Atherosclerosis of the aortic... T-spine osteophytes.' Impression: 'Negative for acute abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Atherosclerosis of the aortic' is grammatically incomplete and non-standard. It likely intends to say 'atherosclerosis of the aorta' or 'aortic atherosclerosis'. This minor phrasing issue does not risk misreading but is slightly non-standard.",
+      "evidence": "Atherosclerosis of the aortic."
+    }
+  ]
+}

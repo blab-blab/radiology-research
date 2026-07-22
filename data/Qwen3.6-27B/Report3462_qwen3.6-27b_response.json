@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute disease') omits the presence of the Left IJ catheter. While not a pathological finding, the position of an indwelling device is clinically significant information that should be acknowledged in the summary to confirm proper placement and rule out complications like pneumothorax (which was explicitly ruled out in findings).",
+      "evidence": "Findings: 'Left IJ catheter tip at cavoatrial junction.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the specific uncertainty in the Findings regarding the retrocardiac density and the definitive negative conclusion in the Impression. The Findings state the density 'may be secondary to small hiatal hernia,' implying an indeterminate or incidental finding, whereas the Impression broadly states 'No acute disease' without acknowledging this specific observation.",
+      "evidence": "Findings: 'small retrocardiac density which may be secondary to small hiatal hernia.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('retrocardiac density... may be secondary to small hiatal hernia') but provides no recommendation. Even if deemed incidental, standard practice for an indeterminate opacity is to suggest clinical correlation or comparison with prior studies to confirm stability/benign nature, rather than ignoring it in the impression.",
+      "evidence": "Findings: 'small retrocardiac density which may be secondary to small hiatal hernia.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge the retrocardiac density ('may be'), but the Impression resolves this uncertainty with false certainty by stating 'No acute disease' without qualification. This masks the fact that there was an uncharacterized opacity in the findings.",
+      "evidence": "Findings: 'may be secondary to small hiatal hernia.' Impression: 'No acute disease.'"
+    }
+  ]
+}

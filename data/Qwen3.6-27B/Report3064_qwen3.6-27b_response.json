@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('This represents pneumonia') for a finding described as 'patchy airspace disease' in the findings. While likely, radiographic appearance alone cannot definitively distinguish pneumonia from other causes of airspace opacity (e.g., atelectasis, aspiration, hemorrhage) without clinical correlation. This constitutes false certainty/under-hedging.",
+      "evidence": "Findings: 'patchy airspace disease' ... Impression: 'This represents pneumonia.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the level of certainty between the descriptive findings and the diagnostic impression. The findings describe an observation ('airspace disease'), while the impression asserts a specific diagnosis ('pneumonia') without qualifying language (e.g., 'consistent with' or 'likely'). While not a direct contradiction, it creates a slight disconnect in precision.",
+      "evidence": "Findings: 'patchy airspace disease' vs Impression: 'This represents pneumonia.'"
+    }
+  ]
+}

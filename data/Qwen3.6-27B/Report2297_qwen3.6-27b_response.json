@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the incidental musculoskeletal findings (thoracic spondylosis and mild curvature) noted in the Findings. While these are often non-urgent, they are distinct positive findings that should be acknowledged or summarized in the impression to ensure completeness, rather than being silently dropped.",
+      "evidence": "Findings: 'Thoracic spondylosis. Mild curvature thoracolumbar junction.' Impression: 'No active pulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings explicitly state 'The cardiac contours are normal,' but the Impression does not mention the heart at all, focusing solely on pulmonary disease. While 'No active pulmonary disease' implies the lungs are clear, it leaves the status of the heart and bones ambiguous to a reader relying only on the Impression.",
+      "evidence": "Findings: 'The cardiac contours are normal.' Impression: 'No active pulmonary disease.'"
+    }
+  ]
+}

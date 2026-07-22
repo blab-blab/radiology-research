@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of hyperexpansion, which is a key feature of COPD and should be explicitly mentioned.",
+      "evidence": "Findings: Lungs are hyperexpanded. No infiltrates or masses in the lungs. Heart size normal."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a confirmed COPD diagnosis, which is clinically significant.",
+      "evidence": "Impression: change COPD. No acute findings."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'change COPD' is ambiguous and could be misinterpreted as a recommendation to change the diagnosis rather than a statement of the current diagnosis.",
+      "evidence": "Impression: change COPD. No acute findings."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is overly brief and relies entirely on the phrase 'as described' to encompass multiple distinct chronic findings. While it technically captures the clinical takeaway, it fails to explicitly acknowledge the aortic ectasia/tortuosity, which is a specific and clinically relevant vascular finding that warrants clear documentation in the summary.",
+      "evidence": "Impression: Chronic changes as described, no acute findings"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Following spine ossifications' is slightly non-standard and awkwardly phrased, which momentarily slows clinical interpretation. It likely refers to 'flowing' ossifications (as in DISH) or degenerative changes, but the typo/word choice introduces minor ambiguity.",
+      "evidence": "Following spine ossifications and marginal osteophytes again noted."
+    }
+  ]
+}

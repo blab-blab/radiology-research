@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'heart and pulmonary remain normal' which is not reflected in the Impression.",
+      "evidence": "Findings: 'Heart and pulmonary remain normal. No infiltrates.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'persistent bibasilar airspace disease' is slightly vague and could be more precise, though it is understandable.",
+      "evidence": "Impression: 'Persistent bibasilar airspace disease and bilateral pleural fluid.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommended next steps for a persistent finding, which is required for actionable language.",
+      "evidence": "Impression: 'Persistent bibasilar airspace disease and bilateral pleural fluid.'"
+    }
+  ]
+}

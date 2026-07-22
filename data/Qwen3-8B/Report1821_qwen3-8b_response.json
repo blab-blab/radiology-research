@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (degenerative changes in the thoracic spine), which is not addressed in the Impression.",
+      "evidence": "Findings: 'There are degenerative changes in the thoracic spine.' Impression: 'No acute cardiopulmonary finding.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A non-urgent, incidental finding (degenerative changes in the thoracic spine) is given a recommendation that implies clinical significance, which is inappropriate.",
+      "evidence": "Impression: 'No acute cardiopulmonary finding. Specifically there is no evidence of active tuberculosis infection.'"
+    }
+  ]
+}

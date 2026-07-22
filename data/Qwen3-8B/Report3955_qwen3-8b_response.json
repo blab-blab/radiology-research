@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding entirely, or Findings/Impression cannot be meaningfully separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Ambiguous, contradictory, or confusing language that could be misread clinically.",
+      "evidence": "Impression: 1. Chest. No visible active cardiopulmonary disease. 2. Left hip. Advanced posttraumatic osteoarthritis."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Impression contradicts or is unsupported by Findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant or uncertain finding has no recommendation at all.",
+      "evidence": "Impression: 1. Chest. No visible active cardiopulmonary disease. 2. Left hip. Advanced posttraumatic osteoarthritis."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "False certainty about an uncertain finding.",
+      "evidence": "Impression: 1. Chest. No visible active cardiopulmonary disease. 2. Left hip. Advanced posttraumatic osteoarthritis."
+    }
+  ]
+}

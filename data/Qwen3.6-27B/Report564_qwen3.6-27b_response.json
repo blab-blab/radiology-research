@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces specific clinical history ('patient with thyroid cancer') and a differential diagnosis ('metastatic disease') that are not present in the Findings section. While this may be based on external context, strictly speaking, the Impression contains information unsupported by the provided text of the Findings.",
+      "evidence": "Findings: '...versus other pathology.' Impression: '...including metastatic disease in a patient with thyroid cancer.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'Follow up to resolution recommended' is ambiguous. It is unclear whether this applies to the pneumonia (which resolves) or the nodule (which may not resolve if it is a sequela or metastasis). For a 7mm indeterminate nodule, specific follow-up imaging intervals (e.g., CT in 3-6 months per Fleischner guidelines) are more appropriate than a vague 'resolution' directive.",
+      "evidence": "Follow up to resolution recommended."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'sequela infectious process' is slightly non-standard and wordy compared to 'post-infectious changes' or 'granuloma'. Additionally, the sentence structure in the Impression regarding the nodule is dense.",
+      "evidence": "Rounded nodular opacity in the peripheral left upper lung which may represent further sequela infectious process versus other pathology including metastatic disease in a patient with thyroid cancer."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses 'may represent' for the nodule, which is appropriate hedging. However, by adding 'including metastatic disease' without qualifying it as a remote possibility versus a likely one given the lack of other signs, it slightly skews the perceived probability without evidence in the Findings to support that specific concern over others.",
+      "evidence": "which may represent further sequela infectious process versus other pathology including metastatic disease"
+    }
+  ]
+}

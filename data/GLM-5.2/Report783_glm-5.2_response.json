@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant positive findings mentioned in the Findings, specifically the calcified granuloma and hyperinflation.",
+      "evidence": "Findings: 'There is a calcified granuloma in the left upper lung zone... There is hyperinflation.' vs Impression: 'No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'No acute pulmonary disease' is technically true, it does not fully align with the Findings which describe chronic/active non-acute abnormalities (hyperinflation, granuloma) that are ignored in the summary.",
+      "evidence": "Findings: 'There is hyperinflation.' vs Impression: 'No acute pulmonary disease.'"
+    }
+  ]
+}

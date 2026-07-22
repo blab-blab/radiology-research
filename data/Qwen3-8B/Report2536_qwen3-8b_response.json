@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (surgical clips in the mediastinum) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Surgical clips are identified in the mediastinum.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (surgical clips in the mediastinum) is not addressed with any recommendation or clinical correlation, despite its potential relevance to the patient's history or follow-up.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error and slightly awkward phrasing in the Findings section ('Heart and pulmonary remain normal') which reduces professional polish, though meaning is recoverable.",
+      "evidence": "Heart and pulmonary remain normal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'No infiltrates' while simultaneously describing 'Consolidation'. In radiological terminology, consolidation is a type of airspace opacity often synonymous with or inclusive of infiltrative processes. Stating both creates a semantic contradiction or confusion regarding the nature of the lung pathology.",
+      "evidence": "Findings: Consolidation... No infiltrates."
+    }
+  ]
+}

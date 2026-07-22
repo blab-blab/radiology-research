@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains truncated and grammatically incomplete sentences, with missing words that make it confusing to read.",
+      "evidence": "...infiltrate in the setting of. Followup chest x- is recommended at an appropriate interval following treatment to document."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up imaging is generic and lacks a specific timeframe, using vague language like 'appropriate interval' instead of providing a concrete duration.",
+      "evidence": "Followup chest x- is recommended at an appropriate interval following treatment to document."
+    }
+  ]
+}

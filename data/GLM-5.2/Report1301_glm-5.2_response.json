@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The mediastinal calcifications suggesting a previous granulomatous process are not mentioned in the Impression.",
+      "evidence": "Findings: \"mediastinal calcifications suggest a previous granulomatous process\" vs Impression: \"No acute findings\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Findings note 'no definite pleural effusion seen' (implying a small effusion cannot be entirely ruled out), but the Impression states a blanket 'No acute findings' without addressing this minor uncertainty.",
+      "evidence": "Findings: \"no definite pleural effusion seen\" vs Impression: \"No acute findings\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "Hedge word choice is slightly off calibration. The use of 'definite' in the Findings implies a small or trace effusion might still be present, which slightly contradicts the absolute certainty of 'No acute findings' in the Impression.",
+      "evidence": "\"no definite pleural effusion seen\""
+    }
+  ]
+}

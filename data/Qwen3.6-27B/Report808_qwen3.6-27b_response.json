@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression captures the primary acute finding (pneumonia) and the secondary lung finding (scarring/atelectasis), but it omits the comment regarding 'Overall low lung lines' (low lung volumes). While often routine, this is a specific technical observation in the Findings that affects the interpretation of the heart size ('stable given the lung volumes'). Its absence in the Impression means the reader might miss the context for why the heart was not called enlarged despite potentially appearing so on a low-volume film. However, since 'low lung volumes' is often considered a technical limitation rather than a distinct pathological finding requiring separate impression listing, this is a minor omission rather than a critical failure.",
+      "evidence": "Findings: 'Overall low lung lines.' Impression: Does not mention low lung volumes."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'airspace disease consistent with pneumonia' in the left lower lobe. This is an acute, clinically significant finding that typically warrants clinical correlation (e.g., assessment for infection, treatment initiation) or follow-up imaging to ensure resolution, especially to rule out underlying malignancy if it does not clear. The Impression provides no recommendation for clinical correlation or follow-up, which is a missed opportunity for actionable guidance on an acute abnormality.",
+      "evidence": "Impression: '1. Left lower lobe pneumonia...' [No recommendation for clinical correlation or follow-up provided]"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific anatomical findings (eventration of the right hemidiaphragm) and incidental findings (calcified granuloma, bandlike opacities). While 'No evidence of active disease' covers the negative pulmonary workup, it fails to summarize the positive structural abnormalities identified in the Findings, which are clinically relevant for baseline comparison or patient counseling.",
+      "evidence": "Findings: 'There is eventration of the right hemidiaphragm. Calcified granuloma is present...' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a calcified granuloma and bandlike opacities (scarring/atelectasis). While these are often benign, the Impression provides no guidance on whether these are stable or new. For a calcified granuloma, noting it is likely chronic/benign is standard; for bandlike opacities, if they are indeterminate, clinical correlation might be warranted. However, the primary failure here is that the Impression is so sparse it offers no context for the positive findings found in the body. More critically, if the 'bandlike opacities' were truly uncertain, a recommendation for comparison with prior studies or follow-up would be expected. The complete absence of any mention of these findings in the impression means no actionability is addressed for them.",
+      "evidence": "Findings: 'A few bandlike opacities are present which are to represent small areas of scarring or atelectasis.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'are to represent' is non-standard and slightly awkward phrasing. Standard radiology language would use 'likely represent,' 'consistent with,' or 'suggest.'",
+      "evidence": "'A few bandlike opacities are present which are to represent small areas of scarring or atelectasis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'are to represent' is weak. It implies a conclusion without using standard probabilistic language like 'likely' or 'consistent with'. This makes the certainty level slightly ambiguous compared to standard reporting conventions.",
+      "evidence": "'which are to represent small areas of scarring or atelectasis'"
+    }
+  ]
+}

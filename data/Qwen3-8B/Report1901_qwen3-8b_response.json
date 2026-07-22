@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the presence of surgical clips in the epigastric region) that was explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Surgical clips are again seen in the epigastric region.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (interval CABG and surgical clips) is not accompanied by any recommendation or clinical correlation, which is required for actionable language.",
+      "evidence": "Impression: 'No evidence of acute cardiopulmonary process. Interval CABG.'"
+    }
+  ]
+}

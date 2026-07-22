@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute findings') omits the specific positive finding of a calcified granuloma. While a calcified granuloma is often benign and incidental, it is a distinct radiological finding mentioned in the Findings section. A high-quality report should either explicitly mention this stable/incidental finding in the impression or ensure the summary clearly implies that no *new* or *acute* pathology was found beyond known chronic changes. By stating 'No acute findings' without qualifying the presence of the granuloma, it risks implying a completely normal study to a hurried reader, omitting a documented abnormality.",
+      "evidence": "Findings: 'There is a calcified granuloma in the right lower lobe.' Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency between the Findings and Impression. The Findings explicitly identify a structural abnormality (calcified granuloma), whereas the Impression states 'No acute findings.' While clinically consistent in that a calcified granuloma is not an acute emergency, strictly speaking, the study is not entirely negative. A more precise impression would be 'No acute cardiopulmonary process. Calcified granuloma in the right lower lobe, likely chronic/incidental.' The current phrasing creates a slight disconnect where the Impression suggests total normalcy while Findings note an abnormality.",
+      "evidence": "Findings: 'There is a calcified granuloma...' vs Impression: 'No acute findings.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not explicitly address the 'interval development of cardiomegaly' as a clinically significant finding, but it is mentioned in the Findings. The phrasing is slightly less precise than ideal, as the Impression could have more clearly emphasized the significance of the interval change.",
+      "evidence": "Findings: 'There's been interval enlargement in the cardiac silhouette...'; Impression: '1. No acute radiographic cardiopulmonary process. 2. Interval development of cardiomegaly.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise. The use of 'No acute radiographic cardiopulmonary process' is unnecessarily verbose and could be simplified to 'No acute cardiopulmonary disease' without losing meaning.",
+      "evidence": "Impression: '1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the interval cardiomegaly, which is a potentially significant finding. While the finding is not clearly abnormal, the lack of a follow-up recommendation is a missed opportunity for actionable language.",
+      "evidence": "Impression: '1. No acute radiographic cardiopulmonary process. 2. Interval development of cardiomegaly.'"
+    }
+  ]
+}

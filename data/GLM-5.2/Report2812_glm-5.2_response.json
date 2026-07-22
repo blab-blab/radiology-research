@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of low lung volumes, which is a clinically relevant secondary finding that can contribute to the development of infiltrates.",
+      "evidence": "Findings: \"Lung volumes are low.\" vs Impression: \". patchy right lower lobe infiltrate consistent with pneumonia.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression begins with a stray period and a lowercase letter, which is a minor typographical error affecting presentation.",
+      "evidence": "Impression: \". patchy right lower lobe infiltrate consistent with pneumonia.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency regarding the heart and pulmonary vasculature; the Findings state they are 'normal', while the Impression omits this entirely rather than providing a general concluding statement.",
+      "evidence": "Findings: \"Heart and pulmonary are normal.\" vs Impression: (no mention of normal heart/vessels)"
+    }
+  ]
+}

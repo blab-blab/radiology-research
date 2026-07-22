@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'left base atelectatic change' mentioned in the Findings. While the effusions are addressed, the specific parenchymal abnormality (atelectasis) is not explicitly carried forward, though it is arguably subsumed under 'improvement in aeration'. This makes the summary slightly less precise than ideal.",
+      "evidence": "Findings: '...left base atelectatic change...' vs Impression: 'Interval improvement in aeration of lung bases and pleural effusions.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains ungrammatical and awkward phrasing ('Visualized of the chest are within normal limits') which is unclear and non-standard. It likely intends to say 'Visualized osseous structures' or similar, but as written, it is confusing.",
+      "evidence": "Findings: 'Visualized of the chest are within normal limits.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings state 'Bilateral small pleural effusions' with certainty. The Impression hedges this by calling the right side 'questionable'. While this may reflect a more careful re-evaluation, it introduces a discrepancy in confidence level without clear justification in the text, shifting from definite to uncertain.",
+      "evidence": "Findings: 'Bilateral small pleural effusions' vs Impression: 'questionable small right pleural effusion'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, chronic findings that were specifically raised in the Findings. While 'No acute disease' accurately summarizes the acute negatives, it fails to reflect the documented atherosclerotic calcifications and degenerative spine changes.",
+      "evidence": "Findings: \"Atherosclerotic calcifications of the aorta identified.\" and \"Degenerative changes of the thoracic spine are noted.\" vs Impression: \"No acute disease.\""
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No evidence of active disease') implicitly covers the negative findings but fails to explicitly mention the positive finding of 'vascular calcification'. While vascular calcification is often incidental and non-acute, omitting it entirely from the summary means a clinically relevant chronic finding (indicative of atherosclerosis) is not highlighted for the clinician's awareness. A score of 3 is assigned because the main acute pathology is addressed, but a secondary positive finding is buried/omitted rather than stated outright.",
+      "evidence": "Findings: 'Vascular calcification is noted.' Impression: '1. No evidence of active disease.'"
+    }
+  ]
+}

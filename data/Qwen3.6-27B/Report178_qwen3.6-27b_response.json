@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'atherosclerosis of the thoracic aorta' and the stability of the cardiomediastinal silhouette. While routine negatives are condensed, stable chronic vascular findings are often clinically relevant for baseline comparison. The omission is not critical but reduces completeness.",
+      "evidence": "Findings: 'Cardiomediastinal silhouette stable with atherosclerosis of the thoracic aorta.' Impression does not mention aorta or stability."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The recommendation sentence is grammatically incoherent and ambiguous. 'PA and lateral chest radiograph may be of benefit clinically feasible' is not standard English and leaves the reader unsure if a PA/Lateral view is being recommended as an alternative to the current study, or if it's a garbled attempt to suggest something else.",
+      "evidence": "Impression: 'PA and lateral chest radiograph may be of benefit clinically feasible.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'worsened patchy opacities' which suggests acute pathology (e.g., pneumonia, edema) superimposed on chronic disease. The recommended next step ('PA and lateral chest radiograph') is vague and potentially redundant depending on the modality already used (if this was a portable AP film, a PA/Lat is reasonable; if it was already a standard CXR, it adds no value). More importantly, given 'worsened' opacities, clinical correlation or consideration of CT for further characterization is often warranted. The current recommendation is poorly phrased and lacks specific clinical guidance (e.g., 'clinical correlation for pneumonia').",
+      "evidence": "Findings: 'worsened patchy opacities'. Impression: 'PA and lateral chest radiograph may be of benefit clinically feasible.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'airspace disease' is used in the impression to describe 'patchy opacities'. While not strictly wrong, 'opacities' is a more neutral descriptor for findings that could be infectious, inflammatory, or atelectatic. Labeling them definitively as 'airspace disease' implies a specific pathophysiology (alveolar filling) without CT confirmation, which is a slight over-interpretation of plain film findings, though common.",
+      "evidence": "Findings: 'patchy opacities'. Impression: 'ill-defined patchy... airspace disease.'"
+    }
+  ]
+}

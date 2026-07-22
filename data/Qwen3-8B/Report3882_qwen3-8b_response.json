@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'question left basilar atelectasis versus infiltrate' from the Findings, which is a clinically significant and uncertain finding that requires further evaluation.",
+      "evidence": "Findings: 'Question left basilar atelectasis versus infiltrate.' Impression: 'Question concomitant left basilar opacity, may represent atelectasis or infiltrate.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Generalized low lung lungs' is repetitive, awkward, and unclear, which could confuse the reader.",
+      "evidence": "Impression: 'Generalized low lung lungs with eventration of the left hemidiaphragm.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the uncertain finding of left basilar opacity, which could represent atelectasis or infiltrate. A follow-up or further imaging is warranted but not explicitly stated.",
+      "evidence": "Impression: 'Question concomitant left basilar opacity, may represent atelectasis or infiltrate.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' is slightly over-hedged for a finding that is uncertain but not entirely inconclusive. A more precise hedge like 'likely' or 'possibly' might be more appropriate.",
+      "evidence": "Impression: 'Question concomitant left basilar opacity, may represent atelectasis or infiltrate.'"
+    }
+  ]
+}

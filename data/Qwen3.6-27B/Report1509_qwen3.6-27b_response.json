@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a grammatical error and a sentence fragment ('are unremarkable') that lacks a subject, making the text confusing and unprofessional. It is unclear what anatomical structure was intended to be described as unremarkable (likely bones or soft tissues), which detracts from clarity.",
+      "evidence": "Cardiomediastinal silhouette is within normal limits. are unremarkable."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'old left rib fractures'. While these are chronic/incidental, they are a distinct positive finding mentioned in the Findings section. A complete impression should either mention them or explicitly state that no acute osseous abnormalities were seen to account for their absence from the summary. Omitting them entirely creates a gap between the detailed findings and the summary.",
+      "evidence": "Findings: 'old left rib fractures.' Impression: 'Lungs are clear without suspicious pulmonary nodules or masses.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings describe the heart and mediastinum as normal, but the Impression does not reflect this negative finding, nor does it use a broad phrase like 'no acute cardiopulmonary abnormality' to subsume them. Instead, it focuses narrowly on lung parenchyma. While not a direct contradiction, the Impression fails to align with the full scope of the Findings by ignoring the cardiac/mediastinal assessment entirely.",
+      "evidence": "Findings: 'Heart and mediastinum of normal size and contour.' Impression: [Does not mention heart or mediastinum]"
+    }
+  ]
+}

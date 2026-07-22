@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of a left upper lobe granuloma that appears unchanged, which may have implications for follow-up or differential diagnosis.",
+      "evidence": "Findings: 'A left upper lobe granuloma appears unchanged.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains awkward phrasing and incomplete sentences, such as 'Aortic ectasia is seen in the ascending aorta and the.' which is grammatically incorrect and unclear.",
+      "evidence": "Findings: 'Aortic ectasia is seen in the ascending aorta and the.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The report mentions 'cardiomediastinal contours are unchanged since previous exam' but the Impression only states 'cardiomegaly without failure' without addressing the unchanged contours, which may be clinically relevant for assessing progression or stability.",
+      "evidence": "Findings: 'Cardiomediastinal contours are unchanged since previous exam.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendations for the findings of cardiomegaly, ectatic aorta, or the unchanged granuloma, which are potentially significant and warrant further evaluation.",
+      "evidence": "Impression: '1. Cardiomegaly without failure 2. Ectatic aorta'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'blunting of the right costophrenic old pleural scar' is unnecessarily wordy and could be more clearly stated as 'old pleural scar with blunting of the right costophrenic angle' for better clarity.",
+      "evidence": "Findings: 'Blunting of the right costophrenic old pleural scar.'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While the routine negatives are correctly summarized under 'No acute cardiopulmonary disease', the positive finding of mild aortic tortuosity is entirely omitted from the Impression.",
+      "evidence": "Findings: 'Mild tortuosity of the thoracic aorta.' vs Impression: '1. No acute cardiopulmonary disease.'"
+    }
+  ]
+}

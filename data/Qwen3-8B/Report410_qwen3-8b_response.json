@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of mild levoscoliosis and mild widening of the right acromioclavicular joint, which may be postsurgical or posttraumatic.",
+      "evidence": "Findings: 'There is a mild levoscoliosis of the thoracic spine. There is mild widening of the right acromioclavicular joint which may be postsurgical or posttraumatic in.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'which may be postsurgical or posttraumatic in' is unnecessarily wordy and slightly ambiguous.",
+      "evidence": "Findings: '...which may be postsurgical or posttraumatic in.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a potentially significant finding (mild widening of the acromioclavicular joint), which may require further evaluation.",
+      "evidence": "Impression: '1. No acute cardiopulmonary disease.'"
+    }
+  ]
+}

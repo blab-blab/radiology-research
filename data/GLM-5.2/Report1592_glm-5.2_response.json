@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings raised in the Findings section, specifically the diffuse interstitial opacities and the nodular densities consistent with chronic granulomatous disease.",
+      "evidence": "Findings: \"Diffuse interstitial opacities. ... Nodular densities consistent with chronic granulomatous disease.\" vs Impression: \"Negative for acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states the exam is negative for acute cardiopulmonary disease, but 'acute' was never specified in the Findings. While the findings mentioned might be chronic, the Impression introduces new terminology that contradicts the unqualified 'cardiopulmonary disease' assessment.",
+      "evidence": "Findings: \"Diffuse interstitial opacities.\" vs Impression: \"Negative for acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of 'diffuse interstitial opacities' lacks any recommendation for clinical correlation or follow-up imaging to determine etiology, which is warranted for this abnormal finding.",
+      "evidence": "Findings: \"Diffuse interstitial opacities.\""
+    }
+  ]
+}

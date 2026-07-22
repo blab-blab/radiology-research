@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (the central venous catheter tip overlying the high SVC), which may be important for clinical management.",
+      "evidence": "Findings: 'There is a right chest with central venous catheter tip overlying the high SVC.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for follow-up or clinical correlation for the central venous catheter tip, which may be a clinically relevant finding requiring monitoring or further evaluation.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the left costophrenic opacity which may represent pleural or pericardial fat.",
+      "evidence": "Findings: 'Left costophrenic opacity may represent pleural or pericardial fat.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A potentially significant finding (left costophrenic opacity) is not addressed with any recommendation or follow-up, despite its potential clinical relevance.",
+      "evidence": "Impression: 'Clear lungs. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'may represent' to describe the left costophrenic opacity, which is appropriate for an uncertain finding, but the language is slightly vague and could be more precise.",
+      "evidence": "Findings: 'Left costophrenic opacity may represent pleural or pericardial fat.'"
+    }
+  ]
+}

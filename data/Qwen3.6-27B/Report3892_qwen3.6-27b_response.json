@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of the central venous catheter tip position (in the right atrium), which is clinically significant as it may require repositioning to avoid complications like arrhythmia or perforation. It also fails to mention the multiple mild vertebral body wedge deformities and degenerative changes noted in the findings.",
+      "evidence": "Findings: 'Left-sided subclavian central venous catheter with tip in the right atrium.' Impression does not mention the catheter."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and nonsensical phrasing that render parts of it unreadable. Specifically, 'evidence of lower thoracic vertebral body the deep opacities' is incoherent, and 'Interval deformity of the vertebral body the level of the two vertebroplasty' is missing a preposition and verb structure.",
+      "evidence": "Findings: '...evidence of lower thoracic vertebral body the deep opacities.' Impression: '...since.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction regarding spinal anatomy. The Findings describe deformities in the 'mid thoracic spine' and 'lower thoracic vertebral body', but the Impression states there is an 'Interval vertebral body deformity in the lumbar spine'. The findings do not support a lumbar finding.",
+      "evidence": "Findings: 'Multiple mild vertebral body wedge deformities in the mid thoracic spine.' Impression: '3. Interval vertebral body deformity in the lumbar spine since.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While the lung findings are addressed with differential diagnosis, there is no recommendation for clinical correlation or follow-up imaging for the rib fractures (some acute vs old) or the catheter tip position. However, given the severe incoherence of the report, this is a secondary issue to the clarity and consistency failures.",
+      "evidence": "Impression: '2. Bilateral rib fractures, most of which appear old.' No recommendation provided for clinical correlation of acute vs chronic status or pain management."
+    }
+  ]
+}

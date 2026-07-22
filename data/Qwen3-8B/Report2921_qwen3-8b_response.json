@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, including the aortic tortuosity/ectasia and degenerative spinal changes, which are significant and may require follow-up.",
+      "evidence": "Findings: 'There is tortuosity and ectasia of the aorta. Degenerative changes in the spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for significant findings such as aortic ectasia and degenerative spinal changes, which may have clinical implications.",
+      "evidence": "Impression: 'Minimal left costophrenic airspace disease and/or pleural effusion.'"
+    }
+  ]
+}

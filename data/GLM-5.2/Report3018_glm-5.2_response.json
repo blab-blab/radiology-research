@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression subsumes all findings under a general negative statement, omitting explicit mention of the one positive finding (the stable calcified granuloma). While routine negatives are correctly condensed, a specific stable abnormality should ideally be carried forward in the summary so it is not lost to the clinical reader.",
+      "evidence": "Findings: 'Stable 4 mm lateral left midlung calcified granuloma.' vs Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

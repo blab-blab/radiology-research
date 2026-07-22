@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is missing entirely (marked as 'nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report structure is fundamentally incomplete.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains grammatical errors and typos that hinder professional clarity, specifically 'calcified right hilar lymph as' (likely meant 'lymph nodes') and inconsistent capitalization/punctuation in the list items.",
+      "evidence": "There are calcified right hilar lymph as. 2. opacities in the left lung base"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses a differential diagnosis ('atelectasis or scarring') for the left lung base opacities without providing a recommendation to resolve this uncertainty (e.g., comparison with prior studies or clinical correlation), though this is partially mitigated by the lack of Findings text. The phrasing is slightly ambiguous regarding whether these are new or stable.",
+      "evidence": "opacities in the left lung base, atelectasis or scarring"
+    }
+  ]
+}

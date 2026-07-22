@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of the stable electronic device in the left anterior chest wall, which is an actionable object that should be carried forward from the Findings.",
+      "evidence": "Findings: \"There is a stable the electronic device any left anterior chest wall.\" Impression: [No mention of device]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe typographical and grammatical errors that obscure meaning, including a garbled sentence regarding the electronic device and a missing anatomical location for the degenerative changes.",
+      "evidence": "\"stable the electronic device any left anterior chest wall\" and \"advanced degenerative changes in the bilaterally\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a truncated word that makes the sentence grammatically incomplete.",
+      "evidence": "Impression: \"a large geode is most.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency in the description of the lesion's margins between the Findings and Impression, though the clinical meaning remains clear.",
+      "evidence": "Findings: \"geographic 1A margins\" vs Impression: \"thin sclerotic margin\""
+    }
+  ]
+}

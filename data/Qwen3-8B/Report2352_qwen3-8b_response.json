@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the presence of emphysema, which is mentioned in the Findings but not reflected in the Impression.",
+      "evidence": "Findings: ... Emphysema. No nodules, masses or adenopathy. Impression: Heart size is normal. Lungs are clear. Lower cervical spine fusion and sternotomy. Old healed left mid posterior rib fractures."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the finding of emphysema, which may have clinical implications and warrants further evaluation or follow-up.",
+      "evidence": "Impression: Heart size is normal. Lungs are clear. Lower cervical spine fusion and sternotomy. Old healed left mid posterior rib fractures. Emphysema."
+    }
+  ]
+}

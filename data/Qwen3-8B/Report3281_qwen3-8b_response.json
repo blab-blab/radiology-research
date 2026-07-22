@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the 8mm nodule) and fails to address the routine negatives in a way that integrates with the main finding, making the Findings and Impression less distinguishable.",
+      "evidence": "Findings: 'There is a right upper lobe nodule measuring 8 mm in diameter. Trachea is midline. The lungs otherwise clear. and soft tissues are unremarkable.' Impression: '1. Right upper lobe pulmonary nodule, granuloma.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for an 8mm pulmonary nodule, which is a clinically significant finding that typically warrants further evaluation.",
+      "evidence": "Impression: '1. Right upper lobe pulmonary nodule, granuloma.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant chronic findings mentioned in the Findings, specifically the atherosclerotic calcification and calcified granulomas. While these are not acute emergencies, they are relevant positive findings that should be reflected in the summary to fully address the patient's radiographic picture.",
+      "evidence": "Findings: \"Atherosclerotic calcification of the aorta. Stable scattered calcified granulomas are noted.\" Impression: \"No acute abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not strictly a contradiction, the Impression's blanket statement 'No acute abnormality' is slightly imprecise given that the Findings explicitly document chronic abnormalities. The takeaway is recoverable, but the phrasing doesn't perfectly align with the documented positive findings.",
+      "evidence": "Findings: \"Atherosclerotic calcification of the aorta. Stable scattered calcified granulomas are noted.\" Impression: \"No acute abnormality.\""
+    }
+  ]
+}

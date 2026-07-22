@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings mentioned in the Findings, including the atrial septal occluder artifact, the biapical pleuroparenchymal scarring, and the chronic right 5th rib contour deformity.",
+      "evidence": "Findings: \"Atrial septal occluder artifact... Biapical pleuroparenchymal irregularities most compatible with scarring, chronic appearing right 5th rib contour deformity.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a typographical/grammatical error that makes the phrasing awkward and slightly ambiguous.",
+      "evidence": "Impression: \"...due at in part to atelectasis...\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the terminology used to describe the right basilar finding between the Findings and the Impression.",
+      "evidence": "Findings describes a \"small focal opacity\" while the Impression refers to an \"Abnormal opacity\"."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression raises the question of a small right pleural effusion but fails to provide any recommendation for clinical correlation or follow-up imaging (e.g., lateral decubitus or ultrasound) to resolve this uncertainty.",
+      "evidence": "Impression: \"...question small right pleural effusion\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge used for the left basilar densities is slightly non-standard and clunky, though it does not ultimately change the clinical interpretation.",
+      "evidence": "Impression: \"...may be compatible with scarring or subsegmental atelectasis\""
+    }
+  ]
+}

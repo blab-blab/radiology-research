@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of a 1.5 cm nodule in the left midlung zone, which is explicitly stated in the Findings. While the nodule is mentioned, the overall summary is not as comprehensive as it could be for a clinically significant finding.",
+      "evidence": "Findings: 'In the left midlung zone there is identified a 1.5 cm nodule.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise. The phrase 'May contain calcium although this cannot be stated with certainty' is unnecessarily repetitive and could be simplified.",
+      "evidence": "Impression: 'May contain calcium although this cannot be stated with certainty.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is somewhat vague and lacks specificity. The suggestion to 'scan could be to evaluate for the presence of calcium' is not a clear, actionable next step. A more specific recommendation, such as 'consider follow-up imaging to assess for calcification' would be more appropriate.",
+      "evidence": "Impression: 'If old films are not available, scan could be to evaluate for the presence of calcium.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may contain calcium although this cannot be stated with certainty' is slightly over-hedged. The presence of a 1.5 cm nodule is a significant finding, and the uncertainty about calcium is appropriately noted, but the phrasing is unnecessarily cautious.",
+      "evidence": "Impression: 'May contain calcium although this cannot be stated with certainty.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings section, specifically mild cardiomegaly and aortic calcifications. While routine negatives (no consolidation/effusion) are appropriately condensed, positive structural findings like cardiomegaly and vascular disease should be reflected in the summary to ensure clinical awareness.",
+      "evidence": "Findings: 'Mild cardiomegaly... Aortic calcifications consistent with atherosclerotic disease.' Impression: 'No focal lung consolidation. COPD.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the level of detail between Findings and Impression. The Findings explicitly note 'Mild cardiomegaly' and 'Aortic calcifications', but the Impression ignores these entirely, focusing only on the lung status. While not a direct contradiction, it creates an incomplete picture where the Impression does not fully align with the totality of the positive findings described.",
+      "evidence": "Findings mention 'Mild cardiomegaly' and 'Aortic calcifications'; Impression mentions neither."
+    }
+  ]
+}

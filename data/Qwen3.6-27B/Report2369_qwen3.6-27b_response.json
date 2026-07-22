@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiac or pulmonary disease process identified,' which contradicts the Findings describing 'bibasal interstitial opacity' and 'emphysematous changes.' While these may be chronic, labeling them as 'no disease process' is inaccurate; they represent active or established pathology (COPD/fibrosis) rather than a normal state. The phrasing implies a completely normal study despite the presence of significant chronic findings.",
+      "evidence": "Findings: 'bibasal interstitial opacity... emphysematous changes'; Impression: 'No acute cardiac or pulmonary disease process identified.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No acute cardiac or pulmonary disease process identified' is slightly ambiguous. It likely intends to mean 'no acute *change* from baseline' or 'no acute *superimposed* disease,' but as written, it denies the presence of the chronic diseases (COPD, fibrosis) just listed in point 1. This creates a logical tension that requires the reader to parse carefully.",
+      "evidence": "Impression: 'No acute cardiac or pulmonary disease process identified.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings describe 'bibasal interstitial opacity' and suggest 'discoid atelectasis and/or scarring.' The Impression upgrades this to 'probable pulmonary fibrosis.' While 'probable' is a reasonable hedge, the jump from non-specific opacity/atelectasis to 'fibrosis' (a specific pathological diagnosis) without further qualification or comparison to prior studies for progression might be slightly over-confident, though not egregious. It is acceptable but leans towards mild overreach in diagnostic specificity.",
+      "evidence": "Findings: 'bibasal interstitial opacity... due to discoid atelectasis and/or scarring'; Impression: 'Basilar probable pulmonary fibrosis'"
+    }
+  ]
+}

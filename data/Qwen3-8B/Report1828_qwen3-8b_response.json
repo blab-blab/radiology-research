@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely. The Findings section is blank, but the Impression includes 'No evidence of active tuberculosis' which is not supported by any findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision. The phrase 'Comparison, Well-expanded and clear lungs' is awkward and does not follow standard radiology phrasing.",
+      "evidence": "Comparison,. Well-expanded and clear lungs."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings section, which is blank, but the phrase 'No evidence of active tuberculosis' is unsupported and introduces a finding not present in the Findings.",
+      "evidence": "Impression: ... No evidence of active tuberculosis."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any actionable language or recommendation for a finding that is not present in the Findings section. The phrase 'No evidence of active tuberculosis' is not supported by any findings and thus lacks clinical relevance.",
+      "evidence": "Impression: ... No evidence of active tuberculosis."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Comparison,' is incomplete and does not provide any meaningful context or comparison to a prior study, which is a standard element in radiology reports.",
+      "evidence": "Comparison,."
+    }
+  ]
+}

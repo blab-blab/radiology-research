@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a 'calcified nodule in the left lower lobe', while the Impression describes it as a 'left paraesophageal versus intrapulmonary lymph node'. While these may be anatomically related, the terminology shift from 'nodule' to 'lymph node' and the addition of differential localization ('paraesophageal vs intrapulmonary') in the impression without explicit support or explanation in the findings creates a noticeable inconsistency in how the finding is characterized.",
+      "evidence": "Findings: '22 x 14 mm calcified nodule in the left lower lobe' vs Impression: 'Calcified left paraesophageal versus intrapulmonary lymph node'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error/typo in the Findings section ('Pulmonary vasculature and are normal'), which introduces unnecessary confusion and reduces professionalism.",
+      "evidence": "Pulmonary vasculature and are normal."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression introduces uncertainty regarding the location/nature of the calcified lesion ('paraesophageal versus intrapulmonary') that is not present in the Findings, which stated it definitively as a 'nodule in the left lower lobe'. This shifts the certainty level from a definitive finding to an equivocal differential without clear justification in the text.",
+      "evidence": "Findings: 'calcified nodule' vs Impression: 'paraesophageal versus intrapulmonary lymph node'"
+    }
+  ]
+}

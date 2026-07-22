@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, such as the calcification of the thoracic aorta and the interval decrease and increase in opacities, which are not reflected in the Impression.",
+      "evidence": "Findings: 'Calcification of the thoracic aorta. Interval decrease and left basilar opacity. Increase in opacities in the right lung base.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, such as the use of 'dual-cardiac in stable position' which is unclear and redundant.",
+      "evidence": "Findings: 'Left-sided dual- cardiac in stable position.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression uses 'decrease in left basilar atelectasis' and 'increase in right basilar atelectasis' which may be inconsistent with the Findings that mention 'interval decrease and left basilar opacity' and 'increase in opacities in the right lung base'.",
+      "evidence": "Findings: 'Interval decrease and left basilar opacity. Increase in opacities in the right lung base.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for findings that may be clinically significant, such as the change in opacities and the calcification of the thoracic aorta.",
+      "evidence": "Impression: '1. Cardiac in stable position. 2. Increase in right and decrease in left basilar atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'dual-cardiac in stable position' is unclear and should be rephrased for clarity and conciseness.",
+      "evidence": "Findings: 'Left-sided dual- cardiac in stable position.'"
+    }
+  ]
+}

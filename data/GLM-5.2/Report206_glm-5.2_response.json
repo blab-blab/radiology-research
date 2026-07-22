@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings mentioned in the Findings, including the right mid/lower lung zone opacity, the borderline enlarged heart, the dilated/tortuous aorta, and the severe atherosclerotic disease.",
+      "evidence": "There may be some ill-defined opacity in the right mid and lower lung zone... The heart is borderline enlarged. The aorta is dilated and tortuous."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains broken syntax and missing words, rendering the recommendation for the lung finding grammatically incomplete and confusing.",
+      "evidence": "If there are no prior films available for comparison scan for further evaluation."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a masslike density over the lingula, but the Impression labels it a 'left lower lobe nodule'. This misrepresents both the location (lingula is typically upper lobe) and the morphology (2.6 cm mass vs nodule).",
+      "evidence": "Findings: 2.6 cm diameter masslike density over the lingula... Impression: Left lower lobe nodule"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for the lung mass is generic and lacks specificity due to broken syntax; it fails to specify the modality (e.g., 'CT chest') for the recommended 'scan'.",
+      "evidence": "comparison scan for further evaluation."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge the right-sided opacity ('There may be'), but the Impression entirely ignores it, failing to convey any uncertainty regarding this potential second pulmonary finding.",
+      "evidence": "There may be some ill-defined opacity in the right mid and lower lung zone."
+    }
+  ]
+}

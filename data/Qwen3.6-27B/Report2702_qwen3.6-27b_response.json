@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section, specifically 'low lung volumes' and 'stable prominent mediastinum'. While routine negatives are condensed appropriately, omitting low lung volumes (which can affect interpretation of cardiomegaly) and the status of the mediastinum reduces completeness.",
+      "evidence": "Findings: 'Low lung volumes. Prominent are stable.' Impression: 'Cardiomegaly with right pleural effusion.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the characterization of the pleural finding. The Findings describe 'Minimal right costophrenic blunting,' which is often equivocal for small effusion or atelectasis, whereas the Impression definitively states 'right pleural effusion.' This represents an escalation in certainty and severity without explicit justification in the text.",
+      "evidence": "Findings: 'Minimal right costophrenic blunting.' Impression: '...with right pleural effusion.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Prominent are stable' in the Findings is grammatically incomplete and ambiguous. It likely refers to mediastinal contours or hilar structures, but the subject is missing, making it unclear what is being described as stable.",
+      "evidence": "Findings: 'Prominent are stable.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report shifts from a non-committal description ('blunting') in the Findings to a definitive diagnosis ('effusion') in the Impression. Given that minimal blunting can be artifactual or due to atelectasis, asserting a definite effusion without qualifying language (e.g., 'likely small effusion' or 'trace effusion') represents under-hedging.",
+      "evidence": "Findings: 'Minimal right costophrenic blunting.' Impression: '...with right pleural effusion.'"
+    }
+  ]
+}

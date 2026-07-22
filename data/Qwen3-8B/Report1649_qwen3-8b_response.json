@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the 'bibasilar airspace disease, possibly passive atelectasis' finding, which is a clinically relevant and uncertain finding that should be addressed in the summary.",
+      "evidence": "Findings: 'bibasilar airspace disease, possibly passive atelectasis.' Impression: 'Bibasilar airspace disease, possibly atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the bibasilar airspace disease, which may represent an uncertain or actionable finding that requires clinical correlation or further imaging.",
+      "evidence": "Impression: 'Bibasilar airspace disease, possibly atelectasis.' No recommendation or follow-up is provided."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not mention the presence of a right PICC tip at the SVC, which is a clinically relevant finding that may impact management or interpretation of the pleural effusions.",
+      "evidence": "Findings: 'Right PICC tip is at the SVC.' Impression: '...' (not mentioned)"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not mention the presence of mild degenerative changes of the spine, which may be incidental but could be relevant in the context of the patient's overall condition.",
+      "evidence": "Findings: 'Mild degenerative changes of the spine.' Impression: '...' (not mentioned)"
+    }
+  ]
+}

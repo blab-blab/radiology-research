@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two clinically relevant findings mentioned in the Findings: sequelae of old granulomatous disease and degenerative changes in the thoracic spine.",
+      "evidence": "Findings: 'Sequelae of old granulomatous disease.' and 'Degenerative changes in the thoracic spine.' vs Impression: 'Clear lungs without suspicious pulmonary nodules or masses.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'Clear lungs', which slightly contradicts the Findings that note sequelae of old granulomatous disease (which typically present as calcified granulomas in the lungs).",
+      "evidence": "Findings: 'Sequelae of old granulomatous disease.' vs Impression: 'Clear lungs...'"
+    }
+  ]
+}

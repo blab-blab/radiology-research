@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (tortuous aorta and rib deformities) that may have clinical significance.",
+      "evidence": "Findings: 'Aorta is tortuous. Right chest tip is visualized at the proximal right atrium. There are deformities of the left lateral 7th and 8th ribs possibly healing or old fractures.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (tortuous aorta and possible rib fractures) lacks any recommendation or follow-up language, which is inappropriate for potentially clinically relevant findings.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

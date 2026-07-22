@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The impression omits the old right-sided rib fracture, which is a clinically relevant finding that may impact patient management or correlate with other findings.",
+      "evidence": "Findings: 'Old right-sided rib fracture is noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The impression lacks any recommendation or follow-up for the old rib fracture, which may be relevant for clinical correlation, especially if there is a history of trauma or potential for complications.",
+      "evidence": "Impression: '1. Low lung volumes without acute infiltrate. 2. Aortic tortuosity and mild ectasia.'"
+    }
+  ]
+}

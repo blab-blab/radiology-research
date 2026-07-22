@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings section, specifically the bilateral mixed nodular interstitial opacities (which are distinct from the previously mentioned RUL airspace opacities), the small left-sided pleural effusion, and the large hiatal hernia. While routine negatives can be condensed, omitting active parenchymal disease patterns and significant incidental findings like a large hiatal hernia reduces clinical utility.",
+      "evidence": "Findings: 'Mixed nodular interstitial opacities distributed through bilateral lungs... Large hiatal hernia.' Impression does not mention these."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a displaced fracture ('5 mm displacement') and significant pulmonary findings (effusions, interstitial opacities) but provides no recommendations for next steps. A displaced humeral neck fracture typically warrants orthopedic consultation or specific follow-up imaging instructions. The absence of any guidance on managing the acute fracture or the new/worsening pulmonary findings is a critical omission.",
+      "evidence": "Findings: 'Obliquely oriented left humeral neck fracture... with 5 mm displacement'. Impression: '4. Left humerus fracture.' (No recommendation provided)."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in Impression point 2 is wordy and slightly confusing. It references a prior study ('seen on chest') without explicitly stating 'prior' or providing context, making it unclear if this is a comparison to an immediate previous exam or a general statement. The sentence structure is convoluted.",
+      "evidence": "Impression: 'The airspace opacities in right upper lobe seen on chest are not visualized on this study which could be due to difference in technique and patient rotation.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses hedging language ('could be due to') for the resolution of RUL opacities, which is appropriate given the technical limitations. However, it fails to hedge or qualify the significance of the 'mixed nodular interstitial opacities' in the Findings, leaving their etiology (infectious vs. fibrotic vs. neoplastic) completely open without even a suggestion for clinical correlation, which borders on under-hedging the diagnostic uncertainty.",
+      "evidence": "Findings: 'Mixed nodular interstitial opacities distributed through bilateral lungs' (No qualifier or suggested differential provided in Findings or Impression)."
+    }
+  ]
+}

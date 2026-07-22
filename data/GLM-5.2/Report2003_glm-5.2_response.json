@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant secondary findings mentioned in the Findings, specifically the possible right shoulder calcific tendinitis and the abdominal aortic calcifications.",
+      "evidence": "Possible right shoulder calcific tendinitis. Calcifications of the abdominal aorta are seen."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'without acute abnormality', which broadly dismisses the findings, yet the Findings section explicitly notes an abnormality ('Possible right shoulder calcific tendinitis'). While not an acute cardiopulmonary issue, it contradicts the blanket statement.",
+      "evidence": "Impression: 1. Borderline enlarged heart without acute abnormality."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The possible right shoulder calcific tendinitis is an uncertain finding that typically warrants at least a recommendation for clinical correlation, but none is provided.",
+      "evidence": "Possible right shoulder calcific tendinitis."
+    }
+  ]
+}

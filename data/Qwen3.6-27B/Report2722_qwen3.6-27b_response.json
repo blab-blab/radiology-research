@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'low lung volumes'. While often a technical artifact or minor finding, it is explicitly stated in the Findings. A score of 4 requires every clinically significant finding to be reflected; while low lung volumes are often routine, their explicit mention in findings usually warrants inclusion in the summary if they impact interpretation (e.g., crowding of vessels), or at least a general statement covering them. However, given the calibration note that routine negatives don't need restatement, this is borderline. The main issue is that 'low lung volumes' can affect the assessment of cardiomegaly (making it appear worse). By omitting it from the impression, the context for the cardiomegaly severity is lost. It is not a critical omission (score 1 or 2) but prevents a perfect score because the Impression does not fully capture the technical context provided in the Findings.",
+      "evidence": "Findings: 'Overall low lung volumes.' Impression: Does not mention lung volumes."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding that was explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There are degenerative changes of the midthoracic spine.' vs Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression does not strictly contradict the Findings, stating 'No acute cardiopulmonary findings' ignores the positive finding of spinal degenerative changes, making the summary slightly incomplete relative to the documented observations.",
+      "evidence": "Findings mention 'degenerative changes of the midthoracic spine' which is unaddressed by the 'No acute cardiopulmonary findings' Impression."
+    }
+  ]
+}

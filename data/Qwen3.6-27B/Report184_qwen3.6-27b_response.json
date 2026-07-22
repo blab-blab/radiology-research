@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of a pulmonary nodule. While 'No acute cardiopulmonary process' covers the negative findings, it fails to reflect the presence of the 5mm nodule mentioned in the Findings, which is a clinically significant entity requiring documentation in the summary.",
+      "evidence": "Findings: 'A 5 mm stable right apical nodule.' Impression: 'No acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency where the Impression states 'No acute cardiopulmonary process' which implies a completely normal study, whereas the Findings explicitly identify a nodule. While a stable nodule may not be 'acute', omitting it from the impression creates a disconnect between the detailed findings and the summary conclusion.",
+      "evidence": "Findings: 'A 5 mm stable right apical nodule.' Impression: 'No acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a pulmonary nodule (even if described as stable) but provides no recommendation regarding follow-up or comparison with prior studies. For any identified nodule, standard practice requires specifying the follow-up interval or confirming stability against specific prior dates to ensure appropriate clinical management.",
+      "evidence": "Findings: 'A 5 mm stable right apical nodule.' Impression: 'No acute cardiopulmonary process.'"
+    }
+  ]
+}

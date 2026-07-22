@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'air trapping versus inspiratory' is unnecessarily wordy and could be more concise.",
+      "evidence": "Mild hyperinflation, air trapping versus inspiratory"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No specific next steps or recommendations are provided for a potentially significant finding such as mild hyperinflation or air trapping, which may require clinical correlation or follow-up.",
+      "evidence": "Impression: Mild hyperinflation, air trapping versus inspiratory. No focal alveolar consolidation, no definite pleural effusion seen. Right hemidiaphragm eventration. Heart size within normal limits, no typical findings of pulmonary edema."
+    }
+  ]
+}

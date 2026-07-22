@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to capture the differential diagnosis provided in the Findings. While it mentions the opacity, it omits the critical distinction that it 'may represent atelectasis or early infiltrate,' which is clinically significant for determining urgency and management.",
+      "evidence": "Findings: 'opacity left lung base may represent atelectasis or early infiltrate.' Impression: 'opacity left lung base.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('early infiltrate' vs 'atelectasis') but provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies. For a potential pneumonia/infiltrate, guidance on next steps is standard of care.",
+      "evidence": "Impression: 'opacity left lung base.' (No recommendation provided)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge the diagnosis ('may represent'), but the Impression presents the finding as a definitive statement of fact without retaining the uncertainty or differential. This creates false certainty about the nature of the opacity.",
+      "evidence": "Findings: 'may represent atelectasis or early infiltrate.' Impression: 'opacity left lung base.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is grammatically fragmented and lacks standard radiological phrasing (missing articles/prepositions), though the meaning is recoverable.",
+      "evidence": "'opacity left lung base'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically relevant findings documented in the Findings, specifically the hyperexpanded lungs/flattened diaphragms, the aortic calcifications, and the degenerative spine changes.",
+      "evidence": "Impression: No acute abnormality."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'No acute abnormality' is technically true, it fails to reflect the chronic but clinically significant finding of hyperexpansion/flattened diaphragms, creating a slight disconnect between the detailed Findings and the overly generalized Impression.",
+      "evidence": "There is hyperexpansion of the lungs with flattening of the diaphragms. ... Impression: No acute abnormality."
+    }
+  ]
+}

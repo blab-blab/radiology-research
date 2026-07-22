@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the right upper lobe bullae and the stable calcified granuloma, which are clinically relevant secondary findings mentioned in the Findings.",
+      "evidence": "Two bullae are seen in the right upper lung. Small calcified granuloma stable from prior exam."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression attributes the findings to COPD, but the Findings section does not explicitly mention COPD, prior diagnosis, or comparison to old films beyond the granuloma. While 'hyperexpansion' and 'bullae' support this diagnosis, the Impression introduces a specific clinical diagnosis not explicitly established in the Findings.",
+      "evidence": "Impression: Stable changes of COPD."
+    }
+  ]
+}

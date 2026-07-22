@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (eventration of the right hemidiaphragm) that could have clinical implications, particularly in the context of post-surgical anatomy or potential diaphragmatic dysfunction.",
+      "evidence": "There are eventration of right hemidiaphragm."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a potentially significant finding (eventration of the right hemidiaphragm), which may require further evaluation, especially if it is new or associated with symptoms.",
+      "evidence": "Impression: No acute cardiopulmonary abnormality."
+    }
+  ]
+}

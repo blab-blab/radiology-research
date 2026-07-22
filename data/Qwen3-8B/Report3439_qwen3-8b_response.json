@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'Normal heart size' which is a routine but potentially important finding in certain clinical contexts (e.g., assessing cardiac function or ruling out cardiomegaly in a patient with symptoms).",
+      "evidence": "Findings: Normal heart size. Clear lungs. No pneumothorax or pleural effusion."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not explicitly address the 'Clear lungs' finding, which may be important in a patient with respiratory symptoms or a history of lung disease.",
+      "evidence": "Findings: Clear lungs."
+    }
+  ]
+}

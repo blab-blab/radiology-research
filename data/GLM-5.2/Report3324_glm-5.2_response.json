@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the incidental finding of atherosclerotic calcifications of the aorta, which was noted in the Findings.",
+      "evidence": "Findings: \"Atherosclerotic calcifications of the aorta.\" | Impression: \"Redemonstration of right chest wall mass...\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the mass as 'soft tissue density projected over the right mid chest' and note it is 'grossly stable to decreased', while the Impression labels it a 'right chest wall mass' and omits the stability/decrease in size.",
+      "evidence": "Findings: \"soft tissue density projected over the right mid chest... grossly stable to decreased\" | Impression: \"right chest wall mass\""
+    }
+  ]
+}

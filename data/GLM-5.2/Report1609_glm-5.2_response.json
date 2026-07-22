@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of calcified lymph nodes, which is a clinically significant observation that should be carried forward.",
+      "evidence": "Findings: \"Calcified lymph in both.\" vs Impression: \"1. Focal atelectasis to the left lung, posterior to the heart.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Calcified lymph in both' is non-standard, vague, and grammatically incomplete, making it ambiguous whether this refers to lymph nodes, lungs, or hilum.",
+      "evidence": "Calcified lymph in both."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'amount of focal atelectasis' is awkward and non-standard; it should likely be 'minimal focal atelectasis' or similar.",
+      "evidence": "amount of focal atelectasis posterior to the left heart"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency between Findings and Impression regarding the location of the atelectasis (left heart vs. left lung).",
+      "evidence": "Findings: \"posterior to the left heart\" vs Impression: \"to the left lung, posterior to the heart\""
+    }
+  ]
+}

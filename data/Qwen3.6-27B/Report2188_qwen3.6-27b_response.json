@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks the detailed anatomical breakdown required to support the Impression. The Impression attempts to summarize findings that are not explicitly listed in a Findings section, making it impossible to verify if all clinically significant details (e.g., specific extent of bronchiectasis, other lung zones) were considered or omitted.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains a direct logical contradiction regarding the comparison with prior exams. It states 'Perhaps some slight progression' immediately followed by 'but overall change since prior examination.' The phrase 'overall change' is ambiguous but likely intended to mean 'no significant change' or 'stable,' which contradicts 'progression.' Alternatively, if it means there *is* change, the conjunction 'but' is misused. This creates confusion about whether the disease is worsening or stable.",
+      "evidence": "Perhaps some slight progression, but overall change since prior examination."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies potentially significant pathology ('chronic indolent infection', 'consolidation', 'bronchiectasis') and suggests possible progression, yet provides no recommendation for clinical correlation, follow-up imaging, or comparison with specific prior studies. Given the uncertainty and potential for active infection, a lack of guidance is a critical omission.",
+      "evidence": "There may be some chronic indolent infection here associated with some chronic consolidation... [No recommendation provided]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and non-standard. Phrases like 'Anticipated senescent changes' are imprecise (better: 'age-related degenerative changes'). The sentence structure regarding the comparison to prior exams is confusing and grammatically poor, hindering quick clinical interpretation.",
+      "evidence": "Anticipated senescent changes of mediastinum... Perhaps some slight progression, but overall change since prior examination."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses weak hedging ('Perhaps', 'may be') for findings that appear to be described with some certainty in the same sentence ('compatible with... bronchiectasis'). While uncertainty is appropriate for distinguishing infection from inflammation, the phrasing 'Perhaps some slight progression' is too vague to be clinically useful without a clear recommendation on how to resolve that uncertainty.",
+      "evidence": "There may be some chronic indolent infection... Perhaps some slight progression"
+    }
+  ]
+}

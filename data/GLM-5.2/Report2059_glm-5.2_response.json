@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of mild degenerative changes of the thoracic spine mentioned in the Findings.",
+      "evidence": "Findings: \"Mild degenerative changes of the thoracic spine.\" Impression: \"Patchy right lower lobe opacities, infectious infiltrate.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression assigns a definitive etiology (infectious infiltrate) to a finding that was only described morphologically in the Findings (patchy opacities), representing a slight overstatement of the findings without additional clinical context provided.",
+      "evidence": "Findings: \"Right lower lobe patchy opacities noted.\" Impression: \"...infectious infiltrate.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For an abnormal finding with a presumed infectious etiology, there is no recommendation for clinical correlation (e.g., to evaluate for symptoms of infection) or follow-up imaging to ensure resolution.",
+      "evidence": "Impression: \"Patchy right lower lobe opacities, infectious infiltrate.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses false certainty by definitively labeling the opacities as an infectious infiltrate. Patchy opacities can represent infection, atelectasis, or aspiration; appropriate hedging (e.g., 'likely infectious') or a recommendation for clinical correlation is warranted.",
+      "evidence": "Impression: \"...infectious infiltrate.\""
+    }
+  ]
+}

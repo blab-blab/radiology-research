@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding mentioned in the Findings. While routine negatives are correctly summarized, the lumbar levoscoliosis is an abnormal finding that should be reflected in the Impression.",
+      "evidence": "Findings: \"There is incompletely evaluated lumbar levoscoliosis.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary abnormality, which is supported by the Findings. However, because the Findings mention an abnormality (levoscoliosis) that is completely omitted from the Impression, the summary is slightly incomplete relative to the documented findings.",
+      "evidence": "Findings: \"...lumbar levoscoliosis.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

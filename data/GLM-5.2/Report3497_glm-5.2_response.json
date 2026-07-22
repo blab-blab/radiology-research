@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While calcified granulomas are benign, they represent a distinct positive finding that is typically carried forward in the Impression to document their presence and benign nature.",
+      "evidence": "Findings: \"Multiple calcified granulomas identified bilaterally.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of aortic tortuosity. While this is often an incidental age-related change and may not require specific action, it is a distinct positive finding mentioned in the Findings section that is not reflected in the summary. The Impression focuses solely on cardiomegaly and pulmonary status, burying the vascular observation.",
+      "evidence": "Findings: 'There is tortuosity of the thoracic aorta.' Impression: 'Cardiomegaly without acute pulmonary findings.'"
+    }
+  ]
+}

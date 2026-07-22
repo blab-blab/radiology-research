@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The report includes 'Minimal lingular scarring' in the Impression, but the Findings section is empty, making it impossible to determine if this finding is supported or if other findings are missing.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for a finding that may require clinical correlation, such as 'minimal lingular scarring'. No actionable language is provided for a potentially significant or uncertain finding.",
+      "evidence": "Impression: No comparison chest x-. Minimal lingular scarring. Overall, Well-expanded and clear lungs. Mediastinal contour within normal limits. No acute cardiopulmonary abnormality identified."
+    }
+  ]
+}

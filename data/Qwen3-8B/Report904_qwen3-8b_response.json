@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the stable pleural-based nodule) and fails to address the surgical clips or SVC finding, which are important for clinical follow-up.",
+      "evidence": "Findings: 'Stable pleural based nodule left mid chest. No acute pulmonary findings.' Impression: 'Stable appearance of the chest. No or acute finding on today's study.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No or acute finding on today's study' is ambiguous and could be misread as a typographical error or unclear phrasing.",
+      "evidence": "Impression: 'No or acute finding on today's study.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by stating 'No or acute finding' while the Findings mention a stable pleural nodule, which is a non-acute but clinically relevant finding.",
+      "evidence": "Findings: 'Stable pleural based nodule left mid chest. No acute pulmonary findings.' Impression: 'No or acute finding on today's study.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for the stable pleural nodule, which is a clinically relevant finding that may require monitoring.",
+      "evidence": "Findings: 'Stable pleural based nodule left mid chest.' Impression: 'Stable appearance of the chest. No or acute finding on today's study.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No or acute finding' is unnecessarily wordy and could be misinterpreted as a typographical error or a confusing phrasing.",
+      "evidence": "Impression: 'No or acute finding on today's study.'"
+    }
+  ]
+}

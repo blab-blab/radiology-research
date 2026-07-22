@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, but clinically relevant, chronic findings mentioned in the Findings. While 'No acute disease' appropriately summarizes the acute negatives, it entirely leaves out the aortic tortuosity and multilevel degenerative changes of the thoracic spine.",
+      "evidence": "Findings: \"...aortic tortuosity... multilevel degenerative changes of the thoracic spine.\" Impression: \"No acute disease.\""
+    }
+  ]
+}

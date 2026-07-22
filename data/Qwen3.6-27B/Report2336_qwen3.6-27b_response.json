@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Calcified mediastinal [lymph nodes/structures]'. While often benign/incidental, it is a distinct positive finding mentioned in the Findings that is not captured or subsumed by the summary 'Hyperinflated but clear lungs', which only addresses pulmonary parenchyma. This represents a meaningful understatement of secondary details.",
+      "evidence": "Findings: 'Calcified mediastinal identified.' Impression: 'Hyperinflated but clear lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency/omission. The Findings explicitly state the heart and mediastinal contours are within normal limits (aside from the calcification), but the Impression does not reflect this negative assessment of the mediastinum/heart, focusing solely on the lungs. While not a direct contradiction, it creates an incomplete picture relative to the detailed findings.",
+      "evidence": "Findings: 'Heart and mediastinal contours within normal limits.' Impression: [Silent on heart/mediastinum]"
+    }
+  ]
+}

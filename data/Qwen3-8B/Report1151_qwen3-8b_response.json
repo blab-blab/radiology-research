@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific follow-up recommendations for a stable chest x-ray, even though no abnormalities are present. While it is correct not to recommend follow-up for normal findings, the absence of any recommendation may be seen as insufficient for a stable but potentially follow-up-relevant case (e.g., if the patient has a known history requiring monitoring).",
+      "evidence": "Impression: 'Stable chest x-, without acute cardiopulmonary findings.'"
+    }
+  ]
+}

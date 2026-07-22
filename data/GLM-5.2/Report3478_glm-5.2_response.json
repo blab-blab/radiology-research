@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While routine negatives are correctly condensed, the positive finding of scoliosis is entirely left out of the Impression.",
+      "evidence": "Findings: \"...scoliosis.\" | Impression: \"Clear lungs.\""
+    }
+  ]
+}

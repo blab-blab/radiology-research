@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains fragmented, incomplete sentences and awkward abbreviations that hinder readability. 'AP' is used ambiguously, and phrases are missing words.",
+      "evidence": "study performed in is not available for review at this time."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a grammatically broken sentence that trails off, making the recommendation regarding prior films confusing.",
+      "evidence": "As prior chest x- are not available online at this should be considered."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for comparison is generic and lacks a specific next step for the indeterminate finding if priors cannot be located.",
+      "evidence": "As prior chest x- are not available online at this should be considered."
+    }
+  ]
+}

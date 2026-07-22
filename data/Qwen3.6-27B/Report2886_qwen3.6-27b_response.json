@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the opacity as 'Question patchy opacity' (high uncertainty/indeterminate), while the Impression states it 'may represent evolving infiltrate'. While not a direct contradiction, the shift from questioning the existence of the finding to speculating on its etiology without acknowledging the initial uncertainty creates a slight inconsistency in confidence level.",
+      "evidence": "Findings: 'Question patchy opacity left base.' vs Impression: 'Patchy opacity left base, may represent evolving infiltrate.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a potentially significant finding ('evolving infiltrate' suggesting pneumonia) but provides no recommendation for clinical correlation or follow-up. For an abnormality suggestive of infection, standard practice includes recommending clinical correlation to guide treatment (e.g., antibiotics) or follow-up imaging if resolution is uncertain.",
+      "evidence": "Impression: '1. Patchy opacity left base, may represent evolving infiltrate.' [No subsequent recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge in the Findings ('Question') suggests the radiologist was unsure if an opacity existed at all due to low lung volumes. The Impression uses 'may represent', which hedges on the etiology (infiltrate vs other) but asserts the presence of the opacity more strongly than the Findings did. This is a slight miscalibration where the uncertainty about *presence* in the findings is converted to uncertainty about *nature* in the impression without bridging that gap.",
+      "evidence": "Findings: 'Question patchy opacity' vs Impression: 'may represent evolving infiltrate'"
+    }
+  ]
+}

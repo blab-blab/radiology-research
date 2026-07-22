@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the Impression. A complete radiology report must distinguish between detailed observations (Findings) and the summary conclusion (Impression). Without Findings, the Impression cannot be verified or contextualized.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a potentially life-threatening condition ('large masslike opacity... may represent lung cancer') but provides only the vague recommendation 'Additional evaluation advised.' It fails to specify the necessary next steps, such as contrast-enhanced CT chest, PET-CT, or biopsy referral, which are standard for suspected malignancy.",
+      "evidence": "Additional evaluation advised."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is imprecise and contains grammatical errors that hinder professional clarity. 'Enlarged lymph' is anatomically incorrect (should be lymph nodes), and 'with within' is a typo. The phrase 'masslike opacity' is less precise than standard terminology like 'pulmonary mass'.",
+      "evidence": "may contain some enlarged lymph. Some calcified granulomas are seen with within the right lung."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "While 'may represent' is an appropriate hedge for a non-specific opacity, the report jumps to a specific diagnosis ('lung cancer') without sufficient descriptive findings (e.g., spiculation, invasion) in the text to justify that level of specificity over other differentials like infection or benign tumor. However, given the severity, the hedge prevents false certainty, so it is not a 1.",
+      "evidence": "may represent a lung cancer"
+    }
+  ]
+}

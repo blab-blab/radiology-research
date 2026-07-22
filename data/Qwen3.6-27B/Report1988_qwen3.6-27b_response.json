@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the Impression. A complete radiology report must distinguish between detailed observations (Findings) and the summary conclusion (Impression). Without Findings, the Impression cannot be verified or contextualized.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies specific abnormalities ('Reticulonodular changes', 'fibrotic appearing opacity') but provides no recommendation for follow-up, comparison with prior studies (beyond stating they are stable), or clinical correlation. For chronic/indeterminate findings, guidance on surveillance or further characterization is clinically appropriate.",
+      "evidence": "Reticulonodular changes in left lung base... Also some peripheral fibrotic appearing opacity... [No recommendation provided]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is slightly awkward and contains grammatical errors that reduce professional polish, such as 'periphery the right upper lobe' (missing preposition) and repetitive use of 'periphery'.",
+      "evidence": "periphery the right upper lobe"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'most representing chronic inflammatory change' is a reasonable hedge for an indeterminate appearance, but without the supporting Findings section to describe the morphology (e.g., ground glass vs consolidation), it is difficult to assess if this confidence level is fully justified by the visual data.",
+      "evidence": "most representing chronic inflammatory change"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of a right-sided chest catheter, which is a clinically significant and actionable finding documented in the Findings.",
+      "evidence": "Findings: 'There is right-sided chest, the distal tip in the upper right atrium.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'right-sided chest' is incomplete and non-standard; it appears to be missing a word such as 'catheter' or 'PICC'. Additionally, the Impression contains awkward phrasing ('Changes of acute kyphotic deformity and of the thorax').",
+      "evidence": "Findings: 'There is right-sided chest...'; Impression: 'Changes of acute kyphotic deformity and of the thorax as described above'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression labels the kyphotic deformity as 'acute', which contradicts the Findings that describe it as involving 'prior fractures' and post-vertebroplasty changes, suggesting a chronic or remote condition rather than an acute one.",
+      "evidence": "Findings: 'involving prior fractures... status post vertebroplasty'; Impression: 'Changes of acute kyphotic deformity'"
+    }
+  ]
+}

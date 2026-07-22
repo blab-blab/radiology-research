@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant detail mentioned in the Findings. The foreign body (nipple piercing) is not carried forward into the Impression. While it is an incidental and stable finding, it represents a positive finding that should be briefly acknowledged in the summary so it is not lost to the referring clinician.",
+      "evidence": "Findings: \"Stable foreign body over the left breast ( nipple piercing).\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

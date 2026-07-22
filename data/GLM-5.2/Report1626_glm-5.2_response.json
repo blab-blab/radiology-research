@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "While further imaging is appropriately suggested for numerous bilateral nodules and a 7 cm mass, the recommendation is generic. Specifying the modality (e.g., CT chest with IV contrast) would provide a more concrete and actionable next step.",
+      "evidence": "Suggest clinical correlation and further imaging examination."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits significant skeletal findings described in the Findings. Specifically, 'numerous bilateral rib deformities' and 'large, flowing anterior endplate osteophytes' are clinically relevant incidental findings (suggestive of conditions like DISH or prior trauma) that should be mentioned in the summary to ensure they are not overlooked by the referring clinician.",
+      "evidence": "Findings: 'Numerous bilateral rib deformities... Large, flowing anterior endplate osteophytes'. Impression: 'Emphysema with no acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight semantic inconsistency between the Findings and Impression regarding lung pathology. The Findings describe 'Mild hyperexpansion,' which is a descriptive term often associated with COPD/emphysema but is not synonymous with it. The Impression labels this definitively as 'Emphysema.' While clinically plausible, the jump from 'hyperexpansion' to 'emphysema' without mentioning parenchymal changes (bullae, attenuation) in the findings creates a minor disconnect where the conclusion is stronger than the explicit descriptive evidence provided.",
+      "evidence": "Findings: 'Mild hyperexpansion of the lungs.' Impression: 'Emphysema...'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific secondary finding mentioned in the Findings. While 'No active disease' correctly subsumes the routine negatives, it fails to reflect the presence of the old calcified granuloma, which is a distinct clinical observation that should be carried forward.",
+      "evidence": "Findings: \"An old calcified granuloma is present in the left upper lobe.\" | Impression: \"No active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression's statement of 'No active disease' is a slightly less precise summary of the Findings. While technically true that an old calcified granuloma is not active disease, the phrasing buries the specific positive finding rather than directly aligning with it.",
+      "evidence": "Findings: \"An old calcified granuloma is present...\" | Impression: \"No active disease.\""
+    }
+  ]
+}

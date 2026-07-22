@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant abnormality (marked enlargement of pulmonary arteries) and suggests serious etiologies (PE, PAH), but fails to recommend any specific next steps such as comparison with prior imaging, echocardiogram, or CT pulmonary angiography. Per the rubric, a significant/uncertain finding lacking recommendation language where at least a general mention was warranted scores a 2.",
+      "evidence": "Impression: '1. Enlarged pulmonary arteries. This may be due to previous/chronic pulmonary embolism or pulmonary arterial hypertension.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may be due to' is appropriate for differential diagnosis, but the report presents two distinct and clinically divergent possibilities (chronic PE vs PAH) without suggesting how to differentiate them or acknowledging the uncertainty more constructively. While not false certainty, it borders on under-hedging by presenting a binary differential without guidance on resolution, though this overlaps heavily with the actionability issue.",
+      "evidence": "This may be due to previous/chronic pulmonary embolism or pulmonary arterial hypertension."
+    }
+  ]
+}

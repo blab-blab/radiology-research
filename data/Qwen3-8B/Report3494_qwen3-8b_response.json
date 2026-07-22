@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of low lung volumes with bronchovascular crowding, which could be a sign of underlying pulmonary or neuromuscular disease.",
+      "evidence": "Findings: There are low lung volumes with bronchovascular crowding."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a potentially significant finding of low lung volumes, which may require further investigation.",
+      "evidence": "Impression: No acute cardiopulmonary findings."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'cardiomediastinal contours is grossly normal in size and contour' is grammatically incorrect and slightly wordy, though not misleading.",
+      "evidence": "Findings: The cardiomediastinal contours is grossly normal in size and contour."
+    }
+  ]
+}

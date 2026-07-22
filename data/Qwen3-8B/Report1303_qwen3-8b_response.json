@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the left-sided opacity described in the Findings, which is a clinically relevant finding that could represent a mass or artifact.",
+      "evidence": "In the interval, a 3 cm uncalcified mass has developed in the posterior segment of the right upper lobe. In addition, on the PA view, an 8 mm opacity is adjacent to the left of the heart."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more precise, particularly regarding the left-sided opacity which is described as 'cannot be well identified on the lateral view' and 'may be artifactual, but another mass on the left cannot be excluded'.",
+      "evidence": "This opacity cannot be well identified on the lateral view. It may be artifactual, but another mass on the left cannot be excluded."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for further imaging is appropriate, but the suggestion of 'CT of chest abdomen and head' is overly broad and lacks specificity, which could lead to unnecessary or redundant imaging.",
+      "evidence": "CT of chest abdomen and head would be helpful for further evaluation."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'suspicious for neoplasm' which is a strong term for a finding that is not definitively malignant, and the left-sided opacity is described with uncertainty that could be better managed with more precise language.",
+      "evidence": "right upper lobe mass, suspicious for neoplasm."
+    }
+  ]
+}

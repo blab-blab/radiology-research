@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of hyperinflation, which is mentioned in the Findings but not explicitly addressed in the Impression.",
+      "evidence": "Findings: 'Hyperinflation is present.' Impression: 'of COPD and interstitial lung disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, particularly in the phrase 'there your regular interstitial changes and possibly fibrosis' which is unclear and awkwardly phrased.",
+      "evidence": "Findings: 'There your regular interstitial changes and possibly fibrosis in the left mid and lower lung zone and region of the right middle lobe.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'There does appear to be progression of changes since' is vague and lacks a clear reference point for comparison, making it difficult to assess clinical relevance.",
+      "evidence": "Impression: 'There does appear to be progression of changes since.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the findings, which include potential progression of interstitial changes and hyperinflation, both of which may require further evaluation.",
+      "evidence": "Impression: 'of COPD and interstitial lung disease. No definite pneumonia. There does appear to be progression of changes since.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'possibly fibrosis' introduces uncertainty, but it is not clearly hedged with appropriate language such as 'likely' or 'suggestive of,' which could lead to overinterpretation.",
+      "evidence": "Findings: 'There your regular interstitial changes and possibly fibrosis in the left mid and lower lung zone and region of the right middle lobe.'"
+    }
+  ]
+}

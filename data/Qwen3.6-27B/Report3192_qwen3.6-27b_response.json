@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of emphysematous changes and calcified granulomas. While these are chronic/incidental, 'emphysema' is a clinically significant diagnosis that often warrants mention in the summary for patient management (e.g., smoking cessation, pulmonary function tests), especially when other lung findings like hilar fullness are present. Omitting it entirely from the impression reduces completeness.",
+      "evidence": "Findings: 'Lucencies throughout the chest representing emphysematous change.' Impression: [Does not mention emphysema]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in point 1 is grammatically awkward and slightly ambiguous. 'This may represent superimposed, adenopathy cannot be excluded' lacks a clear object for 'superimposed' (superimposed on what? infection? edema?) and uses a comma splice that makes the sentence structure confusing.",
+      "evidence": "Impression: '1. Increased left hilar fullness. This may represent superimposed, adenopathy cannot be excluded on this exam.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'suggest reference to prior exam' is weak and non-specific for a finding described as having 'small interval change'. Standard practice for indeterminate hilar fullness with interval change is usually to recommend a dedicated CT chest if clinical suspicion exists, rather than just looking at old films. The report does suggest CT, but buries it under 'If there is clinical concern', making the actionability less direct than ideal for an equivocal finding.",
+      "evidence": "Impression: 'If there is clinical concern, suggest reference to prior exam or CT chest.'"
+    }
+  ]
+}

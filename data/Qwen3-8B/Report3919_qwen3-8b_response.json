@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (slight cardiomegaly) lacks any recommendation or follow-up language, which is inappropriate for an uncertain or abnormal finding.",
+      "evidence": "Impression: Slight cardiomegaly. Lungs are clear. No rib abnormalities are seen."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: Slight cardiomegaly. Lungs are clear. No rib abnormalities are seen. The lower ribs are not adequately imaged to rule out pathology on the chest film"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report lacks a Findings section, making it impossible to assess whether all clinically significant findings are reflected in the Impression.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

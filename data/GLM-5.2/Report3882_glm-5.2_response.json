@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error resulting in awkward and confusing phrasing in the Impression.",
+      "evidence": "Generalized low lung lungs"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An equivocal finding (left basilar opacity: atelectasis versus infiltrate) lacks any recommendation for clinical correlation or follow-up imaging to resolve the uncertainty.",
+      "evidence": "Question concomitant left basilar opacity, may represent atelectasis or infiltrate."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, including the unchanged calcified granulomas and the normal cardiac and vascular findings.",
+      "evidence": "Findings: 'Unchanged calcified granulomas at the left greater than right hilum, and in the pretracheal region. No pneumothorax, pleural effusion or focal airspace consolidation. Cardiomediastinal size is the upper limits of normal. Pulmonary vasculature is normal. intact.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and includes unnecessary phrasing such as 'intact' at the end of the Findings section.",
+      "evidence": "Findings: 'Pulmonary vasculature is normal. intact.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for a known pulmonary fibrosis with unchanged findings, despite the potential for monitoring or further evaluation.",
+      "evidence": "Impression: 'Interstitial markings bilaterally, pulmonary fibrosis, unchanged.'"
+    }
+  ]
+}

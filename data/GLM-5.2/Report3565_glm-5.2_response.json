@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not explicitly address the absence of significant volume loss, which was specifically mentioned in the Findings. While implied by the term 'consolidation', stating it helps distinguish the finding from collapse/atelectasis.",
+      "evidence": "Findings: \"no significant associated volume loss\" | Impression: \"Stable right middle lobe consolidation\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a missing preposition ('with') in the Findings section, making the sentence slightly awkward, though the clinical meaning remains clear.",
+      "evidence": "complete opacification of the right middle lobe no significant associated volume loss"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a finding of complete lobar opacification attributed to pneumonia, there is no recommendation for clinical correlation or follow-up imaging to ensure resolution, which is typically warranted given the ambiguity of a 'stable' finding over time.",
+      "evidence": "Impression: 1. Stable right middle lobe consolidation, most consistent with pneumonia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'most consistent with pneumonia' is appropriate, but the Impression does not explicitly acknowledge that the finding is 'redemonstrated' and 'stable', which introduces clinical uncertainty regarding whether this represents a persistent non-resolving infection, post-obstructive process, or chronic fibrosis/scarring.",
+      "evidence": "Findings: \"redemonstration of complete opacification\" | Impression: \"Stable right middle lobe consolidation, most consistent with pneumonia.\""
+    }
+  ]
+}

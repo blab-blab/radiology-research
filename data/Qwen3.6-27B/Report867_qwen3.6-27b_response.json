@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section, specifically emphysema (diaphragm flattening/apical lucencies), aortic ectasia/tortuosity, and the presence of an atrial septal occluder. While routine negatives can be condensed, significant chronic changes like emphysema and vascular abnormalities should be summarized in the impression for clinical awareness.",
+      "evidence": "Findings mention 'Diaphragm flattening... suggestive of emphysema' and 'mild aortic ectasia/tortuosity', but Impression only discusses heart size, interstitial pattern, and hilar fullness."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and sentence fragments that render parts of the impression incoherent. Specifically, 'Comparison with previous exams would be of.' is an incomplete sentence missing the object (e.g., 'value' or 'help'). Additionally, the phrasing 'differential diagnosis is and includes' is redundant and unprofessional.",
+      "evidence": "'Comparison with previous exams would be of.' and 'differential diagnosis is and includes asymmetric pulmonary edema...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight disconnect in how the interstitial findings are framed. The Findings describe 'irregular interstitial markings' suggestive of emphysema/chronic change, while the Impression introduces a broad differential including 'asymmetric pulmonary edema' and 'atypical infection' without explicitly linking these acute possibilities to the specific imaging features described (which leaned more toward chronic/emphysematous changes). While not a direct contradiction, the leap from 'irregular markings' to 'edema/infection' in the impression is not well-supported by the descriptive findings provided.",
+      "evidence": "Findings: 'irregular interstitial markings... suggestive of emphysema'; Impression: 'differential diagnosis... includes asymmetric pulmonary edema, inflammation, atypical infection'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for comparison with prior exams is grammatically broken ('would be of'), making it unclear if this is a strong recommendation or a passive observation. Furthermore, while clinical correlation is recommended for hilar fullness, no specific next step (e.g., CT angiography for pulmonary hypertension vs. lymphoma workup) is suggested despite the broad and concerning differential provided (metastatic disease).",
+      "evidence": "'Comparison with previous exams would be of.' and 'clinical correlation is recommended' without specifying what type of correlation or further imaging."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression lists a very broad differential (edema, infection, infiltrative process) for findings described in the Findings as 'irregular interstitial markings' and 'suggestive of emphysema'. This represents over-hedging or over-interpretation; the findings do not strongly support acute edema or infection, yet these are presented as primary differentials alongside chronic changes, potentially causing unnecessary alarm.",
+      "evidence": "Findings describe 'irregular interstitial markings' and 'emphysema', but Impression suggests 'asymmetric pulmonary edema, inflammation, atypical infection'."
+    }
+  ]
+}

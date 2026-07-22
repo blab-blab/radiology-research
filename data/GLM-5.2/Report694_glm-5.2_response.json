@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant detail mentioned in the Findings. Postoperative changes in the mediastinum and cervical spine are not carried forward into the Impression.",
+      "evidence": "Findings: \"Postoperative changes are noted in the mediastinum and lower cervical spine.\" Impression: \"No evidence of acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Findings mention the mediastinum in the context of postoperative changes, while the Impression broadly concludes there is no acute cardiopulmonary disease. While not a direct contradiction, the failure to acknowledge the postoperative mediastinal findings makes the Impression slightly less precise than the Findings support.",
+      "evidence": "Findings: \"Postoperative changes are noted in the mediastinum...\" Impression: \"No evidence of acute cardiopulmonary disease.\""
+    }
+  ]
+}

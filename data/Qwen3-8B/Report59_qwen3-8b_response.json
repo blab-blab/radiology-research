@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (stable elevation of the left hemidiaphragm) that is mentioned in the Findings section.",
+      "evidence": "Findings: 'There is stable elevation of the left hemidiaphragm.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation or follow-up for a potentially clinically significant finding (stable elevation of the left hemidiaphragm), which may require further evaluation.",
+      "evidence": "Impression: 'No acute abnormalities are seen.'"
+    }
+  ]
+}

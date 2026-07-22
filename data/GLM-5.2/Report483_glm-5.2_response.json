@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Significant dictation/transcription errors that obscure meaning.",
+      "evidence": "atherosclerotic institutions of the aorta"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Non-standard phrasing that is confusing and grammatically incorrect.",
+      "evidence": "heart is of the first limits of normal size"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the heart size as within the limits of normal, but the Impression labels it as borderline enlarged. While 'first limits' implies borderline, the direct transition from normal to enlarged is a minor inconsistency.",
+      "evidence": "Findings: \"heart is of the first limits of normal size\" vs Impression: \"Borderline enlarged heart.\""
+    }
+  ]
+}

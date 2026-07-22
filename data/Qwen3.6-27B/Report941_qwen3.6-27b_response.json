@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of surgical changes at the distal left clavicle. While this may be incidental or chronic, it is a distinct positive finding mentioned in the Findings that is not captured by the general statement 'No acute radiographic cardiopulmonary process'. A score of 2 is assigned because the main clinical takeaway (no acute disease) is present, but a secondary detail (surgical history/change) is omitted from the summary.",
+      "evidence": "Findings: 'Surgical at the distal left clavicle.' Impression: '1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Surgical at the distal left clavicle' is grammatically incomplete and slightly ambiguous. It likely means 'Surgical changes' or 'Post-surgical changes', but as written, it is a fragment that requires inference.",
+      "evidence": "Findings: 'Surgical at the distal left clavicle.'"
+    }
+  ]
+}

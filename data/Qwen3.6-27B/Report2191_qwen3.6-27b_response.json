@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Borderline enlargement of the heart' (cardiomegaly). While routine negatives can be condensed, a specific positive finding like cardiomegaly is clinically significant and should be reflected in the summary, especially as it may relate to the pulmonary findings.",
+      "evidence": "Findings: 'Borderline enlargement of the heart.' Impression: 'Findings consistent with left base airspace disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight disconnect in specificity. The Findings describe a specific location ('Left basilar retrocardiac opacity'), while the Impression generalizes this to 'left base airspace disease'. While not a direct contradiction, the Impression fails to capture the specific anatomical descriptor provided in the findings.",
+      "evidence": "Findings: 'Left basilar retrocardiac opacity.' Impression: 'left base airspace disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant abnormality ('airspace disease' / pneumonia) but provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies. For an acute finding like airspace disease, suggesting clinical correlation or follow-up is standard practice to ensure appropriate management.",
+      "evidence": "Impression: 'Findings consistent with left base airspace disease.' (No subsequent recommendation provided)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language 'consistent with' implies a degree of diagnostic certainty that may be overstated for a single view or non-specific opacity without clinical context. Additionally, the lack of hedging regarding the differential diagnosis (e.g., atelectasis vs. pneumonia) makes the conclusion feel overly definitive given the limited information.",
+      "evidence": "Impression: 'Findings consistent with left base airspace disease.'"
+    }
+  ]
+}

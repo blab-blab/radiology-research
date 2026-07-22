@@ -1,0 +1,42 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of a calcified granuloma in the right upper lobe, which is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Calcified granuloma is again seen in the right upper lobe.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Increased size of density in the left cardiophrenic' is vague and lacks specificity, making it difficult to interpret the exact nature of the finding.",
+      "evidence": "Impression: 'Increased size of density in the left cardiophrenic.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'pleural mass' as a differential, but the Findings state there is 'no pleural effusion' and no other pleural abnormalities, which is inconsistent.",
+      "evidence": "Findings: 'There is no consolidation, pleural effusion or pneumothorax.' Impression: 'Primary differential considerations include ... pleural mass.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'CT chest with contrast' is overly specific and may not be necessary for a calcified granuloma, which is a benign finding.",
+      "evidence": "Impression: 'CT chest with contrast is recommended.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'increased size of density' without hedging, which may imply certainty about a finding that is not clearly defined or confirmed.",
+      "evidence": "Impression: 'Increased size of density in the left cardiophrenic.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'These findings and recommendations were discussed. by Dr. telephone at p.m. /. Dr. <>technologist receipt of the results.' is grammatically incorrect and confusing, potentially misleading the reader.",
+      "evidence": "Impression: 'These findings and recommendations were discussed. by Dr. telephone at p.m. /. Dr. <>technologist receipt of the results.'"
+    }
+  ]
+}

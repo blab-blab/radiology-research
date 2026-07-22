@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section, including the tortuous aorta, the stable cardiac device, and the suggestion of COPD. While routine negatives are condensed appropriately, positive chronic/incidental findings that were explicitly noted (like the device and aorta) should ideally be acknowledged or summarized to ensure completeness, especially since 'stable' implies a comparison was made.",
+      "evidence": "Findings mention: 'Tortuous thoracic aorta, unchanged. Stable positioning of the dual- cardiac device... Increased retrosternal clear space suggesting chronic obstructive pulmonary disease.' Impression only lists pneumonia and effusion."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant typographical errors and non-standard phrasing that create ambiguity. 'Mild mentally' is likely a typo for 'mild cardiomegaly' or similar, but as written, it is nonsensical. 'Dual- cardiac device' has an erroneous hyphen. 'Followup chest x-' is incomplete.",
+      "evidence": "'There is mild mentally without pulmonary edema.'; 'Stable positioning of the dual- cardiac device.'; 'followup chest x- to document resolution'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'mild mentally' (likely cardiomegaly) but do not explicitly confirm or deny it in a way that aligns with standard reporting, creating confusion. More importantly, the Impression describes the effusion as 'parapneumonic,' which is an interpretation supported by the consolidation finding, so this is consistent. However, the typo 'mentally' makes the internal logic of the first sentence in Findings impossible to verify against the rest of the report.",
+      "evidence": "'There is mild mentally without pulmonary edema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up imaging to document resolution of pneumonia is appropriate and specific. No issues here.",
+      "evidence": "'Based on patient's age, a followup chest x- to document resolution is recommended.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'radiographic appearance most typical for pneumonia' is an appropriate hedge for a consolidation that could theoretically be other etiologies (e.g., atelectasis, malignancy), though in the context of acute symptoms it is standard. The main issue is the typo 'mentally' which introduces false uncertainty about what was actually found.",
+      "evidence": "'radiographic appearance most typical for pneumonia'"
+    }
+  ]
+}

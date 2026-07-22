@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a specific mention of tuberculosis that is completely absent from the Findings. While 'no acute cardiopulmonary findings' covers the negatives in the Findings, adding a specific disease denial without a corresponding finding in the text is an unsupported addition.",
+      "evidence": "Specifically, no radiographic evidence of tuberculosis."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The second sentence in the Impression is unnecessarily specific and wordy. If tuberculosis was a clinical concern, it should have been addressed in the Findings; if it wasn't, stating it in the Impression is unneeded padding.",
+      "evidence": "Specifically, no radiographic evidence of tuberculosis."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of tortuous aorta, which is a clinically relevant detail that could impact differential diagnosis or management.",
+      "evidence": "Findings: 'There is mild cardiomegaly. The aorta is tortuous.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the tortuous aorta, which may require further evaluation or follow-up, especially if it is associated with symptoms or known pathology.",
+      "evidence": "Findings: 'If there is high clinical concern, consider dedicated rib views for further evaluation.'"
+    }
+  ]
+}

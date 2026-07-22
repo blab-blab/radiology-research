@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Mild degenerative changes of the spine'. While often incidental, it is a distinct positive finding listed in the Findings section. The phrase 'No evidence of active disease' covers the pulmonary/cardiac negatives but does not explicitly account for the spinal finding, leading to a slight incompleteness in summarizing all reported observations.",
+      "evidence": "Findings: 'Mild degenerative changes of the spine.' Impression: '1. Elevated right hemidiaphragm. 2. No evidence of active disease.'"
+    }
+  ]
+}

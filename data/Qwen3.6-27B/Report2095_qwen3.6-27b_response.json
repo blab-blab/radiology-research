@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormalities' but omits the finding of 'Old fractures seen the left 9th rib'. While old fractures are not acute, they are a distinct positive finding identified in the Findings section. A score of 4 requires every clinically significant finding to be reflected; omitting a documented skeletal abnormality entirely from the summary is a meaningful understatement/omission of a secondary detail.",
+      "evidence": "Findings: 'Old fractures seen the left 9th rib.' Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings explicitly note 'Patchy subsegmental atelectasis', which is an abnormality (though often benign/non-acute). The Impression claims 'No acute cardiopulmonary abnormalities'. While atelectasis is often considered non-acute, stating 'no abnormalities' when an abnormality (atelectasis) was just described creates a slight logical disconnect. It would be more consistent to say 'No acute cardiopulmonary disease' or explicitly mention the atelectasis in the impression if it's deemed clinically relevant enough to note in findings.",
+      "evidence": "Findings: 'Patchy subsegmental atelectasis is seen...' Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of obstructive lung disease, which is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'Lungs are overall hyperexpanded with flattening of the diaphragms consistent with obstructive lung disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a finding that may represent obstructive lung disease, which could have clinical implications.",
+      "evidence": "Impression: 'Hyperexpanded but clear lungs.'"
+    }
+  ]
+}

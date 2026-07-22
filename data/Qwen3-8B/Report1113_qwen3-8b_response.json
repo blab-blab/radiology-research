@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of hyperinflation with flattened diaphragms, which is a clinically significant finding that should be addressed.",
+      "evidence": "Lungs are hyperexpanded with flattened diaphragms."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains redundant and awkward phrasing, such as 'and soft tissue are unremarkable,' which is unnecessary and reduces clarity.",
+      "evidence": "and soft tissue are unremarkable."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or further evaluation for the hyperinflation and flattened diaphragms, which are potentially significant findings.",
+      "evidence": "Lungs are hyperexpanded with flattened diaphragms."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Interval resolution of previously described right midlung opacity suggesting resolved inflammatory/infectious process' is unnecessarily wordy and could be more concise without losing meaning.",
+      "evidence": "Interval resolution of previously described right midlung opacity suggesting resolved inflammatory/infectious process."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Relative elevation right hemidiaphragm' and 'Surgical clips near the gastroesophageal junction'. While surgical clips are often incidental, the diaphragmatic elevation is a distinct anatomical finding that was not addressed or subsumed in the summary.",
+      "evidence": "Findings: 'Relative elevation right hemidiaphragm.' Impression: Does not mention diaphragm."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe cardiomegaly as 'Apparent' and 'partially accentuated by low lung volumes', implying it may be artifactual. The Impression states 'Cardiomegaly without heart failure'. This creates a contradiction: the Impression asserts the presence of cardiomegaly (and adds a clinical diagnosis of 'without heart failure') while ignoring the caveat that it might just be projectional artifact due to low volumes.",
+      "evidence": "Findings: 'Apparent cardiomegaly at partially accentuated by low lung volumes.' Impression: 'Cardiomegaly without heart failure.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('Cardiomegaly') for a finding described in the Findings as 'Apparent' and potentially artifactual ('accentuated by low lung volumes'). It fails to hedge appropriately regarding whether true cardiomegaly exists.",
+      "evidence": "Findings: 'Apparent cardiomegaly...' Impression: 'Cardiomegaly...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Low lung findings' in the Impression is non-standard and vague. It is unclear if this refers to low lung volumes (a technical factor) or pathology in the lower lungs. The Findings clarify it as 'low lung volumes', but the Impression phrasing is ambiguous.",
+      "evidence": "Impression: '2. Low lung findings.'"
+    }
+  ]
+}

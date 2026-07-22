@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (streaky perihilar opacities and peribronchial cuffing), which are not mentioned in the Impression despite being significant findings.",
+      "evidence": "Findings: 'Streaky perihilar opacities. Peribronchial cuffing also noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks a specific recommendation for further evaluation, despite the presence of findings that suggest an infectious or reactive process, which may require clinical correlation or follow-up.",
+      "evidence": "Impression: 'Findings most suggestive of infectious or reactive small airways disease. No focal pneumonia.'"
+    }
+  ]
+}

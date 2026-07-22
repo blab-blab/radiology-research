@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While 'no acute cardiopulmonary abnormalities' is an acceptable summary of the routine negatives, it fails to reflect the presence of the right lung granulomas mentioned in the Findings.",
+      "evidence": "Findings: \"Granulomas are seen within the right lung.\" | Impression: \"No acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings state a positive observation (granulomas), but the Impression's blanket statement of 'No acute cardiopulmonary abnormalities' implies a completely normal study without explicitly acknowledging or subsuming the granulomatous finding.",
+      "evidence": "Findings: \"Granulomas are seen...\" vs Impression: \"No acute cardiopulmonary abnormalities.\""
+    }
+  ]
+}

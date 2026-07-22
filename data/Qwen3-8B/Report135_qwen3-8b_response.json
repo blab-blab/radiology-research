@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (i.e., the heart size is within normal limits).",
+      "evidence": "Findings: 'Heart size is within normal limits.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A normal finding lacks any recommendation language, which is appropriate, but the report fails to address the potential need for follow-up on the 'clear lungs' finding, which may be clinically relevant depending on context.",
+      "evidence": "Impression: 'Clear lungs'"
+    }
+  ]
+}

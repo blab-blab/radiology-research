@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding noted in the Findings. The calcified left hilar lymph node is an abnormal (though chronic) finding that should be reflected in the summary.",
+      "evidence": "Findings: \"Calcified left hilar lymph from prior granulomatous disease.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While stating 'No acute cardiopulmonary abnormality' is technically true, it does not align well with the specific positive finding of a calcified hilar lymph node, making the Impression feel like an incomplete reflection of the Findings rather than a direct summary.",
+      "evidence": "Findings: \"Calcified left hilar lymph from prior granulomatous disease.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

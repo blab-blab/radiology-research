@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression directly contradicts the Findings. Findings state there is focal airspace consolidation, while the Impression explicitly states there is none.",
+      "evidence": "Findings: 'The lungs focal airspace consolidation.' vs Impression: '2. No focal airspace consolidation.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "Because of the contradiction, the clinically significant finding of airspace consolidation is either omitted or incorrectly negated in the Impression.",
+      "evidence": "Impression: '2. No focal airspace consolidation.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error/omission that makes the sentence ambiguous.",
+      "evidence": "Findings: 'The lungs focal airspace consolidation.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A clinically significant finding (consolidation) is present but lacks any recommendation for clinical correlation or follow-up imaging.",
+      "evidence": "Findings: 'The lungs focal airspace consolidation.'"
+    }
+  ]
+}

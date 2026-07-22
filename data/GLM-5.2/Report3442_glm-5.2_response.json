@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "An equivocal finding (atelectasis versus infiltrate) lacks any recommendation for clinical correlation or follow-up imaging to help differentiate the etiology, which is warranted when an infiltrate is considered possible.",
+      "evidence": "Minimal left basilar atelectasis versus infiltrate."
+    }
+  ]
+}

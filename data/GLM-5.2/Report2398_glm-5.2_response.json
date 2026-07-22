@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical omission in the Findings section where a date or reference is missing after the word 'from', leaving an incomplete sentence.",
+      "evidence": "This is identified on a thoracic study from as well."
+    }
+  ]
+}

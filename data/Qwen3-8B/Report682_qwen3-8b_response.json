@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of surgical clips and suture material in the right hilar region, which is a clinically relevant detail suggesting prior lung surgery.",
+      "evidence": "Findings: 'Surgical clips and suture material are noted in the right hilar region suggesting prior lung surgery.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation for the finding of surgical clips and suture material, which may be relevant in the context of prior surgery or potential recurrence.",
+      "evidence": "Impression: 'No evidence of disease recurrence.'"
+    }
+  ]
+}

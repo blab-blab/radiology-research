@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific positive findings noted in the Findings section. Specifically, 'Hyperlucent apices' (suggestive of emphysema/COPD) and a 'Healed remote left 9th rib fracture' are clinically relevant details that are not reflected in the summary statement 'No acute cardiopulmonary abnormality'. While these are chronic/stable, omitting them entirely from the impression when they are explicitly listed as findings reduces the completeness of the report's summary.",
+      "evidence": "Findings: 'Hyperlucent apices... Healed remote left 9th rib fracture.' Impression: '1. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in how the findings are summarized. The Findings explicitly describe 'Hyperlucent apices', which is an abnormality (even if chronic). The Impression states 'No acute cardiopulmonary abnormality'. While technically true that it is not *acute*, phrasing it as 'no... abnormality' without qualification can be misleading compared to the specific finding of hyperlucency. It creates a slight disconnect between the detailed observation and the broad negative summary.",
+      "evidence": "Findings: 'Hyperlucent apices.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

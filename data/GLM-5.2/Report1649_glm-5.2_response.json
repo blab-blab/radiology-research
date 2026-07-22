@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report notes bilateral pleural effusions and bibasilar airspace disease, but lacks any recommendation for clinical correlation or follow-up imaging (e.g., comparison to prior CT or ultrasound) to characterize the partially loculated right effusion and differentiate effusion from underlying consolidation.",
+      "evidence": "There is a moderate right pleural effusion, which is partially loculated. There is some pleural fluid tracking along the right fissure. There is bibasilar airspace disease, possibly passive atelectasis."
+    }
+  ]
+}

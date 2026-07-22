@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The first sentence contains a significant grammatical error or typo ('have in the interval') that renders it syntactically incomplete and confusing. It likely intended to say 'are unchanged in the interval' but as written, it is ambiguous.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the Impression. The Findings explicitly note a 'hiatus hernia' and a 'calcified granuloma'. While these are chronic/stable, the Impression states 'No active disease' without acknowledging these known structural abnormalities. While not a contradiction in clinical urgency (since they are stable), it creates a slight disconnect where the Impression implies a completely normal study rather than a stable one with known incidental findings.",
+      "evidence": "Findings: 'No change hiatus hernia.' Impression: 'No active disease.'"
+    }
+  ]
+}

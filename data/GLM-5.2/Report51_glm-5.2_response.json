@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of scattered calcified granulomas. While these are benign and routine, explicitly mentioning them in the Findings makes them a specific clinical detail that is lost when summarized entirely under a general negative statement.",
+      "evidence": "Findings: \"There are scattered calcified granulomas throughout both lung.\" | Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

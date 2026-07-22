@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific, previously noted finding (dense nodule) that requires characterization or confirmation of stability. While 'No acute findings' covers the negative aspects, it fails to address the positive finding of the nodule, which is clinically significant for tracking chronic disease or ruling out malignancy progression.",
+      "evidence": "Findings: 'Dense nodule again noted in the right lower lobe...'; Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the summary Impression. The Findings explicitly identify a persistent abnormality (nodule), while the Impression states 'No acute findings' without acknowledging this chronic/indeterminate finding, creating a disconnect where the reader might miss the nodule if they only read the impression.",
+      "evidence": "Findings describe a 'Dense nodule'; Impression says 'No acute findings' without mentioning the nodule."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a pulmonary nodule ('suggesting a previous granulomatous process') but provides no recommendation regarding follow-up, comparison with prior studies to confirm stability, or further characterization. For any indeterminate or persistent nodule, some guidance on surveillance or confirmation of benignity is clinically warranted.",
+      "evidence": "Findings: 'Dense nodule again noted...'; Impression lacks any mention of the nodule or recommendation for follow-up/comparison."
+    }
+  ]
+}

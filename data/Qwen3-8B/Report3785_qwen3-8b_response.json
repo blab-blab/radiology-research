@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mildly prominent perihilar opacities due to bronchovascular crowding, which could be a sign of underlying pathology.",
+      "evidence": "Findings: 'Mildly prominent perihilar opacities, due to bronchovascular crowding.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Cardiomediastinal silhouette is.' is incomplete and grammatically incorrect, which reduces clarity.",
+      "evidence": "Findings: 'Cardiomediastinal silhouette is.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiopulmonary disease' without addressing the mildly prominent perihilar opacities, which could be a sign of acute or subacute pathology.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or further evaluation for a potentially significant finding of perihilar opacities, which could indicate an underlying condition requiring attention.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The bony structures appear intact.' is redundant and unnecessary, as it is a routine finding that does not add meaningful clinical information.",
+      "evidence": "Findings: 'The bony structures appear intact.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, specifically the mention of 'left and right remain enlarged and unchanged', which is not reflected in the Impression.",
+      "evidence": "Findings: 'The left and right remain enlarged and unchanged. Lungs are free of infiltrates. Heart size normal.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation or follow-up language for a finding that may be stable but could still require clinical correlation or monitoring.",
+      "evidence": "Impression: 'Stable bilateral hilar adenopathy.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of aortic atherosclerotic vascular calcification. While often an incidental finding, it is a clinically significant observation that should be reflected in the summary, even if briefly.",
+      "evidence": "Findings: \"There is aortic atherosclerotic vascular calcification.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression offers a differential diagnosis of atelectasis versus pneumonia for the left lower lobe airspace disease but provides no recommendation for clinical correlation or follow-up imaging to help resolve this uncertainty.",
+      "evidence": "Impression: \"1. Patchy left lower lobe airspace disease, possibly atelectasis or pneumonia.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding regarding the stable deformity of a midthoracic vertebra mentioned in the Findings.",
+      "evidence": "Stable deformity of a midthoracic vertebra."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for CT is slightly generic and non-specific regarding the modality parameters (e.g., dedicated high-resolution CT) and lacks a definitive timeframe, though it is appropriately conditioned on clinical context.",
+      "evidence": "Consider CT for further evaluation, if clinically indicated."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects the detailed radiographic observations. The structure is fundamentally broken.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Redundant phrasing in the Impression: 'Prior sternotomy' and 'Midline sternotomy' convey the exact same clinical information.",
+      "evidence": "Prior sternotomy. Midline sternotomy."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of 'Vascular congestion' is an abnormality that typically warrants clinical correlation or a statement on whether it represents acute decompensation versus chronic changes, but no follow-up or context is provided.",
+      "evidence": "Vascular congestion."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The word 'overt' in 'No overt edema' introduces mild, unnecessary ambiguity regarding the presence of pulmonary edema, which is typically either present or absent based on radiographic criteria.",
+      "evidence": "No overt edema"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'Clear lungs' and 'No acute cardiopulmonary disease', which omits the specific finding of 'Mild left lingular platelike atelectasis'. While atelectasis is often benign, it is a positive finding explicitly noted in the Findings section. A score of 2 is assigned because the main conclusion (no acute disease) is present, but a secondary clinically relevant detail (the atelectasis) is understated/omitted in the summary.",
+      "evidence": "Findings: 'Mild left lingular platelike atelectasis.' Impression: '1. No acute cardiopulmonary disease. Clear lungs.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a severe grammatical error and incoherent sentence fragment ('are grossly unremarkable.') that lacks a subject, making the report confusing and unprofessional. This significantly impacts clarity.",
+      "evidence": "Findings: '...No focal air space opacities, pleural effusion, or pneumothorax. Mild left lingular platelike atelectasis. are grossly unremarkable.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction between the Findings and the Impression. The Findings note 'Mild left lingular platelike atelectasis', but the Impression states 'Clear lungs'. Atelectasis means the lungs are not entirely clear, creating an inconsistency in the description of lung status.",
+      "evidence": "Findings: 'Mild left lingular platelike atelectasis.' Impression: 'Clear lungs.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language is generally confident, but the phrase 'No acute cardiopulmonary disease' in the impression is slightly over-confident given the presence of atelectasis and low lung volumes, which are technically abnormalities, even if not 'acute' in the sense of pneumonia or effusion. However, this is a minor calibration issue as atelectasis is often considered non-acute.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

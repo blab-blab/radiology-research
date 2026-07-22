@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant positive finding of a stable pleural-based nodule, as well as the right axillary surgical clips, burying them under a generic statement.",
+      "evidence": "Findings: \"Stable pleural based nodule left mid chest.\" vs Impression: \"Stable appearance of the chest.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No or acute finding' contains a typographical/grammatical error, making the sentence awkward and slightly ambiguous.",
+      "evidence": "Impression: \"No or acute finding on today's study.\""
+    }
+  ]
+}

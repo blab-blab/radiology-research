@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the opacity as 'mild' and 'streaky', while the Impression labels it as 'minimal'. This discrepancy in severity, while not dangerous, is a noticeable inconsistency.",
+      "evidence": "Findings: 'mild streaky perihilar opacity' vs Impression: 'Minimal perihilar opacity'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings explicitly state there is no confluent airspace opacity to suggest bacterial pneumonia, but do not mention atypical pneumonia. The Impression introduces the diagnosis of atypical pneumonia without direct support from the Findings text.",
+      "evidence": "Findings: 'without confluent airspace opacity to suggest a bacterial pneumonia' vs Impression: 'which could indicate an atypical pneumonia'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An equivocal finding suggesting possible atypical pneumonia lacks any recommendation for clinical correlation or follow-up imaging, which is warranted given the diagnostic uncertainty.",
+      "evidence": "Impression: 'Minimal perihilar opacity which could indicate an atypical pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'could indicate' is slightly under-calibrated for a 'minimal' or 'mild streaky' opacity, which is often a nonspecific finding that can be seen with atelectasis, early edema, or simply vascular congestion, making 'could indicate' slightly too suggestive of a specific disease process.",
+      "evidence": "Impression: 'Minimal perihilar opacity which could indicate an atypical pneumonia.'"
+    }
+  ]
+}

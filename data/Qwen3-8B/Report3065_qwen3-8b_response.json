@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, including the normal heart size status post sternotomy, degenerative changes in the thoracic spine, and the incidental note of previous left rotator repair.",
+      "evidence": "Findings: 'heart size is normal status post sternotomy. Degenerative changes in the thoracic spine. incidental note is of previous left rotator repair.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any clinical recommendation or follow-up for findings that may require attention, such as the degenerative changes in the thoracic spine or the incidental note of previous left rotator repair.",
+      "evidence": "Impression: 'lungs without focal consolidation.'"
+    }
+  ]
+}

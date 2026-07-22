@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild degenerative change in the thoracic spine, which is a clinically relevant detail.",
+      "evidence": "The obstruction are intact with mild degenerative change in the thoracic spine."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that is not clearly normal or incidental, despite being a non-urgent but potentially relevant finding.",
+      "evidence": "The heart size and cardiopulmonary silhouette is normal. There is no focal airspace opacity, pleural effusion, or pneumothorax."
+    }
+  ]
+}

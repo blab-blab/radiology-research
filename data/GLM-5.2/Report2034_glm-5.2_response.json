@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of right lower lung opacities (atelectasis versus scarring) mentioned in the Findings.",
+      "evidence": "Findings: \"opacities in the right lower lung representing atelectasis versus scarring.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces 'Hyperlucent lungs' which was not described in the Findings. While this can be inferred from the decreased soft tissue and pectus deformity, it is an unsupported addition if strictly comparing Findings to Impression.",
+      "evidence": "Impression: \"2. Hyperlucent lungs, related to cachexia and probable pectus excavatum deformity.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings mention 'decreased subcutaneous soft tissue', but the Impression interprets this as 'cachexia', which is a clinical diagnosis rather than a direct radiographic observation.",
+      "evidence": "Findings: \"Significantly decreased subcutaneous soft tissue\" vs Impression: \"related to cachexia\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a sentence fragment lacking a verb and capitalization.",
+      "evidence": "Findings: \"opacities in the right lower lung representing atelectasis versus scarring.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings state 'Probable pectus deformity', but the Impression specifies 'probable pectus excavatum deformity', adding a specific subtype without definitive radiographic evidence in the Findings.",
+      "evidence": "Findings: \"Probable pectus deformity.\" vs Impression: \"probable pectus excavatum deformity\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The calcified left hilar node is mentioned in the Findings but is not reflected in the Impression.",
+      "evidence": "Findings: \"Calcified left hilar.\" | Impression: \"Negative for acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states a completely negative exam, which slightly contradicts the Findings that note a positive (though non-acute) finding of a calcified left hilar node.",
+      "evidence": "Findings: \"Calcified left hilar.\" | Impression: \"Negative for acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

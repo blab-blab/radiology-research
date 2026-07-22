@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding entirely, or Findings/Impression cannot be meaningfully separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Ambiguous, contradictory, or confusing language that could be misread clinically.",
+      "evidence": "No of pleural effusions. No of acute cardiopulmonary disease. normal"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Impression contradicts or is unsupported by Findings.",
+      "evidence": "Findings: nan; Impression: Lungs are clear. No parenchymal infiltrates. No pulmonary edema. No of pleural effusions. No of acute cardiopulmonary disease. normal"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant or uncertain finding has no recommendation at all, or a recommendation is made for a clearly normal/incidental finding with no clinical basis.",
+      "evidence": "Impression: Lungs are clear. No parenchymal infiltrates. No pulmonary edema. No of pleural effusions. No of acute cardiopulmonary disease. normal"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Unnecessary repetition and grammatical errors that could slow clinical interpretation.",
+      "evidence": "No of pleural effusions. No of acute cardiopulmonary disease. normal"
+    }
+  ]
+}

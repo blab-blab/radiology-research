@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant findings mentioned in the Findings, specifically the degenerative changes in the thoracic spine.",
+      "evidence": "Degenerative changes thoracic spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase describing the mediastinal finding is incomplete and grammatically incorrect, missing the noun that 'calcified' modifies (e.g., lymph nodes).",
+      "evidence": "Calcified mediastinal."
+    }
+  ]
+}

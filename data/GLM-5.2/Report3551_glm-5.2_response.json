@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the only significant positive finding in the report (the dense left lower lobe nodule).",
+      "evidence": "Findings: \"Dense left lower lobe nodule suggests a previous granulomatous process.\" vs Impression: \"No acute findings\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute findings, which contradicts the presence of a documented nodule. While the nodule may be chronic, summarizing the entire exam as simply 'no acute findings' buries a clinically relevant detail and misrepresents the Findings.",
+      "evidence": "Impression: \"No acute findings\""
+    }
+  ]
+}

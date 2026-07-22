@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the scoliotic curvature of the thoracic spine, which is a clinically relevant finding, and does not explicitly mention the normal cardiac silhouette or clear lungs, which are routine negatives but could be important in certain clinical contexts.",
+      "evidence": "Findings: 'There is scoliotic curvature the thoracic spine. No acute bone abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for chest CT is somewhat overreaching, as the increased tortuosity of the aorta alone does not necessarily indicate a need for immediate CT unless there is a high suspicion of dissection, which is not explicitly stated.",
+      "evidence": "Impression: 'With increasing tortuosity of the thoracic aorta and concern for dissection, chest CT is recommended for further evaluation.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of aortopathy (tortuosity and/or ectasia of the thoracic and upper abdominal aorta), which is a clinically significant finding that should be reflected in the summary.",
+      "evidence": "Findings: 'There is tortuosity and/or ectasia of the thoracic and upper abdominal aorta.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'Blunting of the lateral and posterior left costophrenic sulcus may represent residual postsurgical effusion or pleural-parenchymal scarring' is unnecessarily wordy and could be more concise without losing clarity.",
+      "evidence": "Blunting of the lateral and posterior left costophrenic sulcus may represent residual postsurgical effusion or pleural-parenchymal scarring."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for the aortopathy finding, which is a potentially significant finding that may require further evaluation.",
+      "evidence": "Findings: 'There is tortuosity and/or ectasia of the thoracic and upper abdominal aorta.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Postsurgical changes are noted in the mediastinum' is redundant and could be more concise, as 'postsurgical changes' is already implied by the context of the report.",
+      "evidence": "Findings: 'Postsurgical changes are noted in the mediastinum.'"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary findings mentioned in the Findings, specifically the moderate degenerative changes of the thoracic spine and the calcified left perihilar granuloma.",
+      "evidence": "Moderate degenerative changes of the thoracic spine. Calcified left perihilar granuloma redemonstrated."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The second sentence of the Impression is fragmented and missing a verb, making it grammatically confusing and difficult to read.",
+      "evidence": "chest if warranted clinically given recent onset of dyspnea."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'mild increased lung markings due to chronic changes', but the Impression introduces 'interstitial thickening' and lists acute/active etiologies like 'edema' and 'pneumonitis', which contradicts the chronic nature of the finding described.",
+      "evidence": "Mild increased lung markings due to chronic changes. vs. Findings consistent with emphysema with interstitial thickening. This could be due to edema superimposed on emphysema or pneumonitis or fibrosis."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for further imaging is generic and lacks specificity regarding the modality or the timeframe, though it is appropriately tied to clinical context.",
+      "evidence": "chest if warranted clinically given recent onset of dyspnea."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression over-hedges by listing multiple disparate etiologies (edema, pneumonitis, fibrosis) for what the Findings explicitly described as 'chronic changes', introducing unnecessary uncertainty.",
+      "evidence": "This could be due to edema superimposed on emphysema or pneumonitis or fibrosis."
+    }
+  ]
+}

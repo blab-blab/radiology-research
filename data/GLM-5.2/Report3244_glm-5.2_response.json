@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Severe grammatical errors and sentence fragmentation make the report difficult to interpret. 'Represents tortuous' is missing a noun (likely aorta), and 'tortuous. lung volumes.' is improperly punctuated and fragmented.",
+      "evidence": "Right paratracheal prominence represents tortuous. lung volumes."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'mild streaky bibasilar opacities', but the Impression downgrades this to 'minimal streaky basilar airspace disease'. The discrepancy between 'mild' and 'minimal' could affect clinical interpretation.",
+      "evidence": "Findings: Mild streaky bibasilar opacities. / Impression: minimal streaky basilar airspace disease"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for comparison with prior imaging is generic and non-specific. It does not specify what type of imaging (e.g., prior chest radiographs or CT) would be most appropriate to confirm the finding.",
+      "evidence": "Comparison with prior imaging studies could confirm this if available."
+    }
+  ]
+}

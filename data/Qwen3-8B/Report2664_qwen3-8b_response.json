@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which includes 'mild streaky opacities in the left base, atelectasis versus infiltrate'. This finding is not clearly addressed in the Impression, which only mentions 'stable cardiomediastinal silhouette' and 'normal heart size'.",
+      "evidence": "Findings: 'mild streaky opacities in the left base, atelectasis versus infiltrate.' Impression: 'Stable cardiomediastinal silhouette with normal heart size.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'atelectasis versus infiltrate' is somewhat vague and could be more precise, potentially leading to confusion about the nature of the opacities.",
+      "evidence": "Findings: 'mild streaky opacities in the left base, atelectasis versus infiltrate.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the 'mild streaky opacities' or 'atelectasis versus infiltrate', which are potentially significant findings that may require further evaluation.",
+      "evidence": "Impression: 'Stable cardiomediastinal silhouette with normal heart size. mild streaky opacities in the left base, atelectasis versus infiltrate. No definite pleural effusion seen. No typical findings of pulmonary edema.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'atelectasis versus infiltrate' introduces uncertainty without appropriate hedging, which could mislead the reader about the nature of the finding.",
+      "evidence": "Findings: 'mild streaky opacities in the left base, atelectasis versus infiltrate.'"
+    }
+  ]
+}

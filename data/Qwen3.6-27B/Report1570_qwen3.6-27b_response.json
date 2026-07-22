@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No visible pleural' is grammatically incomplete and ambiguous. It likely intends to say 'No visible pleural effusion' or 'No visible pleural abnormality', but as written, it is a fragment that requires the reader to infer the missing noun.",
+      "evidence": "No visible pleural."
+    }
+  ]
+}

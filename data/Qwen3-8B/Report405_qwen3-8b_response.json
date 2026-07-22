@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of low lung volumes and does not clearly address the uncertainty around left atrial enlargement.",
+      "evidence": "Findings: 'Rotated with low lung volumes. Question left atrial enlargement, appreciated on lateral view.' Impression: 'Question left atrial enlargement, appreciated on lateral view. Clear lungs.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Question left atrial enlargement' is slightly vague and could be more precise.",
+      "evidence": "Impression: 'Question left atrial enlargement, appreciated on lateral view.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a potentially significant finding of left atrial enlargement, which may require further evaluation.",
+      "evidence": "Impression: 'Question left atrial enlargement, appreciated on lateral view. Clear lungs.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'Question' is appropriate for an uncertain finding, but the report does not clearly convey the level of uncertainty or the need for further evaluation.",
+      "evidence": "Impression: 'Question left atrial enlargement, appreciated on lateral view.'"
+    }
+  ]
+}

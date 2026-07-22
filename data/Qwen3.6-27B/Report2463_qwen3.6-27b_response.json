@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically significant findings raised in the detailed description. The report structure is fundamentally broken as there are no distinct Findings to compare against the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'minimal underlying interstitial opacities' is vague and non-standard. It is unclear whether this refers to chronic fibrosis, mild edema, or an infectious process. Additionally, the lack of a Findings section forces the reader to parse the Impression for details that should be structured separately.",
+      "evidence": "There is minimal underlying interstitial opacities."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'interstitial opacities' which are described as 'markedly improved'. However, it provides no recommendation regarding the residual findings. If these represent resolving pneumonia vs. chronic interstitial lung disease, the clinical management differs significantly. A statement such as 'clinical correlation recommended' or 'follow-up imaging if symptoms persist' is missing for an abnormal finding.",
+      "evidence": "There is minimal underlying interstitial opacities. This is markedly improved compared to prior exam"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'minimal' is used to describe the extent of the opacities, which is appropriate hedging for small findings. However, the nature of the opacity (etiology) is not addressed with appropriate uncertainty language (e.g., 'likely resolving inflammatory changes' vs 'indeterminate'). The current phrasing implies a definitive characterization without providing one.",
+      "evidence": "minimal underlying interstitial opacities"
+    }
+  ]
+}

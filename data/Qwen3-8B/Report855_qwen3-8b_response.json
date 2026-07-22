@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the presence of a 4mm noncalcified pulmonary nodule described as 'indeterminate' in the Findings, which is not reflected in the Impression.",
+      "evidence": "Findings: 'There is a 4mm noncalcified pulmonary nodule in the right upper lobe, indeterminate. Lungs are otherwise clear. No effusion or pneumothorax.' Impression: 'No acute disease.'"
+    }
+  ]
+}

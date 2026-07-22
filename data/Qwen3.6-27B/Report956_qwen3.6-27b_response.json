@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of posterior spinal fusion hardware and pectus carinatum. While these are chronic/stable findings, omitting them entirely from the summary when they occupy a significant portion of the Findings section reduces the completeness of the report's overview, especially if the clinical question relates to post-surgical status or chest wall anatomy.",
+      "evidence": "Findings: 'Status post posterior spinal fusion... Pectus carinatum.' Impression: [Omitted]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the level of detail between Findings and Impression. The Findings explicitly state 'stable appearance' for the cardiomegaly/vascularity, implying comparison with prior studies. The Impression repeats 'Stable mild cardiomegaly' but drops the explicit reference to the stability of the lung vascularity (though it mentions increased vascularity). More importantly, the Findings mention 'orthopedic' hardware which is completely absent from the Impression, creating a disconnect in what is considered reportable.",
+      "evidence": "Findings: 'Stable mild cardiomegaly and increased lung vascularity.' Impression: 'Stable mild cardiomegaly and increased lung vascularity.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'mild chronic changes without focal consolidation' from the Findings, which may be clinically relevant.",
+      "evidence": "Findings: 'There are mild chronic changes without focal consolidation.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'top normal in size' is vague and non-standard, which could lead to confusion.",
+      "evidence": "Findings: 'The heart is top normal in size.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for atherosclerosis or mild chronic changes, which may be clinically significant and warrant further evaluation.",
+      "evidence": "Impression: 'Mild cardiomegaly and atherosclerosis. No acute infiltrate.'"
+    }
+  ]
+}

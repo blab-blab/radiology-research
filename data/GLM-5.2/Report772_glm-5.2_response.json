@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of stable sternotomy/mediastinal clips and stable upper mediastinal widening, which are relevant clinical history and stable findings noted in the Findings.",
+      "evidence": "Findings: 'sternotomy and numerous mediastinal clips appear stable... Stable widening of the upper mediastinum.' vs Impression: '1. No acute cardiopulmonary abnormality. 2. Stable cardiomegaly, tortuous thoracic aorta and atherosclerotic calcification.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a dangling, incomplete sentence fragment at the end of the Findings section that lacks a subject.",
+      "evidence": "No pneumothorax, pleural effusion or airspace consolidation. appear intact."
+    }
+  ]
+}

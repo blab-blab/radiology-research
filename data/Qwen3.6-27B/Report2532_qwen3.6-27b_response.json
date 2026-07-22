@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'lateral view interlobar fissural thickening' mentioned in the Findings. While this may be subsumed under pulmonary edema, it is a distinct structural observation that was not explicitly carried forward or addressed.",
+      "evidence": "Findings: '...lateral view interlobar fissural thickening.' Impression: Does not mention fissural thickening."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a notable inconsistency regarding pleural effusions. The Findings do not mention pleural effusions at all, yet the Impression introduces 'question small bilateral pleural effusions' as a primary finding. This creates a disconnect where the Impression raises a new diagnostic possibility unsupported by the descriptive text in the Findings.",
+      "evidence": "Findings: No mention of effusions. Impression: '1. Cardiomegaly, question small bilateral pleural effusions'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant pathology (cardiomegaly, pulmonary edema vs infection) but provides no clinical recommendations. Given the differential diagnosis includes infectious processes and the findings are abnormal/uncertain, a recommendation for clinical correlation or comparison with prior studies is warranted to guide management.",
+      "evidence": "Impression: '...differential diagnosis includes infectious and inflammatory processes.' [No follow-up or correlation suggested]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'question' for pleural effusions in the Impression is slightly ambiguous given they were not described in the Findings. It is unclear if this is a new observation missed in the text or an inference. Additionally, 'most suggestive of pulmonary edema' is appropriate hedging, but the lack of clarity on the effusion source reduces confidence.",
+      "evidence": "Impression: 'question small bilateral pleural effusions'"
+    }
+  ]
+}

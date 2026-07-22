@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains 'nan' (not a number/missing data), meaning there is no formal documentation of the radiographic observations. The Findings and Impression cannot be meaningfully separated or evaluated for completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An uncertain finding (epigastric calcifications that could represent chronic pancreatitis) is identified, but there is no recommendation for clinical correlation or follow-up imaging (e.g., abdominal CT or ultrasound) to characterize it further.",
+      "evidence": "Could represent pancreatic parenchymal calcifications of chronic pancreatitis or old granulomatous sequela."
+    }
+  ]
+}

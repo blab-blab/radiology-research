@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary structural components of a radiology report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence 'overlies the common bile duct' is a fragment with no subject, rendering it ambiguous and clinically meaningless. It is unclear what structure overlies the CBD.",
+      "evidence": "overlies the common bile duct."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains findings (heart size, lungs, nipple shadows, calcifications) that are not present in the Findings section, creating a disconnect between the two sections.",
+      "evidence": "Findings: nan vs Impression: heart size normal..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the ambiguity of the fragment 'overlies the common bile duct', it is impossible to determine if this represents a significant finding requiring follow-up or an artifact, and no guidance is provided.",
+      "evidence": "overlies the common bile duct."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents definitive statements ('heart size normal', 'Lungs are clear') without any supporting findings or context, and fails to address the uncertainty introduced by the nonsensical fragment regarding the common bile duct.",
+      "evidence": "heart size normal. Lungs are clear... overlies the common bile duct."
+    }
+  ]
+}

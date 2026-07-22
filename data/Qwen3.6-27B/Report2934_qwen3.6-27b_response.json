@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute disease') omits the specific finding of 'denser lumbar scoliosis'. While scoliosis is often chronic, describing it as 'denser' implies a change or progression compared to prior studies (or increased severity), which is a clinically significant detail that should be acknowledged in the summary rather than swept under a generic negative.",
+      "evidence": "Findings: 'There is denser lumbar scoliosis.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the specific positive findings in the body (hyperlucent lungs, denser scoliosis) and the blanket negative conclusion in the impression. While 'no acute disease' may technically be true if these are chronic/stable changes, it fails to reflect the presence of abnormalities noted in the findings, creating a disconnect where the reader must look back at the findings to see what was actually present.",
+      "evidence": "Findings: 'lungs are mildly hyperlucent... denser lumbar scoliosis.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of 'denser lumbar scoliosis' suggests progression or worsening. The report provides no recommendation for clinical correlation, comparison with prior imaging to confirm the change, or orthopedic evaluation if clinically relevant. A generic 'no acute disease' impression leaves the clinician without guidance on whether this change requires attention.",
+      "evidence": "Findings: 'There is denser lumbar scoliosis.' Impression: 'No acute disease.'"
+    }
+  ]
+}

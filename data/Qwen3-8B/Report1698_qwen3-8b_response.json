@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, such as the absence of focal air space opacities, pleural effusion, and pneumothorax, which are explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'No focal air space opacities, pleural effusion, or pneumothorax. are grossly unremarkable.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is overly brief and lacks specificity, failing to reflect the full scope of the Findings, which include multiple negative findings.",
+      "evidence": "Impression: '1. Clear lungs.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for the normal findings, which is inappropriate for a report that contains no abnormal findings requiring follow-up.",
+      "evidence": "Impression: '1. Clear lungs.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings section. Specifically, 'borderline heart size' (potential cardiomegaly), 'aortic vascular calcifications' (marker of atherosclerotic cardiovascular disease), and 'bone demineralization' (osteopenia/osteoporosis) are not mentioned. While routine negatives can be condensed, these positive incidental findings are clinically relevant for patient management and should be reflected in the summary.",
+      "evidence": "Findings: 'Borderline heart size... Aortic vascular calcifications. Bone demineralization.' Impression: 'Findings of chronic obstructive pulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the level of detail between Findings and Impression. The Findings describe specific structural changes (hyperexpanded/hyperlucent lungs), while the Impression jumps directly to the diagnosis 'chronic obstructive pulmonary disease' without explicitly linking the radiographic signs to the conclusion, though this is a common shorthand. More importantly, the omission of other positive findings creates a disconnect where the Impression does not fully represent the content of the Findings.",
+      "evidence": "Findings list multiple positive observations (heart size, calcifications, bone density) which are absent from the single-sentence Impression."
+    }
+  ]
+}

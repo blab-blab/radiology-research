@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression captures the primary finding but omits secondary clinically relevant details mentioned in the Findings, specifically the right pleural effusion, atelectasis, stable cardiomegaly, and CABG.",
+      "evidence": "Findings: '...right basal atelectasis with airspace disease and effusion... Stable cardiomegaly and features of CABG.' vs Impression: 'onset right basal chest infection'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'onset right basal chest infection' is slightly non-standard; 'new' or 'interval development of' would be more typical radiology phrasing.",
+      "evidence": "Impression: 'onset right basal chest infection'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a constellation of findings (atelectasis, airspace disease, effusion) that are 'suggestive of' infection, but the Impression states the diagnosis as a definitive fact without the qualifier.",
+      "evidence": "Findings: '...suggestive of the chest infection.' vs Impression: 'onset right basal chest infection'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report describes a new chest infection with an effusion but provides no recommendation for clinical correlation or follow-up imaging to ensure resolution, which is warranted for a new acute finding.",
+      "evidence": "Findings: 'onset right basal atelectasis with airspace disease and effusion suggestive of the chest infection.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge the diagnosis with 'suggestive of', but the Impression drops this hedge and states the clinical diagnosis of chest infection with false certainty.",
+      "evidence": "Findings: '...suggestive of the chest infection.' vs Impression: 'onset right basal chest infection'"
+    }
+  ]
+}

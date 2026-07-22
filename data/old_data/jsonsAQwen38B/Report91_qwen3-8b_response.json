@@ -1,0 +1,31 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 5
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the minimal right-to-left cardiomediastinal shift) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Minimal right-to-left cardiomediastinal shift.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is incomplete and grammatically incorrect, making it unclear and unprofessional.",
+      "evidence": "Impression: 'Moderate sized right pneumothorax. There is minimal right-to-left cardiomediastinal shift, suggesting.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression ends abruptly without completing its thought, creating inconsistency between the Findings and the Impression.",
+      "evidence": "Impression: 'Moderate sized right pneumothorax. There is minimal right-to-left cardiomediastinal shift, suggesting.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend a specific next step for the moderate-sized pneumothorax, which is an actionable finding.",
+      "evidence": "Impression: 'Moderate sized right pneumothorax. There is minimal right-to-left cardiomediastinal shift, suggesting.'"
+    }
+  ]
+}

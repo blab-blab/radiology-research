@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely. The Findings mention a severe knee finding, but the Impression does not reflect the severity or the specific compartments involved.",
+      "evidence": "Findings: 'Right knee. Severe joint space narrowing and spurring lateral compartment of the knee and patellofemoral compartment.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is somewhat wordy and could be more concise without losing clarity. The phrase 'Severe joint space narrowing and spurring lateral compartment of the knee and patellofemoral compartment' is unnecessarily verbose.",
+      "evidence": "Impression: 'Severe joint space narrowing and spurring lateral compartment of the knee and patellofemoral compartment.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next steps for a significant finding, which is inappropriate. The knee finding is clinically significant and warrants further evaluation or follow-up.",
+      "evidence": "Impression: 'Heart size is normal. Lungs are clear. Right knee. Severe joint space narrowing and spurring lateral compartment of the knee and patellofemoral compartment.'"
+    }
+  ]
+}

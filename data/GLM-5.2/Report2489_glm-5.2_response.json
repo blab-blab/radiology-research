@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant secondary findings mentioned in the Findings, specifically the low lung volumes, the calcified right hilar granuloma, and the left lower lobe atelectasis/scarring.",
+      "evidence": "Findings: \"The lung volumes are low. There is a calcified granuloma in the right hilum. Minimal atelectasis or scarring in the left lower lobe.\" vs Impression: \"1. No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary disease, which broadly aligns with the Findings, but it ignores the stated presence of low lung volumes and atelectasis, which represent non-acute but active cardiopulmonary abnormalities.",
+      "evidence": "Findings: \"The lung volumes are low... Minimal atelectasis or scarring in the left lower lobe.\" vs Impression: \"No acute cardiopulmonary disease.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific findings of the calcified left hilar lymph node and the calcified granuloma. While these are benign, chronic findings, they are positive findings that should be reflected in the summary rather than being entirely subsumed under a general negative statement.",
+      "evidence": "Findings: \"Calcified left hilar lymph. A calcified granuloma is seen in the left lower lobe.\" vs Impression: \"No acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no cardiopulmonary abnormalities, which slightly contradicts the Findings that do identify benign abnormalities (calcified granuloma and calcified lymph node). Stating 'No acute cardiopulmonary abnormalities' is accurate, but the unqualified 'abnormalities' in the context of positive findings creates a minor inconsistency.",
+      "evidence": "Findings mention \"Calcified left hilar lymph\" and \"calcified granuloma\", while Impression states \"No acute cardiopulmonary abnormalities.\""
+    }
+  ]
+}

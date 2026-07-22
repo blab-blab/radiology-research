@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of calcified mediastinal and hilar lymph nodes consistent with prior granulomatous disease, which is a clinically significant detail.",
+      "evidence": "Calcified mediastinal and hilar lymph are consistent with prior granulomatous disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for comparison with a chest radiograph is vague and lacks specificity, and does not address the potential need for further evaluation of the nodules.",
+      "evidence": "Comparison with a chest radiograph would be helpful to establish stability."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'suggestive of chronic granulomatous disease' is an overstatement, as the report does not provide sufficient evidence to make such a conclusion.",
+      "evidence": "These small nodules are relatively dense, suggestive of chronic granulomatous disease."
+    }
+  ]
+}

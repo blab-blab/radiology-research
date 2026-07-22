@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings present in the Findings section. Specifically, it fails to mention 'Sequelae of old granulomatous disease' and 'Degenerative changes in the thoracic spine'. While these are chronic/incidental, omitting them entirely from the summary means the reader must rely solely on the Findings text for a complete picture, violating the principle that the Impression should address everything clinically important raised.",
+      "evidence": "Findings: 'Sequelae of old granulomatous disease... Degenerative changes in the thoracic spine.' Impression: 'Clear lungs without suspicious pulmonary nodules or masses.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings describe 'Sequelae of old granulomatous disease' (implying scarring/nodularity), while the Impression states 'Clear lungs'. While 'clear' often colloquially means 'no acute pneumonia/mass', strictly speaking, lungs with granulomatous sequelae are not radiographically 'clear'. This creates a slight contradiction between the detailed description and the summary.",
+      "evidence": "Findings: 'Sequelae of old granulomatous disease.' Impression: 'Clear lungs...'"
+    }
+  ]
+}

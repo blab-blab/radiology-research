@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'Cardiomegaly' (implying an abnormal/enlarged heart), whereas the Findings describe the heart as 'near top normal in size'. These are clinically distinct descriptors; 'near top normal' is not definitively cardiomegaly, creating a contradiction between the descriptive findings and the diagnostic conclusion.",
+      "evidence": "Findings: 'The heart is near top normal in size'; Impression: 'Cardiomegaly'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('Cardiomegaly') for a finding described as borderline/normal variant ('near top normal'). This represents false certainty, potentially overstating the severity of a non-pathological or borderline finding.",
+      "evidence": "Findings: 'near top normal in size'; Impression: 'Cardiomegaly'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'however no acute cardiopulmonary findings' is slightly awkward and non-standard. A more concise and standard phrasing would be 'No acute cardiopulmonary process' or similar, avoiding the conjunction 'however' which implies a contrast that isn't strictly necessary given the negative findings.",
+      "evidence": "Impression: 'Cardiomegaly, however no acute cardiopulmonary findings.'"
+    }
+  ]
+}

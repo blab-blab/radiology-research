@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (marked centrilobular emphysema) and understates an uncertain finding (streaky opacities). While routine negatives are correctly subsumed, positive and uncertain findings from the Findings should be reflected in the Impression.",
+      "evidence": "Findings: \"There is a background of marked centrilobular emphysema. Streaky opacities in the lung bases may represent atelectasis or scarring.\" vs Impression: \"No evidence of acute cardiopulmonary disease or significant interval change.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no evidence of acute cardiopulmonary disease, which is acceptable regarding the lack of consolidation or effusion, but it fails to acknowledge the presence of the chronic pulmonary disease (emphysema) and the indeterminate basal opacities explicitly mentioned in the Findings.",
+      "evidence": "Findings: \"marked centrilobular emphysema\" and \"Streaky opacities... may represent atelectasis or scarring\" vs Impression: \"No evidence of acute cardiopulmonary disease\""
+    }
+  ]
+}

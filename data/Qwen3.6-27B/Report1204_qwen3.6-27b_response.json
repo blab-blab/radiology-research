@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary disease' but omits the specific finding of borderline/mild cardiomegaly and aortic tortuosity. While these are not acute emergencies, they are clinically significant chronic findings that should be acknowledged in the impression to ensure the clinician is aware of the cardiac silhouette status, rather than implying a completely normal heart size.",
+      "evidence": "Findings: 'Heart size is upper limits normal or mildly enlarged.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy between the Findings and the Impression regarding the heart. The Findings explicitly note the heart is 'upper limits normal or mildly enlarged,' whereas the Impression's blanket statement of 'No acute cardiopulmonary disease' implicitly suggests a normal cardiac silhouette, creating ambiguity about whether the enlargement was noted or ignored.",
+      "evidence": "Findings: 'Heart size is upper limits normal or mildly enlarged.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Pulmonary are within normal limits' contains a grammatical error (missing noun, likely 'vessels' or 'fields'), which slightly detracts from professional clarity.",
+      "evidence": "Findings: 'Pulmonary are within normal limits.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('upper limits normal or mildly enlarged') for an indeterminate heart size. However, the Impression resolves this uncertainty by simply stating no acute disease, which is technically true but fails to convey the uncertainty/ambiguity of the cardiac size assessment present in the findings.",
+      "evidence": "Findings: 'Heart size is upper limits normal or mildly enlarged.' Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

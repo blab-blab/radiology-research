@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings: the 'abnormal opacities in the adjacent lung bases' are mentioned in Findings but not explicitly addressed in the Impression, which only states 'abnormal pulmonary opacities' without specifying their location or potential cause.",
+      "evidence": "Findings: 'abnormal opacities in the adjacent lung bases'. Impression: 'Abnormal pulmonary opacities which may be due to atelectasis, differential diagnosis includes infection, aspiration, atypical distribution pulmonary edema'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and repetitive, with a lack of precision in phrasing. The phrase 'which may be due to atelectasis, differential diagnosis includes infection, aspiration, atypical distribution pulmonary edema' is verbose and could be more concise.",
+      "evidence": "Impression: 'Abnormal pulmonary opacities which may be due to atelectasis, differential diagnosis includes infection, aspiration, atypical distribution pulmonary edema'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for follow-up or further investigation for the abnormal pulmonary opacities, which are clinically significant and require further evaluation.",
+      "evidence": "Impression: 'Abnormal pulmonary opacities which may be due to atelectasis, differential diagnosis includes infection, aspiration, atypical distribution pulmonary edema'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may be due to atelectasis' introduces uncertainty that is not fully justified, as the report does not provide sufficient evidence to suggest atelectasis as a likely cause. The phrasing could be more precise and calibrated to the level of uncertainty.",
+      "evidence": "Impression: 'Abnormal pulmonary opacities which may be due to atelectasis, differential diagnosis includes infection, aspiration, atypical distribution pulmonary edema'"
+    }
+  ]
+}

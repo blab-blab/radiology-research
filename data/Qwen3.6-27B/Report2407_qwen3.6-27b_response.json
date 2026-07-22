@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces the specific diagnosis 'COPD' which is not explicitly stated in the Findings. The Findings only note 'hyperinflation', which is a radiographic sign that can be caused by COPD but also by asthma, bronchiolitis, or other obstructive processes. While clinically correlated, the Impression asserts a specific etiology not fully supported by the limited descriptive language in the Findings.",
+      "evidence": "Findings: 'Some hyperinflation appears to be present.' vs Impression: 'Probable COPD'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'Probable' for COPD is slightly over-hedged or imprecise given the Findings only describe 'hyperinflation'. Hyperinflation is a non-specific finding. Labeling it 'Probable COPD' implies a higher degree of diagnostic confidence than the single sign of hyperinflation warrants without clinical history or spirometry data mentioned. Conversely, if the radiologist is uncertain, 'suggestive of obstructive lung disease' might be more accurate than assigning a specific disease entity with probability.",
+      "evidence": "Impression: 'Probable COPD'"
+    }
+  ]
+}

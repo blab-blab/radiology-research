@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains all diagnostic information without supporting descriptive evidence. The report fails to distinguish between detailed observations (Findings) and the summary conclusion (Impression), violating the structural requirement that these sections be clearly distinguishable.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression lists specific findings (normal heart, clear lungs, tortuous aorta) but there are no corresponding Findings to support or align with them. The report is internally inconsistent because the conclusion exists in a vacuum without the premise data it is supposed to summarize.",
+      "evidence": "Findings: nan; Impression: Heart size is normal..."
+    }
+  ]
+}

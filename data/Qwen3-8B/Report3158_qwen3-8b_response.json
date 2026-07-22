@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of previous surgical resection of the left 6th rib, which may be relevant for differential diagnosis or surgical history.",
+      "evidence": "Findings: 'There has been previous surgical resection of the left 6th rib.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'scattered of left base scarring/atelectasis' is grammatically incorrect and unclear, which may confuse interpretation.",
+      "evidence": "Impression: 'Scattered of left base scarring/atelectasis.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'continued elevation of the left hemidiaphragm' but does not clearly link this to the finding of 'left hemidiaphragm is elevated' in the Findings, which could be interpreted as a new or ongoing finding.",
+      "evidence": "Findings: 'The left hemidiaphragm is elevated.' Impression: 'Continued elevation of the left hemidiaphragm.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the cardiomegaly, scattered scarring/atelectasis, or previous rib resection, which are potentially significant findings.",
+      "evidence": "Impression: '1. Cardiomegaly without overt heart failure. 2. Continued elevation of the left hemidiaphragm. 3. Scattered of left base scarring/atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'scattered of left base scarring/atelectasis' is awkwardly phrased and may be misinterpreted as a separate finding rather than a description of the scattered opacities.",
+      "evidence": "Impression: 'Scattered of left base scarring/atelectasis.'"
+    }
+  ]
+}

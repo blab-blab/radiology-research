@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of blunted costophrenic angles, which is a clinically relevant sign of pleural effusion, and does not mention the tortuous aorta, which may be relevant in the context of cardiac or vascular pathology.",
+      "evidence": "Findings: 'Both costophrenic are blunted. Aorta is somewhat tortuous, with the heart size is normal. Pulmonary are normal.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Pulmonary are normal' is grammatically incorrect and could be confusing.",
+      "evidence": "Findings: 'Pulmonary are normal.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the patchy interstitial infiltrates and bilateral pleural fluid, which are potentially significant findings.",
+      "evidence": "Impression: 'Bibasilar patchy airspace disease with bilateral small pleural fluid collections.'"
+    }
+  ]
+}

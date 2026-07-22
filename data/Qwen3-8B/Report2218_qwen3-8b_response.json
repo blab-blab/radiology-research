@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a large amount of distending stomach, which is an incidental but potentially clinically relevant finding, especially given its presence on prior exam.",
+      "evidence": "There is a large amount of distending the stomach, which incidentally was also seen on prior exam of 3 years ago."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and repetitive, such as 'appears stable from prior exam' and 'is stable', which could be simplified for clarity.",
+      "evidence": "The opacity at the left lung base appears stable from prior exam. There is elevation of the left hemidiaphragm is stable."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the stable left basilar opacity and elevated hemidiaphragm, which could be clinically relevant, especially if the opacity is due to atelectasis or scarring.",
+      "evidence": "1. Left basilar opacity represents atelectasis/scarring with associated elevated hemidiaphragm. 2. Stable cardiomegaly. 3. No airspace disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'elevation of the left hemidiaphragm is stable' is awkwardly phrased and could be more clearly stated as 'stable elevation of the left hemidiaphragm'.",
+      "evidence": "There is elevation of the left hemidiaphragm is stable."
+    }
+  ]
+}

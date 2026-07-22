@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Chronic appearing left greater than right lung base scarring' mentioned in the Findings. While it mentions pleural abnormality/effusions, it fails to capture the parenchymal scarring component which is a distinct clinical entity from effusion.",
+      "evidence": "Findings: 'Chronic appearing left greater than right lung base scarring...'; Impression: '1. Chronic appearing bibasilar pleural abnormality with possible small effusions.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a new finding ('TIPS shunt visualized') that is completely absent from the Findings section. This creates a contradiction where the summary contains information not supported by the detailed description.",
+      "evidence": "Impression: '2. No evidence of pneumonia. TIPS shunt visualized.' vs Findings: [No mention of TIPS shunt]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses the definitive phrase 'pleural abnormality' whereas the Findings described it as 'possible small effusions'. While 'abnormality' is technically true if effusions are present, it loses the specific characterization (effusion vs thickening) and the uncertainty level ('possible') provided in the findings, potentially overstating certainty about the nature of the finding.",
+      "evidence": "Findings: 'possible small effusions'; Impression: 'pleural abnormality'"
+    }
+  ]
+}

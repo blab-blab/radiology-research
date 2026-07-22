@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of hyperexpansion, which is a clinically significant finding, and instead refers to it as 'emphysematous changes' without explicitly linking it to the hyperexpansion noted in the Findings.",
+      "evidence": "Findings: 'The lungs are hyperexpanded. Heart size normal. No mass or focal opacities seen. Stable degenerative changes of the thoracic spine.' Impression: '1. No acute cardiopulmonary process. 2. Emphysematous changes in the lungs.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or further evaluation for the hyperexpansion, which could be a sign of underlying lung disease, even if it is stable.",
+      "evidence": "Impression: '1. No acute cardiopulmonary process. 2. Emphysematous changes in the lungs.'"
+    }
+  ]
+}

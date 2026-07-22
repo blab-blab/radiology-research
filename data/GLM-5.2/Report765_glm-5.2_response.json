@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of the right-sided support line/tube, failing to reflect all clinically significant items mentioned in the Findings.",
+      "evidence": "Findings: \"Right -a- remains in.\" vs Impression: \"1. No evidence of active disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase describing the right-sided line/tube is fragmented and non-standard, making it slightly ambiguous, though the general meaning is recoverable.",
+      "evidence": "Right -a- remains in."
+    }
+  ]
+}

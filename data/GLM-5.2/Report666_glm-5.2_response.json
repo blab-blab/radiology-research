@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of aortic atherosclerosis and ectasia, as well as the blunting of the costophrenic angles mentioned in the Findings.",
+      "evidence": "Findings: \"The aorta is atherosclerotic and ectatic... Costophrenic are blunted.\" | Impression: \"Borderline cardiomegaly and mild chronic changes. No acute infiltrate.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error in the Findings section: 'Costophrenic' is missing the word 'angles' (or 'sulci') and is grammatically incomplete.",
+      "evidence": "Costophrenic are blunted."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency regarding the heart size. Findings state it is 'mildly enlarged', while the Impression labels it 'Borderline cardiomegaly'.",
+      "evidence": "Findings: \"The heart is mildly enlarged.\" | Impression: \"Borderline cardiomegaly\""
+    }
+  ]
+}

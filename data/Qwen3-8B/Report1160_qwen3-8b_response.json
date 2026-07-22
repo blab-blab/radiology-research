@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'collapsed left upper lobe with stranding and pneumatoceles' and does not explicitly mention the 'pleural thickening in the left apex' or the 'similar to previous outside examination' detail, which are clinically relevant and should be reflected in the summary.",
+      "evidence": "Findings: 'In the collapsed left upper lobe are stranding and pneumatoceles. Additionally, pleural thickening is present in the left apex. These findings are similar to the previous outside examination.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation, despite the presence of a known history of tuberculosis and the possibility of ongoing or residual disease, which may require further evaluation.",
+      "evidence": "Impression: 'Stable left upper lobe collapse associated with parenchymal scarring and pleural thickening. Findings consistent with previous active pulmonary tuberculosis pneumonia.'"
+    }
+  ]
+}

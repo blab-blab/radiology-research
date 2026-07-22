@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant stable findings mentioned in the Findings, specifically the interstitial prominence, aortic ectasia/tortuosity with calcification, vertebral wedge deformities, and diffuse osteopenia.",
+      "evidence": "Findings mention: 'stable prominence of the pulmonary interstitium', 'stable tortuosity and/or ectasia of the thoracic aorta', 'stable anterior wedge deformities', 'Diffuse osteopenia'. Impression only states: '1. No acute pulmonary disease. 2. Stable moderate hiatal hernia.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There are minor grammatical and typographical errors in the Findings section, including an errant period and an incomplete word.",
+      "evidence": "'interstitium. and fluid' and 'calcification of the aortic.'"
+    }
+  ]
+}

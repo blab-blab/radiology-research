@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'in the interval' which suggests a comparison to a prior study and may imply a change over time.",
+      "evidence": "Findings: 'The heart and lungs have in the interval. Both lungs are clear and expanded. Heart and mediastinum normal.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'have in the interval' is vague and lacks clarity, making it difficult to determine the exact clinical context or significance of the finding.",
+      "evidence": "Findings: 'The heart and lungs have in the interval.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression does not provide any actionable language or recommendation for a finding that may imply a change over time, which could be clinically significant.",
+      "evidence": "Impression: 'No active disease.'"
+    }
+  ]
+}

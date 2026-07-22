@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report lacks the necessary structural component (Findings) to support the conclusion.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic observations ('Lungs appear slightly hyperinflated, suggestive of emphysema') that are not supported by any text in the Findings section. There is a complete disconnect between the evidence (empty) and the conclusion.",
+      "evidence": "Findings: nan ... Impression: Lungs appear slightly hyperinflated..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a potential chronic condition ('suggestive of emphysema') but provides no guidance on clinical correlation or further evaluation (e.g., comparison with prior studies, PFTs), despite the finding being clinically significant.",
+      "evidence": "Impression: ... suggestive of emphysema. No acute cardiopulmonary abnormality identified."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'suggestive of' implies an interpretation based on visual evidence, but since the Findings are missing, the basis for this uncertainty or confidence level is entirely absent and unverifiable.",
+      "evidence": "Findings: nan ... Impression: ... suggestive of emphysema."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error/missing word in the Findings section ('The are intact'), which momentarily disrupts clarity, though it is likely meant to say 'The ribs are intact' or similar.",
+      "evidence": "The are intact."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency between Findings and Impression regarding the severity of the emphysematous changes. Findings describe them as 'chronic' while the Impression describes them as 'significant'.",
+      "evidence": "Findings: Chronic bilateral emphysematous changes. / Impression: Significant bilateral emphysematous changes."
+    }
+  ]
+}

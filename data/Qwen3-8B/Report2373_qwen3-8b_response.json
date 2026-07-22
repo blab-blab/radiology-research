@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of atherosclerotic calcifications of the aorta, which is a clinically relevant finding, and does not clearly summarize the overall impression of the report.",
+      "evidence": "Findings: 'Atherosclerotic calcifications of the aorta.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'with moderate hyperexpansion the lungs, consistent with obstructive pulmonary disease' is wordy and could be more concise without losing clarity.",
+      "evidence": "Findings: 'Decreased biapical vascular markings with moderate hyperexpansion the lungs, consistent with obstructive pulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report does not provide any specific next steps or recommendations for the findings, which includes a possible diagnosis of obstructive pulmonary disease and dilated pulmonary arteries.",
+      "evidence": "Impression: '1. Moderate hyperinflation of the lungs. 2. Dilated pulmonary arteries. This may reflect pulmonary hypertension.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'This may reflect pulmonary hypertension' is appropriately hedged, but the report could have been more precise in its language regarding the correlation between dilated pulmonary arteries and pulmonary hypertension.",
+      "evidence": "Impression: 'This may reflect pulmonary hypertension.'"
+    }
+  ]
+}

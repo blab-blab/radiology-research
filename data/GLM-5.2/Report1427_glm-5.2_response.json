@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant positive findings mentioned in the Findings, specifically the presence of a cardiac device (pacemaker/ICD) and atherosclerotic calcifications.",
+      "evidence": "Findings: \"There is a cardiac with leads terminating in the right atrium and right ventricle. There are atherosclerotic calcifications.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a missing noun after the word 'cardiac', making the sentence grammatically incomplete and slightly vague, though the context of 'leads' implies a pacemaker or ICD.",
+      "evidence": "\"There is a cardiac with leads terminating in the right atrium and right ventricle.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary abnormality, which is acceptable for the lungs and heart size, but it effectively glosses over the documented hardware and vascular calcifications rather than summarizing them as chronic/non-acute findings.",
+      "evidence": "Findings mention \"atherosclerotic calcifications\" and a cardiac device, but Impression simply states \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

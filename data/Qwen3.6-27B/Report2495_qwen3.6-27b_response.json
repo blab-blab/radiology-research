@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains all diagnostic information without supporting descriptive evidence. This violates the structural requirement that Findings and Impression be distinguishable, with Findings providing the basis for the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression makes specific claims about resolution of pathology ('Resolution of right effusion and infiltrate') which cannot be verified or supported because the Findings section is missing. There is no internal alignment possible when one half of the report is absent.",
+      "evidence": "Impression: ... Resolution of right effusion and infiltrate."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'calcified 8mm right apical granuloma' and 'scattered right hilar granulomas'. While often benign, the absence of Findings prevents assessment of stability or comparison to prior studies. Without context in the Findings, it is unclear if these are new or stable, making appropriate actionability (e.g., 'stable, no follow-up needed' vs 'compare with prior') impossible to determine from the text provided.",
+      "evidence": "Scattered right hilar granulomas and calcified 8mm right apical granuloma."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report states 'Resolution of right effusion and infiltrate' with certainty. Without the Findings section to describe the current state (e.g., 'clear lungs') versus prior state, this definitive conclusion is unsupported by the provided text structure.",
+      "evidence": "Resolution of right effusion and infiltrate."
+    }
+  ]
+}

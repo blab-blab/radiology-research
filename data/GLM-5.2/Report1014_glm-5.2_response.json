@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no supporting documentation for the Impression. The Impression cannot be evaluated against the Findings, and the two sections cannot be meaningfully separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Aortic is normal size' is slightly non-standard and awkwardly worded; it should specify the aortic knob, root, or contour.",
+      "evidence": "Aortic is normal size."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is blank, the statements in the Impression are technically unsupported by the preceding text.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

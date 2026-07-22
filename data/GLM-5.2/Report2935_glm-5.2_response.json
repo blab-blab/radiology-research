@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings documented in the Findings, specifically the focal eventration of the left hemidiaphragm and the scoliosis/kyphosis. While these are chronic findings, they are positive anatomical abnormalities that should be acknowledged in the summary to fully reflect the radiographic observations.",
+      "evidence": "Findings: \"Scoliosis and focal eventration of the posterior left hemidiaphragm... Exaggerated kyphosis\" vs Impression: \"No acute cardiopulmonary findings\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute cardiopulmonary findings, but the Findings mention 'left bronchovascular crowding'. While the radiologist correctly attributes this to a lack of typical pulmonary edema, summarizing the study as entirely negative without acknowledging the crowding creates a minor inconsistency between the detailed findings and the summary.",
+      "evidence": "Findings: \"left bronchovascular crowding without typical findings of pulmonary edema\" vs Impression: \"No acute cardiopulmonary findings\""
+    }
+  ]
+}

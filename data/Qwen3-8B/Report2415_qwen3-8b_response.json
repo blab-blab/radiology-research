@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'mildly enlarged heart' and 'underlying emphysematous changes', which are clinically significant and not clearly reflected in the summary.",
+      "evidence": "Findings: 'The heart is mildly enlarged... Underlying emphysematous changes are identified.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains redundant and repetitive text, including the repeated 'IMPRESSION' section and the inclusion of exam details in the findings section, which reduces clarity and conciseness.",
+      "evidence": "Impression: 'IMPRESSION: Exam: CHEST 2V FRONTAL/LATERAL Date:, PM Comparison: CT chest History: Shortness of breath FINDINGS: ...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up is somewhat vague and lacks specificity, such as the exact duration or type of follow-up needed for the left basilar infiltrate versus atelectasis.",
+      "evidence": "Impression: 'Followup evaluation is suggested in 2 to 4 weeks.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'versus' in the Impression may imply a degree of uncertainty that is not clearly justified, and the report does not explicitly hedge the 'possible left basilar infiltrate' finding.",
+      "evidence": "Impression: 'possible left basilar infiltrate versus atelectasis'"
+    }
+  ]
+}

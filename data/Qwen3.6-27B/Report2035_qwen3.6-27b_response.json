@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings present in the Findings section. Specifically, it fails to mention 'sequelae of old granulomatous disease' and 'degenerative changes in the spine'. While routine negatives can be condensed, positive chronic findings like granulomatous disease (which may imply prior TB or fungal infection) and spinal degeneration are distinct clinical entities that should be summarized or acknowledged, not ignored entirely.",
+      "evidence": "Findings: 'Sequelae of old granulomatous disease... Degenerative changes in the spine.' Impression: 'Hyperexpanded but clear lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a noticeable inconsistency between the Findings and the Impression regarding the characterization of the lung parenchyma. The Findings explicitly state 'suggesting obstructive lung disease' and note 'sequelae of old granulomatous disease', whereas the Impression simplifies this to 'clear lungs'. While 'clear' often refers to the absence of acute consolidation, it contradicts the specific pathological descriptions provided in the findings, creating ambiguity about whether chronic changes are present.",
+      "evidence": "Findings: 'Hyperexpanded lungs suggesting obstructive lung disease. Sequelae of old granulomatous disease.' Impression: 'Hyperexpanded but clear lungs.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'sequelae of old granulomatous disease' and 'obstructive lung disease' but provides no clinical correlation or recommendation. For granulomatous disease, noting stability compared to prior studies is standard practice to rule out reactivation or progression. The complete absence of any comment on these chronic findings leaves the clinician without guidance on whether these are stable old changes or new developments.",
+      "evidence": "Findings: 'Sequelae of old granulomatous disease.' Impression: [No mention of comparison or follow-up for this finding]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('suggesting obstructive lung disease') for a radiographic sign that is not pathognomonic. However, the Impression removes this nuance by stating 'clear lungs', which implies a normal parenchymal state, potentially under-hedging the presence of chronic structural changes (granulomatous sequelae) mentioned in the findings.",
+      "evidence": "Findings: 'suggesting obstructive lung disease' vs Impression: 'clear lungs'"
+    }
+  ]
+}

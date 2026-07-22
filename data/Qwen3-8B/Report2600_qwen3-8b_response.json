@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, specifically the note about the retention in the lower cervical spine.",
+      "evidence": "Findings: 'Note of placement of a retention in the lower cervical spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks clarity, particularly with the phrase 'the heart and lungs have in the interval' which is ambiguous and does not convey a clear clinical finding.",
+      "evidence": "Findings: 'The heart and lungs have in the interval.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by omitting the clinically relevant note about the retention in the lower cervical spine, which is not addressed in the Impression.",
+      "evidence": "Findings: 'Note of placement of a retention in the lower cervical spine.' Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to address the clinically relevant note about the retention in the lower cervical spine, which may require further evaluation or clarification.",
+      "evidence": "Findings: 'Note of placement of a retention in the lower cervical spine.' Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'the heart and lungs have in the interval' is unnecessarily wordy and lacks specificity, making it difficult to interpret the intended finding.",
+      "evidence": "Findings: 'The heart and lungs have in the interval.'"
+    }
+  ]
+}

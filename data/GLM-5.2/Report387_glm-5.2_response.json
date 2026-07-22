@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of a questionable right midlung nodule, which was mentioned in the Findings and may be clinically relevant.",
+      "evidence": "Questionable small right midlung nodule."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The second sentence in the Impression is fragmented and missing a key noun (e.g., 'CT'), making it grammatically incomplete and slightly confusing.",
+      "evidence": "thorax for further characterization."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While a recommendation for further characterization is appropriately made for the hilar mass, the recommendation is generic and lacks specificity regarding the modality (e.g., contrast-enhanced chest CT) and urgency/timeframe.",
+      "evidence": "thorax for further characterization."
+    }
+  ]
+}

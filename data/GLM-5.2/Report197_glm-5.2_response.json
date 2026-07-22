@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant detail. While the main positive finding (hyperexpanded lungs) is captured, the unchanged calcified granuloma is not mentioned in the Impression. Although it is a benign, stable finding, it is a distinct positive finding that should be reflected in the summary (e.g., 'stable small right lower lobe calcified granuloma').",
+      "evidence": "Findings: \"There is a small right lower lobe calcified granuloma that is unchanged from prior examinations.\" | Impression: \"1. Hyperexpanded lungs.\""
+    }
+  ]
+}

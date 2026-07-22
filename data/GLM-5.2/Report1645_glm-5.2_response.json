@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant findings. Both the chronic left basilar opacities and the thoracic spine degenerative changes are mentioned in the Findings but are not reflected in the Impression. While 'No acute cardiopulmonary abnormality' subsumes routine negatives, it does not account for these specific positive observations.",
+      "evidence": "Findings: 'Stable chronic appearing left basilar opacities.' / 'Degenerative changes of the visualized thoracic spine.' vs Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's blanket negative statement buries the positive findings rather than explicitly acknowledging them, creating a slight disconnect between the body of the report and the conclusion.",
+      "evidence": "Findings note 'Stable chronic appearing left basilar opacities' but Impression simply states 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

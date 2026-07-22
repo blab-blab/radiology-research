@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant chronic findings described in the Findings as 'unchanged' or 'stable', specifically mild cardiomegaly, tortuous aorta, elevated right hemidiaphragm, and the indeterminate right costophrenic angle (scarring vs effusion). While 'stable exam' implies no change, it fails to explicitly acknowledge these specific abnormalities which may require clinical awareness or future comparison, unlike routine negatives like pneumothorax.",
+      "evidence": "Findings: 'Mild cardiomegaly unchanged... Unchanged elevated right hemidiaphragm... Unchanged blunting of the right lateral costophrenic'. Impression: 'Otherwise, stable exam.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in terminology. The Findings describe 'Minimal left basal airspace opacity' while the Impression labels it 'Minimal left base atelectasis/infiltrate'. While clinically related, the Impression introduces a differential (infiltrate) not explicitly stated in the findings description, creating a slight inconsistency in how the finding is characterized between sections.",
+      "evidence": "Findings: 'Minimal left basal airspace opacity.' Impression: 'Minimal left base atelectasis/infiltrate.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings describe the right costophrenic angle as 'scarring versus effusion', indicating uncertainty. The Impression subsumes this under 'stable exam' without addressing the uncertainty or confirming that the stability resolves the differential. This is a slight under-hedging of the diagnostic ambiguity present in the findings.",
+      "evidence": "Findings: 'Unchanged blunting of the right lateral costophrenic, scarring versus effusion.' Impression: 'Otherwise, stable exam.'"
+    }
+  ]
+}

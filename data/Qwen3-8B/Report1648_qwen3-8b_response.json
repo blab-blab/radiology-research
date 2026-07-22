@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mildly hyperexpanded lungs, which is explicitly stated in the Findings, and fails to address the degenerative changes of the spine, which is also mentioned in the Findings.",
+      "evidence": "Findings: 'The lungs are mildly hyperexpanded. There are degenerative changes of the spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the mildly hyperexpanded lungs, which may be suggestive of emphysema and could warrant further evaluation or follow-up.",
+      "evidence": "Impression: '1. No focal airspace consolidation. 2. Mildly hyperexpanded lungs, suggestive of emphysema.'"
+    }
+  ]
+}

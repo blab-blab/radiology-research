@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of calcific density representing old granulomatous disease, which is a clinically relevant historical finding that may impact clinical management or follow-up.",
+      "evidence": "Findings: 'calcific density in the left mid to upper lung represents old granulomatous disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for the stable cardiomegaly and scoliosis, which are findings that may require clinical correlation or monitoring, especially if the cardiomegaly is not clearly benign.",
+      "evidence": "Impression: 'Stable cardiomegaly with no focal airspace disease. Stable moderate thoracic levoscoliosis and mild thoracolumbar dextroscoliosis.'"
+    }
+  ]
+}

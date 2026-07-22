@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' but omits the explicitly stated finding of 'Mild dextroscoliosis'. While scoliosis is often incidental, it is a positive structural finding mentioned in the Findings that is not captured or dismissed in the summary, leading to an incomplete picture of the exam results.",
+      "evidence": "Findings: 'Mild dextroscoliosis of the lower thoracic spine.' Impression: '1. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and incoherent phrasing that render parts of it unreadable or ambiguous. Specifically, 'clear airspace disease' is contradictory (likely meant 'clear of'), and the sentence regarding bone evaluation is cut off mid-thought.",
+      "evidence": "'Lungs are expanded and clear airspace disease.' ... 'Limited evaluation of the to be grossly intact'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency where the Findings identify a specific structural abnormality (scoliosis), but the Impression broadly declares no abnormality without qualifying that this refers only to acute cardiopulmonary issues, potentially confusing the reader regarding the spinal finding.",
+      "evidence": "Findings note 'Mild dextroscoliosis'; Impression notes 'No acute cardiopulmonary abnormality'."
+    }
+  ]
+}

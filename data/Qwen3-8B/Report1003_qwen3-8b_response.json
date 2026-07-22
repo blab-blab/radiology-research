@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings from the Findings section, including vascular calcification, calcified granuloma, and osteopenia in the spine, which are not addressed in the Impression.",
+      "evidence": "Findings: 'Vascular calcification is noted. Calcified granuloma is seen. Osteopenia is present in the spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise, particularly in the description of the retrocardiac soft tissue density.",
+      "evidence": "Findings: 'There appears to be air within this which could suggest that this represents a hiatal hernia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendations for the findings, such as atelectasis or hiatal hernia, which are potentially clinically significant.",
+      "evidence": "Impression: '1. Retrocardiac soft tissue density. The appearance suggests hiatal hernia. 2. left base bandlike opacity. The appearance suggests atelectasis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'suggests' is appropriate for uncertain findings, but the report could have been more precise in its language for the hiatal hernia and atelectasis.",
+      "evidence": "Impression: 'The appearance suggests hiatal hernia.' and 'The appearance suggests atelectasis.'"
+    }
+  ]
+}

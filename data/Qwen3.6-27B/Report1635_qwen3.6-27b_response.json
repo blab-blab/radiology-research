@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant grammatical errors and typos that render the sentences incomplete or confusing. Specifically, 'The appearance scarring or atelectasis' is missing a verb (e.g., 'suggests'), and 'The appearance atelectasis/scar' is syntactically broken.",
+      "evidence": "\"The appearance scarring or atelectasis.\" ... \"The appearance atelectasis/scar.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in how the bibasilar opacities are described between sections. The Findings describe them as 'bandlike opacities' with an appearance of scarring/atelectasis, while the Impression repeats 'Bibasilar bandlike opacities' but then uses the broken phrase 'The appearance atelectasis/scar'. While the clinical meaning is recoverable (chronic changes), the phrasing shift and grammatical breakdown create a slight disconnect.",
+      "evidence": "Findings: \"Bibasilar bandlike opacities... The appearance scarring or atelectasis.\" vs Impression: \"2. Bibasilar bandlike opacities. The appearance atelectasis/scar.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language regarding the bibasilar opacities is slightly imprecise due to the grammatical errors. While 'scarring or atelectasis' in the findings is an appropriate differential, the impression's broken syntax ('The appearance atelectasis/scar') fails to clearly convey that these are likely chronic/benign changes rather than acute pathology, potentially causing unnecessary confusion about the certainty of the diagnosis.",
+      "evidence": "\"The appearance scarring or atelectasis.\" ... \"The appearance atelectasis/scar.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely. The report includes 'Resolution of effusion seen on prior exam' in the Impression, but the Findings section is empty, making it impossible to determine if this was a new or prior finding, or if any other findings were present.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that may have clinical significance, particularly the mention of 'resolution of effusion seen on prior exam' which may require clinical correlation or follow-up.",
+      "evidence": "Impression: Heart size normal. Lungs clear. Resolution of effusion seen on prior exam"
+    }
+  ]
+}

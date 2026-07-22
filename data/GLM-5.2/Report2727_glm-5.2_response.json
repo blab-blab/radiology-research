@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two clinically significant findings explicitly mentioned in the Findings: nodular densities consistent with chronic granulomatous disease, and emphysema.",
+      "evidence": "Findings: \"Nodular densities consistent with chronic granulomatous disease... Emphysema.\" Impression: \"Negative for acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression directly contradicts the Findings. The Findings state there are nodular densities, but the Impression explicitly states no pulmonary nodules were identified.",
+      "evidence": "Findings: \"Nodular densities consistent with chronic granulomatous disease.\" Impression: \"No pulmonary nodules identified.\""
+    }
+  ]
+}

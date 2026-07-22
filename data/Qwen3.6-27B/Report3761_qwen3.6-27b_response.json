@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of mild cardiomegaly ('Heart size is mildly enlarged'). While 'Chronic changes' covers the aorta and spine, it fails to explicitly capture the cardiac enlargement, which is a distinct clinical finding often requiring separate attention or comparison in the summary.",
+      "evidence": "Findings: 'Heart size is mildly enlarged.' Impression: 'Chronic changes without acute process'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in specificity. The Findings explicitly state the heart is 'mildly enlarged', but the Impression subsumes this under the vague term 'Chronic changes'. While not a direct contradiction, it creates a disconnect where a specific positive finding in the body is lost in the summary's generalization.",
+      "evidence": "Findings: 'Heart size is mildly enlarged.' Impression: 'Chronic changes...'"
+    }
+  ]
+}

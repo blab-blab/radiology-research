@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits key details from the Findings, such as the sizes of the nodules and their locations, which are clinically relevant for assessing malignancy or metastatic potential.",
+      "evidence": "Findings: 'Two nodules are noted in the right measuring 13 mm and one measuring 16 mm in diameter... the large appears to be within the left lower lobe.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is vague and lacks specificity, failing to mention the sizes and locations of the nodules, which are critical for clinical interpretation.",
+      "evidence": "Impression: 'At 2 right lung pulmonary nodules concerning for<BR>metastatic disease'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not align with the Findings, which mention a nodule in the left lower lobe, but the Impression only refers to 'right lung' nodules.",
+      "evidence": "Findings: 'the large appears to be within the left lower lobe.' Impression: '2 right lung pulmonary nodules'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to provide any actionable next steps for the identified nodules, which are potentially significant and require further evaluation.",
+      "evidence": "Impression: 'concerning for<BR>metastatic disease' with no recommendation for follow-up or further imaging."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses 'concerning for metastatic disease' without any hedging, which may imply a higher level of certainty than is warranted based on the limited information provided.",
+      "evidence": "Impression: 'concerning for<BR>metastatic disease'"
+    }
+  ]
+}

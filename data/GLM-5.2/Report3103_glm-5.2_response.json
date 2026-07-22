@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the documented finding of stable right hemidiaphragmatic eventration and mild left basilar subsegmental atelectasis. While these are chronic/non-acute findings, stating 'No acute cardiopulmonary abnormality' without mentioning them fails to reflect the complete clinical picture established in the Findings.",
+      "evidence": "Impression: \"No acute cardiopulmonary abnormality.\" omits Findings: \"Stable eventration of the right hemidiaphragm... mild subsegmental atelectasis of the left base.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The final sentence of the Findings is poorly constructed, grammatically awkward, and confusing to read due to the misplaced modifier and punctuation.",
+      "evidence": "Pneumonia seen on CT examination dated, (not seen on prior chest x-) is not seen either on chest x-."
+    }
+  ]
+}

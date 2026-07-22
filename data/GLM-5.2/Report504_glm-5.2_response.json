@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant detail. While the Findings explicitly mention a stable opacity and a calcified granuloma at the left base, the Impression simply states 'No acute cardiopulmonary abnormality' without acknowledging these findings.",
+      "evidence": "Stable opacity in the left base, scarring or atelectasis. Rounded calcified density in the left lung base, calcified granuloma. [...] Impression: No acute cardiopulmonary abnormality."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Findings describe specific stable abnormalities (opacity, granuloma), but the Impression uses a general negative statement that implies a completely normal exam rather than one with stable chronic findings.",
+      "evidence": "Stable opacity in the left base [...] Impression: No acute cardiopulmonary abnormality."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'no definite pleural effusion seen' introduces a mild hedge that implies a possible effusion cannot be entirely ruled out. While this is common phrasing, it leaves slight ambiguity regarding whether a small effusion is genuinely suspected or if the finding is simply negative.",
+      "evidence": "no definite pleural effusion seen"
+    }
+  ]
+}

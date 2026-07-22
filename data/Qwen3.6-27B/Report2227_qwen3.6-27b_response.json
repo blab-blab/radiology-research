@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of a newly placed electronic cardiac device (pacemaker/ICD). While routine negatives are condensed, new hardware placement is an actionable finding that should be explicitly stated in the impression to ensure clinical awareness and proper future imaging protocols.",
+      "evidence": "Findings: '...placement of an electronic cardiac device overlying the left chest wall...' Impression: [Does not mention the device]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Prior from reveals' is grammatically incorrect and unclear. It appears to be a typo for 'Prior exam reveals' or similar, which reduces professional polish and clarity.",
+      "evidence": "Impression: 'Prior from reveals no evidence of interstitial lung disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for High Resolution CT (HRCT) is appropriate for characterizing interstitial changes, but the phrasing 'High resolution is recommended to confirm this' is slightly vague. It does not specify 'chest HRCT' explicitly, though it is implied. More importantly, it fails to address the new device in the recommendations (e.g., noting its presence for future reference), which is a minor omission in actionability regarding patient safety/protocol.",
+      "evidence": "Impression: 'High resolution is recommended to confirm this.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report states 'Findings consistent with worsening interstitial lung disease' with high confidence. While the findings support this, using 'consistent with' implies a definitive diagnosis rather than a radiological impression of pattern. A slightly more cautious phrasing like 'suggestive of' or 'compatible with' might be better calibrated given that HRCT is needed for confirmation, but 'consistent with' is acceptable standard practice.",
+      "evidence": "Impression: 'Findings consistent with worsening interstitial lung disease.'"
+    }
+  ]
+}

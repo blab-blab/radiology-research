@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no detailed radiological description to support the Impression. Findings and Impression cannot be meaningfully separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The second sentence is a run-on sentence with poor grammar and punctuation, making it somewhat difficult to read and interpret smoothly.",
+      "evidence": "7 mm nodular opacity overlying the left lung most represents patient's nipple recommend nipple films as it may represent a lung nodule as well."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Without a Findings section, the Impression is entirely unsupported by the report itself, creating a structural inconsistency.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to obtain nipple marker films is appropriate and specific, but the inclusion of operational logistics ('Patient being recalled from the room') is non-standard for a finalized radiology report impression.",
+      "evidence": "Patient being recalled from the room for the nipple film"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'most represents' is slightly non-standard phrasing (typically 'most likely represents'), though it does not change the clinical interpretation.",
+      "evidence": "most represents patient's nipple"
+    }
+  ]
+}

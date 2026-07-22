@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings, specifically the calcified subcarinal and right hilar lymph nodes, which are mentioned in the Findings but not addressed in the Impression.",
+      "evidence": "Findings: 'There are calcified subcarinal and right hilar lymph.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and imprecise, particularly with the phrase 'vague nodular like opacity' which lacks specificity and clarity.",
+      "evidence": "Findings: 'a vague nodular like opacity in the right midlung measuring 1.2 cm projecting through the posterior 7th and 8th ribs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by stating 'No nodules noted within the lungs on a recent outside from' which is grammatically incorrect and inconsistent with the Findings that describe a nodular opacity.",
+      "evidence": "Impression: 'No nodules noted within the lungs on a recent outside from.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the noted nodular opacity, which is a clinically significant finding that may require further imaging or evaluation.",
+      "evidence": "Impression: 'Nodular density noted on recent PA chest radiograph represents an artifact. No nodules noted within the lungs on a recent outside from.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'vague' to describe the opacity, which is an over-hedge for a finding that is not clearly an artifact, and the Impression concludes it is an artifact without sufficient justification.",
+      "evidence": "Findings: 'This may be artifact. Chest fluoroscopy would confirm this.'"
+    }
+  ]
+}

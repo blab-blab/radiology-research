@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Stable 5 mm right midlung perform granuloma' is unclear and contains a grammatical error, making it ambiguous.",
+      "evidence": "'Stable 5 mm right midlung perform granuloma'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings section, which is missing, leading to an unsupported conclusion.",
+      "evidence": "Impression: Heart size is normal and lungs are clear. Stable 5 mm right midlung perform granuloma"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for a potentially significant finding (granuloma), which is not clearly addressed.",
+      "evidence": "Impression: Heart size is normal and lungs are clear. Stable 5 mm right midlung perform granuloma"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is completely missing, which prevents proper evaluation of the clinical significance of the findings.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

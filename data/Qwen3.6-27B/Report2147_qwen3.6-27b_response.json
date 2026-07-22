@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute findings') omits the specific mention of 'Mild spondylosis' found in the Findings. While spondylosis is often incidental and non-acute, a score of 4 requires that clinically significant or notable findings be reflected in the impression. Omitting it entirely makes the impression slightly less precise than ideal (Score 3), as it implies a completely normal study rather than one with minor degenerative changes.",
+      "evidence": "Findings: 'Mild spondylosis.' Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency. The Findings explicitly note 'Mild spondylosis,' which is an abnormality, whereas the Impression states 'No acute findings.' While spondylosis is chronic and not acute, the phrasing 'No acute findings' can sometimes be interpreted by clinicians as 'Normal study.' A more consistent impression would acknowledge the absence of acute disease while implicitly or explicitly accepting the chronic finding (e.g., 'No acute cardiopulmonary process. Mild degenerative changes in the spine.'). The current phrasing is not contradictory but lacks perfect alignment in descriptive scope.",
+      "evidence": "Findings: 'Mild spondylosis.' Impression: 'No acute findings.'"
+    }
+  ]
+}

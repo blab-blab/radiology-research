@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings: the 'right chest with tip projecting over the lower SVC' is not mentioned in the Impression.",
+      "evidence": "Findings: 'There is a right chest with tip projecting over the lower SVC.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'pulmonary nodules and masses masses' contains a typo and is unnecessarily repetitive, reducing clarity.",
+      "evidence": "Findings: 'The pulmonary nodules and masses masses on previous exam are smaller and not definitely seen.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No nodules or masses are definitely seen on radiograph,' which contradicts the Findings that 'the pulmonary nodules and masses... are smaller and not definitely seen.' The Impression overstates the absence of findings.",
+      "evidence": "Findings: 'The pulmonary nodules and masses... are smaller and not definitely seen.' Impression: 'No nodules or masses are definitely seen on radiograph.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a finding that may represent a change in a known lesion, which could have clinical significance.",
+      "evidence": "Impression: 'Interval decrease in size of numerous pulmonary nodules and masses. No nodules or masses are definitely seen on radiograph.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'not definitely seen' is used in the Findings, but the Impression uses definitive language ('No nodules or masses are definitely seen'), which may mislead the reader about the certainty of the findings.",
+      "evidence": "Findings: 'The pulmonary nodules and masses... are smaller and not definitely seen.' Impression: 'No nodules or masses are definitely seen on radiograph.'"
+    }
+  ]
+}

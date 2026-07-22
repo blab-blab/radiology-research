@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely missing (recorded as 'nan'), meaning there is no underlying anatomical detail to support the Impression, making the two sections impossible to distinguish in a standard format.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is blank, none of the detailed observations listed in the Impression are supported by or traceable to the Findings text.",
+      "evidence": "Impression: Left PICC line tip near junction... there is degenerative changes at the joints. Osteopenia."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains minor grammatical errors and awkward phrasing that slightly detract from standard professional radiology language.",
+      "evidence": "Diffuse bronchial calcification and with mild atherosclerotic calcification. ... there is degenerative changes at the joints."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for clinical correlation regarding COPD is generic and non-specific, as the finding is an incidental anatomical observation rather than a new acute disease process requiring urgent correlation.",
+      "evidence": "Large lung volumes with widened AP diameter of the chest, due to COPD; recommend clinical correlation."
+    }
+  ]
+}

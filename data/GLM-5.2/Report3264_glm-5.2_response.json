@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary but clinically relevant findings mentioned in the Findings, specifically the calcified granulomas and apical scarring.",
+      "evidence": "Findings: \"Calcified granulomas noted. symmetric apical scarring.\" | Impression: \"Radiographic findings suggestive of emphysema.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'somewhat shaped' is non-standard and vague, making the physical descriptor of the chest ambiguous.",
+      "evidence": "The chest is somewhat shaped."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of emphysema is an abnormal diagnosis, but the report lacks any recommendation for clinical correlation or further imaging (such as a chest CT) to characterize the suggested disease.",
+      "evidence": "Impression: Radiographic findings suggestive of emphysema."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'suggestive of' is slightly under-confident given the explicit findings of flattened diaphragms and altered chest morphology, which are direct signs of emphysema.",
+      "evidence": "Impression: Radiographic findings suggestive of emphysema."
+    }
+  ]
+}

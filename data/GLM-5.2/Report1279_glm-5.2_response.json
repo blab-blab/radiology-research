@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant details mentioned in the Findings. Specifically, the right upper extremity PICC tip in the upper SVC and the surgical clips in the right upper abdomen are not reflected. While the PICC is likely functioning, noting its presence and location is typically expected in the Impression, and the surgical clips represent an unaddressed finding.",
+      "evidence": "The right upper extremity PICC tip is in the upper SVC. Surgical clips in the right upper abdomen."
+    }
+  ]
+}

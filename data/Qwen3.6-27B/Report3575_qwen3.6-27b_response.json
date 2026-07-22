@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific chronic findings (granuloma and calcified adenopathy) identified in the Findings. While these are likely benign/chronic, they are distinct positive findings that should be acknowledged or explicitly stated as 'unchanged' or 'benign appearance' to distinguish them from acute pathology, rather than being subsumed entirely under a generic negative statement.",
+      "evidence": "Findings: 'Central left midlung granuloma with calcified left hilar adenopathy.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed positive findings in the body and the blanket negative conclusion in the impression. The impression states 'No acute... abnormality' which is technically true, but it fails to reflect the presence of the granuloma/adenopathy mentioned in the findings, creating a disconnect where the reader must look back at the findings to know what abnormalities *do* exist.",
+      "evidence": "Findings describe specific structural abnormalities; Impression claims no abnormality (implied acute)."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a granuloma and calcified adenopathy. While likely benign, standard practice for such findings—especially if this is an initial encounter or if prior comparison is not explicitly stated as available—is to recommend comparison with prior imaging to confirm stability. The complete absence of any recommendation (e.g., 'Compare with prior studies') for these specific findings constitutes a lack of appropriate next-step guidance.",
+      "evidence": "Findings: 'Central left midlung granuloma with calcified left hilar adenopathy.' Impression: [No mention of comparison or follow-up]."
+    }
+  ]
+}

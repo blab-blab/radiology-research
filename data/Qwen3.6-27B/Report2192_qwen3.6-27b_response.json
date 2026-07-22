@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of the subcutaneous shunt catheter tubing. While routine negatives are condensed appropriately, the presence of medical hardware (shunt) is a clinically significant finding that should be acknowledged in the summary to confirm its presence and position, rather than being completely ignored.",
+      "evidence": "Findings: 'There is subcutaneous shunt catheter tubing along the anterior chest wall' vs Impression: 'No acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency in scope. The Findings explicitly note a 'previously described deformity in the midthoracic spine' and 'minimal degenerative changes'. While these are chronic/stable, the Impression's statement of 'No acute cardiopulmonary process' is technically accurate but creates a slight disconnect by not acknowledging the known spinal pathology mentioned in the findings, potentially leading a reader to wonder if the spine was evaluated at all.",
+      "evidence": "Findings: 'The previously described deformity in the midthoracic spine is again seen.' Impression: 'No acute cardiopulmonary process.'"
+    }
+  ]
+}

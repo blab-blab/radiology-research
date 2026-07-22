@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is 'minimal degenerative spurring of midthoracic spine'. This finding is not reflected in the Impression, despite being a secondary but clinically relevant detail.",
+      "evidence": "Findings: 'Minimal degenerative spurring of midthoracic spine.' Impression: 'Heart size is normal. Lungs are clear.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for the 'minimal degenerative spurring of midthoracic spine', which is a secondary but potentially relevant finding that may warrant clinical correlation, especially if the patient has symptoms or risk factors.",
+      "evidence": "Impression: 'Heart size is normal. Lungs are clear. Minimal degenerative spurring of midthoracic spine. No effusion, pneumonia, nodules or masses.'"
+    }
+  ]
+}

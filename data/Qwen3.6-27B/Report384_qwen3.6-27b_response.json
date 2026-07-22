@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks a detailed description of the imaging study. The Impression contains specific findings (lingular densities, interstitial markings) that are not supported by or derived from a visible Findings section, making it impossible to verify if all clinically significant details were captured or if this is a summary-only note lacking necessary context.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies indeterminate findings ('densities in the lingula may be compatible with scarring or subsegmental atelectasis') and 'scattered chronic appearing irregular interstitial markings' but provides no recommendation for clinical correlation, comparison with prior studies, or follow-up imaging. Given the uncertainty ('may be'), a suggestion to compare with priors is standard of care.",
+      "evidence": "densities in the lingula may be compatible with scarring or subsegmental atelectasis... [no recommendation provided]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'Mild bronchovascular crowding without typical findings of pulmonary edema' is slightly wordy and non-standard. 'Bronchovascular crowding' is often a descriptive term for volume loss or technical factors rather than a distinct pathological entity requiring exclusion of edema in this specific phrasing, leading to slight ambiguity about the clinical significance.",
+      "evidence": "Mild bronchovascular crowding without typical findings of pulmonary edema."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may be compatible with' is appropriate for the lingular densities, but the report lists 'scattered chronic appearing irregular interstitial markings' as a definitive finding without hedging or context. While likely benign/chronic, the lack of comparison to prior studies (which would confirm stability) leaves the clinical significance slightly ambiguous.",
+      "evidence": "scattered chronic appearing irregular interstitial markings"
+    }
+  ]
+}

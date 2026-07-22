@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the calcified granuloma and chronic interstitial markings, which are clinically relevant findings that should be addressed.",
+      "evidence": "Findings: 'There is a calcified granuloma in the right lung base. There are some chronic increased interstitial markings noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the calcified granuloma and chronic interstitial markings, which may require further evaluation or follow-up.",
+      "evidence": "Impression: 'Cardiomegaly without superimposed acute disease identified.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (the left chest with tip in the mid SVC), which is a significant finding that may indicate a vascular abnormality or other pathology.",
+      "evidence": "Findings: 'There is a left chest with tip in the mid SVC.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is unclear and awkward, making it difficult to interpret the exact nature of the finding.",
+      "evidence": "Findings: 'There is a left chest with tip in the mid SVC.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or further evaluation for a potentially significant finding (left chest with tip in the mid SVC), which is a clear clinical omission.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not fully reflect the finding of a left chest with tip in the mid SVC, which may be a vascular abnormality, and thus the impression is slightly inconsistent with the findings.",
+      "evidence": "Findings: 'There is a left chest with tip in the mid SVC.' / Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

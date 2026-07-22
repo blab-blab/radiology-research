@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of a 'dense left lower lobe nodule' and the assessment of heart size. While routine negatives are condensed, a distinct nodule (even if suggestive of granuloma) is a clinically significant finding that should be explicitly mentioned in the impression to ensure it is not overlooked or misinterpreted as an acute abnormality by the referring clinician.",
+      "evidence": "Findings: 'Dense left lower lobe nodule suggests a previous granulomatous process.' Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a pulmonary nodule but provides no recommendation regarding follow-up or comparison with prior imaging. Even if deemed likely benign (granuloma), standard practice requires stating that it is stable compared to prior studies or recommending routine surveillance if no priors exist. The complete absence of guidance for this finding is a significant omission.",
+      "evidence": "Findings: 'Dense left lower lobe nodule...' Impression: 'No acute findings' (no mention of the nodule or follow-up)"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad Impression. The Findings describe specific entities (heart size limits, nodule), while the Impression offers a blanket 'No acute findings' without acknowledging these specific observations. This creates a disconnect where the reader must rely entirely on the Findings section for any positive data.",
+      "evidence": "Findings list specific abnormalities/variants; Impression is a generic negative statement."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'suggests a previous granulomatous process' implies a degree of diagnostic confidence that may be unwarranted without comparison to prior imaging. If this is a new finding or if priors are unavailable, the language should be more cautious (e.g., 'consistent with calcified granuloma, recommend correlation with prior exams'). The current phrasing presents an interpretation as fact without establishing the baseline of stability.",
+      "evidence": "'Dense left lower lobe nodule suggests a previous granulomatous process.'"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mild dextroscoliosis, which is mentioned in the Findings section.",
+      "evidence": "Findings: Mild dextroscoliosis of the lower thoracic spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Limited evaluation of the to be grossly intact' is unclear and unnecessarily wordy, potentially confusing the reader.",
+      "evidence": "'Limited evaluation of the to be grossly intact'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'Lungs are expanded and clear airspace disease' is internally inconsistent, as 'expanded' and 'clear airspace disease' contradict each other.",
+      "evidence": "'Lungs are expanded and clear airspace disease'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides no actionable recommendation for the mild dextroscoliosis or the normal findings, which may be clinically relevant.",
+      "evidence": "Impression: 1. No acute cardiopulmonary abnormality."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'No acute cardiopulmonary abnormality' is overly definitive for a report that includes a mild finding (dextroscoliosis) and routine negatives, which may not be fully captured in the Impression.",
+      "evidence": "Impression: 1. No acute cardiopulmonary abnormality."
+    }
+  ]
+}

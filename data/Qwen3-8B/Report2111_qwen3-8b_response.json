@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of severe underlying emphysema, which is a clinically relevant detail that should be included in the summary.",
+      "evidence": "Findings: 'There is severe underlying emphysema.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'probably within the right lower lobe' is unnecessarily vague and could be more precise.",
+      "evidence": "Findings: 'Patchy airspace disease is present in the lateral view probably within the right lower lobe.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'a pneumonia superimposed on severe underlying emphysema,' but the Findings do not explicitly mention pneumonia, which could lead to misinterpretation.",
+      "evidence": "Findings: 'Patchy airspace disease is present...'; Impression: 'a pneumonia superimposed on severe underlying emphysema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'Recommend following this process to resolution' is vague and lacks specificity, making it unactionable.",
+      "evidence": "Impression: 'Recommend following this process to resolution.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probably within the right lower lobe' introduces unnecessary uncertainty without clear clinical justification.",
+      "evidence": "Findings: 'Patchy airspace disease is present in the lateral view probably within the right lower lobe.'"
+    }
+  ]
+}

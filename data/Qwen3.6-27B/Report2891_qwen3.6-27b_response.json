@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits two significant findings described in the Findings: the 'large hiatus hernia' and 'severe rotatory dextroscoliosis'. While routine negatives are condensed, major structural abnormalities must be reflected in the summary.",
+      "evidence": "Findings mention 'No change in the large hiatus hernia' and 'Note of a severe rotatory dextroscoliosis', but Impression only lists cardiopulmonary status and bony injury."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of decreased bone density (osteopenia/osteoporosis), which is a clinically relevant incidental finding often requiring management or further evaluation.",
+      "evidence": "Findings state 'Bone density is decreased', but Impression only states 'Pelvis and hips negative for recent bony injury'."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a notable discrepancy between the detailed Findings and the sparse Impression. The Findings describe specific chronic conditions (hernia, scoliosis) that are not acknowledged in the conclusion, making the report feel disconnected.",
+      "evidence": "Findings: 'No change in the large hiatus hernia... severe rotatory dextroscoliosis'; Impression: 'No active cardiopulmonary disease'."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or comment on the 'decreased bone density'. While not an emergency, this finding typically warrants clinical correlation or DEXA scan referral if not already known. More critically, the omission of the hernia and scoliosis from the impression removes the opportunity to note stability vs. progression, which is a form of actionable context.",
+      "evidence": "Findings: 'Bone density is decreased'; Impression: [No mention]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No change no active cardiopulmonary disease' is grammatically awkward and slightly confusing. It likely means 'No change; no active...', but the lack of punctuation or conjunction makes it read poorly.",
+      "evidence": "Impression: '1. Chest. No change no active cardiopulmonary disease.'"
+    }
+  ]
+}

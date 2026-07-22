@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of a right-sided pleural effusion, which is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There is again elevation of right hemidiaphragm with right-sided pleural effusion.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'basilar airspace disease' is vague and not clearly defined, which could lead to misinterpretation.",
+      "evidence": "Impression: 'Redemonstration of elevated right hemidiaphragm with associated basilar airspace disease and effusion.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'superimposed rib lesions versus developing pulmonary nodules' is unnecessarily wordy and could be more concise.",
+      "evidence": "Impression: 'Ill-defined right upper lung opacities, possibly related to superimposed rib lesions versus developing pulmonary nodules.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'Further imaging of the chest may be indicated' is too vague and lacks specificity for the clinical context.",
+      "evidence": "Impression: 'Further imaging of the chest may be indicated.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'possibly related to' introduces uncertainty that is not fully justified by the evidence, which could lead to over- or under-treatment.",
+      "evidence": "Impression: 'Ill-defined right upper lung opacities, possibly related to superimposed rib lesions versus developing pulmonary nodules.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the presence of a non-urgent but potentially actionable finding (e.g., a non-specific finding that may require follow-up).",
+      "evidence": "Findings: 'The lungs are clear. There is no pleural effusion. The heart and mediastinum are normal as are the skeletal structures and soft tissues.' Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable language or follow-up recommendation for a finding that, while not clearly abnormal, may still warrant further evaluation or monitoring.",
+      "evidence": "Findings: 'The lungs are clear. There is no pleural effusion. The heart and mediastinum are normal as are the skeletal structures and soft tissues.' Impression: 'No active disease.'"
+    }
+  ]
+}

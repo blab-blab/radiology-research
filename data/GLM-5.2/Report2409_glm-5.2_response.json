@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The final sentence is grammatically incomplete and abruptly truncated, which creates a minor distraction for the reader despite the overall clinical takeaway being understandable.",
+      "evidence": "Overall this is not to represent a significant change from."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'interstitial opacities', while the Impression introduces the term 'groundglass' markings. While interstitial opacities can manifest as ground-glass, the terminology shift represents a slight inconsistency in descriptor without explicit clarification.",
+      "evidence": "Findings: \"Interstitial opacities are persistent...\" vs Impression: \"Stable groundglass and interstitial markings...\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits mention of the calcified granulomas and the borderline heart size. While these are secondary findings, their absence means the Impression is slightly less complete than ideal, though the primary finding is well-captured.",
+      "evidence": "Findings: \"The cardiac silhouette is on the upper limits normal for size... Calcified granulomas are also identified.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrasing 'not to represent' is slightly non-standard and awkwardly calibrated for conveying stability, though it does not fundamentally alter the clinical interpretation.",
+      "evidence": "Overall this is not to represent a significant change from."
+    }
+  ]
+}

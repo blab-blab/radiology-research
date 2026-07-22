@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding (tortuous thoracic aorta) mentioned in the Findings.",
+      "evidence": "Findings: \"The thoracic aorta is tortuous.\" vs Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings include a specific recommendation regarding rib fractures, but the Impression does not reflect this conditional recommendation or the clinical uncertainty regarding the ribs.",
+      "evidence": "Findings: \"If there is concern for fracture consider rib series.\" vs Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a rib series is generic and lacks specificity regarding clinical indications or modality details (e.g., whether a rib detail series is needed rather than repeating standard CXR).",
+      "evidence": "If there is concern for fracture consider rib series."
+    }
+  ]
+}

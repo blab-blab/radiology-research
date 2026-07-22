@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (multilevel degenerative disc disease with mild dextrocurvature) that was specifically detailed in the Findings.",
+      "evidence": "Findings: \"Multilevel degenerative disc disease with mild dextrocurvature near the thoracolumbar junction.\" Impression: \"No acute process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'No acute process' correctly summarizes the negative cardiopulmonary findings, it does not encompass the positive skeletal findings mentioned, making the overall conclusion partially unsupported by the Findings text.",
+      "evidence": "Findings mention degenerative disc disease; Impression only states \"No acute process.\""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects all clinically significant findings. The structure is fundamentally broken.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because there are no Findings to support the Impression, the Impression is entirely unsupported by the preceding text.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of a 'minimal basilar infiltrate' is abnormal and may warrant clinical correlation or a follow-up recommendation to ensure resolution, but none is provided.",
+      "evidence": "Minimal basilar infiltrate left base"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'infiltrate' is slightly imprecise; it would be clearer to describe it as an opacity or specify if it is likely atelectasis versus an infectious process, though the minimal degree is appropriately conveyed.",
+      "evidence": "Minimal basilar infiltrate left base"
+    }
+  ]
+}

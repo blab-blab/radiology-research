@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (minimal right costophrenic blunting) and misrepresents the pleural effusion as 'right' when it is not specified in the Findings.",
+      "evidence": "Findings: 'Minimal right costophrenic blunting. No focal infiltrates.' Impression: 'Cardiomegaly with right pleural effusion.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a new finding ('right pleural effusion') that is not mentioned in the Findings, creating a contradiction.",
+      "evidence": "Findings: 'No effusion or pneumothorax.' Impression: 'Cardiomegaly with right pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a significant finding (cardiomegaly), which may require further evaluation.",
+      "evidence": "Impression: 'Cardiomegaly with right pleural effusion.' No recommendation for further imaging or clinical correlation."
+    }
+  ]
+}

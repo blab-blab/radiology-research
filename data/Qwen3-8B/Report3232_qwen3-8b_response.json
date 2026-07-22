@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the routine negative findings from the Findings section, which are clinically important but not explicitly stated in the Impression.",
+      "evidence": "Findings: 'Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and contains grammatical errors, which may impede clarity and conciseness.",
+      "evidence": "Impression: 'since. Comparison to interval outside film would be helpful to assess the chronicity of this nodule. If old films are not available, or if this is, chest CT scan could be to better define this.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'chest CT scan could be to better define this' without clearly linking it to the nodule or specifying the purpose, which creates a minor inconsistency.",
+      "evidence": "Impression: 'chest CT scan could be to better define this.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague and lacks specificity. It does not clearly state the next steps or the rationale for a CT scan, which could be more precise.",
+      "evidence": "Impression: 'chest CT scan could be to better define this.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses appropriate language for a small nodule without indicating uncertainty, which is acceptable given the lack of additional findings.",
+      "evidence": "Impression: '8 mm left midlung nodule.'"
+    }
+  ]
+}

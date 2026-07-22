@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the pericardial effusion mentioned in the Findings, which is a clinically significant finding that should be addressed or carried forward.",
+      "evidence": "Findings: \"...pericardial effusion on an abdominal CT in.\" / Impression: \"Cardiomegaly with central pulmonary vascular congestion and no acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There are grammatical errors and fragmented sentences in the Findings that reduce clarity, including a missing noun after 'a' and an abruptly ending sentence.",
+      "evidence": "\"with a terminating in the right ventricle\" and \"on an abdominal CT in.\""
+    }
+  ]
+}

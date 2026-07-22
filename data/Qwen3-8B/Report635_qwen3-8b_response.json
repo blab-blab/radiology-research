@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing due to 'nan' in the Findings field. The Impression includes 'Persistent but decreased left lower lobe atelectasis infiltrate and effusion,' but the Findings section is empty, making it impossible to verify if all findings are addressed.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is unnecessarily wordy and lacks precision. The phrase 'Persistent but decreased left lower lobe atelectasis infiltrate and effusion' is redundant and could be simplified for clarity.",
+      "evidence": "'Persistent but decreased left lower lobe atelectasis infiltrate and effusion'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next steps for a persistent atelectasis infiltrate and effusion, which are potentially significant findings that may require clinical correlation or further imaging.",
+      "evidence": "'Persistent but decreased left lower lobe atelectasis infiltrate and effusion'"
+    }
+  ]
+}

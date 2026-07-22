@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of the right IJ central venous catheter. While routine negatives are condensed appropriately, the presence of an indwelling medical device is a clinically significant finding that should be acknowledged in the summary to confirm its position and presence for clinical awareness.",
+      "evidence": "Findings: 'There is a right IJ central venous catheter...'; Impression: 'right pleural effusion.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the effusion as 'small', but the Impression simply states 'right pleural effusion' without qualifying the size. While not a direct contradiction, it loses specific descriptive detail provided in the findings.",
+      "evidence": "Findings: 'small right pleural effusion'; Impression: 'right pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a pathological finding (pleural effusion) but provides no recommendation for clinical correlation or follow-up. Even if the effusion is small, standard practice suggests noting clinical correlation (e.g., 'clinical correlation recommended') rather than leaving the impression as a bare statement of fact with no guidance.",
+      "evidence": "Impression: 'right pleural effusion.'"
+    }
+  ]
+}

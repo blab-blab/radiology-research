@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a grammatical error/omission ('These lesions are and could be followed up') that makes the sentence slightly awkward, though the clinical intent is still understandable.",
+      "evidence": "These lesions are and could be followed up radiographically..."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the nodular opacities as projecting over ribs (which often suggests they may be bone lesions or extrapulmonary), but the Impression definitively localizes them to the lungs.",
+      "evidence": "Findings: 'projecting between the posterior left 5th and 6th ribs' vs Impression: 'nodular opacity in the left lung'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is non-specific regarding the timeframe for follow-up imaging.",
+      "evidence": "could be followed up radiographically after treatment of edema, or could be further characterized with CT"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression adds a severity descriptor ('mild') to the interstitial edema that was not established in the Findings.",
+      "evidence": "Findings: 'interstitial pulmonary edema' vs Impression: 'mild interstitial edema'"
+    }
+  ]
+}

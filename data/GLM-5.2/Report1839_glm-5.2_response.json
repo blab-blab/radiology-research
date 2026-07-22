@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings from the Findings section, specifically the granulomatous sequela and the resolution/non-visualization of the previously seen right upper lobe nodular density.",
+      "evidence": "Findings: \"Granulomatous sequela are noted. The previously visualized nodular density in the right upper lobe is not well-seen on today's study.\" Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to address the previously seen right upper lobe nodular density. Because it is not well-seen on today's study, a recommendation for clinical correlation or comparison with prior imaging to ensure stability/resolution would be appropriate.",
+      "evidence": "The previously visualized nodular density in the right upper lobe is not well-seen on today's study."
+    }
+  ]
+}

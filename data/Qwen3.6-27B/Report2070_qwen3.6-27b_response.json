@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'questionable old left posterior third and fourth rib fractures'. While described as 'old', this is a specific abnormality noted in the Findings that is not addressed or summarized in the Impression, which focuses solely on the interstitial markings. A complete impression should account for all non-routine findings.",
+      "evidence": "Findings: 'Questionable old left posterior third and fourth rib fractures.' Impression: 'Subtle interstitial markings bilateral...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in laterality description. The Findings specify the interstitial prominence is 'left worse than right', but the Impression describes them as 'bilateral' without noting the asymmetry. While not a contradiction, it loses specific clinical detail present in the findings.",
+      "evidence": "Findings: 'Subtle prominence of interstitial markings in the bases, left worse than right.' Impression: 'Subtle interstitial markings bilateral...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an equivocal finding ('questionable old... fractures') and a differential diagnosis for interstitial changes ('mild pulmonary edema or chronic interstitial changes'). However, it provides no recommendation for clinical correlation (e.g., to distinguish acute vs chronic edema) or comparison with prior imaging (to confirm the 'old' nature of fractures or stability of interstitial changes). Given the uncertainty in both findings, a suggestion for comparison or clinical correlation is warranted.",
+      "evidence": "Findings: 'Questionable old... fractures', 'Subtle prominence...'. Impression: No recommendation for comparison with prior studies or clinical correlation."
+    }
+  ]
+}

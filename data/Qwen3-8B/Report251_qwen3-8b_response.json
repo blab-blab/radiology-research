@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of 'granulomatous sequela' and 'mild hyperinflation', which are mentioned in the Findings section.",
+      "evidence": "Findings: 'There are granulomatous sequela. No acute infiltrate or significant pleural effusion are noted. The costophrenic are excluded.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The costophrenic are excluded' is grammatically incorrect and unclear, which could confuse the reader.",
+      "evidence": "Findings: 'The costophrenic are excluded.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to address the 'granulomatous sequela' and 'mild hyperinflation', which may require further clinical correlation or follow-up.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

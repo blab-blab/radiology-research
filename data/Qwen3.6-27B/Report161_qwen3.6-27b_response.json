@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding regarding the left atrial appendage (LAA) device/lead position. While 'low lung volumes' and 'normal heart size' are routine negatives that can be condensed, the specific positioning of an implanted device ('Left -a- is in with the tip projecting over the caval atrial junction') is a clinically significant finding that should be acknowledged or confirmed as appropriate in the impression, especially since it was explicitly detailed in the findings.",
+      "evidence": "Findings: 'Left -a- is in with the tip projecting over the caval atrial junction.' Impression: '1. of left base atelectasis. Otherwise, clear.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and typos that render it ambiguous and unprofessional. The phrase 'Scattered of left base atelectasis' is syntactically broken. The phrase 'Left -a- is in with the tip...' is unintelligible without guessing (likely referring to a Left Atrial Appendage closure device or lead). The Impression starts with '1. of left base atelectasis', missing the subject/noun entirely.",
+      "evidence": "Findings: 'Scattered of left base atelectasis are noted. Left -a- is in with the tip projecting over the caval atrial junction.' Impression: '1. of left base atelectasis.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in how the lung findings are summarized. The Findings note 'Low lung volumes' and 'Scattered... atelectasis', while the Impression states 'Otherwise, clear'. While 'clear' often implies no acute infiltrate/pneumonia, it can be contradictory to the presence of atelectasis and low volumes if interpreted strictly as 'normal lungs'. However, given the poor grammar, this is a secondary issue to the clarity problems.",
+      "evidence": "Findings: 'Low lung volumes... Scattered of left base atelectasis' vs Impression: 'Otherwise, clear.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings mentioned in the Findings, specifically the right basilar interstitial markings and the bilateral upper lobe bullous disease. The summary of the left lung does not adequately capture the bilateral nature of the bullous disease or the right-sided findings.",
+      "evidence": "Findings: \"chronic appearing right basilar interstitial markings... stable appearing left upper and right upper lobe bullous disease.\" vs Impression: \"Unchanged chronic appearance of the left lung.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute cardiopulmonary findings, which is consistent with the chronic nature of the findings. However, by summarizing only the left lung, it creates a slight inconsistency by failing to reflect the complete clinical picture described in the Findings.",
+      "evidence": "Impression: \"2. Unchanged chronic appearance of the left lung.\""
+    }
+  ]
+}

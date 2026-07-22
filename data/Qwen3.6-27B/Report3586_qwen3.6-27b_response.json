@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces the descriptor 'stable' for cardiomegaly ('Mild stable cardiomegaly'), whereas the Findings only state 'The heart is mildly enlarged' without explicitly confirming stability of the cardiac size (only mediastinal contours are described as stable). While likely implied by clinical context or prior comparison not shown, strictly speaking, the Impression adds a qualitative assessment ('stable') not explicitly supported by the text of the Findings provided.",
+      "evidence": "Findings: 'The heart is mildly enlarged.' vs Impression: 'Mild stable cardiomegaly'"
+    }
+  ]
+}

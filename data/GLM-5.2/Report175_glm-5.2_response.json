@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings from the Findings section, specifically the elevated right hemidiaphragm, right base subsegmental atelectasis, and right lateral costophrenic blunting (scarring versus effusion).",
+      "evidence": "Impression states only 'Minimal left base atelectasis/infiltrate. Otherwise, stable exam.' while Findings notes 'Unchanged elevated right hemidiaphragm with minimal right base subsegmental atelectasis... Unchanged blunting of the right lateral costophrenic, scarring versus effusion.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression labels the left base finding as 'atelectasis/infiltrate', whereas the Findings section described it as 'airspace opacity'. While clinically similar, the terminology is slightly inconsistent.",
+      "evidence": "Findings: 'Minimal left basal airspace opacity.' vs Impression: 'Minimal left base atelectasis/infiltrate.'"
+    }
+  ]
+}

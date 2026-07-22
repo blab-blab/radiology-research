@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression localizes the potential cavitary lesion to the left apex, but the Findings text mentions irregular opacities in the left lung apex and separately mentions streaky opacities in the right upper lobe. The Impression's point #3 broadly refers to 'bilateral upper lobes' in the context of scarring and follow-up, creating ambiguity about whether the recommended follow-up is meant to evaluate the left apical cavitary lesion, the right upper lobe scarring, or both.",
+      "evidence": "Findings: \"irregular opacities in the left lung apex... streaky opacities in the right upper lobe, scarring\" vs Impression: \"3. Opacities in the bilateral upper lobes could represent scarring...\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces 'interstitial fibrosis' as a distinct diagnosis, whereas the Findings only described 'interstitial and alveolar opacities consistent with chronic obstructive lung disease'. While fibrosis might be inferred, stating it as a definitive finding in the Impression without it being explicitly established in the Findings is a slight overstatement.",
+      "evidence": "Findings: \"consistent with chronic obstructive lung disease\" vs Impression: \"interstitial fibrosis\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is repetitive and contains a run-on sentence structure regarding the left lung apex.",
+      "evidence": "There are irregular opacities in the left lung apex, that could represent a cavitary lesion in the left lung apex."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to image to 'document resolution' is slightly misaligned with the described findings. The opacities are described as likely chronic (scarring, emphysema), so expecting 'resolution' may not be clinically accurate; the goal is more likely to characterize or confirm stability.",
+      "evidence": "recommend short interval followup radiograph or CT thorax to document resolution."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings state the left apical opacities 'could represent' a cavitary lesion, while the Impression states it is 'Probably scarring... although difficult to exclude a cavitary lesion'. The shift from a neutral 'could represent' to a favored 'probably scarring' slightly alters the calibration of the uncertainty between the two sections.",
+      "evidence": "Findings: \"could represent a cavitary lesion\" vs Impression: \"Probably scarring in the left apex, although difficult to exclude a cavitary lesion\""
+    }
+  ]
+}

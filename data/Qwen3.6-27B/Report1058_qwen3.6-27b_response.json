@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of scoliosis. While often incidental, it is a distinct anatomical finding noted in the Findings section that is not subsumed by the pulmonary summary. More critically, the Impression fails to address the clinical significance or stability context adequately beyond 'No change', which relies on prior comparison not explicitly detailed in the text provided, but primarily, it misses the secondary structural finding.",
+      "evidence": "Findings: 'Scoliosis is present.' Impression: '1. Continued innumerable bilateral small lung nodules. No change.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the nodules simply as 'Innumerable bilateral lung nodules' without specifying size or character (e.g., calcified vs non-calcified). The Impression adds the descriptor 'small'. While likely accurate, this is a minor inconsistency where the Impression introduces specific characterization not explicitly present in the Findings text provided.",
+      "evidence": "Findings: 'Innumerable bilateral lung nodules...' Impression: '...innumerable bilateral small lung nodules.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'innumerable bilateral lung nodules,' which is a highly significant and potentially serious finding (suggestive of metastatic disease, granulomatous disease, etc.). The Impression states 'No change' but provides absolutely no recommendation for clinical correlation, further workup, or comparison with prior studies to confirm stability. For such a major abnormality, simply stating 'no change' without directing the clinician on next steps (e.g., 'Clinical correlation recommended,' 'Compare with prior CT if available') is a failure in actionability.",
+      "evidence": "Impression: '1. Continued innumerable bilateral small lung nodules. No change.'"
+    }
+  ]
+}

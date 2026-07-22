@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the right hemidiaphragm elevation and low lung volumes mentioned in Findings, and fails to account for the enlarged cardiomediastinal silhouette (stating only 'Cardiomegaly').",
+      "evidence": "Findings: 'Relative elevation of right hemidiaphragm.' / Impression: 'Cardiomegaly without heart failure.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'without heart failure', but the Findings do not explicitly evaluate for or rule out signs of heart failure (such as pulmonary edema or vascular congestion), making this an unsupported conclusion.",
+      "evidence": "Findings: 'No focal consolidation, pneumothorax or large pleural effusion.' / Impression: 'Cardiomegaly without heart failure.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression characterizes the left base density as 'minimal', whereas the Findings simply describe it as a 'left base density' without a size qualifier.",
+      "evidence": "Findings: 'left base density.' / Impression: 'Minimal left basilar scarring/atelectasis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression assigns a definitive etiology ('scarring/atelectasis') to a finding described vaguely as a 'density' in the Findings. While plausible, this introduces a degree of false certainty without explicitly noting it is presumed.",
+      "evidence": "Findings: 'left base density.' / Impression: 'Minimal left basilar scarring/atelectasis.'"
+    }
+  ]
+}

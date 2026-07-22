@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings raised in the Findings, specifically the right perihilar/midlung density, the streaky bibasilar opacities, and the hyperexpanded lungs.",
+      "evidence": "right perihilar/midlung density. Streaky bibasilar opacities, as well. Hyperexpanded lungs."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces a negative finding ('No focal air space consolidation') as the primary point, which contradicts the stated presence of densities and opacities in the Findings, while failing to summarize those actual abnormalities.",
+      "evidence": "Impression: 1. No focal air space consolidation."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The recommendation sentence is missing a word (likely 'CT'), resulting in awkward phrasing.",
+      "evidence": "chest may provide further evaluation, if warranted."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a mismatch between the Findings and Impression regarding the location of the nodular opacity. Findings describes it as 'Left upper lobe', while the Impression localizes it to the 'left apex'.",
+      "evidence": "Left upper lobe nodular opacity... vs. Nodular opacity at the left apex..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for further evaluation is generic and non-specific due to the missing modality, making it less actionable than it should be for an indeterminate nodule.",
+      "evidence": "chest may provide further evaluation, if warranted."
+    }
+  ]
+}

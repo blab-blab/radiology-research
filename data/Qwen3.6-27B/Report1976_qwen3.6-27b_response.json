@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the Impression. A complete radiology report must contain both findings and impression; relying solely on the impression without supporting text in the findings section fails to meet structural completeness standards.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains non-standard, conversational language regarding patient logistics ('Patient being recalled from the room') which is not part of the diagnostic summary. Additionally, the phrasing 'most represents patient's nipple recommend nipple films as it may represent a lung nodule as well' is syntactically awkward and run-on.",
+      "evidence": "7 mm nodular opacity overlying the left lung most represents patient's nipple recommend nipple films as it may represent a lung nodule as well. Patient being recalled from the room for the nipple film"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While the recommendation for nipple views is clinically appropriate for an indeterminate opacity, the phrasing is embedded in a run-on sentence rather than being a distinct, clear directive. It is actionable but poorly structured.",
+      "evidence": "recommend nipple films as it may represent a lung nodule as well"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probably' for the infiltrates and 'most represents' for the nodule is generally acceptable hedging, but the lack of findings makes it impossible to verify if this uncertainty is calibrated against specific visual evidence. However, based on the text alone, the hedges are not egregious.",
+      "evidence": "Patchy alveolar infiltrates... probably within the anterior segment"
+    }
+  ]
+}

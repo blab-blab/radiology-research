@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'borderline enlargement of the heart' (cardiomegaly). While routine negatives are correctly condensed, a positive anatomical finding like cardiomegaly is clinically significant and should be explicitly stated in the impression rather than being subsumed under a general statement of 'no acute process', which implies normality.",
+      "evidence": "Findings: 'Borderline enlargement of the heart.' Impression: '1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency between the Findings and Impression. The Findings explicitly note 'Borderline enlargement of the heart', while the Impression states 'No acute radiographic cardiopulmonary process'. While cardiomegaly is often chronic and not 'acute', stating 'no... process' can be interpreted as implying a normal study, creating a slight disconnect with the documented abnormality.",
+      "evidence": "Findings: 'Borderline enlargement of the heart.' Impression: 'No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

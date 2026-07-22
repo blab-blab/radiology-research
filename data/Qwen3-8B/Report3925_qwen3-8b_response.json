@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings such as calcified hilar lymph nodes, atherosclerotic aortic changes, and arthritic skeletal changes, which are explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'There are calcified right hilar and mediastinal lymph. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for findings that may have clinical significance, such as atherosclerotic changes or arthritic changes, which could warrant further evaluation or follow-up.",
+      "evidence": "Impression: 'No acute pulmonary disease.'"
+    }
+  ]
+}

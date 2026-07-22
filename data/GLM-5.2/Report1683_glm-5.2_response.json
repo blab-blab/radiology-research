@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the deformity of the left clavicle, a secondary but clinically relevant finding mentioned in the Findings.",
+      "evidence": "There is a deformity of the left clavicle compatible with remote."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings sentence regarding the clavicle is grammatically incomplete, cutting off at 'remote' (presumably 'remote trauma' or 'remote fracture').",
+      "evidence": "compatible with remote."
+    }
+  ]
+}

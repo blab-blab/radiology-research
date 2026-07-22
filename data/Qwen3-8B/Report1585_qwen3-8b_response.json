@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the presence of a pulmonary nodule or other abnormality that may have been present in the prior study but is not mentioned in the current report.",
+      "evidence": "Findings: 'Sternotomy and mediastinal clips are unchanged. Cardiomediastinal silhouette is unchanged. Pulmonary vasculature and are unchanged. No consolidation, pneumothorax or large pleural effusion. Osseous structures and soft tissues are unchanged.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a grammatical error ('Pulmonary vasculature and are unchanged') which may cause confusion and reduce clarity.",
+      "evidence": "Findings: 'Pulmonary vasculature and are unchanged.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for a finding that may represent an interval change or a clinically significant abnormality, despite the use of the phrase 'No interval change' which implies no change from prior studies.",
+      "evidence": "Impression: 'No interval change.'"
+    }
+  ]
+}

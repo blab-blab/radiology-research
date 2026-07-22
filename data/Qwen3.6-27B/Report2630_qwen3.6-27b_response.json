@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report lacks the standard structure where Findings detail observations and Impression summarizes them.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a fundamental structural inconsistency: the Impression contains specific diagnostic conclusions (normal heart, tortuous aorta, calcified lymph node) but there are no corresponding Findings to support or derive these conclusions from. The Impression cannot be said to 'follow directly from' the Findings because the Findings do not exist.",
+      "evidence": "Findings: nan ... Impression: Heart size is normal..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the missing Findings section, it is impossible to determine if appropriate next steps were recommended for any potential abnormalities. Standard reporting requires that findings be documented before recommendations can be evaluated for appropriateness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "Without the Findings section, it is impossible to assess whether the language used in the Impression appropriately hedges or confirms findings based on image quality or ambiguity. The calibration of certainty cannot be evaluated.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

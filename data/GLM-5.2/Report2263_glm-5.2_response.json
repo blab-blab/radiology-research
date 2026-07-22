@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not reflect the stability of the mediastinal contours or the absence of pulmonary edema/effusion, which were noted in the Findings. While routine negatives can be condensed, the Impression lacks a general concluding statement to subsume them.",
+      "evidence": "stable mediastinal contours... No typical findings of pulmonary edema."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is slightly awkward and lacks standard grammatical structure, making it read like a fragmented note rather than a polished diagnostic conclusion.",
+      "evidence": "opacity in the left base atelectasis"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe an 'opacity' without assigning a definitive etiology, but the Impression states it as definitively 'atelectasis'. This is an unsupported addition of a specific diagnosis.",
+      "evidence": "Findings: \"opacity in the left lung base\" vs Impression: \"opacity in the left base atelectasis\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An indeterminate lung base opacity warrants a recommendation for clinical correlation or comparison to prior imaging to help differentiate atelectasis from other pathologies, but none is provided.",
+      "evidence": "opacity in the left lung base."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression falsely assigns certainty to the etiology of the opacity by labeling it 'atelectasis' without using an appropriate hedge like 'likely' or 'probably', despite it being uncharacterized in the Findings.",
+      "evidence": "opacity in the left base atelectasis"
+    }
+  ]
+}

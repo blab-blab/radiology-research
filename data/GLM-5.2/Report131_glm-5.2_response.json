@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific positive finding (calcified granuloma) and an incidental finding (surgical clips) that were detailed in the Findings. While routine negatives can be condensed, established benign findings like a calcified granuloma are typically carried forward in the Impression to document that they were seen and characterized as benign.",
+      "evidence": "Findings: \"There is a calcified granuloma in the right midlung zone... Surgical clips are present in the right upper quadrant.\" | Impression: \"No acute pulmonary disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's summary statement does not explicitly account for the specific findings present. The overall clinical takeaway (no acute disease) is recoverable, but the Impression functions more as a global reassessment than a direct summary of the preceding Findings.",
+      "evidence": "Findings detail a granuloma and surgical clips; Impression simply states \"No acute pulmonary disease.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (arthritic changes throughout the spine and both) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Arthritic changes are seen throughout the spine and both.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (arthritic changes) has no recommendation or follow-up language, which is inappropriate for a potentially clinically relevant finding.",
+      "evidence": "Impression: 'No active disease.'"
+    }
+  ]
+}

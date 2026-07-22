@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'distortion of the right hilum which may be postsurgical versus neoplastic' and 'volume loss of the right hand side', which are clinically significant and require further evaluation.",
+      "evidence": "Findings: 'There is distortion of the right hilum which may be postsurgical versus neoplastic. Volume loss of the right hand side.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat vague and could be more precise. The phrase 'Question prior right upper lobe resection' is ambiguous and lacks clarity.",
+      "evidence": "Impression: 'Question prior right upper lobe resection, no acute abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for further evaluation of the potentially postsurgical or neoplastic right hilum distortion and volume loss, which are actionable findings.",
+      "evidence": "Impression: 'Question prior right upper lobe resection, no acute abnormality.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'Question' is somewhat vague and could be more precisely hedged, especially given the uncertainty around the cause of the right hilum distortion.",
+      "evidence": "Impression: 'Question prior right upper lobe resection, no acute abnormality.'"
+    }
+  ]
+}

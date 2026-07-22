@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' but omits the finding of hyperinflated lungs. While hyperinflation is often chronic (e.g., COPD), it is a distinct radiographic finding that contradicts the blanket statement of 'no abnormality' if interpreted strictly, or at least represents a clinically relevant detail (chronic lung disease) that was not captured in the summary. The Impression should ideally acknowledge the hyperinflation to be fully complete.",
+      "evidence": "Findings: 'Lungs are hyperinflated.' Impression: 'No acute cardiopulmonary abnormality'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and awkward phrasing that reduce clarity. Specifically, 'Heart size is normal in cardiomediastinal silhouette is normal in contour' appears to be a run-on sentence or typo merging two thoughts. Additionally, the phrase 'and soft tissues are unremarkable' is disconnected from the preceding sentences.",
+      "evidence": "Findings: 'Heart size is normal in cardiomediastinal silhouette is normal in contour... and soft tissues are unremarkable.'"
+    }
+  ]
+}

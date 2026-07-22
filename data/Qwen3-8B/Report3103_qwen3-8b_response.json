@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of stable eventration of the right hemidiaphragm and mild subsegmental atelectasis of the left base, which are explicitly mentioned in the Findings.",
+      "evidence": "Stable eventration of the right hemidiaphragm. There is redemonstration without significant interval change of mild subsegmental atelectasis of the left base."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'redemonstration without significant interval change' is unnecessarily wordy and could be more concise without losing meaning.",
+      "evidence": "There is redemonstration without significant interval change of mild subsegmental atelectasis of the left base."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' despite the presence of mild subsegmental atelectasis, which could be considered a clinically relevant finding.",
+      "evidence": "Impression: No acute cardiopulmonary abnormality."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a mild subsegmental atelectasis, which may require clinical correlation or further imaging depending on clinical context.",
+      "evidence": "Impression: No acute cardiopulmonary abnormality."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'No acute cardiopulmonary abnormality' is overly definitive for a report that includes a mild subsegmental atelectasis, which may not be considered an acute abnormality but still warrants mention.",
+      "evidence": "Impression: No acute cardiopulmonary abnormality."
+    }
+  ]
+}

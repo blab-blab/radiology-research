@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the unchanged cardiomediastinal silhouette and the right apical calcified granuloma. While routine negatives can be condensed, the 'unchanged' status of the heart/mediastinum is clinically relevant for stability, and the granuloma is a distinct finding mentioned in the Findings but absent from the summary.",
+      "evidence": "Findings: 'unchanged cardiomediastinal silhouette... Right apical calcified granuloma noted.' Impression does not mention these."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a finding ('Chronic interstitial pattern') that is not described in the Findings section. The Findings describe 'bibasal atelectasis or scarring' and 'normal... vasculature', but do not mention an interstitial pattern. This creates a contradiction where the summary contains information unsupported by the detailed description.",
+      "evidence": "Findings: 'Normal mediastinal contour, pulmonary and vasculature...' vs Impression: 'Chronic interstitial pattern'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the right basal opacity as 'patchy opacity' with differential of 'atelectasis or scarring'. The Impression definitively labels it 'acute airspace disease' and suggests pneumonia. While interpretation is allowed, the shift from a non-specific/chronic differential in findings to an acute diagnosis in impression without new evidence in the text is inconsistent.",
+      "evidence": "Findings: 'right basal patchy opacity and bibasal atelectasis or scarring' vs Impression: 'Right basal acute airspace disease'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('acute airspace disease') for a finding described in the Findings as ambiguous ('atelectasis or scarring'). This represents false certainty regarding the nature of the opacity.",
+      "evidence": "Findings: 'atelectasis or scarring' vs Impression: 'acute airspace disease'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Right-sided aortic.' is a sentence fragment and grammatically incomplete, reducing clarity.",
+      "evidence": "Findings: 'Right-sided aortic.'"
+    }
+  ]
+}

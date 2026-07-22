@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the documented borderline cardiomegaly, which is a clinically relevant secondary finding that should be addressed or mentioned in the summary.",
+      "evidence": "Findings: 'Borderline enlargement of the heart.' Impression: 'Findings consistent with left base airspace disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'airspace disease', which is a more definitive and specific diagnosis than the descriptive 'retrocardiac opacity' provided in the Findings. While plausible, this represents a slight leap in phrasing.",
+      "evidence": "Findings: 'Left basilar retrocardiac opacity.' Impression: 'Findings consistent with left base airspace disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an acute pulmonary finding (left basilar opacity) but lacks any recommendation for clinical correlation or follow-up imaging to ensure resolution, which is typically warranted for such findings.",
+      "evidence": "Impression: 'Findings consistent with left base airspace disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately describe an observational 'opacity', but the Impression asserts a more definitive pathological diagnosis ('airspace disease') without using a qualifying term like 'likely' or 'probably'.",
+      "evidence": "Findings: 'Left basilar retrocardiac opacity.' Impression: 'Findings consistent with left base airspace disease.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' but omits the specific finding of ascending aortic ectasia. While aortic ectasia is often chronic, it is a distinct structural abnormality that should be explicitly mentioned in the impression to ensure the clinician is aware of the vascular status, rather than burying it under a general negative statement.",
+      "evidence": "Findings: 'Prominent contour of the ascending aorta, consistent with ectasia.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the specific positive finding in the Findings section and the blanket negative statement in the Impression. The Findings identify aortic ectasia, which is an abnormality, yet the Impression claims no cardiopulmonary abnormality exists. While 'acute' is the key qualifier, the phrasing creates a slight disconnect where a documented abnormality is effectively erased from the summary.",
+      "evidence": "Findings: 'consistent with ectasia.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies aortic ectasia but provides no recommendation regarding follow-up or clinical correlation. Depending on the degree of ectasia and patient history, this may warrant monitoring or further evaluation (e.g., CT angiography if not already done, or comparison with prior studies). The complete absence of any guidance for this specific finding is a significant omission in actionability.",
+      "evidence": "Findings: 'Prominent contour of the ascending aorta, consistent with ectasia.' Impression: [No mention of aorta or follow-up]"
+    }
+  ]
+}

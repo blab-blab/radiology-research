@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression aligns with observed data. The Impression contains specific diagnostic conclusions (cardiomegaly, edema/infection) that are unsupported by any stated findings in the provided text.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant pathology ('Increased interstitial markings and patchy opacities') with differential diagnoses ('edema or atypical infection') but provides no recommendation for clinical correlation, comparison with prior studies, or further workup. Given the ambiguity between heart failure and infection, guidance on next steps is warranted.",
+      "evidence": "Nonspecific, findings may indicate edema or atypical infection."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Nonspecific, findings may indicate...' is slightly awkward and wordy. It could be more concisely stated as 'Findings are nonspecific, suggestive of edema or atypical infection.'",
+      "evidence": "Nonspecific, findings may indicate edema or atypical infection."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may indicate' is appropriate for the differential, but the lack of context from Findings makes it difficult to judge if the uncertainty is properly calibrated against the actual image evidence. However, assuming the findings existed, the hedge is reasonable.",
+      "evidence": "findings may indicate edema or atypical infection"
+    }
+  ]
+}

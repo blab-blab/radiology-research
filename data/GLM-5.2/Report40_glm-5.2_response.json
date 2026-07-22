@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant secondary findings mentioned in the Findings, specifically the numerous bilateral rib deformities and the large flowing anterior endplate osteophytes.",
+      "evidence": "Numerous bilateral rib deformities. [...] Large, flowing anterior endplate osteophytes of the thoracic spine."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'mild hyperexpansion of the lungs', but the Impression states 'Emphysema', which is a specific disease process rather than a direct radiographic descriptor. While hyperexpansion can be caused by emphysema, the Impression introduces a slightly more specific diagnosis than the Findings explicitly support.",
+      "evidence": "Findings: Mild hyperexpansion of the lungs. [...] Impression: Emphysema"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "Stating 'Emphysema' with certainty based solely on 'mild hyperexpansion' is a slight overstatement. Hyperexpansion can also be seen in asthma, chronic bronchitis, or air-trapping. A more calibrated term would be 'emphysema' or 'chronic obstructive pulmonary disease' qualified as 'likely' or 'suggested by'.",
+      "evidence": "Findings: Mild hyperexpansion of the lungs. [...] Impression: Emphysema"
+    }
+  ]
+}

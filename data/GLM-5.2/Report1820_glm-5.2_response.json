@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding that was explicitly identified in the Findings.",
+      "evidence": "Findings: 'Eventration of the right hemidiaphragm.' vs Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary abnormality, which is technically consistent with an isolated diaphragmatic eventration (a non-acute finding), but by omitting the positive finding entirely, it creates a disconnect between the Findings and the Impression.",
+      "evidence": "Findings mention 'Eventration of the right hemidiaphragm' but the Impression only states 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

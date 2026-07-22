@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical errors and missing words make the impression difficult to read and clinically ambiguous.",
+      "evidence": "Stable aneurysmal enlargement of the and descending aorta. Chest CTA could be obtained as a."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the aortic bulge as 'concerning for' an aneurysm, while the Impression states it as a definitive 'aneurysmal enlargement'.",
+      "evidence": "Findings: '...concerning for a descending thoracic aortic aneurysm.' / Impression: 'Stable aneurysmal enlargement...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a Chest CTA is appropriate but is phrased passively and lacks specificity regarding the clinical indication or urgency.",
+      "evidence": "Chest CTA could be obtained as a."
+    }
+  ]
+}

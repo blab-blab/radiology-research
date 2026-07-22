@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, which are not provided. Without the Findings, it is impossible to determine if all clinically important findings are addressed.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that may require clinical correlation or further imaging, despite the presence of a potentially significant finding (minimal atelectasis).",
+      "evidence": "Impression: Minimal atelectasis, platelike in the right upper lobe. Heart size upper limits normal. Degenerative spurring of thoracic spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'platelike in the right upper lobe' is unnecessarily wordy and could be more concise without losing clarity.",
+      "evidence": "Minimal atelectasis, platelike in the right upper lobe."
+    }
+  ]
+}

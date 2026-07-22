@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of the left costophrenic opacity. Even if it is suspected to be fat, it is an uncertain finding that should be mentioned in the summary so clinicians are aware of it.",
+      "evidence": "Findings: \"Left costophrenic opacity may represent pleural or pericardial fat.\" Impression: \"Clear lungs. No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings note a left costophrenic opacity, which technically contradicts the statement that the lungs are entirely clear, though the overall clinical takeaway of 'no acute abnormality' remains intact.",
+      "evidence": "Findings: \"Left costophrenic opacity...\" Impression: \"Clear lungs.\""
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant chronic findings mentioned in the Findings, specifically the significant scoliosis and atherosclerotic aorta.",
+      "evidence": "Findings: \"There is again significant thoracolumbar rotatory scoliosis. The aorta is atherosclerotic.\" | Impression: \"Hypoinflation without acute disease.\""
+    }
+  ]
+}

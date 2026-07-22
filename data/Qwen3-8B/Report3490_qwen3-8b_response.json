@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of a 6 cm calcification within the liver, which is a significant finding that should be clearly stated in the Impression.",
+      "evidence": "There is a near spherical shaped calcification projecting over the right upper quadrant, apparently within the anterior-superior aspect of liver, measuring approximately 6 cm in diameter."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, particularly with phrases like 'apparently within the anterior-superior aspect of liver' which could be simplified.",
+      "evidence": "apparently within the anterior-superior aspect of liver"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for further evaluation with CT is appropriate, but the phrasing is vague and lacks specificity about the urgency or timing of follow-up.",
+      "evidence": "Could be further evaluated with CT if clinically indicated."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' for a 6 cm calcification is overly cautious and may delay necessary evaluation, as the finding is not uncertain in its presentation.",
+      "evidence": "This may represent a calcified hepatic cyst."
+    }
+  ]
+}

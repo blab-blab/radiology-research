@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which includes a calcified granuloma. This finding is not reflected in the Impression, despite being a significant and actionable finding.",
+      "evidence": "Findings: 'Calcified left upper lobe 5 mm peripheral granuloma.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (calcified granuloma) is not accompanied by any recommendation or clinical correlation, which is required for actionable language.",
+      "evidence": "Impression: 'Heart size is normal. Lungs are clear. Calcified left upper lobe 5 mm peripheral granuloma. No edema or effusions. No pneumonia.'"
+    }
+  ]
+}

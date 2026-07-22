@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the dense nodule in the right base suggesting a previous granulomatous process) that is explicitly mentioned in the Findings.",
+      "evidence": "A dense nodule in the right base suggest a previous granulomatous process."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a potentially significant finding (the dense nodule suggesting a previous granulomatous process), which is a significant oversight.",
+      "evidence": "A dense nodule in the right base suggest a previous granulomatous process."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'suggest a previous granulomatous process' is somewhat vague and could be more precise in its phrasing.",
+      "evidence": "A dense nodule in the right base suggest a previous granulomatous process."
+    }
+  ]
+}

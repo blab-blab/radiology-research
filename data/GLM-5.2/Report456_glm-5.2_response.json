@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding mentioned in the Findings.",
+      "evidence": "Findings: 'Evidence of prior granulomatous disease.' vs Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression's conclusion of 'no acute' abnormality is technically true, it does not reflect the positive finding of prior granulomatous disease noted in the Findings, creating a slight disconnect between the detailed report and the final summary.",
+      "evidence": "Findings mention 'Evidence of prior granulomatous disease' which is absent from the Impression."
+    }
+  ]
+}

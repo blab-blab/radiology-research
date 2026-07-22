@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No active disease') summarizes the negative pulmonary and cardiac findings well but omits the explicit mention of the postoperative cervical spine changes noted in the Findings. While these are likely incidental/chronic, a score of 4 requires every clinically significant finding (including notable surgical history visible on imaging) to be reflected or clearly subsumed. 'No active disease' is slightly ambiguous regarding whether it covers the osseous/surgical findings or just the soft tissue/pulmonary status. It is not a critical omission (score 1-2), but it lacks the precision of explicitly stating 'Postoperative changes of cervical spine fusion; no acute cardiopulmonary process.'",
+      "evidence": "Findings: 'There are postoperative changes of cervical spine fusion.' Impression: 'No active disease.'"
+    }
+  ]
+}

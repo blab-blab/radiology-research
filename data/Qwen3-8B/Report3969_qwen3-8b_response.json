@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of hyperexpanded lungs suggesting emphysema, which is a significant abnormality.",
+      "evidence": "Findings: 'The lungs hyperexpanded suggesting emphysema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend any follow-up or further evaluation for a finding that may indicate a significant condition like emphysema.",
+      "evidence": "Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

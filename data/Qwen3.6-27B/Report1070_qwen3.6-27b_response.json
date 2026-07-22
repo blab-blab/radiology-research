@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and missing words that render it nearly unintelligible. Key anatomical structures are omitted (e.g., 'separation of the right' instead of 'right shoulder/clavicle'), and phrases are incomplete ('sequela of old remote', 'due to overlying').",
+      "evidence": "\"There is abnormal separation of the right.\", \"may reflect sequela of old remote.\", \"Partial obscuration retrosternal space due to overlying.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to mention the incidental findings noted in the Findings section, specifically the degenerative changes of the midthoracic spine and the possible old sequela at the clavicle. While these may be minor, omitting them entirely when they are explicitly described as findings is a completeness issue.",
+      "evidence": "Findings mention: \"minimal endplate degenerative changes of the midthoracic spine\" and \"Corticated bony density... may reflect sequela of old remote.\" Impression only lists shoulder injury and 'No acute cortical artery disease'."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the separation is 'age-indeterminate,' while the Impression hedges between 'very acute versus chronic.' While not a direct contradiction, the shift from neutral indeterminacy to suggesting 'very acute' introduces a specific clinical concern not fully supported by the initial description. Additionally, the term 'cortical artery disease' in the impression appears to be a garbled attempt to describe pulmonary/vascular findings or is a nonsensical phrase given the context of a chest/shoulder X-ray.",
+      "evidence": "Findings: \"This is age-indeterminate.\" Impression: \"question very acute versus chronic injury.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to 'consider dedicated right shoulder films' is appropriate for an unclear separation, but the phrasing 'Correlate for focal pain' is vague. More critically, the report lacks clarity on whether the 'abnormal separation' refers to the AC joint or SC joint, which dictates different follow-up protocols. The ambiguity in the findings makes the actionability weak.",
+      "evidence": "\"If indicated consider dedicated right shoulder films.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language is poorly calibrated due to grammatical breakdowns. Describing a finding as 'age-indeterminate' in findings but then questioning 'very acute versus chronic' in the impression creates confusion about the level of certainty. The phrase 'No acute cortical artery disease' is medically nonsensical in this context (likely meant 'cardiopulmonary' or similar), creating false uncertainty or confusion.",
+      "evidence": "\"No acute cortical artery disease.\""
+    }
+  ]
+}

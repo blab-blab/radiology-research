@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant detail. The bilateral calcified granulomas are mentioned in the Findings as stable, but are not acknowledged in the Impression. While they are chronic and benign, failing to mention them in the summary means the Impression does not fully reflect all findings.",
+      "evidence": "Findings: \"Bilateral calcified granulomas stable compared to prior examination\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

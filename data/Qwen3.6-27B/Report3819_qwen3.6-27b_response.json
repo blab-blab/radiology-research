@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of aortic vascular calcification. While this is often an incidental/chronic finding in older patients, it is a distinct positive finding mentioned in the Findings that is not subsumed by 'no acute pulmonary disease' or 'cardiomegaly'. A score of 3 is given because the primary clinical concern (heart size) is addressed, but a secondary positive finding is dropped.",
+      "evidence": "Findings: 'There is aortic vascular calcification.' Impression: 'Continued severe cardiomegaly and/or pericardial effusion. No acute pulmonary disease process identified.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the cardiac silhouette is 'markedly enlarged' (a descriptive observation of size). The Impression introduces a differential diagnosis ('and/or pericardial effusion') that was not explicitly raised or supported by specific evidence in the Findings section (e.g., no mention of water-bottle sign, fat pad sign, or specific measurements suggesting fluid vs muscle mass). While clinically plausible, introducing a new diagnostic possibility in the Impression that isn't hinted at in the Findings creates a slight disconnect.",
+      "evidence": "Findings: 'The cardiac silhouette remains markedly enlarged.' Impression: 'Continued severe cardiomegaly and/or pericardial effusion.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'and/or' in the Impression suggests uncertainty between cardiomegaly and pericardial effusion. However, the Findings describe the silhouette as 'unchanged' and 'markedly enlarged' without noting features specific to effusion (like a globular shape or rapid change). While 'cardiomegaly' is the primary finding, adding 'pericardial effusion' as an equal alternative without supporting descriptive evidence in the Findings section represents a slight over-hedging or introduction of uncertainty not fully grounded in the provided text.",
+      "evidence": "Impression: 'Continued severe cardiomegaly and/or pericardial effusion.'"
+    }
+  ]
+}

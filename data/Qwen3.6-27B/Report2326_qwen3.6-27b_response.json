@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Right hemidiaphragm eventration'. While this is often an incidental anatomical variant, it is a distinct positive finding explicitly stated in the Findings section. A score of 4 requires every clinically significant or notable finding to be reflected; omitting a specific structural abnormality like eventration reduces completeness, especially since it distinguishes the case from a purely normal study aside from cardiomegaly.",
+      "evidence": "Findings: 'Right hemidiaphragm eventration.' Impression: 'Cardiomegaly, no acute pulmonary findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in severity descriptors. The Findings describe the heart as 'mildly enlarged', while the Impression uses the broader term 'Cardiomegaly'. While not contradictory, 'Cardiomegaly' loses the specific nuance of 'mild' provided in the findings, which can be clinically relevant for monitoring progression.",
+      "evidence": "Findings: 'Heart size mildly enlarged' vs Impression: 'Cardiomegaly'"
+    }
+  ]
+}

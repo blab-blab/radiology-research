@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' but omits the specific finding of a hiatal hernia mentioned in the Findings. While a hiatal hernia is often incidental, it is an identified anatomical variant/abnormality that should be acknowledged in the summary to ensure completeness, rather than being subsumed under a blanket negative statement which implies total normalcy.",
+      "evidence": "Findings: 'Radiodensity overlying the middle cardiac silhouette, representing a hiatal hernia.' Impression: '1. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad Impression. The Findings explicitly identify a hiatal hernia, while the Impression declares no abnormality. While a hiatal hernia may not be 'acute' or 'cardiopulmonary' in the strict sense of requiring emergency intervention, describing it as part of a report that concludes with 'no abnormality' creates a slight disconnect where a positive finding is effectively erased from the final conclusion.",
+      "evidence": "Findings: '...representing a hiatal hernia.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

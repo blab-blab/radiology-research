@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of scattered calcified granulomas, which may be significant depending on the clinical context (e.g., TB, sarcoidosis, or other granulomatous diseases).",
+      "evidence": "Findings: 'Scattered calcified granulomas bilaterally.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to mention the presence of calcified granulomas, which may require clinical correlation or further investigation, especially if the patient has a history suggestive of granulomatous disease.",
+      "evidence": "Findings: 'Scattered calcified granulomas bilaterally.' Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

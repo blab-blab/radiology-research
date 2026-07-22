@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing due to the 'nan' placeholder. The granuloma is a significant finding that should be reflected in the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (calcified granuloma) is present but no recommendation or clinical correlation is provided, which is inappropriate for a potentially clinically relevant finding.",
+      "evidence": "Impression: Heart size normal. Lungs clear. Calcified 5 mm right upper lobe granuloma."
+    }
+  ]
+}

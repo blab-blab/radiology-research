@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no supporting documentation for the Impression. The Impression cannot be verified against the Findings, and the two sections cannot be meaningfully separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An elevated right diaphragm is an abnormal finding that may indicate underlying pathology such as phrenic nerve palsy, subpulmonic effusion, or a mass. It warrants a recommendation for clinical correlation or further evaluation (e.g., prior imaging comparison, fluoroscopy, or CT), but none is provided.",
+      "evidence": "Elevated right diaphragm."
+    }
+  ]
+}

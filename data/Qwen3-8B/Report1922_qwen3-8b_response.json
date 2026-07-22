@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which mentions 'Heart, mediastinum, bony structures and lung are unremarkable.' The Impression does not explicitly acknowledge the absence of any acute cardiopulmonary disease, which is implied but not clearly stated. The report fails to reflect the full clinical context of the 'unremarkable' findings in a way that is meaningful to the clinician.",
+      "evidence": "Findings: 'Heart, mediastinum, bony structures and lung are unremarkable.' Impression: 'No radiographic evidence of acute cardiopulmonary disease'"
+    }
+  ]
+}

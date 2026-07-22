@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Minimal fluid within the right horizontal fissure'. While minor, this is a specific positive finding distinct from the general 'no pleural effusion' statement in the findings. A complete impression should either include this specific detail or ensure the summary phrase (e.g., 'no acute cardiopulmonary process') clearly encompasses it without creating ambiguity about whether fluid was present.",
+      "evidence": "Findings: 'Minimal fluid within the right horizontal fissure.' Impression: 'No pneumothorax.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings explicitly state 'No ... pleural effusion', but also note 'Minimal fluid within the right horizontal fissure'. The Impression states 'No pneumothorax' but is silent on the pleural status. While not a direct contradiction, the omission of the fissural fluid in the summary creates a slight disconnect where the reader might assume completely dry pleura based on the brevity of the impression, whereas the findings noted trace fluid.",
+      "evidence": "Findings: 'No pneumothorax, pleural effusion... Minimal fluid within the right horizontal fissure.' Impression: 'No pneumothorax.'"
+    }
+  ]
+}

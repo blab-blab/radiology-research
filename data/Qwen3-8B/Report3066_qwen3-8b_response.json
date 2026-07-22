@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of lingular scarring or atelectasis mentioned in the Findings.",
+      "evidence": "Findings: 'lingular scarring or atelectasis noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding of emphysematous changes without acute disease lacks any recommendation or follow-up language, which is inappropriate for a potentially progressive or clinically relevant condition.",
+      "evidence": "Impression: 'Emphysema without acute disease.'"
+    }
+  ]
+}

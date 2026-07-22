@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The 8mm calcified granuloma is a stable, non-urgent finding that does not require specific follow-up, yet the report does not mention that no further action is needed. This could lead to unnecessary clinical follow-up.",
+      "evidence": "Impression: 1. No evidence of acute cardiopulmonary process. 2. 8mm nodule in the left lung base, calcified granuloma."
+    }
+  ]
+}

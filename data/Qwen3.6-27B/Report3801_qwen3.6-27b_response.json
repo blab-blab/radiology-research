@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of prior CABG (sternotomy/clips) and degenerative spine changes. While these are often considered incidental or historical context, the prompt's calibration note emphasizes that 'Every clinically significant finding... is reflected'. In a patient with new interstitial edema, confirming the history of cardiac surgery (CABG) in the impression can be clinically relevant for management context, though omitting it is a minor precision issue rather than a critical omission of acute pathology. The score is 3 because the main acute findings are captured, but secondary contextual details present in Findings are not carried forward.",
+      "evidence": "Findings: 'midline sternotomy and mediastinal clips consistent with prior CABG... multilevel degenerative spine changes.' Impression: '1. Interstitial pulmonary edema. 2. Cardiomegaly.'"
+    }
+  ]
+}

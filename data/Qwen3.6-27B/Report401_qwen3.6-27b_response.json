@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'no large pleural effusion' and only note 'blunting of the left costophrenic' (suggesting a small trace effusion), but the Impression definitively states 'with pleural effusion' without qualifying the size or severity, creating a discrepancy in clinical significance between the detailed findings and the summary.",
+      "evidence": "Findings: 'no large pleural effusion... Blunting of the left costophrenic.' Impression: 'Diffuse interstitial lung disease with pleural effusion.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses false certainty. The Findings describe non-specific 'Increased interstitial opacities,' which could represent edema, infection, or early fibrosis. The Impression jumps to a definitive diagnosis of 'Diffuse interstitial lung disease' without acknowledging the differential or uncertainty inherent in plain film findings.",
+      "evidence": "Findings: 'Increased interstitial opacities.' Impression: 'Diffuse interstitial lung disease...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report provides a definitive diagnosis ('Diffuse interstitial lung disease') based on non-specific findings but fails to recommend any next steps. Given the uncertainty and potential seriousness of the finding, a recommendation for further characterization (e.g., CT chest) or clinical correlation is missing.",
+      "evidence": "Impression: 'Diffuse interstitial lung disease with pleural effusion.' [No follow-up recommended]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is slightly fragmented and non-standard ('Blunting of the left costophrenic' lacks the noun 'angle'), though understandable.",
+      "evidence": "Findings: 'Blunting of the left costophrenic.'"
+    }
+  ]
+}

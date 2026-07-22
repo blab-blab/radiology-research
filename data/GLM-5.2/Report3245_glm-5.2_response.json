@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression captures the cardiac failure but entirely omits the large calcified right mediastinal adenopathy, which is a clinically significant finding that warrants documentation in the summary.",
+      "evidence": "Findings: \"A large calcified right mediastinal adenopathy, chronic fungal.\" | Impression: \"Moderate congestive cardiac failure.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is slightly fragmented and non-standard, specifically the description of the adenopathy.",
+      "evidence": "\"A large calcified right mediastinal adenopathy, chronic fungal.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency between the Findings and Impression regarding the cardiac finding; Findings describes it as 'cardiac failure' while the Impression labels it 'congestive cardiac failure'.",
+      "evidence": "Findings: \"...consistent with moderate cardiac failure.\" | Impression: \"Moderate congestive cardiac failure.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A large mediastinal mass/adenopathy is noted and attributed to a chronic fungal infection, but no recommendation for clinical correlation or comparison with prior imaging is provided to verify this assumption.",
+      "evidence": "\"A large calcified right mediastinal adenopathy, chronic fungal.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The etiology of the adenopathy is stated with false certainty as 'chronic fungal' without using appropriate hedging (e.g., 'likely chronic fungal') or providing a basis for this diagnosis.",
+      "evidence": "\"...adenopathy, chronic fungal.\""
+    }
+  ]
+}

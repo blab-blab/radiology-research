@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of endplate changes within the spine, which is a clinically relevant detail that may require further evaluation.",
+      "evidence": "Findings: 'There are endplate changes within the spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the endplate changes, which may represent a clinically relevant finding that warrants further investigation.",
+      "evidence": "Impression: 'Clear lungs. No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

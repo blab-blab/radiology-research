@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two clinically significant findings mentioned in the Findings: the patient's status post CABG and the presence of a calcified granuloma. While the granuloma is benign, stating it in the Findings but omitting it entirely from the Impression is an incomplete summary.",
+      "evidence": "Findings: 'Patient is status post CABG.' / 'Calcified granuloma is noted.' vs Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No evidence of active disease', which is a reasonable summary of the negative findings, but it fails to acknowledge the positive (albeit incidental) finding of the calcified granuloma, creating a slight disconnect between the two sections.",
+      "evidence": "Findings: 'Calcified granuloma is noted.' vs Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

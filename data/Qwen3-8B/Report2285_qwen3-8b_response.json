@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "No recommendation or follow-up is provided for a potentially significant post-surgical finding (sternotomy and mediastinal postsurgical changes), despite the report indicating a comparison to a prior exam. This omission could lead to delayed clinical evaluation or intervention.",
+      "evidence": "Impression: sternotomy and mediastinal postsurgical changes. Stable cardiomegaly. Crowded bronchovascular and interstitial markings related to low lung volumes and technique. Grossly stable appearance of the lungs compared to prior exam without overt edema or gross airspace consolidation."
+    }
+  ]
+}

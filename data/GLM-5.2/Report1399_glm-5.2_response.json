@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary but clinically relevant skeletal findings noted in the Findings. While acute intrathoracic processes are correctly ruled out, the vertebral fusion and spondylosis are unaddressed in the summary.",
+      "evidence": "Findings: \"Thoracic spondylosis. Partial fusion of 2 vertebral bodies near the thoracolumbar junction.\" vs Impression: \"No acute process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute process', which implicitly covers the lungs and cardiac contours, but it does not acknowledge the positive skeletal findings. This creates a slight disconnect between the Findings and the Impression, as the report is not purely negative.",
+      "evidence": "Findings mention positive skeletal findings, but Impression only states \"No acute process.\""
+    }
+  ]
+}

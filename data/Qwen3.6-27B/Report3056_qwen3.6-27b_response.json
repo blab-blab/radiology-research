@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains redundant information, specifically stating 'No visualized pneumothorax' twice.",
+      "evidence": "No visualized pneumothorax. ... No visualized pneumothorax."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to 'rule out malignancy' via cross-sectional imaging is overly aggressive and potentially misleading for a finding that strongly suggests pneumonia (airspace opacity + effusion with air-fluid level). While follow-up to resolution is appropriate, suggesting CT specifically to rule out cancer as the primary next step without mentioning clinical correlation for infection or standard post-treatment follow-up intervals is a mild overreach in specificity/direction.",
+      "evidence": "Follow up to resolution or cross sectional imaging of the chest recommended to rule out malignancy."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents 'rule out malignancy' as a definitive reason for further imaging, implying a significant level of suspicion. However, an air-fluid level in a pleural effusion is highly suggestive of empyema or complicated parapneumonic effusion rather than primary malignancy. The language lacks appropriate hedging regarding the differential diagnosis (e.g., 'complicated effusion vs malignancy') and jumps to a specific serious etiology without sufficient radiological evidence (like a mass) in the findings.",
+      "evidence": "airspace opacity ... with moderate layering right pleural effusion with air fluid level. ... rule out malignancy."
+    }
+  ]
+}

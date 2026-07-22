@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of thoracic spondylosis mentioned in the Findings. While it is an incidental finding, it should be reflected in the Impression to fully address everything raised.",
+      "evidence": "Findings: 'Thoracic spondylosis.' Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency: the Findings explicitly state the lungs are clear and cardiac contours are normal, while the Impression broadly summarizes this as 'No acute process.' While clinically acceptable, it is a slightly less precise reflection of the specific negative findings.",
+      "evidence": "Findings: 'The lungs are clear.' Impression: 'No acute process.'"
+    }
+  ]
+}

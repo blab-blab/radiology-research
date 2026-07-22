@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant secondary findings documented in the Findings, specifically the atherosclerotic calcification, calcified granulomas, and degenerative changes of the thoracic spine.",
+      "evidence": "Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary abnormality, which is supported by the Findings. However, by entirely omitting the positive non-acute findings (aortic calcifications, granulomas, spine degenerative changes), the Impression does not fully align with or reflect the entirety of the Findings.",
+      "evidence": "Findings mention \"Atherosclerotic calcification within the aorta\" and \"Degenerative changes of thoracic spine\"; Impression states only \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

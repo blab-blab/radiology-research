@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'patchy and pulmonary opacities' is awkwardly worded and missing a noun for the first adjective, though it is understandable in context.",
+      "evidence": "Multifocal scattered bibasilar patchy and pulmonary opacities again noted"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a truncated, incomplete sentence that lacks a noun, though the Impression clarifies the intended meaning.",
+      "evidence": "Stable left."
+    }
+  ]
+}

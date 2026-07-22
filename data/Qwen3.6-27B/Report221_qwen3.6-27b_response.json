@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of an 'Atherosclerotic aorta'. While often incidental, it is a distinct positive finding listed in the Findings section that is not subsumed by the general negative summary. The Impression focuses solely on the costophrenic angle issue, failing to reflect all clinically significant (or at least explicitly noted) findings.",
+      "evidence": "Findings: 'Atherosclerotic aorta.' Impression: 'Mild blunting left costophrenic recess...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency in scope. The Findings list multiple observations (normal heart/mediastinum, atherosclerosis, spondylosis, clear lungs otherwise), but the Impression only addresses one specific finding. While brevity is good, completely ignoring the other positive findings (atherosclerosis) without a summarizing phrase like 'No acute cardiopulmonary process' creates a slight disconnect where the reader must assume the omitted items are normal/incidental rather than seeing them explicitly accounted for or dismissed.",
+      "evidence": "Findings lists 'Atherosclerotic aorta' and 'Thoracic spondylosis'; Impression mentions neither."
+    }
+  ]
+}

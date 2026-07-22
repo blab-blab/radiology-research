@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant resolution of bilateral pneumothoraces. In a post-operative or trauma context (implied by 'surgical have been removed' and prior pneumothoraces), confirming the resolution of air leaks is often as critical as assessing parenchymal changes. Omitting this positive finding makes the report incomplete regarding the patient's acute status.",
+      "evidence": "Findings: 'The previously visualized bilateral pneumothoraces have resolved.' Impression: 'Mild opacities compatible with residual atelectasis/scarring.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Findings describe the opacities as 'compatible with scarring or atelectasis,' while the Impression states they are 'compatible with residual atelectasis/scarring.' While clinically equivalent, the Impression drops the explicit mention of 'scarring' as a primary descriptor in favor of grouping it, which is acceptable but slightly less precise than the Findings. More importantly, the Impression fails to reflect the *change* (resolution) noted in the findings, creating a disconnect between the dynamic assessment in Findings and the static description in Impression.",
+      "evidence": "Findings: 'previously visualized bilateral pneumothoraces have resolved' vs Impression: [No mention of resolution]"
+    }
+  ]
+}

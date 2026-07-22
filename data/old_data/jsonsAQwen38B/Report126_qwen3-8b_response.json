@@ -1,0 +1,31 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 5,
+    "actionability_language": 1,
+    "uncertainty_handling": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, such as atherosclerotic vascular disease and degenerative changes in the thoracic spine, which are important for the patient's overall assessment.",
+      "evidence": "Findings: 'Atherosclerotic vascular disease. Degenerative changes in the thoracic spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily vague and repetitive, such as 'Vague opacity at the left lung base which appears to be within the left lower lobe', which could be more precise.",
+      "evidence": "Impression: 'Vague opacity at the left lung base which appears to be within the left lower lobe.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide a specific next step for an uncertain finding (e.g., possible pneumonia), which is required for actionable language.",
+      "evidence": "Impression: 'This may represent resolving or developing pneumonia given the patient's history.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' is appropriate for an uncertain finding, but the report could have been more precise in its language.",
+      "evidence": "Impression: 'This may represent resolving or developing pneumonia given the patient's history.'"
+    }
+  ]
+}

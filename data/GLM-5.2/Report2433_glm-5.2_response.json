@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant findings mentioned in the Findings, specifically the bibasilar subsegmental atelectasis and the degenerative changes of the thoracic spine.",
+      "evidence": "Findings: \"Low lung volumes with bibasilar subsegmental atelectasis... Degenerative changes of the thoracic spine.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'no acute cardiopulmonary abnormality' is technically true, it does not fully reflect the positive non-acute findings (atelectasis, degenerative changes) detailed in the Findings, making the summary slightly incomplete rather than a direct, comprehensive reflection.",
+      "evidence": "Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

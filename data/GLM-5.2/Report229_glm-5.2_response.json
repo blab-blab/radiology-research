@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant positive finding (the right upper lung nodule and mediastinal calcification) that was explicitly raised in the Findings.",
+      "evidence": "Findings: \"Mediastinal calcification and dense right upper lung nodule suggest a previous granulomatous process.\" vs Impression: \"No acute cardiopulmonary findings\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's blanket statement ignores the active finding of a lung nodule, making the summary feel disconnected from the specific positive observations in the Findings.",
+      "evidence": "Impression: \"No acute cardiopulmonary findings\""
+    }
+  ]
+}

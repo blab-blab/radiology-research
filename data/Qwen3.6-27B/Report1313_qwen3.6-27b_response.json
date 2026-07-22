@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of bilateral calcified hilar lymph nodes. While these may be incidental/chronic, they are a distinct positive finding mentioned in the Findings section that is not addressed or summarized in the Impression, which focuses solely on the acute pulmonary changes.",
+      "evidence": "Findings: 'There are calcified hilar lymph bilaterally.' Impression: [Does not mention lymph nodes]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'bibasilar airspace opacities,' while the Impression interprets this as 'atelectasis and/or airspace disease.' While clinically related, the Impression introduces a differential (atelectasis) not explicitly stated in the Findings text, creating a slight disconnect between the raw observation and the summary interpretation.",
+      "evidence": "Findings: 'bibasilar airspace opacities' vs Impression: 'bibasilar atelectasis and/or airspace disease'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant acute findings (pleural effusions and bibasilar opacities suggestive of pneumonia or edema) but provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies. For such acute/abnormal findings, a suggestion to correlate clinically or compare with priors is standard and expected.",
+      "evidence": "Impression: 'Small bilateral pleural effusions with bibasilar atelectasis and/or airspace disease...' [No recommendation provided]"
+    }
+  ]
+}

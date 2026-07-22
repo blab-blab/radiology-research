@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant secondary findings mentioned in the Findings, specifically the borderline cardiomegaly and the orthopedic hardware/clavicular deformity.",
+      "evidence": "Cardiac silhouette is at top limits of normal... Partially visualized ORIF involving the left proximal humerus. Deformity of the left distal clavicle compatible with remote."
+    }
+  ]
+}

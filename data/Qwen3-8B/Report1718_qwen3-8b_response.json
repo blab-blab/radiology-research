@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the question of edema or atypical infection.",
+      "evidence": "Findings: 'Increased interstitial opacities non-specific. Question edema or atypical infection?'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Mild increased reticular interstitial opacity.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a non-specific finding that raises clinical concern.",
+      "evidence": "Impression: 'Mild increased reticular interstitial opacity.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'non-specific' and 'question' is appropriate for uncertain findings, but the phrasing could be more precise.",
+      "evidence": "Findings: 'Increased interstitial opacities non-specific. Question edema or atypical infection?'"
+    }
+  ]
+}

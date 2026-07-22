@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the observations. The report lacks the necessary structural component (Findings) to support the summary.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic conclusions (e.g., 'suggest a previous granulomatous process', 'no focal alveolar consolidation') that are completely unsupported by the Findings section, which is blank. There is no logical link between the observation data and the conclusion.",
+      "evidence": "Findings: nan ... Impression: Mediastinal calcifications... suggest a previous granulomatous process."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies potentially significant findings (right hemidiaphragm elevation, crowded markings) but provides no recommendation for clinical correlation or follow-up. Given the lack of context in the Findings, it is unclear if these are acute or chronic, yet no guidance is offered to the clinician.",
+      "evidence": "Impression: Mild right hemidiaphragm elevation with crowded markings in the right lung base."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report asserts specific diagnoses ('suggest a previous granulomatous process') without providing the descriptive evidence in the Findings section that would justify this level of certainty or interpretation. The confidence is uncalibrated because the basis for the conclusion is missing.",
+      "evidence": "Impression: ...suggest a previous granulomatous process."
+    }
+  ]
+}

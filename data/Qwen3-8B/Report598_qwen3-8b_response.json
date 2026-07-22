@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which contains 'Clips overlie the right medial hilum'. This finding is not reflected in the Impression, which only summarizes the heart size and lung clarity.",
+      "evidence": "Findings: nan\nImpression: Heart size is normal and the lungs are clear. Stable degenerative spurring of the thoracic spine. Clips overlie the right medial hilum."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the finding 'Clips overlie the right medial hilum', which may be clinically relevant depending on the context (e.g., prior surgery, malignancy, or radiation therapy).",
+      "evidence": "Findings: nan\nImpression: Heart size is normal and the lungs are clear. Stable degenerative spurring of the thoracic spine. Clips overlie the right medial hilum."
+    }
+  ]
+}

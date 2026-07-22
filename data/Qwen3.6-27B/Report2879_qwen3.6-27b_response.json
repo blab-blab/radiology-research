@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute process') omits specific clinically significant findings present in the Findings section, such as 'Borderline heart size' and 'Tortuous calcified aorta'. While these may be chronic or incidental, they are distinct positive findings that should be summarized or acknowledged in the impression to ensure completeness, rather than being subsumed entirely under a generic negative statement. The omission of 'Mild spondylosis' is less critical but contributes to the lack of detail.",
+      "evidence": "Findings: 'Borderline heart size. Tortuous calcified aorta.' Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in specificity. The Findings explicitly list positive observations (cardiomegaly, aortic tortuosity), while the Impression provides only a broad negative conclusion ('No acute process'). While not a direct contradiction (since these findings are likely chronic/non-acute), the Impression fails to reflect the content of the Findings, creating a disconnect where the reader must look back at the Findings to know what was actually seen.",
+      "evidence": "Findings list specific abnormalities; Impression states only 'No acute process' without referencing the listed findings."
+    }
+  ]
+}

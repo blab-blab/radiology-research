@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant chronic findings present in the Findings. Specifically, 'DISH of the thoracic spine' and 'Stable appearance of lower cervical fusion' are notable musculoskeletal/pathological findings that are not captured by the summary 'Negative for acute cardiopulmonary disease'. While routine negatives (no effusion/pneumothorax) can be condensed, specific chronic diagnoses like DISH or prior surgical hardware status should ideally be acknowledged or at least not ignored if they constitute the bulk of the non-acute findings.",
+      "evidence": "Findings: 'DISH of the thoracic spine... Stable appearance of lower cervical fusion.' Impression: 'Negative for acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly list positive findings (DISH, calcified nodules, stable fusion), whereas the Impression states the study is 'Negative' for acute disease. While 'negative for acute disease' is standard shorthand, it creates a slight disconnect with the presence of documented chronic pathology in the findings section, making the report feel like it ignores the positive findings rather than just summarizing the lack of acute ones.",
+      "evidence": "Findings: 'DISH of the thoracic spine... Calcified nodules...' Impression: 'Negative for acute cardiopulmonary disease.'"
+    }
+  ]
+}

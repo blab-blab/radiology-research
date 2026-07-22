@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'no displaced rib fractures' which could be relevant in trauma or follow-up scenarios.",
+      "evidence": "Findings: 'No displaced rib fractures identified.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a potentially significant finding (e.g., rib fractures), even though the report is likely part of a trauma or follow-up study.",
+      "evidence": "Findings: 'No displaced rib fractures identified.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

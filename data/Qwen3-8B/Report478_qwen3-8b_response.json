@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of thoracic spondylosis, which is a clinically relevant structural abnormality.",
+      "evidence": "Findings: 'Thoracic spondylosis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A clinically relevant finding (thoracic spondylosis) is not addressed with any recommendation or follow-up, which is inappropriate for a potentially significant structural finding.",
+      "evidence": "Findings: 'Thoracic spondylosis.' Impression: 'No acute findings.'"
+    }
+  ]
+}

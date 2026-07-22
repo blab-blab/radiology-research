@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the Impression. A complete radiology report must distinguish between the detailed observations (Findings) and the summary conclusion (Impression). Without Findings, the Impression cannot be verified or clinically contextualized.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains grammatical errors that reduce professionalism and clarity. Specifically, 'No of pleural effusions' and 'No of active cardiopulmonary disease' are syntactically incorrect; they should read 'No pleural effusions' or 'Absence of...'. Additionally, listing every normal structure individually in the Impression is verbose when a single summary statement like 'No acute cardiopulmonary abnormality' would suffice.",
+      "evidence": "No of pleural effusions. No of active cardiopulmonary disease."
+    }
+  ]
+}

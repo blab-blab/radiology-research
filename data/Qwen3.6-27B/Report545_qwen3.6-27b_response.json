@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the hiatal hernia, which is a distinct anatomical finding mentioned in the Findings. While often incidental, it is a specific positive finding that was not subsumed into a general negative statement.",
+      "evidence": "Findings: 'A hiatal hernia is present.' Impression: 'Hypoinflation with bibasilar focal atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and incomplete sentences that render the text ambiguous or nonsensical. 'Lung volumes are.' is an incomplete sentence. 'Heart and pulmonary are normal' is missing a noun (likely 'vasculature' or 'arteries') and is syntactically broken.",
+      "evidence": "Findings: 'Lung volumes are. opacities are present... Heart and pulmonary are normal.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in terminology. The Findings describe 'opacities' generally, while the Impression interprets them specifically as 'focal atelectasis'. While this is a reasonable radiological interpretation, the Findings do not explicitly support the 'focal' nature or the specific etiology of 'atelectasis' versus other causes of opacity (e.g., pneumonia), creating a slight gap between observation and conclusion.",
+      "evidence": "Findings: 'opacities are present in both lung bases.' Impression: 'bibasilar focal atelectasis.'"
+    }
+  ]
+}

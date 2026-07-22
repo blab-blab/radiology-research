@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding mentioned in the Findings. 'Bronchovascular crowding' represents an abnormal (or at least borderline) finding that should be reflected in the summary, rather than being entirely subsumed under a blanket 'No acute findings'.",
+      "evidence": "Findings: \"Bronchovascular crowding without typical findings of pulmonary edema.\" Impression: \"No acute findings\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Findings note 'no definite pleural effusion seen', which leaves a small amount of uncertainty, whereas the Impression states a definitive 'No acute findings', which slightly glosses over that hedge.",
+      "evidence": "Findings: \"no definite pleural effusion seen\" vs Impression: \"No acute findings\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'no definite' is slightly misaligned with the definitive conclusion 'No acute findings'. If the effusion is truly indeterminate/equivocal, the Impression should reflect that uncertainty rather than declaring a completely clean bill of health.",
+      "evidence": "\"no definite pleural effusion seen\""
+    }
+  ]
+}

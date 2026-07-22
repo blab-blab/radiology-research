@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the arthritic changes of the spine mentioned in the Findings, and the opening sentence is grammatically broken, missing the subject and verb.",
+      "evidence": "Impression: of COPD and interstitial lung disease. [...] There are arthritic changes of the spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a sentence fragment that makes it difficult to read. Additionally, the final sentence is abruptly truncated, leaving the temporal comparison incomplete.",
+      "evidence": "Impression: of COPD and interstitial lung disease. [...] There does appear to be progression of changes since."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'possibly fibrosis' and 'regular interstitial changes', while the Impression states 'interstitial lung disease' definitively. This is a minor wording inconsistency that slightly increases the certainty of the finding.",
+      "evidence": "Findings: There your regular interstitial changes and possibly fibrosis... / Impression: of COPD and interstitial lung disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report mentions progression of interstitial changes since a prior study, but fails to specify the date of the comparison and lacks any recommendation for clinical correlation or further characterization (e.g., CT chest) for the newly noted/progressed findings.",
+      "evidence": "There does appear to be progression of changes since."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use a hedge ('possibly fibrosis'), but the Impression drops the hedge and states 'interstitial lung disease' as a definitive diagnosis.",
+      "evidence": "Findings: possibly fibrosis / Impression: interstitial lung disease"
+    }
+  ]
+}

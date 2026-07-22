@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is slightly wordy and syntactically awkward ('probably the left upper lobe most suggestive of'), which could be more concise (e.g., 'likely representing rounded pneumonia in the left upper lobe'). However, it remains understandable.",
+      "evidence": "There is a rounded dense opacity in the lateral left midlung zone probably the left upper lobe most suggestive of a rounded pneumonia."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two clinically relevant findings mentioned in the Findings: the diaphragm eventration and the curvilinear densities suggestive of coronary artery stents.",
+      "evidence": "Lateral view curvilinear densities over the heart suggestive of coronary artery stents. Diaphragm eventration."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'no definite pleural effusion seen', which leaves a small/trace effusion as a possibility, whereas the Impression states 'no acute pulmonary findings', which definitively excludes it. This is a minor inconsistency that does not change the overall clinical takeaway.",
+      "evidence": "Findings: no definite pleural effusion seen. Impression: no acute pulmonary findings"
+    }
+  ]
+}

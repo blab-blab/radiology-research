@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'patchy airspace disease' in the right lower lobe, which is explicitly stated in the Findings, and instead focuses on a conclusion ('represents pneumonia') that is not supported by the Findings. The report fails to mention the presence of 'patchy airspace disease' in the Impression, which is a clinically significant finding.",
+      "evidence": "Findings: 'There is patchy airspace disease in the right lower lobe.' Impression: 'Patchy, right lower lobe airspace disease. This represents pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'followup radiographs to ensure resolution' is somewhat vague and lacks specificity. While it is appropriate for a possible pneumonia, it does not clearly state whether the follow-up should be within a specific timeframe or whether further clinical correlation is needed.",
+      "evidence": "Impression: 'Recommend followup radiographs to ensure resolution.'"
+    }
+  ]
+}

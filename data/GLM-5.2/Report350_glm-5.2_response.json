@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of a small hiatal hernia mentioned in the Findings. While routine negatives are correctly omitted, clinically significant or actionable secondary findings should be included in the Impression.",
+      "evidence": "Findings: \"Small hiatal hernia.\" | Impression: \"Left basilar patchy opacities, which may represent atelectasis or infection.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For an abnormal, indeterminate finding such as patchy opacities that may represent infection, there is no recommendation for clinical correlation or follow-up imaging to ensure resolution, which is typically warranted.",
+      "evidence": "Impression: \"Left basilar patchy opacities, which may represent atelectasis or infection.\""
+    }
+  ]
+}

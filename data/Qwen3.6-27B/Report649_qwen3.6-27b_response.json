@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'probable small residual effusion' and 'mild chronic opacities' in the left lung base. While it mentions resolution of pneumothorax, it fails to address the persistent basal findings which are clinically relevant for post-surgical monitoring.",
+      "evidence": "Findings: 'There are mild chronic opacities in the left lung base with probable small residual effusion.' Impression: '...resolution of small apical pneumothorax and basilar air space opacities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is 'resolution of ... basilar air space opacities', which directly contradicts the Findings section that describes 'mild chronic opacities in the left lung base'. The findings indicate persistence, while the impression indicates resolution.",
+      "evidence": "Findings: 'There are mild chronic opacities in the left lung base...' vs Impression: '...resolution of ... basilar air space opacities.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error and repetition ('Skin have been removed since prior study study'), which reduces clarity.",
+      "evidence": "Findings: 'Skin have been removed since prior study study.'"
+    }
+  ]
+}

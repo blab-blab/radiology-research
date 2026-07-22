@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (osteophytes at acromioclavicular joints and humeral necks) and does not clearly address the left glenohumeral joint narrowing, which is a significant finding.",
+      "evidence": "Findings: 'Osteophytes are present at the acromioclavicular joints bilaterally and also on the humeral necks. The right glenohumeral joint is normal, but the left is narrowed.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains awkward phrasing and redundancy, such as 'Left and right.' and 'Chest. The heart and lungs have in the interval.' which is unclear and unnecessary.",
+      "evidence": "Findings: 'Chest. The heart and lungs have in the interval. Both lungs are clear and expanded.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'Left and right.' in the Findings is not clearly connected to the Impression, which only mentions 'left worse than right' without explaining the context of the bilateral osteophytes.",
+      "evidence": "Findings: 'Left and right.' Impression: 'Bilateral degenerative joint disease, left worse than right.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the degenerative joint disease, which may require monitoring or specialist input, especially given the asymmetry noted.",
+      "evidence": "Impression: 'Bilateral degenerative joint disease, left worse than right.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Chest. The heart and lungs have in the interval.' is grammatically incorrect and unclear, making the report harder to interpret.",
+      "evidence": "Findings: 'Chest. The heart and lungs have in the interval.'"
+    }
+  ]
+}

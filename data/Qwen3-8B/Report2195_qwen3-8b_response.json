@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (azygos fissure) and does not address the hyperinflation, which may have clinical implications.",
+      "evidence": "Findings: 'The lungs are mildly hyperinflated, without evidence of focal airspace disease, pneumothorax, or pleural effusion. Incidental note is of an azygos fissure.' Impression: 'Mildly hyperinflated, clear lungs.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for follow-up despite the presence of a mildly hyperinflated lung, which may be associated with underlying pulmonary conditions.",
+      "evidence": "Findings: 'The lungs are mildly hyperinflated...' Impression: 'Mildly hyperinflated, clear lungs.'"
+    }
+  ]
+}

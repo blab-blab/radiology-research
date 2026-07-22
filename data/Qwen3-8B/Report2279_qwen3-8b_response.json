@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (enlarged heart) and fails to address the streaky bibasilar opacities, which could represent a significant finding such as infection, edema, or interstitial lung disease.",
+      "evidence": "Findings: 'Heart size is enlarged. There are streaky bibasilar opacities.' Impression: 'Cardiomegaly with mild bibasilar infiltrates versus atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily vague and imprecise, such as 'unfolded aorta' and 'grossly normal,' which lack specificity and clarity.",
+      "evidence": "Findings: 'The aorta is unfolded. The are grossly normal.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The term 'unfolded aorta' is unclear and inconsistent with standard radiology terminology, which could lead to misinterpretation.",
+      "evidence": "Findings: 'The aorta is unfolded.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for a significant finding (enlarged heart and bibasilar opacities), which is critical for clinical management.",
+      "evidence": "Impression: 'Cardiomegaly with mild bibasilar infiltrates versus atelectasis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'versus' to describe the bibasilar findings, which introduces ambiguity without clear justification or hedging, potentially leading to misinterpretation.",
+      "evidence": "Impression: 'Cardiomegaly with mild bibasilar infiltrates versus atelectasis.'"
+    }
+  ]
+}

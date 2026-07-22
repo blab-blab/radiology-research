@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant positive finding noted in the Findings. While routine negatives are correctly subsumed under 'No acute findings', the mild aortic tortuosity is an abnormal finding that should be reflected in the summary.",
+      "evidence": "Findings: \"Mild aortic tortuosity.\" Impression: \"No acute findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between Findings and Impression. The Findings explicitly mention an abnormality (mild aortic tortuosity), but the Impression states 'No acute findings' without acknowledging it. While technically 'no acute' does not strictly contradict a mild chronic finding, the phrasing buries the positive finding.",
+      "evidence": "Findings: \"Mild aortic tortuosity.\" Impression: \"No acute findings.\""
+    }
+  ]
+}

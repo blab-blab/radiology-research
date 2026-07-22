@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, it fails to mention that the right lung base was excluded from view (a technical limitation affecting diagnostic confidence) and ignores the incidental finding of bilateral hip degenerative changes. While 'no acute cardiopulmonary findings' covers the negatives, omitting the exclusion of a lung zone is a meaningful understatement of the exam's limitations.",
+      "evidence": "Findings: 'The right lung base is excluded from view.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in how the abdominal findings are summarized. The Findings describe 'extensive stool' and 'air filled nondilated loops,' which supports the Impression of 'nonspecific bowel pattern.' However, the Findings also note that supine exams are limited for pneumoperitoneum evaluation. The Impression states 'without evidence of obstruction' but does not explicitly address the limitation regarding free air (pneumoperitoneum), creating a slight gap between the detailed limitations in Findings and the broad negative conclusion in Impression, though the clinical takeaway remains recoverable.",
+      "evidence": "Findings: 'Supine examinations are limited for evaluation of pneumoperitoneum.' Impression: 'Nonspecific bowel pattern without evidence of obstruction.'"
+    }
+  ]
+}

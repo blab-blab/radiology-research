@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (i.e., the normal cardiomediastinal silhouette and absence of pleural effusion/pneumothorax), which are important for ruling out acute pathology.",
+      "evidence": "Findings: 'Cardiomediastinal silhouette is normal in size and contour. There is no pneumothorax or large pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the finding of hypoventilated lungs, which could be a sign of an underlying respiratory condition requiring further investigation.",
+      "evidence": "Impression: 'Hypoventilated lungs, but no focal consolidation.'"
+    }
+  ]
+}

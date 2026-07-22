@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits key findings from the Findings section, such as the presence of a right-sided central catheter tip in the low SVC and the NG tube removal, which are clinically relevant and should be addressed.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, particularly with phrases like 'mild -distention of this stomach' which are unclear and could be misinterpreted.",
+      "evidence": "There is mild -distention of this stomach."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'small volume effusions and basilar airspace disease' without specifying whether these are present in the Findings, which could lead to confusion about the accuracy of the findings.",
+      "evidence": "Small volume effusions and basilar airspace disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or next step provided for the findings, which includes aortic atherosclerosis, small volume effusions, and basilar airspace disease, all of which may require further evaluation.",
+      "evidence": "Borderline heart size. Aortic atherosclerosis. Small volume effusions and basilar airspace disease."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'borderline heart size' is used without further clarification or context, which could be seen as over-hedging or under-hedging depending on the clinical context.",
+      "evidence": "Borderline heart size."
+    }
+  ]
+}

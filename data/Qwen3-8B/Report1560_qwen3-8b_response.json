@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the presence of a normal heart and clear lungs, which are not explicitly reflected in the summary.",
+      "evidence": "Findings: Normal heart. Clear lungs. No pneumothorax. No pleural effusion.\nImpression: No acute findings."
+    }
+  ]
+}

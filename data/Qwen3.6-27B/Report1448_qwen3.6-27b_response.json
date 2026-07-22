@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormalities' but omits the specific finding of 'stable mild tenting of the medial aspect of the right diaphragm'. While this is a chronic/stable finding, it is a distinct anatomical observation mentioned in the Findings. A score of 4 requires every clinically significant or notable finding to be reflected; omitting a specific structural note entirely in favor of a blanket negative statement reduces completeness, though it does not reach the severity of a score 1 (omission of acute pathology).",
+      "evidence": "Findings: 'There is stable mild tenting of the medial aspect of the right diaphragm.' Impression: 'No acute cardiopulmonary abnormalities are seen.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The date format in the first sentence is malformed and confusing ('02/010/'), which detracts from clarity. Additionally, 'pulmonary' is used as a noun phrase for 'pulmonary vasculature' or 'parenchyma' without specification, which is slightly non-standard phrasing.",
+      "evidence": "Findings: '...obtained on 02/010/. ... The mediastinum and pulmonary are normal.'"
+    }
+  ]
+}

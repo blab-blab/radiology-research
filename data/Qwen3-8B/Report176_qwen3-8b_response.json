@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings. The Findings mention 'Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact.' However, the Impression only states 'No acute findings,' which fails to reflect the specific normal findings and does not address the clinical context of a normal study. The Impression should summarize the normal findings rather than just state 'no acute findings.'",
+      "evidence": "Findings: 'Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact.' Impression: 'No acute findings.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the stable right upper lobe scarring with pleural thickening, which is a clinically relevant finding that may require follow-up or correlation with clinical history.",
+      "evidence": "Findings: 'Stable right upper lobe scarring with pleural thickening. No consolidation. No visible pleural effusion or pneumothorax.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for the stable right upper lobe scarring with pleural thickening, which may be a finding that warrants clinical correlation or follow-up.",
+      "evidence": "Impression: 'Stable chest. No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

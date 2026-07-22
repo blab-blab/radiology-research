@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no detailed radiographic description to support the Impression. Findings and Impression cannot be meaningfully separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is missing, the Impression is entirely unsupported by the preceding text.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report notes basilar airspace disease and small pleural effusions, but provides no recommendation for clinical correlation or follow-up imaging to address these abnormal findings.",
+      "evidence": "Small volume effusions and basilar airspace disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor typographical error with an unnecessary hyphen before 'distention'.",
+      "evidence": "mild -distention of this stomach"
+    }
+  ]
+}

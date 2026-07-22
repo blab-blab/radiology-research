@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The first sentence contains a significant grammatical error or typo ('have in the interval') that renders it syntactically incomplete and confusing. It is unclear if this was intended to mean 'are unchanged' or if words are missing.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the specific finding of a 'small calcified granuloma' (which implies a chronic, stable benign lesion) and the impression 'No active disease'. While clinically compatible, the impression does not explicitly acknowledge the stability of this known finding, relying on the reader to infer that 'no active disease' covers the unchanged granuloma. Given the typo in the findings, the link between the two sections is slightly weakened.",
+      "evidence": "Findings: 'No change in the small calcified granuloma...'; Impression: 'No active disease.'"
+    }
+  ]
+}

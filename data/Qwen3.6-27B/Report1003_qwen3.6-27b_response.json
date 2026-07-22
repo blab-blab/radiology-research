@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings section. Specifically, it fails to mention the 'interval development' of the opacity (which implies change/acute process), the presence of vascular calcification, the calcified granuloma, and osteopenia. While routine negatives are condensed appropriately, omitting interval changes and chronic comorbidities like osteopenia or vascular disease reduces clinical utility.",
+      "evidence": "Findings: 'There has been interval development of bandlike opacity... Vascular calcification is noted... Osteopenia is present.' Impression: Only lists hiatal hernia and atelectasis."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings explicitly state 'interval development' regarding the left lung base opacity, indicating a change from prior imaging. The Impression describes it merely as 'left base bandlike opacity' without acknowledging the interval change, which is a key clinical detail for determining acuity.",
+      "evidence": "Findings: 'There has been interval development of bandlike opacity...' vs Impression: '2. left base bandlike opacity.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an 'interval development' of a lung opacity, which is an uncertain finding (atelectasis vs pneumonia). Standard practice requires clinical correlation or follow-up imaging to rule out infection or other pathology. The Impression provides no recommendation for clinical correlation, follow-up, or comparison with prior studies, leaving the clinician without guidance on how to manage this new finding.",
+      "evidence": "Impression: '2. left base bandlike opacity. The appearance suggests atelectasis.' (No recommendation provided despite 'interval development' noted in findings)."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the tortuous aorta, which may be a clinically relevant finding requiring further evaluation or follow-up.",
+      "evidence": "Impression: '1. Upper limits of normal in size heart and mild tortuosity of the aortic. No acute pulmonary process.'"
+    }
+  ]
+}

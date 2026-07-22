@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression introduces a new differential diagnosis ('superimposed structures') that was not mentioned in the Findings. While this is clinically reasonable, it adds verbosity and shifts the focus slightly from the primary concern raised in the findings (infiltrate). Ideally, the impression should summarize the findings' uncertainty rather than expanding the differential list significantly.",
+      "evidence": "Findings: 'may represent early infiltrate.' Impression: 'may be secondary to superimposed structures or early infiltrate.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the differential diagnosis presented. The Findings suggest the opacity 'may represent early infiltrate' (a pathological process). The Impression broadens this to include 'superimposed structures' (an anatomical artifact/normal variant) which was not considered or mentioned in the Findings section. This creates a slight disconnect where the conclusion offers an explanation not supported by the descriptive text.",
+      "evidence": "Findings: 'Small nodular opacity left upper lobe may represent early infiltrate.' Impression: '...may be secondary to superimposed structures or early infiltrate.'"
+    }
+  ]
+}

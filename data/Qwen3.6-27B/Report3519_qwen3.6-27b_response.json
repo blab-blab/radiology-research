@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant limitation regarding the cardiac silhouette. The Findings state the heart is 'not definitively identified and not fully evaluated,' which is a critical technical limitation affecting diagnostic confidence, yet it is absent from the summary.",
+      "evidence": "Findings: 'The cardiac silhouette is not definitively identified...' Impression: [Does not mention cardiac evaluation status]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology. The Findings describe the finding as an 'opacity' (non-specific), while the Impression definitively labels it a 'pleural effusion.' While likely correct, the shift from descriptive to diagnostic without explicit supporting evidence in the text (e.g., meniscus sign) creates a slight disconnect.",
+      "evidence": "Findings: 'Large left lower lobe opacity' vs Impression: 'represents a large layering pleural effusion'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a large pleural effusion and notes that the cardiac silhouette could not be evaluated. A large effusion often requires clinical correlation or further imaging (e.g., ultrasound for drainage, CT to rule out underlying mass/consolidation), especially given the limited view of the heart. No recommendation is provided.",
+      "evidence": "Impression: 'Large left lower lobe opacity represents a large layering pleural effusion.' [No follow-up or clinical correlation suggested]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('represents') to diagnose the effusion, whereas the Findings describe it only as an 'opacity' and note significant limitations in evaluating the mediastinum/heart. Given the technical limitations noted in the findings, a more cautious phrasing or acknowledgment of the limitation in the impression would be more calibrated.",
+      "evidence": "Findings: 'cardiac silhouette is not definitively identified...' Impression: 'represents a large layering pleural effusion'"
+    }
+  ]
+}

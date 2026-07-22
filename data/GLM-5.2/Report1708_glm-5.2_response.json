@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The calcified left infrahilar lymph node is mentioned in the Findings but is not reflected in the Impression.",
+      "evidence": "Findings: \"Calcified lymph are identified in the left infrahilar region.\" Impression: \"1. No acute intrathoracic abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Findings explicitly mention a calcified lymph node, which is an intrathoracic abnormality (albeit a non-acute, benign one). The Impression's statement of \"No acute intrathoracic abnormality\" is technically consistent regarding acuity, but glosses over the documented finding.",
+      "evidence": "Findings: \"Calcified lymph are identified...\" Impression: \"No acute intrathoracic abnormality.\""
+    }
+  ]
+}

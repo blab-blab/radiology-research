@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression directly contradicts the Findings. The Findings explicitly state there is no focal opacity, while the Impression declares there is a right upper lobe focal opacity representing pneumonia.",
+      "evidence": "Findings: 'There is no focal opacity.' vs Impression: 'there is a right upper lobe focal opacity reflecting pneumonia.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section completely omits the primary abnormality that is ultimately reported in the Impression. The Findings and Impression cannot be meaningfully separated because the key finding is entirely missing from the Findings.",
+      "evidence": "Findings: 'There is no focal opacity.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A diagnosis of pneumonia is a significant clinical finding, but the report lacks any recommendation for clinical correlation or follow-up imaging to ensure resolution.",
+      "evidence": "Impression: '...focal opacity reflecting pneumonia.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a missing word or grammatical error in the Findings section, making the first sentence slightly awkward, though it is still understandable as referring to the cardiac silhouette and mediastinal contours.",
+      "evidence": "Findings: 'The cardiac silhouette mediastinal contours are within normal limits.'"
+    }
+  ]
+}

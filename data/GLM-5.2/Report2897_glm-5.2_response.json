@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings and Impression are too brief and lack distinct sections, making them difficult to separate. The Findings sentence is incomplete and fails to document a proper assessment of the bones, pleura, or vasculature typically expected in a complete radiology report.",
+      "evidence": "Findings: The heart and lungs have in the interval. Both lungs are clear and expanded. Heart and mediastinum normal."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The first sentence in the Findings is grammatically incomplete and missing a key verb, making the meaning ambiguous.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency between Findings and Impression. The Findings describe the lungs as 'clear' and the heart as 'normal', while the Impression summarizes this as 'No active disease'. While clinically recoverable, 'active disease' is a slightly different clinical concept than simply 'clear' or 'normal'.",
+      "evidence": "Findings: Both lungs are clear... Impression: No active disease."
+    }
+  ]
+}

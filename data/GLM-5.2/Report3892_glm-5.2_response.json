@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings mentioned in the Findings, including the presence of a central venous catheter, thoracic kyphosis, and moderate degenerative changes of the thoracic spine.",
+      "evidence": "Findings: \"Left-sided subclavian central venous catheter with tip in the right atrium.\" / \"Moderate degenerative changes of the thoracic spine.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains garbled, ungrammatical phrasing that makes interpretation difficult. The Impression also ends with an incomplete phrase.",
+      "evidence": "Findings: \"...evidence of lower thoracic vertebral body the deep opacities.\" / Impression: \"...vertebral body deformity in the lumbar spine since.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the location of the vertebral body deformity between the Findings and Impression. Findings mentions a thoracic deformity (with mention of vertebroplasty), while the Impression localizes it to the lumbar spine.",
+      "evidence": "Findings: \"Interval deformity of the vertebral body the level of the two vertebroplasty.\" vs Impression: \"Interval vertebral body deformity in the lumbar spine since.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a finding of new or interval lung consolidation potentially representing infection, there is no recommendation for clinical correlation or follow-up imaging to ensure resolution.",
+      "evidence": "Impression: \"Moderate left basilar lung consolidation... which may represent infection and/or atelectasis.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'may represent infection and/or atelectasis' is appropriate for bibasilar opacities, but the lack of a recommendation makes the handling of this uncertainty incomplete.",
+      "evidence": "Impression: \"...which may represent infection and/or atelectasis.\""
+    }
+  ]
+}

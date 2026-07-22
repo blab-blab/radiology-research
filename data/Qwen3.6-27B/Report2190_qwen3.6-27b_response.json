@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of the spinal stimulator and its position. While degenerative changes are often incidental, the presence of an implanted device (spinal stimulator) is a significant finding that should be acknowledged in the summary to confirm its status/position for clinical awareness, especially since it was explicitly described in the Findings.",
+      "evidence": "Findings: 'spinal stimulator is in with tip overlying the T9 vertebral body.' Impression: 'Clear lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is extremely narrow, focusing only on the lungs, while the Findings describe multiple other structures (heart, mediastinum, spine, device). While not a direct contradiction, the Impression fails to reflect the scope of the examination described in the Findings, creating a disconnect between what was evaluated and what was summarized.",
+      "evidence": "Findings describe heart, mediastinum, spine, and device. Impression only mentions lungs."
+    }
+  ]
+}

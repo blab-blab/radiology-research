@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains grammatical errors and capitalization issues that reduce professionalism and clarity. Specifically, 'Heart size mediastinal contours' lacks a conjunction or punctuation, and 'deformity' is not capitalized at the start of sentences.",
+      "evidence": "Heart size mediastinal contours are within normal limits. deformity is noted..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'large right-sided pleural effusion' which is an acute, clinically significant finding requiring management (e.g., thoracentesis, clinical correlation for cause). The Impression fails to recommend any next steps or clinical correlation, merely restating the finding. While the vertebral deformity is addressed by comparison, the primary acute pathology lacks actionable guidance.",
+      "evidence": "Impression: Interval development of large right-sided pleural effusion."
+    }
+  ]
+}

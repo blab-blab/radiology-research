@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary clinically relevant finding of 'stable mild background chronic interstitial changes'. While the pneumonia is the acute issue, chronic interstitial changes often require clinical correlation or comparison with prior imaging to rule out progression or underlying fibrotic disease, making their omission a meaningful understatement of the full report content.",
+      "evidence": "Findings: 'Stable mild background chronic interstitial changes.' Impression: '1. Suspected mild patchy right upper lobe pneumonia...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency regarding the certainty of the diagnosis. The Findings describe the opacities as 'concerning for underlying pneumonia' (suggesting high suspicion), while the Impression labels it 'Suspected... pneumonia'. While not a direct contradiction, the shift from descriptive concern to explicit suspicion without acknowledging the stability of other findings creates a slight disconnect in tone.",
+      "evidence": "Findings: 'concerning for underlying pneumonia.' Impression: 'Suspected mild patchy right upper lobe pneumonia'"
+    }
+  ]
+}

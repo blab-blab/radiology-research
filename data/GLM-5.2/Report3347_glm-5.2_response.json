@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically relevant secondary findings mentioned in the Findings, specifically the borderline heart size, the presence of an implantable cardiac device, and the sternotomy.",
+      "evidence": "Findings: \"Heart size is upper limits of normal... Implantable cardiac are visualized... sternotomy noted.\" vs Impression: \"1. No acute pulmonary abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor grammatical error/typo in the Findings section where the word 'device' is missing after 'cardiac'.",
+      "evidence": "\"Implantable cardiac are visualized on the lateral projection\""
+    }
+  ]
+}

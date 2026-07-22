@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, which are not provided. The report is incomplete and lacks a proper structure with Findings and Impression sections.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is awkwardly phrased and lacks clarity, with grammatical errors and unclear phrasing.",
+      "evidence": "Compared to, there is a left subpulmonic pleural effusion which is better appreciated of."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The report lacks a proper Findings section, making it impossible to assess consistency between Findings and Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No actionable recommendation is provided for a potentially significant finding (pleural effusion), which could require further evaluation.",
+      "evidence": "Compared to, there is a left subpulmonic pleural effusion which is better appreciated of."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "There is no indication of uncertainty in the findings, and the report does not use hedging language where appropriate.",
+      "evidence": "Compared to, there is a left subpulmonic pleural effusion which is better appreciated of."
+    }
+  ]
+}

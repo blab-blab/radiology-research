@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a key finding from the Findings section, specifically the 'lateral view interlobar fissural thickening' which is not mentioned in the Impression.",
+      "evidence": "Findings: 'Stable enlargement of the cardiac silhouette, lateral view interlobar fissural thickening. Interstitial opacities greatest in the central lungs and bases.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Abnormal pulmonary opacities most suggestive of pulmonary edema, differential diagnosis includes infectious and inflammatory processes.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for follow-up, which is needed for abnormal findings such as interstitial opacities and possible pulmonary edema.",
+      "evidence": "Impression: 'Abnormal pulmonary opacities most suggestive of pulmonary edema, differential diagnosis includes infectious and inflammatory processes.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'most suggestive of pulmonary edema' may overstate the certainty of the finding, especially since the differential diagnosis includes other conditions.",
+      "evidence": "Impression: 'Abnormal pulmonary opacities most suggestive of pulmonary edema, differential diagnosis includes infectious and inflammatory processes.'"
+    }
+  ]
+}

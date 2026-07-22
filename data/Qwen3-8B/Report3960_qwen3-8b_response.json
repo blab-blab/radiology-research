@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (spondylosis of the midthoracic spine with large anterior osteophyte formations), which is not mentioned in the Impression despite being a significant structural finding.",
+      "evidence": "Findings: 'Spondylosis of the midthoracic spine with large anterior osteophyte formations.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to provide any actionable recommendation for the spondylosis finding, which may require further evaluation or follow-up, especially if it is associated with spinal cord compression or other complications.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

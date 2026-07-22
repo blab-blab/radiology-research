@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of right greater than left bibasilar consolidation, which is a clinically significant positive finding described in the Findings.",
+      "evidence": "Findings: \"There is right greater than left bibasilar consolidation.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the interstitial opacities as \"diffuse\" with a \"perihilar and lower lobe predominance,\" but the Impression drops the word \"diffuse\" and frames it as primarily \"perihilar and lower lobe,\" slightly altering the anatomical distribution.",
+      "evidence": "Findings: \"Diffuse coarse interstitial opacity seen throughout the lungs with perihilar and lower lobe predominance.\" vs Impression: \"coarse perihilar and lower lobe interstitial opacities\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant, overlapping cardiopulmonary findings (consolidation, effusions, diffuse interstitial opacities) and offers a broad differential of infection versus heart failure, but provides no specific recommendation for clinical correlation or follow-up imaging (e.g., chest CT) to help resolve this diagnostic uncertainty.",
+      "evidence": "Impression: \"...may be due to diffuse infection or heart failure. Small pleural effusions.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary but clinically relevant findings. Both the calcified granuloma and the osteopenia with mild degenerative changes are unaddressed in the summary.",
+      "evidence": "Impression: Stable appearance of the chest. No acute findings."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states the chest is 'stable', but the Findings do not mention any prior comparison studies to support this claim.",
+      "evidence": "Impression: Stable appearance of the chest."
+    }
+  ]
+}

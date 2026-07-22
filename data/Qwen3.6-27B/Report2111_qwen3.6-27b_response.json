@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several findings present in the Findings section (aortic calcification and spondylosis). While these are often incidental, 'severe underlying emphysema' is a significant chronic condition that was explicitly mentioned in the Findings but not carried forward into the Impression summary. The Impression focuses solely on the acute process, failing to summarize the full clinical picture presented in the findings.",
+      "evidence": "Findings: 'There is severe underlying emphysema. The aorta is calcified. There is spondylosis.' Impression: '...pneumonia superimposed on severe underlying emphysema.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in diagnostic certainty. The Findings describe the opacity as 'probably within the right lower lobe' (anatomical uncertainty) and 'patchy airspace disease' (descriptive). The Impression labels it definitively as 'a pneumonia'. While clinically reasonable, this shifts from descriptive/uncertain language to a definitive diagnosis without explicit support in the findings text itself.",
+      "evidence": "Findings: 'Patchy airspace disease... probably within the right lower lobe.' Impression: '...a pneumonia...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'Recommend following this process to resolution' is vague. It does not specify the modality (e.g., repeat CXR), the timing (e.g., in 4-6 weeks), or the criteria for resolution. A more specific recommendation would be clinically superior.",
+      "evidence": "Impression: 'Recommend following this process to resolution.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probably' in the Findings regarding location is appropriate hedging. However, the Impression asserts 'a pneumonia' with high certainty. Given that patchy airspace disease can have multiple etiologies (atelectasis, edema, etc.), labeling it definitively as pneumonia in the impression without further qualification might be slightly over-confident relative to the descriptive findings.",
+      "evidence": "Findings: 'probably within the right lower lobe' vs Impression: 'a pneumonia'"
+    }
+  ]
+}

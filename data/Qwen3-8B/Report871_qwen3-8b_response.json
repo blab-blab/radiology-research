@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (pelvic clips), which may be important for clinical correlation or follow-up.",
+      "evidence": "Findings: 'There are numerous clips overlying the pelvis and lower abdomen.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is unnecessarily verbose with itemized subheadings, which detracts from conciseness and clarity.",
+      "evidence": "Impression: '1. Chest. No acute cardiopulmonary findings. 2. Pelvis. No acute osseous findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for findings that may require clinical correlation, such as the presence of pelvic clips.",
+      "evidence": "Findings: 'There are numerous clips overlying the pelvis and lower abdomen.'"
+    }
+  ]
+}

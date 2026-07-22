@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the 'anterior segment opacity' mentioned in the Findings, which is a clinically relevant detail that could suggest an alternative diagnosis or require further evaluation.",
+      "evidence": "Findings: 'Also, anterior segment opacity is present.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, which is needed for a developing consolidation that may indicate an infectious or inflammatory process.",
+      "evidence": "Impression: 'Developing left upper lobe consolidation and focal atelectasis, consistent with pneumonitis.'"
+    }
+  ]
+}

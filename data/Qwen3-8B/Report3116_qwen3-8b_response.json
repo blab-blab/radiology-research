@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of an enlarged cardiac silhouette, which is a clinically relevant finding that may be associated with the bibasilar airspace opacities or pleural effusion.",
+      "evidence": "Findings: 'The cardiac silhouette is enlarged.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for a significant finding (bibasilar airspace disease with pleural effusion), which is required for actionable language.",
+      "evidence": "Impression: 'Bibasilar airspace disease left greater than right with small effusions.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (calcified granulomas) present in the Findings section.",
+      "evidence": "Findings: 'Calcified granulomas seen in the posterior right lower lobe.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (scarring/atelectasis) is present without any recommendation for further evaluation or follow-up.",
+      "evidence": "Impression: 'Minimal small area scarring of the left base.'"
+    }
+  ]
+}

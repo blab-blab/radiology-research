@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of an elevated right hemidiaphragm, which is a clinically relevant detail that could help differentiate the cause of the right middle lobe airspace disease (e.g., subpulmonic effusion vs. atelectasis).",
+      "evidence": "Findings: Elevated right hemidiaphragm. Impression: Right middle lobe airspace disease may reflect atelectasis or pneumonia."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An uncertain finding (atelectasis vs. pneumonia) lacks any recommendation for clinical correlation or follow-up imaging to resolve the etiology.",
+      "evidence": "Right middle lobe airspace disease, may reflect atelectasis or pneumonia."
+    }
+  ]
+}

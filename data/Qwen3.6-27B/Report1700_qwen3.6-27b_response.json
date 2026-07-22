@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary descriptive body text to support the conclusion.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic conclusions (normal heart/lungs, potential lipoma) that are completely unsupported by the empty Findings section. There is no logical link between the evidence provided and the conclusion drawn.",
+      "evidence": "Findings: nan ... Impression: Heart size is normal..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an uncertain finding ('may represent... lipoma') but provides no recommendation for clinical correlation, comparison with prior imaging, or further evaluation to confirm the nature of the density.",
+      "evidence": "Soft tissue density overlying the left lateral upper chest may represent the patient's lipoma."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "While 'may represent' is an appropriate hedge for uncertainty, the lack of context in the Findings makes it impossible to judge if this level of certainty is calibrated correctly against the actual image evidence. However, given the missing findings, the uncertainty is structural rather than linguistic.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing due to the 'nan' placeholder. The 'minimal platelike atelectasis left base' is a clinically significant finding that should be reflected in the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the identified atelectasis, which could be a clinically relevant finding requiring further evaluation or follow-up.",
+      "evidence": "Impression: Heart size is normal. Lungs are clear. Minimal platelike atelectasis left base."
+    }
+  ]
+}

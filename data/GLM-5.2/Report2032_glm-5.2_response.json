@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is overly brief and omits the routine negative findings (no consolidation, effusion, pneumothorax) and the normal cardiomediastinal silhouette. While it is acceptable to condense these into a general statement, simply stating 'Clear lungs' is slightly less precise than ideal for a complete radiology report impression.",
+      "evidence": "Impression: Clear lungs."
+    }
+  ]
+}

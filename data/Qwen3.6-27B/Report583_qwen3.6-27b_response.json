@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains grammatical errors and typos that detract from professional clarity. Specifically, 'No of pleural effusions' is missing the word 'evidence' or should be phrased as 'No pleural effusions'. Similarly, 'No of active cardiopulmonary disease' is ungrammatical.",
+      "evidence": "No of pleural effusions. No of active cardiopulmonary disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Right-sided perihilar calcified lymph and infracarinal calcified lymph' is slightly awkward; standard radiology phrasing would typically use 'calcified lymph nodes'. While understandable, it is non-standard.",
+      "evidence": "Right-sided perihilar calcified lymph and infracarinal calcified lymph."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a tortuous aorta, which is a clinically significant observation that should be carried forward into the Impression.",
+      "evidence": "Findings: \"Tortuous aorta.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of moderate degenerative disc disease in the midthoracic spine.",
+      "evidence": "Findings: \"Moderate degenerative disc disease in the midthoracic spine.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression does not strictly contradict the Findings, stating 'No acute cardiopulmonary findings' without mentioning the tortuous aorta or degenerative changes makes the summary less robust than it should be.",
+      "evidence": "Impression: \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

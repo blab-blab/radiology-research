@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding mentioned in the Findings. While routine negatives are correctly subsumed, the tortuous aorta is an abnormal finding that should be reflected in the summary.",
+      "evidence": "Findings: \"Tortuous aorta.\" | Impression: \"No acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error/omission in the Findings section that leaves a sentence incomplete and vague.",
+      "evidence": "The are intact."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute cardiopulmonary abnormalities, which implicitly covers the lungs and heart, but it fails to acknowledge the abnormal aortic finding, making the summary not fully aligned with the Findings.",
+      "evidence": "Findings: \"Tortuous aorta.\" vs Impression: \"No acute cardiopulmonary abnormalities.\""
+    }
+  ]
+}

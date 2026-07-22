@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (surgical clips in the epigastrium) that may have clinical significance, particularly in the context of prior surgery or potential complications.",
+      "evidence": "Findings: 'Surgical clips are in the epigastrium of the abdomen.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for the surgical clips, which may require clinical correlation, especially if the patient has a history of abdominal surgery or if there is concern for clip migration or complications.",
+      "evidence": "Impression: 'No active disease.'"
+    }
+  ]
+}

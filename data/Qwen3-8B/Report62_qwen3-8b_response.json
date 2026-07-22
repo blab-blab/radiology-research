@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the presence of a calcified mediastinal lymph node, which may be significant in the context of a post-surgical patient.",
+      "evidence": "Findings: 'Calcified mediastinal lymph.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for a post-surgical patient with a history of sternotomy and CABG, despite the presence of potentially relevant findings such as calcified mediastinal lymph nodes and degenerative changes of the spine.",
+      "evidence": "Impression: 'No acute abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of diffuse interstitial opacities and nodular densities consistent with chronic granulomatous disease, which are clinically significant and should be reflected in the summary.",
+      "evidence": "Findings: 'Diffuse interstitial opacities. Nodular densities consistent with chronic granulomatous disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Negative for acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by omitting important findings and misrepresenting the clinical status as 'negative for acute cardiopulmonary disease' when there are clear chronic findings.",
+      "evidence": "Findings: 'Diffuse interstitial opacities. Nodular densities consistent with chronic granulomatous disease.' vs. Impression: 'Negative for acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the chronic granulomatous disease findings, which may require further evaluation or follow-up.",
+      "evidence": "Impression: 'Negative for acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'negative for acute cardiopulmonary disease' is overly certain given the presence of chronic findings, which may require further clarification or follow-up.",
+      "evidence": "Impression: 'Negative for acute cardiopulmonary disease.'"
+    }
+  ]
+}

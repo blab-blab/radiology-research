@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of persistent left basilar airspace opacity with left costophrenic blunting, which is a clinically relevant detail that should be addressed.",
+      "evidence": "Findings: 'There is persistent left basilar airspace opacity with left costophrenic blunting which is not evident on the lateral exam.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of the removed PICC line, which may be relevant for clinical correlation, especially if there is concern for complications or if the line was in place for a specific purpose.",
+      "evidence": "Findings: 'There has been removal of the right-sided PICC line.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'probable pulmonary artery hypertension' is slightly vague and could be more precise, though it is not incorrect.",
+      "evidence": "Impression: 'Moderate-to-severe cardiomegaly with probable pulmonary artery hypertension.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks a specific recommendation for the persistent left basilar opacity, which may require further imaging or clinical correlation.",
+      "evidence": "Impression: 'Persistent left basilar opacity without significant effusion.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probable' for pulmonary artery hypertension is slightly over-hedged, as the finding of central pulmonary artery prominence may be more suggestive than uncertain.",
+      "evidence": "Impression: 'Moderate-to-severe cardiomegaly with probable pulmonary artery hypertension.'"
+    }
+  ]
+}

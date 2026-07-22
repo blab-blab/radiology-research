@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and incomplete sentences that render it ambiguous and unprofessional. The Impression ends abruptly with a truncated word ('x-') and an incomplete thought regarding free air.",
+      "evidence": "Limited exam secondary to artifact within the upper abdomen (this does not represent free intra-abdominal ). Recommend repeat chest x-."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for next steps is incomplete and therefore not actionable. The reader cannot determine if a repeat X-ray, CT, or other modality is intended due to the truncated text.",
+      "evidence": "Recommend repeat chest x-."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'No focal areas of consolidation' and 'Heart size within normal limits,' implying a readable exam for those structures, while the Impression labels it a 'Limited exam.' While artifact can limit specific views, the phrasing creates a slight disconnect between the confident negative findings in the body and the global limitation stated in the impression, exacerbated by the unclear scope of the limitation.",
+      "evidence": "Findings: No focal areas of consolidation... Impression: Limited exam secondary to artifact"
+    }
+  ]
+}

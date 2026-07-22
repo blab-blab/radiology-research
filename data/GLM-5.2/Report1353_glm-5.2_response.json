@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of the retracted PICC line, which requires notification and intervention.",
+      "evidence": "A right upper extremity PICC is seen with the tip in the right brachiocephalic vein, representing an interval retraction of approximately 6 cm."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'diffuse' airspace disease, while the Impression labels it as 'multifocal'. While both indicate widespread disease, this is a slight wording inconsistency.",
+      "evidence": "Findings: \"diffuse right-sided airspace disease\" vs Impression: \"Multifocal right-sided pneumonia\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for clinical correlation or notification regarding the retracted PICC line, which is an actionable finding.",
+      "evidence": "A right upper extremity PICC is seen with the tip in the right brachiocephalic vein, representing an interval retraction of approximately 6 cm."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of hyperinflation, which is explicitly mentioned in the Findings section but not reflected in the Impression.",
+      "evidence": "Findings: 'Lungs are clear, hyperinflated.' Impression: 'Heart size normal. Mediastinal silhouette and vascularity are within normal limits. Lungs are clear, hyperinflated. There is no pleural effusion or pneumothorax.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any clinical recommendation or follow-up for the hyperinflation finding, which may be clinically significant depending on context (e.g., COPD, asthma, or other obstructive lung disease).",
+      "evidence": "Impression: 'Heart size normal. Mediastinal silhouette and vascularity are within normal limits. Lungs are clear, hyperinflated. There is no pleural effusion or pneumothorax.'"
+    }
+  ]
+}

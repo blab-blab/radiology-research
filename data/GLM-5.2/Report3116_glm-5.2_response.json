@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of an enlarged cardiac silhouette, which is a clinically significant finding noted in the Findings.",
+      "evidence": "Findings: \"The cardiac silhouette is enlarged.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states bilateral effusions (\"effusions\"), but the Findings specifically mention only a unilateral right pleural effusion.",
+      "evidence": "Findings: \"small right pleural effusion\" vs Impression: \"small effusions\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an enlarged cardiac silhouette and bibasilar airspace opacities with an effusion, but provides no recommendation for clinical correlation or follow-up imaging to characterize these acute/cardiogenic findings.",
+      "evidence": "Impression: \"Bibasilar airspace disease left greater than right with small effusions.\""
+    }
+  ]
+}

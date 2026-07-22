@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the finding of a 'density foreign body' in the soft tissues. This is a clinically significant abnormality that requires attention, yet it is not mentioned in the summary.",
+      "evidence": "Findings: 'density foreign body present in the soft tissues overlying the left lateral chest wall.' Impression: 'Minimal atelectasis left base, no acute abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'no acute abnormality,' which directly contradicts the Findings section that identifies a foreign body. A foreign body is an abnormality; stating there is none in the impression creates a logical contradiction.",
+      "evidence": "Findings: 'density foreign body present...' vs Impression: 'no acute abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or next steps for the identified foreign body. Given that it is an uncharacterized density in soft tissue, clinical correlation or further imaging (e.g., ultrasound or CT) would be appropriate to determine its nature and significance.",
+      "evidence": "Findings: 'density foreign body present...' Impression: [No mention of foreign body or recommendation]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'no acute abnormality' implies a high degree of certainty that the study is essentially normal aside from minor atelectasis. This under-hedges the presence of an uncharacterized foreign body, potentially leading the clinician to overlook a significant finding.",
+      "evidence": "Impression: 'no acute abnormality.'"
+    }
+  ]
+}

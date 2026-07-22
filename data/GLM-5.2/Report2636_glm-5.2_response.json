@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two clinically relevant secondary findings mentioned in the Findings: the presence of sternotomy wires and the minimal degenerative changes of the thoracic spine.",
+      "evidence": "Findings: \"sternotomy remain in... Minimal degenerative changes of the thoracic spine.\" vs Impression: \"1. No acute intrathoracic abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error in the Findings makes the phrasing slightly non-standard.",
+      "evidence": "\"sternotomy remain in\""
+    }
+  ]
+}

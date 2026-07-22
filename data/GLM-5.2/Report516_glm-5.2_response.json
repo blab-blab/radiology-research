@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding. Calcified hilar granulomas are an abnormal finding that should be reflected in the summary, even if they are benign and chronic.",
+      "evidence": "Findings: \"Calcified right hilar granulomas.\" | Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no abnormality, which slightly contradicts the Findings section that explicitly identifies an abnormal (though non-acute) finding.",
+      "evidence": "Findings: \"Calcified right hilar granulomas.\" | Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

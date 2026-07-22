@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The stable scarring in the right upper lobe is mentioned in the Findings but is not reflected in the Impression.",
+      "evidence": "Findings: \"There is stable scarring in the right upper lobe.\" Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression does not strictly contradict the Findings, stating 'No acute cardiopulmonary findings' without mentioning the scarring makes the summary slightly incomplete rather than perfectly aligned.",
+      "evidence": "Findings: \"There is stable scarring...\" vs Impression: \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

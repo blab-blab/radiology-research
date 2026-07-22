@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "A moderate-to-large pleural effusion with adjacent questionable infiltrate is a significant finding that typically warrants a specific recommendation (e.g., clinical correlation, thoracentesis, or decubitus view/ultrasound to differentiate free-flowing vs. loculated fluid). The report lacks any follow-up or management language.",
+      "evidence": "Moderate-to-large left pleural effusion, with adjacent airspace disease or atelectasis."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant positive finding (old granulomatous disease) and a secondary incidental finding (mild thoracic spine degenerative changes) that were specifically detailed in the Findings.",
+      "evidence": "Findings: \"Right lung calcified densities are unchanged from prior and indicate old granulomatous disease.\" and \"Lateral view reveals mild degenerative changes of the thoracic spine.\" vs Impression: \"No acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's blanket statement of 'No acute cardiopulmonary abnormalities' does not explicitly acknowledge the presence of the chronic pulmonary findings described in the Findings, making the alignment slightly imprecise.",
+      "evidence": "Findings mention \"Right lung calcified densities... indicate old granulomatous disease\" but the Impression simply states \"No acute cardiopulmonary abnormalities.\""
+    }
+  ]
+}

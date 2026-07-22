@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The Findings section is blank, but the Impression refers to 'calcified granulomas' and 'left basilar scarring as before' without any supporting evidence in the Findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for findings that may require clinical correlation, despite the presence of 'scarring as before' and 'stable chest' which could imply a need for monitoring or further evaluation.",
+      "evidence": "Impression: ... No acute cardiopulmonary abnormality identified. Stable chest."
+    }
+  ]
+}

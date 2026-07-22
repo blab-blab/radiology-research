@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the detailed description. The report lacks the necessary structural component (Findings) to support the summary.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is written as a single run-on sentence with comma splices, mixing distinct findings (opacity, effusion, heart size, calcifications) without clear separation or standard radiological phrasing structure.",
+      "evidence": "Small focal opacity in the left upper lobe, differential diagnosis includes subsegmental atelectasis, small infiltrate, scarring, followup recommended. No definite pleural effusion seen."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'followup recommended' is vague and non-specific. It does not specify the modality (e.g., CT vs CXR), timing, or clinical context for the follow-up of an indeterminate opacity.",
+      "evidence": "followup recommended"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language 'differential diagnosis includes...' is appropriate for uncertainty, but the lack of specific qualifiers (e.g., 'likely', 'cannot exclude') regarding the nature of the opacity makes the level of concern ambiguous.",
+      "evidence": "differential diagnosis includes subsegmental atelectasis, small infiltrate, scarring"
+    }
+  ]
+}

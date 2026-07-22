@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (biapical fibronodular thickening/scarring) that was explicitly noted in the Findings.",
+      "evidence": "Findings: \"Biapical fibronodular thickening/scarring.\" vs Impression: \"Negative for acute abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states the exam is negative for acute abnormality, which is slightly inconsistent with the Findings noting fibronodular thickening/scarring (though this is chronic rather than acute, the blanket 'negative' statement without mentioning the scarring is a minor inconsistency in phrasing).",
+      "evidence": "Findings: \"Biapical fibronodular thickening/scarring.\" vs Impression: \"Negative for acute abnormality.\""
+    }
+  ]
+}

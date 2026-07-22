@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings documented in the Findings, specifically the paratracheal granulomatous calcifications and the right upper lobe scarring.",
+      "evidence": "Impression: No lobar pneumonia is present."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'No active pneumonia', but the Impression concludes 'No lobar pneumonia is present'. While clinically similar, the shift in specific descriptor (active vs. lobar) is a minor inconsistency.",
+      "evidence": "Findings: No active pneumonia. / Impression: No lobar pneumonia is present."
+    }
+  ]
+}

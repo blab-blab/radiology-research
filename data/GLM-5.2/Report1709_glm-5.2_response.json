@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of minimal opacity at the lung bases, instead summarizing the exam as completely negative.",
+      "evidence": "Findings: \"There is minimal opacity in the lung bases.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically true that 'minimal opacity' may not be 'acute', the overall negative impression fails to reflect the one positive finding described in the Findings, creating a slight disconnect between the detailed observation and the final summary.",
+      "evidence": "Findings: \"There is minimal opacity in the lung bases.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

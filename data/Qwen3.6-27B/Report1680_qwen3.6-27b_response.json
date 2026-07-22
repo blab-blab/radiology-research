@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the report lacks the detailed description of anatomy and pathology required to support the Impression. The Impression cannot be evaluated for completeness against missing source data.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression lists specific findings (normal heart, clear lungs, calcified lymph node) that are not present in the Findings section. There is a complete disconnect between the two sections.",
+      "evidence": "Findings: nan ... Impression: heart size is normal and lungs are clear. Calcified left hilar lymph."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Calcified left hilar lymph' is grammatically incomplete and non-standard radiological phrasing. It should be 'Calcified left hilar lymph node' or 'lymphadenopathy'.",
+      "evidence": "Calcified left hilar lymph."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings raised in the Findings section, specifically the cardiomegaly, the tortuous calcified aorta, and the changes of prior right mastectomy. Subsuming these under 'Stable appearance of the chest' buries relevant details that could be important for future comparisons or clinical correlation.",
+      "evidence": "Findings: 'Cardiomegaly is unchanged. Stable superior mediastinal contour with tortuous calcified aorta... Changes of prior right mastectomy.' vs Impression: 'Stable appearance of the chest. No acute cardiopulmonary findings.'"
+    }
+  ]
+}

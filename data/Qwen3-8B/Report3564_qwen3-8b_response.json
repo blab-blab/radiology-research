@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of surgical clips in the superior mediastinum, which may be clinically relevant, especially if the patient has a history of prior surgery.",
+      "evidence": "Findings: 'Surgical clips again seen overlying the superior mediastinum.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'compatible hiatal hernia' is somewhat vague and could be more precise, potentially leading to misinterpretation.",
+      "evidence": "Findings: 'an retrocardiac density compatible hiatal hernia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation for the retrocardiac density, which may represent a clinically relevant finding.",
+      "evidence": "Impression: 'Retrocardiac density compatible with hiatal hernia.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'top normal in size' is imprecise and should be replaced with a standard radiology term such as 'normal cardiac size' for clarity.",
+      "evidence": "Findings: 'The heart is top normal in size.'"
+    }
+  ]
+}

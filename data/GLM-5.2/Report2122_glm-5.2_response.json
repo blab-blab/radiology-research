@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant detail. The presence of a cardiac device (PPM/ICD) with leads is described in the Findings but not reflected in the Impression. Including this in the summary (e.g., 'No acute cardiopulmonary findings. Cardiac device present.') is standard practice as it confirms review of the device and establishes a baseline.",
+      "evidence": "Findings: \"The cardiac generator overlies left upper thorax with tips overlying the right atrium and ventricles.\" | Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Findings describe the cardiomediastinal contours as 'grossly unremarkable', which implies a minor, likely insignificant abnormality or slight limitation in evaluation, whereas the Impression states there are 'No acute cardiopulmonary findings' without explicitly acknowledging the 'grossly' qualifier. The clinical takeaway remains the same, but the phrasing is slightly less precise.",
+      "evidence": "Findings: \"The cardiomediastinal contours are grossly unremarkable.\" | Impression: \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

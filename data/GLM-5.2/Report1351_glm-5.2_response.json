@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no detailed documentation of the radiographic observations. While the Impression itself is well-written, a report cannot be structurally complete or valid without its corresponding Findings.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

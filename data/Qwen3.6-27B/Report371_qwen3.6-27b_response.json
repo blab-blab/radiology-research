@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'arthritic changes' in the spine. While often incidental, it is a distinct positive finding mentioned in the Findings that is not captured in the summary, which only addresses pulmonary/cardiac issues.",
+      "evidence": "Findings: 'Arthritic changes the spine are seen.' Impression: 'COPD and old granulomatous disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and incoherent phrasing that make it difficult to read. Specifically, the sentence regarding mediastinal calcification is syntactically broken ('Calcification is seen over the anterior mediastinum a calcified lymph node at is not identified...'), creating ambiguity about whether a lymph node was seen or not.",
+      "evidence": "'Calcification is seen over the anterior mediastinum a calcified lymph node at is not identified on the PA projection.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology. The Findings describe 'hyperinflation' (a descriptive sign), while the Impression diagnoses 'COPD' (a clinical condition). While hyperinflation supports COPD, equating them directly without noting other criteria is a slight leap, though clinically acceptable as a summary.",
+      "evidence": "Findings: 'There is hyperinflation.' Impression: 'COPD...'"
+    }
+  ]
+}

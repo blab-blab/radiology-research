@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits clinically significant findings present in the Findings section, specifically 'Evidence of chronic granulomatous disease' and 'minimal degenerative changes'. It only addresses the negative lung findings.",
+      "evidence": "Findings: 'Evidence of chronic granulomatous disease.' Impression: '1. Clear lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by stating only that lungs are clear, while ignoring the positive finding of chronic granulomatous disease mentioned in the Findings. This creates a disconnect where the summary does not reflect the full diagnostic content.",
+      "evidence": "Findings: 'Evidence of chronic granulomatous disease.' Impression: '1. Clear lungs.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a specific pathological finding ('chronic granulomatous disease') but provides no recommendation for clinical correlation, comparison with prior studies, or further evaluation, which is standard for such findings.",
+      "evidence": "Findings: 'Evidence of chronic granulomatous disease.' Impression: [No mention of this finding or next steps]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error and fragmented sentence structure ('...pneumothorax. are grossly unremarkable.') which reduces clarity.",
+      "evidence": "Findings: 'No focal air space opacities, pleural effusion, or pneumothorax. are grossly unremarkable.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression focuses solely on the abnormality but fails to explicitly summarize the negative findings (normal heart size, no effusion/pneumothorax). While not strictly required if 'acute disease' is ruled out, the phrasing 'may represent infiltrate' leaves the overall clinical status ambiguous regarding other potential pathologies. A score of 3 is given because the main finding is captured, but the summary is less precise than ideal in ruling out other acute issues.",
+      "evidence": "Impression: Streaky air space disease may represent infiltrate."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a finding ('streaky airspace disease') that is indeterminate ('may represent infiltrate'). For an uncertain or potentially pathological finding, standard practice requires a recommendation for clinical correlation or follow-up imaging to resolve the uncertainty. The absence of any next-step guidance (e.g., 'clinical correlation recommended' or 'follow-up CXR in X weeks') is a deficiency.",
+      "evidence": "Impression: Streaky air space disease may represent infiltrate."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' is appropriate for uncertainty, but the phrasing is slightly weak. 'Streaky airspace disease' is a descriptive term; stating it 'may represent infiltrate' is somewhat tautological (airspace disease often implies infiltrate/consolidation). A more calibrated hedge might specify the differential (e.g., 'likely atelectasis vs early pneumonia') or simply state the finding with a recommendation for correlation. However, it is not false certainty, so it receives a 3.",
+      "evidence": "Streaky air space disease may represent infiltrate."
+    }
+  ]
+}

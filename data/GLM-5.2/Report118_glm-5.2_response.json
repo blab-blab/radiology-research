@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up to ensure resolution is non-specific regarding the modality and timeframe. While chest radiograph follow-up is standard for pneumonia, specifying an approximate interval (e.g., 6-8 weeks) would be more actionable.",
+      "evidence": "Recommend follow up to ensure resolution."
+    }
+  ]
+}

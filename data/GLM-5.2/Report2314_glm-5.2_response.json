@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains fragmented, grammatically incorrect sentences that obscure the meaning. 'The lungs are.' is an incomplete sentence, and 'opacities are present in the right costophrenic' is missing the noun (e.g., angle or sulcus).",
+      "evidence": "The lungs are. opacities are present in the right costophrenic."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a new diagnosis (COPD) that is not mentioned or supported by the Findings. Additionally, the Findings describe 'opacities' (plural) while the Impression describes a singular 'focal atelectasis', creating a mismatch.",
+      "evidence": "Findings: 'opacities are present...' vs Impression: 'Findings of COPD with right costophrenic focal atelectasis.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of normal heart size and fails to clearly resolve the presence of infiltrates, though the main abnormal finding (opacities) is carried forward.",
+      "evidence": "Heart size normal. / No focal infiltrates."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of unexplained opacities in the costophrenic angle warrants a recommendation for clinical correlation or follow-up imaging (such as a lateral view or CT) to exclude a pleural effusion, but none is provided.",
+      "evidence": "opacities are present in the right costophrenic."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses false certainty by definitively diagnosing the opacities as 'focal atelectasis' and diagnosing 'COPD' without supportive findings or appropriate hedging (e.g., 'may represent', 'cannot exclude').",
+      "evidence": "Findings of COPD with right costophrenic focal atelectasis."
+    }
+  ]
+}

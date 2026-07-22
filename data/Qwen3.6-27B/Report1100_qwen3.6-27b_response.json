@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error in the Findings section ('Pulmonary are engorged') which is non-standard phrasing. It should likely read 'Pulmonary vasculature' or 'Pulmonary vessels'. While the meaning is clear to a radiologist, it is slightly unprofessional and imprecise.",
+      "evidence": "\"Pulmonary are engorged.\""
+    }
+  ]
+}

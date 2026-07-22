@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding. 'Stable borderline cardiomegaly' is an abnormal finding that should be reflected in the summary, rather than being entirely subsumed under a general statement of 'No acute cardiopulmonary findings'.",
+      "evidence": "Findings: 'Stable borderline cardiomegaly' vs Impression: 'No acute cardiopulmonary findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency between Findings and Impression. The Findings explicitly note an abnormality (borderline cardiomegaly), but the Impression states 'No acute cardiopulmonary findings', which could be misread as implying the heart size is completely normal rather than borderline enlarged.",
+      "evidence": "Findings: 'Stable borderline cardiomegaly' vs Impression: 'No acute cardiopulmonary findings'"
+    }
+  ]
+}

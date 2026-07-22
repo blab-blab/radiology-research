@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of thoracic spondylosis, which is mentioned in the Findings section.",
+      "evidence": "Findings: 'Thoracic spondylosis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and vague, with a trailing period and incomplete sentence.",
+      "evidence": "Impression: 'Lungs appear relatively clear on today's exam. No significant interval change since the prior study and.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'No significant interval change since the prior study and' which is an incomplete and inconsistent statement.",
+      "evidence": "Impression: 'No significant interval change since the prior study and.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the thoracic spondylosis, which is a clinically relevant finding.",
+      "evidence": "Findings: 'Thoracic spondylosis.' Impression: 'Lungs appear relatively clear on today's exam. No significant interval change since the prior study and.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'relatively clear' is vague and not standard radiology phrasing, which could lead to misinterpretation.",
+      "evidence": "Impression: 'Lungs appear relatively clear on today's exam.'"
+    }
+  ]
+}

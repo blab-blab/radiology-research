@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section. Specifically, it fails to mention the 'upper limits of normal' heart size (potential cardiomegaly), the tortuous aorta, and the elevation of the left hemidiaphragm. While routine negatives are condensed appropriately, these positive structural findings are distinct from acute pulmonary disease and should be reflected in the summary for clinical awareness.",
+      "evidence": "Findings: 'Heart size is upper limits of normal. Aorta is tortuous. There is elevation of the left hemidiaphragm.' Impression: '1. Posterior basilar opacity representing subsegmental atelectasis. The lungs are otherwise clear.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in how the findings are summarized. The Findings describe specific structural abnormalities (heart size, aorta, diaphragm), but the Impression concludes with 'The lungs are otherwise clear.' This phrasing implies that the only relevant information pertains to lung parenchyma, effectively ignoring the non-pulmonary structural notes in the Findings without explicitly stating they are unremarkable or incidental. It creates a slight disconnect between the detailed observations and the broad summary.",
+      "evidence": "Findings: 'Heart size is upper limits of normal... Aorta is tortuous...' vs Impression: 'The lungs are otherwise clear.'"
+    }
+  ]
+}

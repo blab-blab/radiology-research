@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, non-acute but clinically relevant findings mentioned in the Findings. While 'No acute cardiopulmonary abnormalities' correctly subsumes the negative findings, it fails to address the stable calcified granuloma and the remote left clavicle fracture.",
+      "evidence": "Stable left lower lobe calcified granuloma. Remote left clavicle fracture."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically true that the granuloma and clavicle fracture are not acute cardiopulmonary abnormalities, the Impression's blanket statement does not explicitly acknowledge the incidental skeletal finding, creating a slight disconnect between the body of the report and the conclusion.",
+      "evidence": "Impression: No acute cardiopulmonary abnormalities."
+    }
+  ]
+}

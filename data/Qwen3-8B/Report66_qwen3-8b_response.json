@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the normal lumbosacral spine, disc spaces, and alignment, which are mentioned in the Findings but not reflected in the Impression.",
+      "evidence": "Findings: 'Lumbosacral spine., disc spaces, and alignment are normal. Sacrum and sacroiliac joints are normal.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report uses unnecessary punctuation and formatting (e.g., a period after 'Lumbosacral spine.') which could be confusing and is not standard in radiology reports.",
+      "evidence": "Findings: 'Lumbosacral spine., disc spaces, and alignment are normal.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for normal findings, which is appropriate, but the structure of the report is not optimized for clinical utility.",
+      "evidence": "Impression: '1. Chest. No active disease. 2. Lumbar spine negative.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically significant findings raised in the body of the report. The Impression contains diagnostic conclusions without a corresponding descriptive basis.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression presents specific diagnostic conclusions (e.g., 'No evidence of acute airspace disease') that are not supported by any text in the Findings section, creating a disconnect between observation and conclusion.",
+      "evidence": "Findings: nan ... Impression: No evidence of acute airspace disease"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report states the exam is 'technically limited' but provides no recommendation for further imaging or clinical correlation to address this limitation, which is a critical next step when diagnostic confidence is compromised.",
+      "evidence": "Exam is technically limited by patient's body habitus."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report asserts definitive negatives ('No evidence of...') despite explicitly stating the exam was 'technically limited.' This represents false certainty, as a limited study cannot definitively exclude pathology.",
+      "evidence": "Exam is technically limited... No evidence of acute airspace disease"
+    }
+  ]
+}

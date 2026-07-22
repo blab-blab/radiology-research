@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, 'symmetric apical scarring' and 'calcified granulomas' are noted in the findings but not mentioned in the impression. While these may be chronic/stable, their omission prevents the clinician from knowing if they were evaluated or if comparison with prior studies was performed to confirm stability. The impression focuses solely on emphysema.",
+      "evidence": "Findings: 'Calcified granulomas noted. symmetric apical scarring.' Impression: 'Radiographic findings suggestive of emphysema.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'the chest is somewhat shaped' is non-standard and vague radiological terminology. It is unclear what specific anatomical or pathological feature this describes (e.g., barrel chest, deformity, etc.), which reduces clarity.",
+      "evidence": "Findings: '...and the chest is somewhat shaped.'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression condenses two distinct findings (apical irregular opacity and a separate 6mm nodule) into a general statement of 'Left upper lobe opacities'. While the main concern is captured, it fails to explicitly distinguish the specific 6mm nodule mentioned in the Findings, which has different clinical implications than an ill-defined apical opacity. This slight lack of precision prevents a score of 4.",
+      "evidence": "Findings: 'irregular opacity projecting over the left apex... more inferior left upper lobe opacity measuring approximately 6 mm'; Impression: 'Left upper lobe opacities'"
+    }
+  ]
+}

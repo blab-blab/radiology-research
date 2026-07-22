@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the calcified granuloma) and fails to address the calcifications in the aortic, which may be significant depending on the clinical context.",
+      "evidence": "Findings: 'There are calcifications in the aortic. There is a calcified granuloma at the left lower lung.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a calcified granuloma, which may require evaluation for tuberculosis or other chronic infections, especially in certain patient populations.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

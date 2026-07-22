@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of an accessed right chest wall venous device (likely a port or catheter), which is clinically relevant for patient management and safety, although it may be considered incidental depending on context. More critically, the Findings section contains severe grammatical errors that make the description of the effusion size change ambiguous ('Severe slightly smaller than is compared to'), preventing a clear determination of whether 'severe' refers to the effusion or another condition, and thus the Impression cannot fully resolve this ambiguity.",
+      "evidence": "Findings: 'Severe slightly smaller than is compared to.' ... Impression does not mention the venous device."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains incoherent, fragmented sentences that are difficult to interpret. The phrase 'Severe slightly smaller than is compared to' is grammatically broken and lacks a subject (it is unclear what is 'severe' and what is 'smaller'). This significantly hinders clinical interpretation.",
+      "evidence": "'Severe slightly smaller than is compared to.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the right effusion is 'moderate sized' and then use a broken phrase 'Severe slightly smaller...'. The Impression clarifies it is 'smaller than the prior study'. While the Impression resolves the ambiguity of change, the Findings themselves are internally contradictory or nonsensical regarding the severity/size descriptor ('Severe' vs 'Moderate').",
+      "evidence": "Findings: 'moderate sized right pleural effusion. Severe slightly smaller...'"
+    }
+  ]
+}

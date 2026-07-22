@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary clinically relevant detail regarding the potential for a hidden small pulmonary nodule in the apices due to bony overlap.",
+      "evidence": "Findings: \"Bony overlap in the lung apices could obscure a small pulmonary nodule.\" Impression: \"No acute cardio pulmonary disease\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor typographical errors and missing words in the Findings and Impression.",
+      "evidence": "Findings: \"The heart and pulmonary are normal.\" Impression: \"No acute cardio pulmonary disease\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An equivocal finding (possible hidden nodule) lacks any follow-up or clinical correlation language, which is warranted given the stated uncertainty.",
+      "evidence": "Findings: \"Bony overlap in the lung apices could obscure a small pulmonary nodule.\""
+    }
+  ]
+}

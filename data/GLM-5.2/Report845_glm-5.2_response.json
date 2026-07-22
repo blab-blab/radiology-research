@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of minimal subsegmental atelectasis mentioned in the Findings.",
+      "evidence": "Findings: 'Minimal subsegmental atelectasis posteriorly.' vs Impression: 'No focal lung opacity...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no focal lung opacity, which contradicts the finding of atelectasis (which represents an opacity). Additionally, there is a typo in the Impression changing 'or' to 'of'.",
+      "evidence": "Impression: 'No focal lung opacity, pleural effusion of pneumothorax.'"
+    }
+  ]
+}

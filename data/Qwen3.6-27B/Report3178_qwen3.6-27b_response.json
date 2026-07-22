@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the conclusions in the Impression. A complete radiology report must distinguish between detailed observations (Findings) and the summary conclusion (Impression).",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression lists specific pathological findings (mitral annular calcification, aortic tortuosity, lung hyperinflation, scarring) that are not present in the Findings section. There is no textual basis in the provided text to verify these conclusions, creating a disconnect between the two sections.",
+      "evidence": "Findings: nan ... Impression: Dense mitral annular calcification... Lungs mildly hyperinflated."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies several chronic but clinically relevant findings (dense MAC, aortic ectasia/atherosclerosis, lung scarring/hyperinflation) without providing any guidance on clinical correlation or follow-up. While some may be incidental, dense MAC and significant aortic changes often warrant noting stability via comparison with prior studies.",
+      "evidence": "Impression: Dense mitral annular calcification. Tortuous and ectatic, atherosclerotic aorta."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "Without the Findings section to establish the degree of certainty or measurement details (e.g., size of calcification, extent of scarring), it is impossible to assess if the language used in the Impression is appropriately calibrated. The absence of source data makes uncertainty handling unassessable and effectively fails.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

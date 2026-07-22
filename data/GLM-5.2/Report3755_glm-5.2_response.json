@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The presence of bridging syndesmophytes potentially representing DISH is mentioned in the Findings but is not reflected in the Impression.",
+      "evidence": "Bridging syndesmophytes are noted throughout visualized thoracolumbar spine. This could indicate diffuse idiopathic skeletal hyperostosis."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute changes', but the Findings section does not explicitly mention acute changes or an acute disease process, making the Impression slightly less precise than ideal by answering a question the Findings did not directly pose.",
+      "evidence": "Impression: No acute changes from prior imaging."
+    }
+  ]
+}

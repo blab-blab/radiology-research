@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding (lumbar scoliosis) that was explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There is denser lumbar scoliosis.' vs Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute disease', which is consistent with the pulmonary and cardiac findings, but it fails to acknowledge the positive skeletal finding, making the overall summary slightly incomplete relative to the Findings.",
+      "evidence": "Findings mention 'denser lumbar scoliosis' but Impression simply states 'No acute disease.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'asymmetric elevation of the right hemidiaphragm'. While 'low lung volume' is mentioned, the asymmetry and diaphragmatic elevation are distinct anatomical findings that may have clinical significance (e.g., phrenic nerve palsy, eventration) separate from general hypoinflation. Omitting this specific abnormality in favor of a generic 'no acute findings' understates the report's content.",
+      "evidence": "Findings: 'asymmetric elevation of the right hemidiaphragm'; Impression: 'Low lung volume exam. Otherwise, no acute findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression regarding the diaphragm. The Findings explicitly note an abnormality ('asymmetric elevation'), while the Impression states 'no acute findings'. While diaphragmatic elevation may not be 'acute' in the sense of immediate life-threat, labeling it as 'no acute findings' without acknowledging the structural abnormality creates a disconnect where a positive finding is effectively negated by a negative summary.",
+      "evidence": "Findings: 'asymmetric elevation of the right hemidiaphragm'; Impression: 'Otherwise, no acute findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of asymmetric diaphragmatic elevation is described as being of 'uncertain chronicity'. This uncertainty warrants a recommendation for comparison with prior imaging to determine if this is a new or chronic finding. The Impression provides no guidance on this, leaving the clinician without direction on whether to investigate further.",
+      "evidence": "Findings: 'asymmetric elevation of the right hemidiaphragm, of uncertain chronicity'; Impression: [No recommendation for comparison provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge with 'uncertain chronicity', but the Impression resolves this uncertainty by simply stating 'no acute findings'. This implies a conclusion (that it is not acute) that was not established in the Findings, effectively removing the necessary caution regarding the diaphragmatic elevation.",
+      "evidence": "Findings: 'of uncertain chronicity'; Impression: 'Otherwise, no acute findings.'"
+    }
+  ]
+}

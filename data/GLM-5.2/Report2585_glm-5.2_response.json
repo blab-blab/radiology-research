@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary findings of degenerative spine changes and the right costophrenic angle blunting (which may represent a small effusion).",
+      "evidence": "There is mild blunting of the right costophrenic on the frontal view... Degenerative changes spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains fragmented, grammatically incorrect sentences that make it difficult to read, including a broken phrase regarding the right cardiac border and an incomplete sentence transitioning to the pleural effusion.",
+      "evidence": "There is also mild obscuration of the right cardiac. Airspace disease in expected location of right middle lobe also noted on the lateral view to No pleural effusion."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Findings explicitly state 'No pleural effusion', but the mention of 'mild blunting of the right costophrenic' creates a minor clinical inconsistency, as blunting is often associated with an effusion. The Impression does not address this.",
+      "evidence": "mild blunting of the right costophrenic on the frontal view... to No pleural effusion."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for clinical correlation is appropriate but slightly generic; adding a specific suggestion for follow-up imaging (e.g., a repeat radiograph) to ensure resolution would be more actionable for a presumed pneumonia.",
+      "evidence": "which could represent pneumonia in the appropriate clinical setting."
+    }
+  ]
+}

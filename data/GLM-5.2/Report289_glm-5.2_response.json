@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of the right chest tip in the low SVC, which requires documentation in the summary to confirm appropriate placement and exclude complications.",
+      "evidence": "Findings: \"right chest tip in the low SVC\" | Impression: \"No acute findings\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute findings, but the Findings mention a catheter tip in the SVC. While likely routine, failing to explicitly summarize the line placement makes the overall conclusion slightly under-inclusive of the positive findings.",
+      "evidence": "Findings: \"right chest tip in the low SVC\" | Impression: \"No acute findings\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'no definite pleural effusion seen' introduces a mild hedge for what is otherwise stated as a negative finding. If an effusion cannot be excluded, it should be noted as a potential finding; if absent, it should be stated confidently.",
+      "evidence": "Findings: \"no definite pleural effusion seen\""
+    }
+  ]
+}

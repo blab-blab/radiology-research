@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of thoracic spondylosis and partial vertebral fusion, which may have clinical implications, especially in the context of chronic back pain or spinal instability.",
+      "evidence": "Findings: 'Thoracic spondylosis. Partial fusion of 2 vertebral bodies near the thoracolumbar junction.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the thoracic spondylosis and partial vertebral fusion, which may require further imaging or specialist evaluation.",
+      "evidence": "Impression: 'No acute process.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding regarding cardiac size ('towards upper limits normal'). While not an acute abnormality, in a patient with a prosthetic valve, noting borderline cardiomegaly is clinically relevant for monitoring heart failure status. The Impression focuses solely on congestion, burying the structural context.",
+      "evidence": "Findings: 'Heart is towards upper limits normal...'; Impression: 'Question mild pulmonary vascular congestion...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is grammatically awkward and non-standard ('There has been previous aortic valve replacement' instead of 'Status post aortic valve replacement'). The Impression uses 'Question', which is vague; 'Mild pulmonary vascular congestion, likely' or similar would be more precise.",
+      "evidence": "Findings: 'There has been previous aortic valve replacement.'; Impression: 'Question mild pulmonary vascular congestion...'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings state the heart 'may be' congested, indicating uncertainty. The Impression uses 'Question', which is an acceptable hedge but slightly less professional than 'Likely' or 'Possible'. However, it correctly reflects the uncertainty present in the findings without overstating certainty.",
+      "evidence": "Findings: '...may be mild pulmonary vascular congestion.'; Impression: 'Question mild pulmonary vascular congestion...'"
+    }
+  ]
+}

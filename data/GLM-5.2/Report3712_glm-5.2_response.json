@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the only positive finding mentioned in the Findings. A chronic but clinically significant finding like renal osteodystrophy must be carried forward into the Impression.",
+      "evidence": "Findings: \"Changes of renal osteodystrophy are noted.\" vs Impression: \"1. No evidence of active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings. Stating there is 'no evidence of active disease' ignores the documented skeletal abnormalities, which represents an unsupported conclusion.",
+      "evidence": "Findings: \"Changes of renal osteodystrophy are noted.\" vs Impression: \"No evidence of active disease.\""
+    }
+  ]
+}

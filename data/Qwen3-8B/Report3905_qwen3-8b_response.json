@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'stable compared to the previous exam' from the Findings, which is clinically relevant for assessing progression or stability of cardiomegaly.",
+      "evidence": "Findings: 'The heart is enlarged, stable compared to the previous exam.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The are unremarkable' is grammatically incorrect and unnecessarily vague, reducing clarity.",
+      "evidence": "Findings: 'The are unremarkable.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks a specific recommendation for follow-up, despite the finding of stable cardiomegaly, which may require monitoring or further evaluation.",
+      "evidence": "Impression: 'Stable cardiomegaly without acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding noted in the Findings: the presence and position of the right central venous line.",
+      "evidence": "Findings: 'Right chest central venous line is noted with tip in the mid SVC.' vs Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute cardiopulmonary abnormalities, which technically contradicts the presence of an indwelling central venous catheter described in the Findings.",
+      "evidence": "Findings: 'Right chest central venous line is noted...' vs Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

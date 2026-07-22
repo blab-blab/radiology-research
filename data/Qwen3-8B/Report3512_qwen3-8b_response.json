@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of thoracic spondylosis, which is mentioned in the Findings section.",
+      "evidence": "Findings: 'Thoracic spondylosis.' Impression: 'Negative chest x-. No evidence of pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the thoracic spondylosis, which may be a clinically relevant finding that warrants further evaluation.",
+      "evidence": "Findings: 'Thoracic spondylosis.' Impression: 'Negative chest x-. No evidence of pneumonia.'"
+    }
+  ]
+}

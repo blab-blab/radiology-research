@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the 'streaky left basilar opacities' mentioned in the Findings, which may represent an important finding that could be related to the effusion or atelectasis.",
+      "evidence": "Findings: 'There are streaky left basilar opacities and blunting of the left costophrenic sulcus secondary to a small effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, which is needed for a small pleural effusion and possible atelectasis, especially if the cause is unclear.",
+      "evidence": "Impression: 'Small left pleural effusion with left basilar atelectasis.'"
+    }
+  ]
+}

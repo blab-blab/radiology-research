@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of lingular scarring, which is noted in the Findings section.",
+      "evidence": "Findings: 'scarring is noted in the lingula.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (lingular scarring) is not addressed with any recommendation or clinical correlation, which is required for actionable language.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of mild unfolding of the thoracic aorta, which is a secondary but important finding that should be addressed.",
+      "evidence": "Findings: 'Mild unfolding of the thoracic aorta.' Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the mild unfolding of the thoracic aorta, which may require further evaluation, especially if it is a new or evolving finding.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

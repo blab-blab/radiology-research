@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (left basilar subsegmental atelectasis versus scar) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Left basilar subsegmental atelectasis versus scar noted.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion' is unnecessarily wordy and could be more concise.",
+      "evidence": "Specifically, no evidence of focal consolidation, pneumothorax, or pleural effusion."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression does not provide any actionable next steps for the noted left basilar subsegmental atelectasis versus scar, which may require clinical correlation or follow-up.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality. Specifically, no evidence of active tuberculous process.'"
+    }
+  ]
+}

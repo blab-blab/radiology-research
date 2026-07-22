@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'mild tortuosity of the thoracic aorta'. While this is often an incidental age-related change, it is a distinct positive finding listed in the Findings section. The Impression focuses on the absence of acute disease and the presence of emphysema but does not explicitly account for the aortic finding or subsume it under a general 'chronic changes' statement, leading to a slight gap between the detailed findings and the summary.",
+      "evidence": "Findings: 'There is mild tortuosity of the thoracic aorta.' Impression: '1. No acute cardiopulmonary abnormality. 2. Chronic changes consistent with emphysema.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two clinically relevant secondary findings mentioned in the Findings: the right basilar atelectasis and the thoracic dextroscoliosis.",
+      "evidence": "Limited right base stringy density compatible with atelectasis. Dextroscoliosis of the thoracic spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor grammatical error in the Findings section ('recurrence moderate-sized' instead of 'recurrent moderate-sized').",
+      "evidence": "There is a recurrence moderate-sized left pleural effusion."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Given that the effusion is documented as recurrent, it would be appropriate to suggest clinical correlation or comparison with prior imaging to establish the timeline of recurrence, but no follow-up language is provided.",
+      "evidence": "There is a recurrence moderate-sized left pleural effusion."
+    }
+  ]
+}

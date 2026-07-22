@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'negative for acute bone abnormality'.",
+      "evidence": "Findings: 'Negative for acute bone abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for a finding that may require follow-up, namely the 'negative for acute bone abnormality'.",
+      "evidence": "Impression: 'Hyperexpanded lungs, otherwise clear.'"
+    }
+  ]
+}

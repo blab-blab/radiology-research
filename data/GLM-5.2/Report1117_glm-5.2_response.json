@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "A finding concerning for pneumonia lacks any recommendation for clinical correlation or follow-up imaging to ensure resolution, which is typically warranted for suspected infection.",
+      "evidence": "Patchy left lower lobe airspace disease, concerning for pneumonia."
+    }
+  ]
+}

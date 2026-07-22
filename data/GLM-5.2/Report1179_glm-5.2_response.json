@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant details mentioned in the Findings, specifically the presence of bandlike opacities representing scarring and the surgical clips in the right upper quadrant.",
+      "evidence": "A few bandlike opacities are present on the lateral view which appear to represent small areas of scarring. Surgical clips are present in the right upper quadrant of the abdomen."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No evidence of active disease', which slightly contradicts the Findings that do identify non-active abnormalities (scarring, degenerative changes, surgical clips). While 'active disease' is technically accurate, it implies a completely normal study without acknowledging the documented incidental findings.",
+      "evidence": "Impression: 1. No evidence of active disease."
+    }
+  ]
+}

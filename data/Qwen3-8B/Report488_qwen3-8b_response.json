@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of 'Broken of the 4' which may refer to a significant finding such as a fracture or abnormality that requires attention.",
+      "evidence": "Findings: 'Broken of the 4, similar to the prior study.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant or uncertain finding ('Broken of the 4') has no recommendation at all, which is a clear overreach.",
+      "evidence": "Impression: 'No acute pulmonary findings.'"
+    }
+  ]
+}

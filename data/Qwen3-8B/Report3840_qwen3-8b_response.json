@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings from the Findings section, including bilateral pleural effusions, central vascular congestion, mildly low lung volumes, and bibasilar and left perihilar airspace opacities.",
+      "evidence": "Findings: ... bilateral pleural effusions. No pneumothorax. Impression: 1. Bilateral airspace disease. 2. Stable enlarged heart and prominent mediastinal contours."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for significant findings such as bilateral pleural effusions, airspace opacities, and central vascular congestion, which may require clinical correlation or further imaging.",
+      "evidence": "Findings: ... bilateral pleural effusions. No pneumothorax. Impression: 1. Bilateral airspace disease. 2. Stable enlarged heart and prominent mediastinal contours."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is somewhat wordy and could be more concise, with redundant phrasing such as 'Stable enlarged heart and prominent mediastinal contours' which could be simplified.",
+      "evidence": "Impression: 1. Bilateral airspace disease. 2. Stable enlarged heart and prominent mediastinal contours."
+    }
+  ]
+}

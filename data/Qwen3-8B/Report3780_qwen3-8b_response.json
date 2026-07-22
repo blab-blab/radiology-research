@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the calcified granuloma) and fails to clearly distinguish between findings and impression.",
+      "evidence": "Small conspicuous for size nodular density projecting in region of left costophrenic a calcified granuloma, was visible on chest x- from."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and poorly structured, with unclear phrasing and missing punctuation.",
+      "evidence": "Small conspicuous for size nodular density projecting in region of left costophrenic a calcified granuloma, was visible on chest x- from."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not clearly align with the Findings, particularly regarding the calcified granuloma, which is mentioned in Findings but not clearly reflected in the Impression.",
+      "evidence": "Small conspicuous for size nodular density projecting in region of left costophrenic a calcified granuloma, was visible on chest x- from."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a finding that may require clinical correlation, despite being a calcified granuloma that was previously visible.",
+      "evidence": "No acute abnormalities since the previous chest radiograph."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses vague language without appropriate hedging for uncertain findings, and the phrasing is unclear.",
+      "evidence": "Stable appearing chest. No acute airspace disease or effusions."
+    }
+  ]
+}

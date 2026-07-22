@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (mildly enlarged heart) and does not address the tortuous aorta, which may be a significant finding in some clinical contexts.",
+      "evidence": "Findings: 'Heart size is mildly enlarged. Tortuous aorta. Lungs are normally inflated and clear. Mild degenerative changes of the spine.' Impression: 'Chronic changes without acute process'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a mildly enlarged heart or tortuous aorta, which may require further evaluation.",
+      "evidence": "Impression: 'Chronic changes without acute process'"
+    }
+  ]
+}

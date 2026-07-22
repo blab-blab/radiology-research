@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, such as the lower lung volumes, upper limits of heart size, and sternotomy noted.",
+      "evidence": "Findings: 'Lower lung volumes on the AP projection. Heart size is upper limits of normal, pulmonary vascularity within normal limits. Implantable cardiac are visualized on the lateral projection in the region of the expected location of the mitral valve. sternotomy noted.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise, though it remains understandable.",
+      "evidence": "Impression: '1. No acute pulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a finding that may require further evaluation, such as the sternotomy noted or the upper limits of heart size.",
+      "evidence": "Impression: '1. No acute pulmonary abnormality.'"
+    }
+  ]
+}

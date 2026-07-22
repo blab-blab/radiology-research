@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of the central venous catheter (left -a-), which is an actionable and clinically significant finding that was noted in the Findings.",
+      "evidence": "Findings: \"Left -a- is in with the tip projecting over the caval atrial junction.\" Impression: \"1. of left base atelectasis. Otherwise, clear.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant typographical and grammatical errors that obscure meaning. In Findings, 'Scattered of left base atelectasis' is missing a word (likely 'opacities' or 'areas'), and 'Left -a-' is a nonsensical placeholder for a line or catheter. In the Impression, '1. of left base atelectasis' is missing the subject of the sentence.",
+      "evidence": "Findings: \"Scattered of left base atelectasis are noted. Left -a- is in...\" Impression: \"1. of left base atelectasis.\""
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, such as the thoracic spine osteophytes and the normal heart/lung findings, which are not reflected in the summary.",
+      "evidence": "Findings: 'The Heart size is normal. Cardiomediastinal silhouette is normal in contour. The lungs are clear bilaterally... Thoracic spine shows osteophyte formations at several levels.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains awkward phrasing and redundancy, such as 'are unchanged from previous exam and appear normal,' which is unnecessarily wordy and unclear.",
+      "evidence": "'are unchanged from previous exam and appear normal.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not align with the Findings, as it only mentions tuberculosis and sarcoidosis, while other findings like the thoracic spine osteophytes are not addressed.",
+      "evidence": "Impression: 'no radiographic evidence of tuberculosis or sarcoidosis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the findings, even though the thoracic spine osteophytes may warrant further evaluation.",
+      "evidence": "Impression: 'no radiographic evidence of tuberculosis or sarcoidosis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Lateral views obscured by patient body habitus' is unnecessarily wordy and could be more concise without losing meaning.",
+      "evidence": "'Lateral views obscured by patient body habitus.'"
+    }
+  ]
+}

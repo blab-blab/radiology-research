@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, such as the minimal posterior pleural effusion and the removal of left-sided chest tubes, which are important for clinical follow-up.",
+      "evidence": "Findings: 'There is minimal posterior pleural effusions.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'No pneumothorax following removal of left-sided chest tubes.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for follow-up regarding the minimal pleural effusion, which may require clinical correlation or monitoring.",
+      "evidence": "Impression: 'No pneumothorax following removal of left-sided chest tubes.'"
+    }
+  ]
+}

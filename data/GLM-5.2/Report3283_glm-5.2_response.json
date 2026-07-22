@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error: the word 'of' is used instead of 'or', which slightly detracts from the readability of the report.",
+      "evidence": "pleural effusion of pneumothorax"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings mentioned in the Findings, specifically the aortic calcification, the stable granulomatous nodule, and the thoracic spondylosis.",
+      "evidence": "Findings: \"Aortic calcification. Granulomatous nodule left midlung, stable... Thoracic spondylosis.\" vs Impression: \"No acute pulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's exclusive focus on pulmonary findings fails to reflect the cardiovascular and musculoskeletal findings detailed in the Findings section, making the overall summary incomplete.",
+      "evidence": "Impression: \"No acute pulmonary findings.\""
+    }
+  ]
+}

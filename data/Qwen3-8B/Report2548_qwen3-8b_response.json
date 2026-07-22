@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, which are not provided. The report lacks any Findings section, making it impossible to assess whether all clinically important findings are reflected.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks standard radiology phrasing, making it less concise and potentially confusing.",
+      "evidence": "Patchy and streaky bibasilar atelectasis or scarring, unchanged from prior study"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The report contains inconsistent or unclear descriptions, such as 'Blunting of the costophrenic suggestive of small pleural effusions' which is not clearly linked to the rest of the findings.",
+      "evidence": "Blunting of the costophrenic suggestive of small pleural effusions. This is seen in the posterior costophrenic recesses"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or follow-up language for any abnormal or uncertain findings, despite the presence of potential clinically relevant findings such as pleural effusion or atelectasis.",
+      "evidence": "Blunting of the costophrenic suggestive of small pleural effusions. This is seen in the posterior costophrenic recesses"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Esophagogastric to the in, the distal tip coursing inferiorly into the stomach and not included on the study' is unclear and unnecessarily wordy, making it difficult to interpret.",
+      "evidence": "Esophagogastric to the in, the distal tip coursing inferiorly into the stomach and not included on the study"
+    }
+  ]
+}

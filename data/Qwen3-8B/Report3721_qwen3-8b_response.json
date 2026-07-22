@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'streaky opacity in the left lung base which may represent focal atelectasis' and instead uses a vague phrase 'left lower lobe atelectasis' without acknowledging the uncertainty of the finding. The routine negatives are included, but the main finding is not fully reflected with appropriate qualification.",
+      "evidence": "Findings: 'Streaky opacity is noted within the left lung base which may represent focal area of atelectasis. Right lung is grossly clear. Cardiac silhouette and mediastinal contours are within normal limits. There is no pneumothorax. No large pleural effusion.' Impression: 'Left lower lobe atelectasis otherwise no acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, despite the presence of an uncertain finding (at-electasis with possible alternative explanations). The absence of a recommendation for further imaging or clinical correlation is inappropriate for a potentially significant finding.",
+      "evidence": "Impression: 'Left lower lobe atelectasis otherwise no acute cardiopulmonary disease.'"
+    }
+  ]
+}

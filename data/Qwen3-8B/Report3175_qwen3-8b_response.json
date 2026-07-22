@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (left pleural thickening and stable nodular opacity) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Stable obscuration of the left cardiac, representing left pleural thickening. Stable nodular opacity within the left midlung.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, particularly in the phrase 'are unremarkable' which is vague and adds no meaningful clinical context.",
+      "evidence": "Findings: '...Cardiomediastinal silhouette is stable. are unremarkable.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'No evidence of tuberculosis' without any supporting findings in the Findings section, which may introduce an unsupported conclusion.",
+      "evidence": "Impression: 'No evidence of tuberculosis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the stable nodular opacity or pleural thickening, which are potentially significant findings.",
+      "evidence": "Impression: '1. No acute cardiopulmonary abnormality. 2. No evidence of tuberculosis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Stable obscuration of the left cardiac, representing left pleural thickening' is awkwardly phrased and could be more clearly expressed for better clarity.",
+      "evidence": "Findings: 'Stable obscuration of the left cardiac, representing left pleural thickening.'"
+    }
+  ]
+}

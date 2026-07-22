@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary structure to distinguish between observed data and interpretation.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is grammatically incoherent and ambiguous. Phrases like 'Right chest in the SVC' are nonsensical (likely a transcription error for 'Right chest port in the SVC' or similar). The sentence structure regarding effusions and atelectasis lacks proper punctuation, making it unclear if these are separate findings or conflated.",
+      "evidence": "Right chest in the SVC. Small volume bilateral pleural effusions basilar atelectasis."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a fundamental contradiction between the empty Findings section and the detailed Impression. The Impression contains specific diagnostic conclusions that have no source text to support them within the provided report structure.",
+      "evidence": "Findings: nan ... Impression: Stable normal heart size..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant pathology (pulmonary edema, metastatic disease) but provides no clinical recommendations, follow-up intervals, or correlation instructions. Given the mention of 'persist' and 'known' disease, guidance on stability vs progression is missing.",
+      "evidence": "Streaky perihilar opacification... persist. Nodular opacities... compatible with known pulmonary parenchymal metastatic disease."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('compatible with', 'persist') for complex findings without establishing the baseline comparison in the text. The phrase 'Right chest in the SVC' introduces extreme uncertainty due to illegibility, yet no clarification is offered.",
+      "evidence": "Right chest in the SVC."
+    }
+  ]
+}

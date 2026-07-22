@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to distinguish between the small benign-appearing nodules and the large, clinically significant 2 cm nodule. By grouping them all as 'Multiple nodules... consistent with neoplasm', it obscures the specific urgency of the 2 cm lesion versus the incidental 3.5 mm lesions.",
+      "evidence": "Findings: 'Three noncalcified lung nodules... largest measures 3.5 mm... Another nodule... approximately 2 cm'. Impression: 'Multiple nodules in both the left and right lungs consistent with neoplasm.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors, typos, and incomplete sentences that render parts of it unreadable or confusing.",
+      "evidence": "'The and mediastinum appear normal.' (Missing word/typo); 'approximately hours,.' (Incomplete sentence with trailing punctuation)"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the description of nodule location. The Findings specify nodules in the 'left lower lobe' and 'near the right hilum'. The Impression generalizes this to 'both the left and right lungs', which is technically true but loses the specific anatomical precision provided in the findings, particularly regarding the hilar location which has different differential diagnoses than a parenchymal nodule.",
+      "evidence": "Findings: 'left lower lobe... near the right hilum'. Impression: 'Multiple nodules in both the left and right lungs'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('consistent with neoplasm') for a finding that is radiologically indeterminate. A 2 cm nodule requires further characterization (CT/PET/Biopsy) to determine if it is malignant, infectious, or inflammatory. Stating it is 'consistent with neoplasm' implies a diagnosis has been made based on the initial imaging alone, which is false certainty.",
+      "evidence": "'consistent with neoplasm'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of prominent mitral annular calcification, which is explicitly mentioned in the Findings.",
+      "evidence": "Prominent mitral annular calcification demonstrated on the lateral view."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report uses redundant phrasing such as 'appear intact' which is unnecessary and adds wordiness.",
+      "evidence": "appear intact."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation for findings such as stable cardiomegaly, tortuous aorta, and atherosclerotic calcification, which may require monitoring.",
+      "evidence": "Stable cardiomegaly, tortuous thoracic aorta and atherosclerotic calcification."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning no detailed observations are provided to support the Impression. The report lacks the necessary structural components of a radiology report (Findings vs Impression).",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression makes specific diagnostic claims (normal heart, clear lungs, no TB) that are completely unsupported by the Findings section, which contains no data. There is a total disconnect between the evidence presented and the conclusion drawn.",
+      "evidence": "Findings: nan ... Impression: Heart size normal. Lungs clear."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report provides a definitive negative diagnosis ('No evidence of tuberculosis') without any supporting findings or comparison details in the text, making it impossible to assess if appropriate follow-up or clinical correlation was considered based on visible evidence.",
+      "evidence": "No evidence of tuberculosis."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report expresses false certainty about specific pathologies (TB) and anatomical states (heart size, lung clarity) despite the absence of any descriptive findings to justify these conclusions.",
+      "evidence": "Heart size normal. Lungs clear. No evidence of tuberculosis."
+    }
+  ]
+}

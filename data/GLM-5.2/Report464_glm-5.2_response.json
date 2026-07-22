@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant secondary findings mentioned in the Findings, specifically the right hemidiaphragm eventration and spinal degenerative changes.",
+      "evidence": "Findings: \"There is eventration of the right hemidiaphragm. Degenerative changes are present in the spine.\" vs Impression: \"1. No evidence of active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no active disease, which is slightly inconsistent with the Findings that document degenerative changes (a chronic, but present, disease process).",
+      "evidence": "Findings: \"Degenerative changes are present in the spine.\" vs Impression: \"No evidence of active disease.\""
+    }
+  ]
+}

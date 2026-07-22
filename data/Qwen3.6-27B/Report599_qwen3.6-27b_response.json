@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The structure is fundamentally broken as there are no findings to summarize.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific clinical observations (normal heart, dilated aorta, clear lungs) that have no corresponding source text in the Findings section. The Impression is unsupported by the provided Findings.",
+      "evidence": "Findings: nan ... Impression: Heart size is normal..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'slightly dilated tortuous aorta'. While described as 'unchanged', standard practice for vascular abnormalities often warrants noting stability against prior studies or specific follow-up intervals if not explicitly stated as stable long-term. However, the primary issue is that without Findings, we cannot assess if the recommendation (or lack thereof) aligns with the detailed observation. Given the missing context, actionability cannot be properly evaluated, but the absence of any reference to comparison studies in the text provided makes it incomplete.",
+      "evidence": "Slightly dilated tortuous aorta, unchanged."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "It is impossible to evaluate uncertainty handling because there are no findings to compare against. The Impression states facts without hedging, but without the source data (Findings), we cannot determine if this confidence is warranted or if nuances were lost.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

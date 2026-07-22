@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the posttraumatic rib deformities mentioned in the Findings. While these may be incidental/chronic, they are a distinct finding raised in the text that is not addressed or subsumed in the summary.",
+      "evidence": "Findings: 'There are posttraumatic deformities of the right posterior ribs.' Impression: Does not mention ribs."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The first line of the Impression is a sentence fragment and grammatically incoherent. It lacks a verb or clear instruction, making it ambiguous whether this is a statement of fact or an incomplete recommendation.",
+      "evidence": "Impression: '1. Right lower lobe pulmonary nodule. for better characterization.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a new 9mm pulmonary nodule, which is clinically significant and requires specific follow-up (e.g., CT surveillance per Fleischner guidelines). The Impression fails to provide any concrete next step, offering only the fragmented phrase 'for better characterization' without specifying modality, timing, or clinical correlation.",
+      "evidence": "Findings: '9 mm right lower lobe pulmonary nodule, not seen on prior exams.' Impression: '1. Right lower lobe pulmonary nodule. for better characterization.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language is under-hedged regarding the significance of the nodule. By stating 'for better characterization' without context, it implies uncertainty but fails to calibrate the risk (new 9mm nodule) appropriately with standard hedging or specific management pathways.",
+      "evidence": "Impression: '1. Right lower lobe pulmonary nodule. for better characterization.'"
+    }
+  ]
+}

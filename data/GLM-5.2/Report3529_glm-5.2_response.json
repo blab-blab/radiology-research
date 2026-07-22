@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'with intact' is grammatically incomplete and appears to be a truncated thought, likely intended to refer to intact sternal wires or an intact sternotomy.",
+      "evidence": "Status post midline sternotomy with intact."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression references a 'previously described nodule' and suggests correlating with priors to find its location, but the Findings section explicitly states 'No pulmonary nodules are identified' and describes normal lungs. This creates a contradiction where the Impression implies a finding exists or is suspected that the Findings section definitively rules out.",
+      "evidence": "Findings: 'No pulmonary nodules are identified.' vs Impression: 'Correlation with prior radiographs would be helpful to identify the location of the previously described nodule.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report recommends further evaluation with CT and correlation with priors for a study that explicitly found no nodules and no acute process. This is an inappropriate recommendation (overreach) because there is no current abnormality or uncertainty in the current exam to justify additional imaging or workup. The suggestion implies a problem exists when the findings state none does.",
+      "evidence": "Impression: 'If clinically indicated, further evaluation with CT of the thorax can be performed... Correlation with prior radiographs would be helpful...'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language in the Impression introduces uncertainty ('No definite pulmonary nodules', 'identify the location') that is not supported by the confident negative findings in the Findings section ('No pulmonary nodules are identified'). This shifts the clinical interpretation from a clear negative to an equivocal one requiring further workup.",
+      "evidence": "Findings: 'No pulmonary nodules are identified.' vs Impression: 'No definite pulmonary nodules are seen.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is confusing and wordy. It suggests a nodule might be hidden ('identify the location of the previously described nodule') despite the Findings stating none were seen, creating ambiguity about whether the radiologist actually saw something or not.",
+      "evidence": "Impression: 'Correlation with prior radiographs would be helpful to identify the location of the previously described nodule.'"
+    }
+  ]
+}

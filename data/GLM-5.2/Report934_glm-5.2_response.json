@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of possible small bilateral pleural effusions, which was raised as an uncertain but clinically relevant finding in the Findings.",
+      "evidence": "There is mild blunting of both posterior costophrenic sulci, which may reflect effusions."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The final sentence of the Findings is grammatically garbled and missing a noun, making it impossible to interpret what is being described.",
+      "evidence": "Limited evaluation reveals the the grossly intact."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The diagnosis of heart failure with pulmonary edema lacks any recommendation for clinical correlation or follow-up imaging to ensure resolution, which is warranted for a significant acute finding.",
+      "evidence": "1. Heart failure with pulmonary edema."
+    }
+  ]
+}

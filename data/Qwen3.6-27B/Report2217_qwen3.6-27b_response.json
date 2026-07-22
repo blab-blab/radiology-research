@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, 'Right hemidiaphragm eventration' is a distinct anatomical abnormality that should be mentioned or summarized, rather than being subsumed under a blanket statement of 'no acute cardiopulmonary findings'. While borderline cardiomegaly might be considered non-acute, diaphragmatic eventration is a structural finding that warrants acknowledgment.",
+      "evidence": "Findings: 'Right hemidiaphragm eventration.' Impression: 'No acute cardiopulmonary findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings explicitly note 'Heart size borderline enlarged' and 'Right hemidiaphragm eventration', yet the Impression states there are 'No acute cardiopulmonary findings'. While these may not be 'acute' emergencies, stating 'no findings' implies a normal study, which contradicts the presence of documented abnormalities. The Impression fails to align with the positive findings listed.",
+      "evidence": "Findings: 'Heart size borderline enlarged... Right hemidiaphragm eventration.' Impression: 'No acute cardiopulmonary findings'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error or typo ('similar to the from, noted') which creates ambiguity and reduces professionalism. It is unclear what 'the from' refers to (likely meant 'prior' or 'former').",
+      "evidence": "mediastinal contours appear similar to the from, noted."
+    }
+  ]
+}

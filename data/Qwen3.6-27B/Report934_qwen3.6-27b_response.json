@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to mention the pleural effusions (blunting of costophrenic sulci), which are a distinct clinical finding separate from pulmonary edema. While 'heart failure' implies them, omitting explicit mention of effusions in the summary is a meaningful understatement of secondary findings.",
+      "evidence": "Findings: 'mild blunting of both posterior costophrenic sulci, which may reflect effusions.' Impression: '1. Heart failure with pulmonary edema.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and incoherent phrasing that obscure the meaning, particularly regarding the skeletal evaluation.",
+      "evidence": "'Limited evaluation reveals the the grossly intact.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in tone: Findings describe effusions as 'may reflect' (uncertain), while Impression asserts 'Heart failure' (definitive diagnosis). While clinically linked, the jump from uncertain imaging signs to definitive etiology without noting the uncertainty of the cause is a slight disconnect.",
+      "evidence": "Findings: 'may reflect effusions'; Impression: 'Heart failure with pulmonary edema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report provides a definitive diagnosis ('Heart failure') but offers no clinical correlation or next steps. Given that the findings (interstitial opacities, B-lines) are suggestive but not pathognomonic for heart failure (could be ARDS, fibrosis, etc.), and the skeletal evaluation was 'limited', there is no recommendation for clinical correlation or further imaging if needed.",
+      "evidence": "Impression: '1. Heart failure with pulmonary edema.' [No follow-up text]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses false certainty. The findings describe signs consistent with edema (B-lines, interstitial opacities) but do not definitively rule out other causes of interstitial disease. Stating 'Heart failure' as a fact rather than 'Findings suggestive of pulmonary edema/heart failure' is over-confident.",
+      "evidence": "Impression: '1. Heart failure with pulmonary edema.'"
+    }
+  ]
+}

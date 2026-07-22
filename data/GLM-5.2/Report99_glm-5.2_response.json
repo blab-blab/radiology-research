@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the only positive finding in the report (the radiopaque foreign body), stating only 'No acute abnormality'.",
+      "evidence": "Radiopaque foreign body overlying left chest. / Impression: No acute abnormality."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings. While the lungs may be clear, the presence of a foreign body overlying the chest is an abnormal finding, making the blanket statement 'No acute abnormality' misleading.",
+      "evidence": "Radiopaque foreign body overlying left chest. / Impression: No acute abnormality."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An abnormal finding (foreign body) is noted but no next steps or clinical correlation are recommended to determine its significance (e.g., external artifact vs. retained foreign body).",
+      "evidence": "Radiopaque foreign body overlying left chest."
+    }
+  ]
+}

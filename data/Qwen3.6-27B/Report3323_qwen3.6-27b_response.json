@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a tortuous and ectatic aorta. While this is described as 'unchanged' (stable), it is a specific anatomical abnormality distinct from the general 'no acute cardiopulmonary abnormality' summary. A score of 4 requires every clinically significant finding to be reflected; omitting a known vascular anomaly, even if stable, slightly reduces completeness compared to an ideal report that might note 'Stable aortic tortuosity/ectasia'. However, since it is non-acute and unchanged, it does not drop to a 2.",
+      "evidence": "Findings: 'Aorta appears tortuous and ectatic...'; Impression: 'without acute cardiopulmonary abnormality'"
+    }
+  ]
+}

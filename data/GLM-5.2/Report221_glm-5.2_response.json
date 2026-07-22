@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant findings mentioned in the Findings, specifically the atherosclerotic aorta and thoracic spondylosis.",
+      "evidence": "Findings: \"Atherosclerotic aorta... Thoracic spondylosis.\" Impression: \"Mild blunting left costophrenic recess, possibly mild atelectasis or scarring.\""
+    }
+  ]
+}

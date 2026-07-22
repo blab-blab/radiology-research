@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the 'stable elevation of the right hemidiaphragm' and 'questionable increased right basilar airspace opacities' from the Findings, but the main finding is included. However, the 'questionable' nature of the airspace opacities is not clearly reflected in the Impression, which may lead to underemphasis of uncertainty.",
+      "evidence": "Findings: 'There is stable elevation of the right hemidiaphragm with questionable increased right basilar airspace opacities.' Impression: 'Stable elevated right hemidiaphragm with questionable subtle increased right basilar airspace disease/atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'questionable subtle increased right basilar airspace disease/atelectasis' is unnecessarily wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Stable elevated right hemidiaphragm with questionable subtle increased right basilar airspace disease/atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'Correlate clinically' is too vague and lacks specificity for a questionable finding that may require further imaging or clinical correlation.",
+      "evidence": "Impression: 'Correlate clinically.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'questionable' is appropriate, but the phrase 'subtle increased right basilar airspace disease/atelectasis' may overstate the certainty of the finding, especially since the Findings describe it as 'questionable'.",
+      "evidence": "Impression: 'Stable elevated right hemidiaphragm with questionable subtle increased right basilar airspace disease/atelectasis.'"
+    }
+  ]
+}

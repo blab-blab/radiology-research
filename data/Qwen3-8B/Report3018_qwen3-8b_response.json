@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the stable 4 mm calcified granuloma) that could be important for follow-up or correlation with the patient's history.",
+      "evidence": "Findings: 'Stable 4 mm lateral left midlung calcified granuloma.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for the stable granuloma, which may require follow-up or correlation with clinical context, especially if the patient has a history of tuberculosis or other granulomatous disease.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

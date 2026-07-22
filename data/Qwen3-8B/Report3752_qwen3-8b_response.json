@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not clearly reflect all clinically significant findings from the Findings section, which is missing. The report lacks a Findings section, making it impossible to assess whether all findings are addressed.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, with redundant phrasing that could slow clinical interpretation.",
+      "evidence": "May represent vascular shadows exaggerated by supine and very lordotic imaging technique. However, the setting of, upper mediastinal hematoma not excluded."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'the setting of, upper mediastinal hematoma not excluded' is grammatically incorrect and may cause confusion, potentially affecting the consistency between findings and impression.",
+      "evidence": "'the setting of, upper mediastinal hematoma not excluded'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the widened mediastinal silhouette, which is a potentially significant finding. The language is vague and does not suggest a clear next step.",
+      "evidence": "Depending on clinical suspicion and mechanism further investigation may be warranted."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' and 'not excluded' is appropriate for uncertain findings, but the phrasing is somewhat vague and could be more precise.",
+      "evidence": "May represent vascular shadows exaggerated by supine and very lordotic imaging technique. However, the setting of, upper mediastinal hematoma not excluded."
+    }
+  ]
+}

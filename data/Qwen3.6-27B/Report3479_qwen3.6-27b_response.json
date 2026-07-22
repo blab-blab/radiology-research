@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and sentence fragments that render parts of the text incoherent or ambiguous. Specifically, 'The airway is.' is an incomplete sentence lacking a predicate adjective (e.g., patent, clear). This creates significant ambiguity regarding whether the airway was evaluated and found normal or if the evaluation was incomplete.",
+      "evidence": "\"The airway is. No laryngeal edema.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in terminology between Findings and Impression. The Findings describe 'diffuse parahilar and alveolar consolidations,' while the Impression summarizes this as 'pulmonary alveolar edema.' While clinically consistent with heart failure, 'consolidation' can imply pneumonia or hemorrhage, whereas 'edema' is specific to fluid overload. The shift from descriptive radiological terms to a clinical diagnosis without explicitly linking the two (e.g., 'findings consistent with...') creates a slight disconnect, though the overall meaning is recoverable.",
+      "evidence": "Findings: \"Diffuse parahilar and alveolar consolidations\" vs Impression: \"pulmonary alveolar edema\""
+    }
+  ]
+}

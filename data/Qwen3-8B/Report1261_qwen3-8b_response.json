@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, such as tortuosity of the descending aorta, which may have clinical significance.",
+      "evidence": "Findings: 'Tortuosity of the descending aorta. No focal infiltrate, pneumothorax or pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or next steps for the mild cardiomegaly, which may require further evaluation or follow-up.",
+      "evidence": "Impression: 'Mild cardiomegaly.'"
+    }
+  ]
+}

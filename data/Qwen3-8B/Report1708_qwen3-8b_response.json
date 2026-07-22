@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (calcified lymph nodes) that is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'Calcified lymph are identified in the left infrahilar region.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a finding that may require follow-up, despite the presence of a potentially significant finding (calcified lymph nodes).",
+      "evidence": "Impression: '1. No acute intrathoracic abnormality.'"
+    }
+  ]
+}

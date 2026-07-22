@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings state scarring definitively ('There is some subtle scarring'), but the Impression hedges with 'probable' ('probable right basilar scarring'). While the scarring is described as 'subtle', it is presented as a definitive observation in the Findings, making 'probable' a slight mismatch in calibration.",
+      "evidence": "Findings: 'There is some subtle scarring in the lateral right base.' / Impression: 'probable right basilar scarring.'"
+    }
+  ]
+}

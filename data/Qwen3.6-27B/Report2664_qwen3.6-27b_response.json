@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains all diagnostic information without supporting descriptive evidence. This violates the structural requirement that Findings and Impression be distinguishable, with Findings providing the basis for the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report lacks standard radiological structure (headers) and mixes positive findings with negative ones in a single paragraph without clear separation, making it slightly harder to parse quickly.",
+      "evidence": "Stable cardiomediastinal silhouette with normal heart size. mild streaky opacities..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('atelectasis versus infiltrate') which implies potential pneumonia or atelectasis requiring clinical correlation or follow-up, but provides no recommendation for next steps (e.g., 'clinical correlation recommended' or 'follow-up imaging if symptoms persist').",
+      "evidence": "mild streaky opacities in the left base, atelectasis versus infiltrate."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'atelectasis versus infiltrate' is a standard differential for indeterminate opacities. While appropriate, the lack of context from Findings makes it difficult to judge if the uncertainty is well-calibrated based on image quality or other factors.",
+      "evidence": "atelectasis versus infiltrate"
+    }
+  ]
+}

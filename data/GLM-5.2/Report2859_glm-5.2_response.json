@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the opacity is 'probably' in the left upper lobe, but the Impression states it as a definitive fact ('left upper lobe pneumonia').",
+      "evidence": "Findings: 'probably the left upper lobe' vs Impression: 'left upper lobe pneumonia'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge the diagnosis with 'most suggestive of a rounded pneumonia', but the Impression drops this hedge and states the diagnosis with false certainty.",
+      "evidence": "Findings: 'most suggestive of a rounded pneumonia' vs Impression: 'Opacity representing left upper lobe pneumonia.'"
+    }
+  ]
+}

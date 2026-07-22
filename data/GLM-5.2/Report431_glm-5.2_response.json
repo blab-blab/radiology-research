@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of thoracic spine osteophytes and fails to reflect the technical limitation noted in the Findings.",
+      "evidence": "Thoracic spine shows osteophyte formations at several levels. / Lateral views obscured by patient body habitus."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatically broken sentence with missing subject and context, making it confusing to read.",
+      "evidence": "are unchanged from previous exam and appear normal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces specific diagnoses (tuberculosis, sarcoidosis) that are not explicitly mentioned in the Findings, though they can be loosely inferred from the mention of 'apical disease'.",
+      "evidence": "no radiographic evidence of tuberculosis or sarcoidosis."
+    }
+  ]
+}

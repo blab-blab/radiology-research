@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks a distinct descriptive body. All observations are crammed into the Impression, violating the structural requirement that Findings and Impression be distinguishable.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report uses all-caps for the differential diagnosis and recommendation, which is non-standard formatting. Additionally, the phrase 'Heart size and pulmonary are normal' is grammatically incomplete (missing a noun like 'vasculature' or 'parenchyma'), causing slight ambiguity.",
+      "evidence": "FINDINGS COULD REPRESENT RESOLVING HISTOPLASMOSIS INFECTION... Heart size and pulmonary are normal."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While a CT is recommended, the differential diagnosis lists 'resolving histoplasmosis' alongside malignancy. For resolving infection, immediate contrast-enhanced CT might be considered overreach compared to clinical correlation or interval follow-up, though given the ambiguity of 'enlarging adenopathy,' the recommendation is not entirely unreasonable, just slightly aggressive for a potentially benign etiology.",
+      "evidence": "RECOMMEND CONTRAST-ENHANCED CHEST CT FOR FURTHER EVALUATION."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report lists specific etiologies (histoplasmosis, sarcoidosis, lymphoma) without sufficient context in the findings to support this specific differential. The hedge 'could represent' is appropriate, but the leap from 'enlarging right hilar adenopathy' to a specific list of three distinct pathologies without mentioning other possibilities or limitations of the X-ray modality is slightly under-hedged regarding diagnostic certainty.",
+      "evidence": "FINDINGS COULD REPRESENT RESOLVING HISTOPLASMOSIS INFECTION, SARCOIDOSIS, OR MALIGNANCY"
+    }
+  ]
+}

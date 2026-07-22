@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (i.e., the thoracic spine osteophyte formation).",
+      "evidence": "Findings: 'Thoracic spine shows anterior osteophyte formation.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to address the thoracic spine finding, which may require further evaluation, especially if the osteophytes are new or associated with other spinal pathology.",
+      "evidence": "Findings: 'Thoracic spine shows anterior osteophyte formation.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of left upper lobe opacities in favor of a negative finding (no active tuberculosis), which is not clinically significant in the context of the opacities. The main finding is not clearly emphasized.",
+      "evidence": "Findings: There are left upper lobe opacities. Lungs otherwise appear clear. No pleural effusion or pneumothorax. Heart size is as is within normal limits."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is unnecessarily wordy and lacks precision, particularly with the phrase 'The appearance subsegmental atelectasis or scarring' which is unclear and could be more concise.",
+      "evidence": "Impression: ... The appearance subsegmental atelectasis or scarring."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for further evaluation of the left upper lobe opacities, which could represent a clinically relevant finding that requires follow-up.",
+      "evidence": "Impression: ... left upper lobe opacities. The appearance subsegmental atelectasis or scarring."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'The appearance subsegmental atelectasis or scarring' introduces uncertainty without clear justification, and the language is not calibrated appropriately for a finding that is not definitively confirmed.",
+      "evidence": "Impression: ... The appearance subsegmental atelectasis or scarring."
+    }
+  ]
+}

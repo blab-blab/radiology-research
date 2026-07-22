@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no underlying documentation to support the statements made in the Impression. While the Impression itself captures the expected routine negatives and a positive finding (cervical spine fusion), the lack of Findings prevents a complete structural evaluation.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Without a Findings section, the Impression is entirely unsupported. It is impossible to verify if the conclusions (e.g., 'top normal' heart size, cervical spine fusion) align with the actual imaging observations.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Mediastinal silhouette otherwise and pulmonary vascularity are unremarkable' is slightly awkward and non-standard in its syntax, though it does not risk clinical misinterpretation.",
+      "evidence": "Mediastinal silhouette otherwise and pulmonary vascularity are unremarkable."
+    }
+  ]
+}

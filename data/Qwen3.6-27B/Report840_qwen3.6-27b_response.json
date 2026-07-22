@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary descriptive detail in the Findings section to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression lists multiple distinct and potentially serious findings (atelectasis/infiltrate, pleural air collection) without any supporting description in the Findings section. There is a complete disconnect between the empty Findings and the detailed Impression.",
+      "evidence": "Findings: nan ... Impression: Left upper lobe atelectasis / infiltrate... Small medial left upper lobe pleural air collection."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'pleural air collection' (suggestive of pneumothorax or subcutaneous emphysema) and an 'infiltrate' but provides no recommendation for clinical correlation, follow-up imaging, or urgent attention. Given the potential acuity of pleural air, the lack of any guidance is a significant safety issue.",
+      "evidence": "Small medial left upper lobe pleural air collection."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('Heart size is normal', 'unchanged') for findings that cannot be verified due to the missing Findings section. Additionally, 'atelectasis / infiltrate' presents a diagnostic uncertainty that is not properly hedged or resolved; it simply lists two possibilities without indicating which is more likely or if further imaging is needed to distinguish them.",
+      "evidence": "Left upper lobe atelectasis / infiltrate... unchanged."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'atelectasis / infiltrate' is ambiguous. It is unclear if the radiologist sees both, cannot distinguish between them, or is listing differential diagnoses. This lack of precision hinders clinical interpretation.",
+      "evidence": "Left upper lobe atelectasis / infiltrate"
+    }
+  ]
+}

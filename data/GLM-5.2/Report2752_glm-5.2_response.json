@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'probable underlying associated compressive atelectasis' mentioned in the Findings.",
+      "evidence": "Findings: \"...probable underlying associated compressive atelectasis.\" | Impression: \"2. Large right pleural effusion.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The word 'vasculaturity' is a non-standard term; 'pulmonary vascularity' or 'pulmonary vascular congestion' is preferred. Additionally, the phrasing 'perihilar opacities, edema' in the Findings is slightly fragmented.",
+      "evidence": "Findings: \"The pulmonary vasculaturity is increased.\" and \"Mild perihilar opacities, edema.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant abnormal findings (large pleural effusion, pulmonary edema) but provides no specific recommendations for clinical correlation or follow-up imaging (e.g., comparison to prior studies, ultrasound, or CT).",
+      "evidence": "Impression: \"1. Cardiomegaly and central vascular congestion with perihilar opacities, possibly edema. 2. Large right pleural effusion.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings state the perihilar opacities represent edema with certainty (\"Mild perihilar opacities, edema\"), but the Impression hedges this as merely possible (\"possibly edema\"), slightly under-calibrating the finding.",
+      "evidence": "Findings: \"Mild perihilar opacities, edema.\" | Impression: \"...perihilar opacities, possibly edema.\""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression captures the pulmonary fibrosis but omits several other clinically significant findings mentioned in the Findings, including hyperexpanded lungs, granulomatous disease sequelae, and atherosclerotic vascular disease.",
+      "evidence": "Findings: \"Sequelae of old granulomatous disease. Lungs are overall hyperexpanded... atherosclerotic vascular disease.\" Impression: \"1. Overall stable appearance of the chest suggesting pulmonary fibrosis.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatically incomplete sentence in the Findings that makes the report slightly awkward to read, though the clinical meaning (stable) can be inferred.",
+      "evidence": "This appearance is overall not significantly."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression explicitly states the appearance is 'stable', but the Findings only imply stability using incomplete phrasing ('not significantly') and the word 'again'.",
+      "evidence": "Findings: \"This appearance is overall not significantly.\" Impression: \"Overall stable appearance...\""
+    }
+  ]
+}

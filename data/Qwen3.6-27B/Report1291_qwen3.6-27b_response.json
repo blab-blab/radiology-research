@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'mild prominence left hilar contour'. While it states 'No acute preoperative findings', this general statement fails to explicitly address or characterize the abnormality noted in the Findings, leaving the reader unsure if the hilar prominence was deemed insignificant, incidental, or simply ignored.",
+      "evidence": "Findings: 'Mild prominence left hilar contour.' Impression: 'No acute preoperative findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the specific positive finding in the Findings section and the blanket negative conclusion in the Impression. The Impression implies normalcy ('No acute... findings') while the Findings explicitly note an abnormality (hilar prominence). This creates ambiguity about whether the hilar prominence is considered 'acute' or clinically relevant.",
+      "evidence": "Findings: 'Mild prominence left hilar contour.' vs Impression: 'No acute preoperative findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate/abnormal finding (hilar prominence) but provides no recommendation for further evaluation, comparison with prior studies, or clinical correlation. In a preoperative context, hilar prominence can represent lymphadenopathy or vascular structures; failing to suggest comparison or clarification is a significant omission in actionability.",
+      "evidence": "Findings: 'Mild prominence left hilar contour.' Impression: [No mention of the hilum or recommendation for comparison/follow-up]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive negative language ('No acute... findings') in the Impression despite the presence of an uncertain/abnormal finding (hilar prominence) in the Findings. This under-hedges the uncertainty associated with the hilar contour, potentially misleading the clinician into thinking the chest is entirely normal.",
+      "evidence": "Impression: 'No acute preoperative findings.'"
+    }
+  ]
+}

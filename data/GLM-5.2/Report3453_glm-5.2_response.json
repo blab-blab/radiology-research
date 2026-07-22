@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no underlying detail to support the Impression. The report lacks the fundamental structural components required of a complete radiology report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression cannot be verified against the Findings because the Findings section is missing. Therefore, the conclusions in the Impression are unsupported by the text of the report.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

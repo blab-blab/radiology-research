@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No evidence of acute cardiopulmonary process' but fails to mention the left clavicle deformity noted in the Findings. While likely chronic/remote, omitting a distinct skeletal finding from the summary when other specific findings (adenopathy) are included creates an incomplete picture of the report's content.",
+      "evidence": "Findings: 'There is a deformity of the left clavicle compatible with remote.' Impression: 'No evidence of acute cardiopulmonary process. Mediastinal and hilar adenopathy...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence describing the clavicle is grammatically incomplete, ending abruptly with 'remote' without a noun (e.g., 'trauma' or 'fracture'). This requires the reader to infer the missing word.",
+      "evidence": "There is a deformity of the left clavicle compatible with remote."
+    }
+  ]
+}

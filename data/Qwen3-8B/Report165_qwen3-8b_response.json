@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (the calcified granuloma) and fails to address the atherosclerotic changes of the aorta and arthritic changes, which may have clinical relevance.",
+      "evidence": "Findings: 'A calcified granuloma is present in the right middle lobe. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.' Impression: 'No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the calcified granuloma, atherosclerotic changes, or arthritic changes, which may require further evaluation or monitoring.",
+      "evidence": "Impression: 'No acute pulmonary disease.'"
+    }
+  ]
+}

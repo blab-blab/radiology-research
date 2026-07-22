@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding mentioned in the Findings. While acute cardiopulmonary findings are correctly summarized as negative, the degenerative spine changes are entirely left out of the Impression.",
+      "evidence": "Findings: 'Multilevel degenerative changes in the spine.' vs Impression: 'Negative for acute cardiopulmonary findings.'"
+    }
+  ]
+}

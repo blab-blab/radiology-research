@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of patchy basilar atelectasis, which is a clinically relevant detail that could impact clinical management.",
+      "evidence": "Findings: 'Lung volumes are low with central bronchovascular crowding and patchy basilar atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the patchy basilar atelectasis, which may require further evaluation or follow-up.",
+      "evidence": "Impression: '1. Low volume study without definite acute process. 2. Mild cardiomegaly.'"
+    }
+  ]
+}

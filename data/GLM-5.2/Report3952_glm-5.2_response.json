@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the elevated right hemidiaphragm, which is a clinically significant finding that may indicate phrenic nerve palsy, subpulmonic effusion, or underlying lung/abdominal pathology.",
+      "evidence": "Findings: \"Unchanged elevation of the right hemidiaphragm.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the pulmonary artery prominence, which can be an early sign of pulmonary arterial hypertension and warrants communication.",
+      "evidence": "Findings: \"Pulmonary artery prominence.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality', which slightly contradicts the Findings that note multiple positive cardiopulmonary findings (pulmonary artery prominence, elevated hemidiaphragm). While 'acute' may technically exclude chronic issues, it risks burying actionable findings.",
+      "evidence": "Impression: \"No acute cardiopulmonary abnormality.\" vs Findings: \"Pulmonary artery prominence.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence describing degenerative changes is slightly awkward and missing punctuation, though it remains understandable.",
+      "evidence": "Findings: \"Mild degenerative changes throughout the thoracic spine anterior osteophytes noted inferiorly.\""
+    }
+  ]
+}

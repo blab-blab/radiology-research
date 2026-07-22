@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No active disease') is a broad summary that technically covers the negative findings but omits the specific positive incidental finding of aortic calcifications. While not an acute emergency, omitting it entirely from the impression makes the report less complete than ideal, as 'active disease' does not explicitly account for chronic vascular changes.",
+      "evidence": "Findings: 'There are calcifications of the aortic.' Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'calcifications of the aortic' is grammatically incorrect and non-standard. It should be 'aortic calcifications' or 'calcifications of the aorta'. This phrasing is awkward and slightly ambiguous.",
+      "evidence": "'There are calcifications of the aortic.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning no anatomical structures were described or evaluated. The Impression claims normality for the heart and lungs, but there is no supporting evidence in the Findings to verify that these structures were actually visualized or assessed.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression asserts specific negative findings (normal heart, clear lungs) which are completely unsupported by the Findings section. There is a total disconnect between the lack of descriptive data and the definitive conclusion.",
+      "evidence": "Findings: nan ... Impression: Heart size is normal and the lungs are clear."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report provides a definitive clinical conclusion without any underlying imaging description, making it impossible to determine if appropriate next steps were considered or if the study was technically adequate. The absence of findings renders the actionability assessment invalid.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report expresses false certainty ('Heart size is normal', 'lungs are clear') despite having no recorded observations to support these statements. This represents a critical failure in uncertainty handling, as the confidence level should be zero given the missing data.",
+      "evidence": "Impression: Heart size is normal and the lungs are clear."
+    }
+  ]
+}

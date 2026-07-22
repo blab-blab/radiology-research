@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a calcified right hilar lymph node. While often benign, this is a distinct anatomical finding separate from the atelectasis and should be acknowledged or explicitly excluded in the summary to ensure completeness, especially since it was noted in the Findings.",
+      "evidence": "Findings: 'There is a calcified right hilar lymph node.' Impression: 'Bibasilar atelectasis.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency in terminology. The Findings describe the opacity as 'bilateral basilar', while the Impression uses 'Bibasilar'. While clinically synonymous, strict consistency prefers matching descriptors. More importantly, the Impression fails to reflect the 'somewhat low lung volumes' which provides context for the atelectasis, though this is a minor omission rather than a contradiction.",
+      "evidence": "Findings: 'bilateral basilar opacity'; Impression: 'Bibasilar atelectasis'"
+    }
+  ]
+}

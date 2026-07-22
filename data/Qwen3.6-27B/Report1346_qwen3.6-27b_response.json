@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings present in the Findings section. Specifically, it fails to mention the cardiac silhouette size ('upper limits of normal') and the diffuse degenerative changes of the spine. While routine negatives are condensed appropriately, positive or borderline anatomical findings should generally be reflected in the summary impression for completeness.",
+      "evidence": "Findings: 'Heart size is at the upper limits of normal... There are diffuse degenerative changes of the spine.' Impression: '1. Right chest catheter tip at cavoatrial junction. 2. Grossly clear lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology between Findings and Impression regarding the lung status. The Findings state 'Lungs are grossly clear,' while the Impression repeats 'Grossly clear lungs.' While not contradictory, standard radiology convention usually refines 'grossly clear' (which implies limited sensitivity due to technique or projection) into a definitive conclusion like 'No acute pulmonary disease' or 'Clear lungs' in the impression if no pathology is seen. However, this is a minor phrasing issue rather than a clinical contradiction.",
+      "evidence": "Findings: 'Lungs are grossly clear.' Impression: 'Grossly clear lungs.'"
+    }
+  ]
+}

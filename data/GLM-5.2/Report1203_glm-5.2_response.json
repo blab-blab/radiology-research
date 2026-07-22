@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of hyperinflated lungs, which is clinically relevant in the context of a potential pulmonary infection.",
+      "evidence": "Findings: \"...there is no pneumothorax the lungs are hyperinflated.\" vs Impression: \"left upper lobe infiltrate.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific clinical concern raised in the Findings regarding tuberculosis.",
+      "evidence": "Findings: \"Possibility of tuberculosis should be excluded.\" vs Impression: \"left upper lobe infiltrate.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Findings explicitly state that tuberculosis should be excluded, but neither the Findings nor the Impression provide a specific recommendation for how to do so (e.g., sputum cultures, CT imaging).",
+      "evidence": "Findings: \"Possibility of tuberculosis should be excluded.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use a vague phrase ('Possibility of tuberculosis should be excluded') rather than standard radiology hedging terminology (e.g., 'cannot exclude', 'suspicious for') to convey the uncertainty of this finding.",
+      "evidence": "Findings: \"Possibility of tuberculosis should be excluded.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a run-on sentence in the Findings that merges the assessment for pneumothorax with the assessment for hyperinflation using improper grammar.",
+      "evidence": "Findings: \"There is no pneumothorax the lungs are hyperinflated.\""
+    }
+  ]
+}

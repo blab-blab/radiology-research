@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, such as stable calcified granulomas, thin lingular scar, and surgical clips, which are important for clinical follow-up or correlation.",
+      "evidence": "Findings: 'Stable right lower lobe calcified granulomas. Thin lingular scar, unchanged. Surgical clips are visualized in the right upper quadrant.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for findings that may require follow-up, such as stable calcified granulomas or surgical clips, which could be relevant in certain clinical contexts.",
+      "evidence": "Impression: '1. No acute pulmonary abnormality.'"
+    }
+  ]
+}

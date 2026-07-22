@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, including the stable cardiomediastinal silhouette, calcified granuloma, and degenerative changes of the thoracic spine.",
+      "evidence": "Findings: 'Stable cardiomediastinal silhouette. Calcified granuloma in the left lower lobe. Minimal bibasilar airspace disease. No pneumothorax. Degenerative changes of the thoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or follow-up for the 'minimal bibasilar airspace disease,' which may require clinical correlation or further imaging depending on context.",
+      "evidence": "Impression: 'Minimal bibasilar airspace disease.'"
+    }
+  ]
+}

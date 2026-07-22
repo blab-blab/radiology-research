@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of the left chest tube/CVC, which is a clinically significant finding mentioned in the Findings.",
+      "evidence": "Findings: \"There is a left chest with tip in the mid SVC.\" vs Impression: \"No acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error and missing noun in the Findings section, making the final sentence incomplete.",
+      "evidence": "\"The are intact.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute cardiopulmonary abnormalities, but the Findings document an indwelling catheter or chest tube, which is an abnormality/device that should be acknowledged.",
+      "evidence": "Findings: \"There is a left chest with tip in the mid SVC.\" vs Impression: \"No acute cardiopulmonary abnormalities.\""
+    }
+  ]
+}

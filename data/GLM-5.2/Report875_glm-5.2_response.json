@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of the right total knee prosthesis, which is a clinically significant finding mentioned in the Findings.",
+      "evidence": "Findings: \"The right total knee prosthesis remains in.\" Impression: \"2. The knee. Advanced degenerative joint disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a missing verb in the description of the heart and lungs, making the sentence grammatically incomplete and confusing.",
+      "evidence": "\"The heart and lungs have in the interval.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing of the osteophyte location is awkward and potentially contradictory, mentioning both 'left femur' and 'tibial lateral plateaus'.",
+      "evidence": "\"Large osteophytes are present on the left femur and tibial lateral plateaus.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a right knee prosthesis and medial compartment narrowing, but the Impression broadly refers to 'The knee' and 'Advanced degenerative joint disease' without specifying laterality or acknowledging the hardware.",
+      "evidence": "Findings: \"The right total knee prosthesis remains in. The medial compartment is markedly narrow.\" Impression: \"2. The knee. Advanced degenerative joint disease.\""
+    }
+  ]
+}

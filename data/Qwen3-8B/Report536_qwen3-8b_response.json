@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of acute radiographic cardiopulmonary process, which is directly stated in the Findings but not reflected in the Impression.",
+      "evidence": "Findings: 'No acute osseous abnormality. The soft tissues are within normal limits. Normal cardiomediastinal silhouette and hilar contours. No focal area of consolidation, pleural effusion, or pneumothorax.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal/routine finding, which is appropriate, but the Impression does not reflect the clinically significant finding of 'no acute radiographic cardiopulmonary process' from the Findings, which could be important for clinical decision-making.",
+      "evidence": "Impression: '1. No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of postoperative changes in the left humerus, which may be significant depending on the clinical context.",
+      "evidence": "Findings: 'Postoperative changes seen in the left humerus. No acute bony abnormalities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the postoperative changes in the left humerus, which may require further evaluation or follow-up.",
+      "evidence": "Impression: 'No acute cardiopulmonary process.'"
+    }
+  ]
+}

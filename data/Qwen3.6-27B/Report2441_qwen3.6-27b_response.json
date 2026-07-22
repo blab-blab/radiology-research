@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section. Specifically, it fails to mention the stable mild tortuosity of the thoracic aorta, the redemonstration of degenerative disc disease, and the old healed rib fractures. While routine negatives are condensed appropriately, these positive (albeit chronic/stable) findings are distinct from 'acute pulmonary disease' and their omission means the Impression does not fully reflect the content of the Findings.",
+      "evidence": "Findings: 'Cardiomediastinal silhouette demonstrates stable mild tortuosity... redemonstration of mild multilevel degenerative disc disease... Old, healed left rib fractures'. Impression: 'Possible small right pleural effusion, without focal consolidation or pneumothorax.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the level of detail between Findings and Impression. The Findings explicitly state the heart size is 'within normal limits and stable,' but the Impression does not confirm this stability or normalcy, potentially leaving ambiguity about whether cardiomegaly was ruled out or simply ignored. However, since 'without acute pulmonary disease' implies no acute cardiac failure signs, the clinical takeaway is recoverable.",
+      "evidence": "Findings: 'heart size within normal limits and stable'. Impression: [Silent on heart size]"
+    }
+  ]
+}

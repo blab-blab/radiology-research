@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant positive finding (ascending aorta ectasia) and a secondary finding (thoracic spine degenerative changes) that were explicitly noted in the Findings.",
+      "evidence": "Findings: \"Prominent contour of the ascending aorta, consistent with ectasia.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'no acute cardiopulmonary abnormality' technically covers the lack of acute findings, it does not reflect the chronic but abnormal finding of aortic ectasia, creating a slight mismatch between the detailed Findings and the summary.",
+      "evidence": "Findings note \"ectasia\" but Impression states \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings detailed in the Findings section, specifically the right 3rd rib fracture and the presence of subcutaneous emphysema (cutaneous air). While 'airspace disease' covers the consolidation/atelectasis, omitting a specific rib fracture and soft tissue air in a trauma context is a meaningful understatement of secondary relevant details.",
+      "evidence": "Findings: 'Fracture is present in the posterior portion of the right 3rd rib... Cutaneous air is present.' Impression: Does not mention rib fracture or subcutaneous emphysema."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy between the Findings and Impression regarding the clavicle/shoulder injury. The Findings describe widening of both the acromioclavicular (AC) and coracoclavicular (CC) joints, which typically indicates a higher-grade AC separation or significant ligamentous disruption. The Impression simplifies this to 'Acromioclavicular separation' under a 'Clavicle' header, potentially obscuring the severity implied by CC joint widening.",
+      "evidence": "Findings: 'The acromioclavicular joint and coracoclavicular joints are widened.' Impression: '3. Clavicle. Acromioclavicular separation.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report describes significant traumatic injuries (scapular fracture, rib fracture, AC/CC joint widening, subcutaneous emphysema) but provides no recommendations for further evaluation, comparison with prior studies, or clinical correlation. Given the complexity of the shoulder injury and the presence of lung pathology, a recommendation for orthopedic consultation or follow-up imaging is warranted.",
+      "evidence": "Impression lists fractures and separation but ends without any suggestion for next steps such as 'Orthopedic consultation recommended' or 'Correlate clinically.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is slightly awkward and non-standard, particularly 'Cutaneous air is present,' which is typically referred to as subcutaneous emphysema in radiology reports. Additionally, the sentence structure regarding the scapula fracture attachment is fragmented.",
+      "evidence": "Findings: 'It is attached to the coracoid process and a portion of the spine. Cutaneous air is present.'"
+    }
+  ]
+}

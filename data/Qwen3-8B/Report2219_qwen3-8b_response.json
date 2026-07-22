@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the 'left hilar and medial left base granuloma' from the Findings, which is a clinically relevant finding that should be reflected in the Impression.",
+      "evidence": "Findings: 'Left hilar and medial left base granuloma.' Impression: 'The heart size and cardiomediastinal silhouette are within normal limits. Pulmonary vasculature appears normal.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The granuloma is not addressed with any clinical correlation or follow-up recommendation, despite being a potentially significant finding that may require further evaluation.",
+      "evidence": "Impression: 'The heart size and cardiomediastinal silhouette are within normal limits. Pulmonary vasculature appears normal. Left hilar and medial left base granuloma. There is no focal air space consolidation. No pleural effusion or pneumothorax.'"
+    }
+  ]
+}

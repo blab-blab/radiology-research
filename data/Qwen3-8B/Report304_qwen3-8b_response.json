@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (atelectasis) and fails to address the calcified lymph node and partially visualized cervical spine fusion, which are relevant for follow-up or further evaluation.",
+      "evidence": "Findings: 'There is atelectasis. No consolidation, pleural effusion or pneumothorax. Calcified right infrahilar lymph again seen. Partially visualized lower cervical spine fusion.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, particularly in the phrase 'Lung lines without evidence of acute cardiopulmonary process,' which is unclear and does not convey the specific findings.",
+      "evidence": "Impression: 'Lung lines without evidence of acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not align with the Findings, as the atelectasis is not mentioned in the Impression, and the phrase 'lung lines' is not supported by the Findings.",
+      "evidence": "Findings: 'There is atelectasis.' Impression: 'Lung lines without evidence of acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for the atelectasis, which is a clinically relevant finding that may require further evaluation.",
+      "evidence": "Findings: 'There is atelectasis.' Impression: 'Lung lines without evidence of acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'without evidence of acute cardiopulmonary process' is overly confident and does not appropriately hedge the absence of findings, which may be due to technical limitations or incomplete imaging.",
+      "evidence": "Impression: 'Lung lines without evidence of acute cardiopulmonary process.'"
+    }
+  ]
+}

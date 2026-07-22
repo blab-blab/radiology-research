@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The old rib fractures are mentioned in the Findings but are not reflected in the Impression.",
+      "evidence": "Findings: \"...several old rib fractures unchanged in the prior study on the left.\" | Impression: \"No acute pulmonary disease.\""
+    }
+  ]
+}

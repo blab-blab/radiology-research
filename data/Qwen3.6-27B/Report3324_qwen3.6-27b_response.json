@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the assessment of stability/change ('grossly stable to decreased') which is a clinically significant finding for a known malignancy. It also fails to mention the technical limitation (suboptimal lateral view) which impacts diagnostic confidence.",
+      "evidence": "Findings: 'The appearance is grossly stable to decreased from prior study... The lateral projection is suboptimal'. Impression: 'Redemonstration of right chest wall mass compatible with patient's known breast carcinoma.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology and scope. Findings describe 'soft tissue density projected over the right mid chest' linked to 'known large breast mass', while Impression calls it a 'right chest wall mass'. While likely referring to the same pathology, the shift from 'breast mass' (Findings) to 'chest wall mass' (Impression) without clarifying if there is new chest wall invasion creates slight ambiguity. More importantly, the Impression ignores the stability assessment present in Findings.",
+      "evidence": "Findings: 'patient's known large breast mass... grossly stable'. Impression: 'right chest wall mass'."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a technical limitation ('lateral projection is suboptimal') and an uncertain/stable finding in a cancer patient, but provides no recommendation. Given the suboptimal view, suggesting a repeat exam or clinical correlation regarding the stability assessment would be appropriate. The complete absence of next-step language for a technically limited study of a known malignancy is a significant oversight.",
+      "evidence": "Findings: 'The lateral projection is suboptimal as patient could not raise.' Impression: [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('compatible with') for a finding that was described in Findings as having 'grossly stable to decreased' appearance on a 'suboptimal' study. While 'compatible with' is standard, the lack of hedging regarding the reliability of the stability assessment due to the poor lateral view slightly under-represents the uncertainty inherent in the limited exam.",
+      "evidence": "Findings: 'lateral projection is suboptimal'. Impression: 'compatible with patient's known breast carcinoma.'"
+    }
+  ]
+}

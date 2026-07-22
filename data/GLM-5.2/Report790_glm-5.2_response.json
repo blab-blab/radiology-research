@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of surgical clips in the abdomen. While routine negatives are correctly condensed, clinically significant observations (even incidental ones) should be reflected in the Impression.",
+      "evidence": "Findings: \"Surgical clips are in the epigastrium of the abdomen.\" | Impression: \"No active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No active disease', which slightly contradicts the presence of surgical clips. While the clips may not indicate active disease, they do represent an abnormal finding that is ignored by the sweeping negative conclusion.",
+      "evidence": "Findings: \"Surgical clips are in the epigastrium...\" | Impression: \"No active disease.\""
+    }
+  ]
+}

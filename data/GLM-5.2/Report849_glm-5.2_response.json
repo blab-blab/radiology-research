@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical omission in the Impression leaves out the imaging modality, making the recommendation for a chest CT slightly ambiguous.",
+      "evidence": "consider nonemergent chest for further characterization"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to compare with prior images is appropriate, but for a 9 mm indeterminate nodule in a patient of unspecified risk, recommending a nonemergent chest CT without specifying a timeframe (e.g., 3-6 months) is slightly less specific than ideal.",
+      "evidence": "If none are available consider nonemergent chest for further characterization."
+    }
+  ]
+}

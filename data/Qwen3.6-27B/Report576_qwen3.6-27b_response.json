@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings present in the Findings section. Specifically, it fails to mention 'Stable cardiomegaly', 'Unfolding of the thoracic aorta', 'Mild rightward deviation of the trachea', and 'Severe degenerative changes of the right shoulder'. While routine negatives can be condensed, positive structural abnormalities like cardiomegaly and severe joint disease are clinically relevant and should be reflected in the summary.",
+      "evidence": "Findings: 'Stable cardiomegaly. Unfolding of the thoracic aorta... Severe degenerative changes of the right shoulder.' Impression: '1. Right pleural effusion with adjacent atelectasis. 2. No definite findings of pneumonia.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a noticeable inconsistency regarding the assessment of pneumonia. The Findings state 'No focal airspace consolidation' (a definitive negative for typical bacterial pneumonia), but the Impression hedges this to 'No definite findings of pneumonia'. While not a direct contradiction, the Impression introduces uncertainty ('definite') where the Findings were categorical, potentially confusing the reader about whether an occult infection is suspected.",
+      "evidence": "Findings: 'No focal airspace consolidation.' Impression: 'No definite findings of pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'Persistent right pleural effusion'. For a persistent effusion, especially one causing atelectasis, standard practice often involves recommending comparison with prior studies to assess for change or clinical correlation regarding the cause (e.g., heart failure vs. other etiologies). The Impression provides no guidance on follow-up or comparison, which is a missed opportunity for actionable advice given the 'persistent' nature of the finding.",
+      "evidence": "Findings: 'Persistent right pleural effusion...' Impression: '1. Right pleural effusion with adjacent atelectasis.'"
+    }
+  ]
+}

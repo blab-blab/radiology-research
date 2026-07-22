@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Severe grammatical errors and missing words make the Findings section confusing and difficult to interpret. 'is not diffuse interstitial prominence' is missing a subject (likely 'There'), 'Two airspace consolidation or effusion' is nonsensical (likely meant 'No'), and 'are osteopenic' is missing a subject (likely 'Bones').",
+      "evidence": "is not diffuse interstitial prominence... Two airspace consolidation or effusion. are osteopenic."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of osteopenia mentioned in the Findings. While it may be a secondary finding, it is clinically relevant and actionable.",
+      "evidence": "are osteopenic."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of 'early pulmonary edema' is an uncertain but clinically significant diagnosis that lacks any recommendation for clinical correlation, comparison with prior imaging, or follow-up to resolve the uncertainty.",
+      "evidence": "Cannot exclude early pulmonary edema."
+    }
+  ]
+}

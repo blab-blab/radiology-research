@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error and a fragmented sentence. 'Pulmonary vasculature' is singular but paired with the plural verb 'appear'. Additionally, the phrase 'are intact.' is left dangling at the end of the sentence without a subject.",
+      "evidence": "Pulmonary vasculature appear within normal limits. are intact."
+    }
+  ]
+}

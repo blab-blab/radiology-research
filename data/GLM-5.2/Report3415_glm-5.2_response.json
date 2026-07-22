@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, but clinically relevant, findings mentioned in the Findings, specifically the mild degenerative changes of the thoracic spine and the mild bibasilar atelectasis.",
+      "evidence": "Findings: \"Mild degenerative changes of the thoracic spine... Mild bibasilar atelectasis.\" vs Impression: \"1. No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Prominence of superior mediastinal, superimposed structures' is slightly non-standard and awkwardly worded, which could momentarily slow clinical interpretation.",
+      "evidence": "Prominence of superior mediastinal, superimposed structures."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings note mild bibasilar atelectasis, which is a cardiopulmonary process, but the Impression concludes there is no acute cardiopulmonary process. While atelectasis is often chronic or non-acute, the strict wording is slightly mismatched.",
+      "evidence": "Findings: \"Mild bibasilar atelectasis.\" vs Impression: \"No acute radiographic cardiopulmonary process.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The calcified granuloma is a positive finding mentioned in the Findings that should be reflected in the Impression, even if routine negatives are condensed.",
+      "evidence": "Findings: \"Peripheral right basilar calcified granuloma.\" Impression: \"Negative for acute abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Findings explicitly state there is no focal consolidation, but the Impression's broad phrasing of \"Negative for acute abnormality\" does not explicitly acknowledge the documented pulmonary nodule (granuloma), creating a slight disconnect between the detailed Findings and the summary.",
+      "evidence": "Findings: \"Peripheral right basilar calcified granuloma.\" vs Impression: \"Negative for acute abnormality.\""
+    }
+  ]
+}

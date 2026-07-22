@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (mediastinal contours are normal), which is a routine negative but may be important in the context of the opacity. The Impression only addresses the opacity and does not mention the normal mediastinal contours, which could be relevant for differential diagnosis.",
+      "evidence": "Findings: 'Mediastinal contours are normal. Opacity within the right middle and lower lobes. No displacement of the or fissure. No pneumothorax.' Impression: 'Opacification of the right middle and lower lobes.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or next steps for the opacity, which is a clinically significant finding. The absence of any follow-up or clinical correlation language is inappropriate for an abnormal finding.",
+      "evidence": "Impression: 'Opacification of the right middle and lower lobes.'"
+    }
+  ]
+}

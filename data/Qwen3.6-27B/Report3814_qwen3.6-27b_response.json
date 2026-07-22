@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'characteristic in appearance of vascular injury' is syntactically awkward and slightly non-standard. It appears to be a modifier for 'mediastinal widening' but is phrased as if the widening itself has that characteristic, rather than stating that there is no widening suggestive of vascular injury. While understandable, it is less precise than standard phrasing like 'no mediastinal widening suggestive of vascular injury.'",
+      "evidence": "no mediastinal widening characteristic in appearance of vascular injury"
+    }
+  ]
+}

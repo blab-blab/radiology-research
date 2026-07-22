@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (e.g., 'bilateral nipple shadows' and '5 mm left lower lobe granuloma') and repeats 'heart size normal' redundantly.",
+      "evidence": "Findings: 'Bilateral nipple shadows seen. 5 mm left lower lobe granuloma. Heart size normal. No effusions. Lungs clear'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains redundant and verbose phrasing, such as repeating 'Heart size normal' twice.",
+      "evidence": "Impression: 'Heart size is normal. Heart size normal.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'Heart size normal' is repeated unnecessarily, which may confuse the reader and reduce clarity.",
+      "evidence": "Impression: 'Heart size is normal. Heart size normal.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the 5 mm left lower lobe granuloma, which may require follow-up or further evaluation.",
+      "evidence": "Impression: 'Heart size is normal. Bilateral nipple shadows seen. 5 mm left lower lobe granuloma. Heart size normal. No effusions. Lungs clear'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "There is no indication of uncertainty in findings that are described as definitive (e.g., '5 mm left lower lobe granuloma'), which is appropriate given the phrasing.",
+      "evidence": "Impression: '5 mm left lower lobe granuloma'"
+    }
+  ]
+}

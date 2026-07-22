@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two clinically significant findings mentioned in the Findings: the elevation of the left hemidiaphragm and the 8 cm calcified granuloma.",
+      "evidence": "There is elevation of the left hemidiaphragm. ... Small calcified 8 cm granuloma adjacent to the right diaphragm within the right chest."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The comma usage in describing the lung opacity is slightly awkward and non-standard, which briefly impedes smooth reading.",
+      "evidence": "Left midlung, and basilar streaky opacity."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for dedicated rib films is reasonable but phrased informally and somewhat generically (e.g., 'will be helpful' instead of 'recommended'), missing an opportunity for more precise directive language.",
+      "evidence": "If continued clinical concern for rib fracture dedicated rib films will be helpful."
+    }
+  ]
+}

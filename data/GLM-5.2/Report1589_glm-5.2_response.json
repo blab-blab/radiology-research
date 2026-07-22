@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the right hilar calcified lymph node and the right humeral amputation, which are specific, clinically relevant findings mentioned in the Findings section.",
+      "evidence": "There is redemonstration without significant change in right hilar calcified lymph... distal humeral amputation."
+    }
+  ]
+}

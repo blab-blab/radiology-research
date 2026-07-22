@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces a new finding ('goiter') that is not explicitly mentioned in the Findings, and omits the stable thoracic aortic ectasia and vertebral body wedging noted in the Findings.",
+      "evidence": "Findings: 'Stable ectasia of the thoracic aorta.' / Impression: 'Stable right upper mediastinal opacity consistent with goiter.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error / missing word after 'mediastinal', resulting in a sentence fragment that is confusing to read.",
+      "evidence": "Stable right upper mediastinal Bilateral small pleural effusions..."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'bibasilar airspace opacities', while the Impression refers to 'associated atelectasis'. While often used interchangeably, this is a slight wording inconsistency for the same finding.",
+      "evidence": "Findings: 'bibasilar airspace opacities' vs Impression: 'associated atelectasis'"
+    }
+  ]
+}

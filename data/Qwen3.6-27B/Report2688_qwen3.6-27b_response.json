@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section, specifically the heavily calcified/tortuous aorta (indicative of significant atherosclerotic disease) and osteopenia. While routine negatives are condensed appropriately, these positive chronic/incidental findings are entirely missing from the summary.",
+      "evidence": "Findings: 'Aorta is heavily calcified and tortuous... Osteopenia of the spine is identified.' Impression: [Does not mention aorta or bone density]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in severity descriptors. The Findings describe 'mild cardiomegaly,' while the Impression states 'Cardiomegaly' without the qualifier 'mild.' While not contradictory, it loses specific clinical nuance regarding the degree of enlargement.",
+      "evidence": "Findings: 'There is mild cardiomegaly.' Impression: '1. Cardiomegaly...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('diffuse increased interstitial opacities') with two distinct differential diagnoses (edema vs. atypical infection) that require different clinical management. However, the Impression provides no recommendation for clinical correlation, comparison with prior studies, or further workup to distinguish between these possibilities. This is a significant omission for an uncertain finding.",
+      "evidence": "Impression: 'Findings may be secondary to pulmonary edema. Atypical infection is another consideration.' [No follow-up or correlation suggested]"
+    }
+  ]
+}

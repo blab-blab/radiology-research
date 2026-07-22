@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'No stable cardiomegaly', while the Impression states 'Stable cardiomegaly', which is a direct contradiction.",
+      "evidence": "Findings: 'No stable cardiomegaly' vs Impression: 'Stable cardiomegaly'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of the stable right basilar calcified granuloma mentioned in the Findings.",
+      "evidence": "Findings: 'Stable right basilar calcified granuloma.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No stable cardiomegaly' is confusing and non-standard; it is unclear whether it means the cardiomegaly is not stable or if there is no cardiomegaly at all.",
+      "evidence": "Findings: 'No stable cardiomegaly'"
+    }
+  ]
+}

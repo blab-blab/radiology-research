@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address the primary positive finding (mild cardiomegaly) and other observations (calcified hilar nodes). It only addresses a specific clinical question (TB) not explicitly raised as the sole focus in the Findings, omitting clinically significant structural findings.",
+      "evidence": "Findings: 'Mild cardiomegaly... Calcified hilar.' Impression: 'No evidence of active tuberculosis.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is unsupported by the Findings. The Findings describe cardiac size and lung parenchyma status but do not provide sufficient detail to definitively rule out active TB (e.g., no mention of cavitation, consolidation, or specific granulomatous patterns beyond calcified nodes). Furthermore, the Impression ignores the stated cardiomegaly.",
+      "evidence": "Findings state 'Mild cardiomegaly' and 'Lungs are clear', but Impression concludes 'No evidence of active tuberculosis' without addressing the heart size or explaining how 'clear lungs' excludes TB given the calcified nodes."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation for follow-up regarding the mild cardiomegaly, which may require clinical correlation or echocardiography depending on patient history. The report provides no guidance on the incidental finding of calcified hilar nodes (likely old granulomatous disease) vs active disease.",
+      "evidence": "Impression: 'No evidence of active tuberculosis.' (No mention of cardiomegaly follow-up)."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses false certainty. Stating 'No evidence of active tuberculosis' is a strong diagnostic claim that is not fully supported by the brief description 'Lungs are clear' and 'Calcified hilar'. Calcified nodes suggest old disease, but without explicit exclusion of other signs, definitive ruling out of active TB in a single sentence impression is overconfident.",
+      "evidence": "Impression: 'No evidence of active tuberculosis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and non-standard phrasing ('Soft tissues and showed unremarkable'), which reduces clarity.",
+      "evidence": "Findings: 'Soft tissues and showed unremarkable.'"
+    }
+  ]
+}

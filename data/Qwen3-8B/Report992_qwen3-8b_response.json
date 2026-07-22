@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings such as the presence of left-sided axillary clips and the absence of focal airspace opacities, which could be important for clinical correlation or follow-up.",
+      "evidence": "Findings: 'There are no focal airspace opacities to suggest pneumonia. To the stomach contours appear grossly clear. Heart size and pulmonary appear normal. There are left-sided axillary clips.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'If not already performed, contrast-enhanced would be suited to evaluate these findings' is wordy and could be more concise and standard phrasing.",
+      "evidence": "'If not already performed, contrast-enhanced would be suited to evaluate these findings'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up on the pulmonary nodules, which are suspicious for metastatic disease, despite the suggestion of metastases.",
+      "evidence": "Impression: '1. Bilateral pulmonary nodules suggesting pulmonary metastases 2. Right internal jugular central catheter, the distal tip in the right atrium.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not mention the presence of the right internal jugular central catheter, which is explicitly stated in the Findings.",
+      "evidence": "Findings: 'There is a right internal jugular central catheter, the distal tip in right atrium.'"
+    }
+  ]
+}

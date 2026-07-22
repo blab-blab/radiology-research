@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a grammatical error/typo ('Pulmonary vasculature and are normal') which creates ambiguity and reduces professionalism. Additionally, 'hyperexpansion with mild flattening of diaphragm' is slightly wordy compared to standard phrasing like 'hyperinflation'.",
+      "evidence": "Pulmonary vasculature and are normal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'hyperexpansion with mild flattening of diaphragm', while the Impression labels this as 'Emphysematous changes'. While hyperinflation is a feature of emphysema, it is not synonymous (e.g., asthma or COPD without emphysema can cause hyperinflation). The Impression makes a specific pathological diagnosis that is not explicitly supported by the descriptive findings alone, representing a minor inconsistency in descriptor precision.",
+      "evidence": "Findings: 'hyperexpansion with mild flattening of diaphragm' vs Impression: 'Emphysematous changes'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding 'Contrast retained within the renal collecting' (likely meaning collecting system) is clinically significant as it may indicate obstruction, delayed excretion, or incomplete voiding. The Impression lists this finding but provides no recommendation for clinical correlation, follow-up imaging (e.g., KUB), or urology consultation. This is a significant/uncertain finding that lacks any next-step guidance.",
+      "evidence": "Impression: '3. Retained contrast within the renal collecting.' [No recommendation provided]"
+    }
+  ]
+}

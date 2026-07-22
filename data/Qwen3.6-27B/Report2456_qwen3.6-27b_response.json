@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits 'Mild cardiomegaly' and 'Aortic calcifications', which are clinically significant findings noted in the Findings section. While routine negatives can be condensed, specific positive findings like cardiomegaly should generally be carried forward to the impression for clinical awareness.",
+      "evidence": "Findings: 'Mild cardiomegaly... Aortic calcifications are noted.' Impression: '1. No acute abnormality of the chest.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors, repetition, and nonsensical phrasing that render it confusing and unprofessional. Specifically, 'unchanged abdomen, abdomen,.' is incoherent.",
+      "evidence": "Impression: '2. deformities of T12 and L1, unchanged abdomen, abdomen,.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction between the Findings and Impression regarding the nature of the findings. The Findings list specific abnormalities (cardiomegaly, fractures, deformities), but the first line of the Impression states 'No acute abnormality of the chest.' While the fracture is described as 'incompletely evaluated' (implying it might not be acute or fully characterized in this view), the statement 'No acute abnormality' broadly contradicts the presence of a fracture and cardiomegaly without sufficient qualification.",
+      "evidence": "Findings: 'Fracture of right proximal humerus... Mild cardiomegaly.' Impression: '1. No acute abnormality of the chest.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding 'Fracture of right proximal humerus, incompletely evaluated' explicitly states that the evaluation is incomplete. Standard practice requires a recommendation for further imaging (e.g., dedicated shoulder series or CT) to fully characterize the fracture. The Impression repeats the finding but fails to provide this necessary next step.",
+      "evidence": "Findings: 'Fracture of right proximal humerus, incompletely evaluated.' Impression: '3. Fracture of right proximal humerus, incompletely evaluated.'"
+    }
+  ]
+}

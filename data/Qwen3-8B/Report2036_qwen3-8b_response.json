@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant findings of mild cardiomegaly and tortuous thoracic aorta, which are explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There is mild cardiomegaly. The thoracic aorta is tortuous.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: '1. Bibasilar airspace disease, greater on the right, either atelectasis or infiltrate. 2. Platelike right midlung atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the bibasilar airspace disease and right midlung atelectasis, which are significant findings.",
+      "evidence": "Impression: '1. Bibasilar airspace disease, greater on the right, either atelectasis or infiltrate. 2. Platelike right midlung atelectasis.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not address the finding of low lung volumes with asymmetric elevation of the right hemidiaphragm, which may be clinically relevant.",
+      "evidence": "Findings: 'Lung volumes are low with asymmetric elevation of the right hemidiaphragm.'"
+    }
+  ]
+}

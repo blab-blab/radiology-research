@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding mentioned in the Findings. Incidental skeletal findings (scoliosis and degenerative changes) should be briefly carried forward in the summary so the ordering provider knows they were evaluated.",
+      "evidence": "Findings: \"Mild scoliosis and degenerative changes of the thoracic spine noted.\" vs Impression: \"No acute disease.\""
+    }
+  ]
+}

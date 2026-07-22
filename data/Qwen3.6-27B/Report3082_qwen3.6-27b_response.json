@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of cardiomegaly. While 'interstitial pulmonary edema' is the primary acute pathology, cardiomegaly is a distinct, clinically significant structural finding that should be reflected in the summary impression to ensure the clinician is aware of the cardiac silhouette status.",
+      "evidence": "Findings: 'Cardiomegaly.' Impression: 'Interstitial pulmonary edema.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in completeness between Findings and Impression. The Findings explicitly list cardiomegaly, but the Impression does not mention it. While this doesn't contradict the diagnosis of edema, it creates a gap where a positive finding in the body is lost in the summary.",
+      "evidence": "Findings state 'Cardiomegaly' which is absent from the Impression."
+    }
+  ]
+}

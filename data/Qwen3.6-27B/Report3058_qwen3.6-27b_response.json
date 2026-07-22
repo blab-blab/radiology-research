@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the opacity as 'not visualized on prior' (implying a new finding), but the Impression does not explicitly state that this is a new or interval change, which is clinically significant context for determining etiology (e.g., acute pneumonia vs. chronic atelectasis).",
+      "evidence": "Findings: 'not visualized on prior' vs Impression: 'Left mid lung opacity noted...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague ('Recommend clinical correlation'). For a new pulmonary opacity where pneumonia (infiltrate) is in the differential, standard practice often suggests follow-up imaging to ensure resolution if symptoms persist or to rule out underlying malignancy if it does not resolve. 'Clinical correlation' alone is insufficient guidance for a new radiographic abnormality.",
+      "evidence": "Impression: 'Recommend clinical correlation.'"
+    }
+  ]
+}

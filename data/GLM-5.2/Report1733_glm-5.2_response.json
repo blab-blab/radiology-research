@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains no actual findings ('nan'), making it impossible to separate the detailed observations from the summary. All radiologic observations are contained solely within the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'compatible with some effusion' is slightly non-standard and wordy; 'compatible with a small effusion' or 'representing an effusion' would be more precise.",
+      "evidence": "compatible with some effusion"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, including the atherosclerotic aorta and thoracic spondylosis, which are important for clinical context.",
+      "evidence": "Findings: 'Atherosclerotic aorta. Mild blunting left costophrenic recess, possibly mild atelectasis or scarring. No confluent lobar consolidation or large volume pleural effusion. Thoracic spondylosis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or next steps for the findings, despite the presence of a potentially significant finding (mild blunting of the costophrenic recess, possibly atelectasis or scarring).",
+      "evidence": "Impression: 'Mild blunting left costophrenic recess, possibly mild atelectasis or scarring.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'possibly' is appropriate for the uncertain nature of the blunting of the costophrenic recess, but the report does not adequately address the potential clinical significance of this finding.",
+      "evidence": "Findings: 'Mild blunting left costophrenic recess, possibly mild atelectasis or scarring.'"
+    }
+  ]
+}

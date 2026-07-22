@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the left lung calcified granuloma and resolution of left-sided airspace disease) that should be addressed in the summary.",
+      "evidence": "Findings: 'There is a left lung calcified granuloma noted. There has been resolution of the left-sided airspace disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (resolution of left-sided airspace disease) is not followed up with any clinical correlation or recommendation, which is inappropriate for a potentially meaningful finding.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

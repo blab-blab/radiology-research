@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of the central venous catheter tip in the right atrium, which is clinically significant, especially in a postsurgical context.",
+      "evidence": "Findings: 'Right-sided internal jugular central venous catheter with tip approximating the right atrium.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains redundant and repetitive phrasing, such as repeating '2.' for the second finding, which reduces clarity and conciseness.",
+      "evidence": "Impression: '2. Stable left base opacities, scarring or atelectasis. 2. Postsurgical changes as above.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'postsurgical changes as above' but does not clearly reference the specific findings from the Findings section, creating ambiguity.",
+      "evidence": "Impression: '2. Postsurgical changes as above.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the left midlung opacity and stable left base opacities, which could represent actionable findings.",
+      "evidence": "Impression: '1. Left midlung opacity, not well seen on prior exam, may represent focus of airspace disease. 2. Stable left base opacities, scarring or atelectasis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent focus of airspace disease' introduces uncertainty without sufficient justification, which could lead to over-interpretation.",
+      "evidence": "Impression: '1. Left midlung opacity, not well seen on prior exam, may represent focus of airspace disease.'"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to mention the presence of a right-sided chest tube (central line) noted in the Findings, which is a clinically significant device requiring verification of position. It also omits the spinal findings.",
+      "evidence": "Findings: 'A right-sided chest is present with its tip in the upper SVC.' Impression: Does not mention the line."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain severe grammatical errors and nonsensical phrasing that render the text ambiguous or unreadable. The phrase 'the appear enlarged, more than on the exam and' is incoherent.",
+      "evidence": "Findings: '...but given the underinflation, the appear enlarged, more than on the exam and.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression claims 'Marked enlargement of the bilaterally... adenopathy' which contradicts the Findings. The Findings state cardiac contours are normal and do not mention adenopathy; they only vaguely suggest apparent enlargement due to underinflation. The Impression introduces a major pathological finding (adenopathy) completely unsupported by the text in the Findings.",
+      "evidence": "Findings: 'The cardiac contours are normal.' vs Impression: 'Marked enlargement of the bilaterally... adenopathy.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a central venous catheter tip in the SVC but provides no confirmation of appropriate placement or recommendation for clinical correlation, despite the garbled nature of the finding. Furthermore, if adenopathy were truly present (as claimed in Impression), no follow-up is suggested.",
+      "evidence": "Findings: 'tip in the upper SVC.' Impression: No mention of line position verification."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('Marked enlargement', 'adenopathy') for findings that are either not present in the Findings or described as ambiguous/artifactual ('given the underinflation, the appear enlarged'). This represents false certainty.",
+      "evidence": "Impression: 'Marked enlargement... adenopathy' vs Findings: 'appear enlarged' (likely artifactual)."
+    }
+  ]
+}

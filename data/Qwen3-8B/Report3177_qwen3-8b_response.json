@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild arthritic changes of the spine, which is a clinically relevant detail, even though it is not directly related to the lungs.",
+      "evidence": "Findings: 'mild arthritic changes of the spine are present.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for hyperinflation consistent with COPD, which may require further evaluation or follow-up.",
+      "evidence": "Impression: 'Hyperinflation consistent with COPD. No acute pulmonary disease identified.'"
+    }
+  ]
+}

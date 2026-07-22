@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of stable mild tenting of the right diaphragm, which may be significant in certain clinical contexts (e.g., diaphragmatic paralysis, chronic pleural effusion, or diaphragmatic hernia).",
+      "evidence": "Findings: 'There is stable mild tenting of the medial aspect of the right diaphragm.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the stable mild diaphragmatic tenting, which may require clinical correlation, especially if the patient has a known history of diaphragmatic dysfunction or other relevant symptoms.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormalities are seen.'"
+    }
+  ]
+}

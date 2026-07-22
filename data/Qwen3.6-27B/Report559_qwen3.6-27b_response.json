@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the Impression. The Impression cannot address findings that are not present in the text.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression asserts specific normal findings (normal heart size, no consolidation, etc.) but there is no corresponding data in the Findings section to support these conclusions. The report is internally inconsistent because the conclusion is unsupported by the provided body text.",
+      "evidence": "Findings: nan ... Impression: Heart size normal..."
+    }
+  ]
+}

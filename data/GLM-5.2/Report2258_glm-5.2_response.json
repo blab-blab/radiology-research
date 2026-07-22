@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is somewhat wordy and uses slightly non-standard phrasing ('differential considerations include interstitial infiltrates of inflammatory or infectious etiology and mild pulmonary edema') which could be stated more concisely without losing clinical meaning.",
+      "evidence": "differential considerations include interstitial infiltrates of inflammatory or infectious etiology and mild pulmonary edema."
+    }
+  ]
+}

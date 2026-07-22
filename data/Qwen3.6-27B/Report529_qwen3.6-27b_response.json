@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific finding mentioned in the Findings section. While 'No acute cardiopulmonary abnormality' correctly summarizes the negative pulmonary and cardiac findings, it fails to mention the 'Chronic appearing right mid clavicle injury'. Although chronic, this is a distinct positive finding that should be acknowledged in the summary to ensure the clinician is aware of the skeletal status, rather than implying a completely normal study.",
+      "evidence": "Findings: 'Chronic appearing right mid clavicle injury.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly identify a bony abnormality (clavicle injury), while the Impression states there is 'No acute cardiopulmonary abnormality'. While technically true that the clavicle is not cardiopulmonary, the phrasing creates a slight disconnect where the reader might assume the entire exam was unremarkable if they only read the impression. It does not contradict the findings (since the injury is chronic and non-cardiopulmonary), but it lacks precision in summarizing the *entire* study's positive results.",
+      "evidence": "Findings: 'Chronic appearing right mid clavicle injury.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

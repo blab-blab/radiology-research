@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of degenerative spinal changes and minimal left basilar opacity (scarring/atelectasis). While these are often incidental, the prompt notes that 'Every clinically significant finding... is reflected'. More importantly, the phrasing '1 cm of apical opacity' is imprecise compared to the findings which specify it is in the right lung apex. The omission of laterality in the summary is a minor precision issue.",
+      "evidence": "Findings: 'There are degenerative changes of the spine.' Impression: '1 cm of apical opacity...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'A noncontrast is indicated' is grammatically incomplete and ambiguous. It likely refers to a 'noncontrast CT', but the word 'CT' or 'scan' is missing, making the sentence unclear. Additionally, '1 cm of apical opacity' is awkward phrasing; '1 cm apical opacity' would be more concise.",
+      "evidence": "'A noncontrast is indicated for further characterization.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a 'noncontrast' (presumably CT) is clinically inappropriate and potentially dangerous. For an indeterminate pulmonary nodule, especially in the apex where malignancy is a concern, a dedicated chest CT with contrast or specific lung protocol is typically required to characterize vascularity and tissue density. A noncontrast study may be insufficient for full characterization. Furthermore, labeling this a 'Critical result' requiring immediate notification is an overreach for a 1 cm indeterminate nodule that does not suggest acute life-threatening pathology like massive PE or tension pneumothorax.",
+      "evidence": "'A noncontrast is indicated... Critical result notification documented through Primordial.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression states 'scarring versus nodule', which appropriately hedges the uncertainty. However, the Findings describe the opacity as 'incompletely evaluated', while the Impression jumps to a differential without explicitly stating that the current exam is insufficient for definitive diagnosis, though the recommendation implies it. The hedge is acceptable but could be tighter.",
+      "evidence": "'scarring versus nodule'"
+    }
+  ]
+}

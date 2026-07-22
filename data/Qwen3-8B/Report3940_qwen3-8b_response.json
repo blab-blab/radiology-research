@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the stable closure device) and fails to mention the stable scarring of the left mid lung, which could be important for clinical follow-up or correlation.",
+      "evidence": "Findings: 'There is a stable closure device projected over the heart. The heart and mediastinum are otherwise normal. There is stable scarring of left mid lung. The lungs are otherwise clear. There is no infiltrate, effusion, mass or pneumothorax.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides no recommendation or follow-up for the stable closure device or scarring, which may require clinical correlation or monitoring, especially if the closure device is a recent implant or if the scarring is new or evolving.",
+      "evidence": "Impression: 'Stable appearance of the chest'"
+    }
+  ]
+}

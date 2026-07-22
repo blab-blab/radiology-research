@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of mild cardiomegaly. While 'no acute process' is a valid summary for the lungs, omitting the stable cardiac enlargement means the reader must look back at the Findings to know the heart size status. It is not a critical omission (since it's stable), but it fails to reflect all clinically significant findings in the summary.",
+      "evidence": "Findings: 'Heart size is mildly enlarged...' Impression: '1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a noticeable inconsistency between the Findings and the Impression regarding the heart. The Findings explicitly state the heart is 'mildly enlarged'. The Impression states there is 'No acute radiographic cardiopulmonary process'. While cardiomegaly is often chronic, stating 'no... cardiopulmonary process' can be interpreted as implying normal cardiac silhouette or ignoring the abnormality entirely. It creates a disconnect where a positive finding in the body text is effectively negated or hidden in the summary.",
+      "evidence": "Findings: 'Heart size is mildly enlarged...' Impression: 'No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

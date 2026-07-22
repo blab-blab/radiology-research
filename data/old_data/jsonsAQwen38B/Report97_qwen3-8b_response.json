@@ -1,0 +1,21 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 5,
+    "internal_consistency": 5,
+    "actionability_language": 3,
+    "uncertainty_handling": 5
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of thoracic spondylosis, which is mentioned in the Findings section.",
+      "evidence": "Findings: 'Thoracic spondylosis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the thoracic spondylosis, which may require clinical correlation or further imaging.",
+      "evidence": "Impression: 'No acute process.'"
+    }
+  ]
+}

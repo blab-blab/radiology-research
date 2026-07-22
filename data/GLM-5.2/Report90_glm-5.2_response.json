@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding mentioned in the Findings. While routine negatives are correctly condensed, the degenerative spine changes should be reflected in the summary.",
+      "evidence": "Findings: \"There are degenerative changes of the spine.\" vs Impression: \"No evidence of active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no evidence of active disease, which is slightly inconsistent with the Findings noting degenerative changes (which are an active pathological process, even if chronic and non-acute). A more precise summary would specify no acute cardiopulmonary disease.",
+      "evidence": "Findings: \"There are degenerative changes of the spine.\" vs Impression: \"No evidence of active disease.\""
+    }
+  ]
+}

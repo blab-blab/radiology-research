@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant details mentioned in the Findings, specifically the borderline heart size ('top normal') and the degenerative changes.",
+      "evidence": "Findings: \"The heart is top normal in size... Significant degenerative changes of the are again noted bilaterally.\" vs Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor grammatical error/typo in the Findings section where the word 'spine' (or similar anatomical structure) is missing after 'changes of the'.",
+      "evidence": "Significant degenerative changes of the are again noted bilaterally."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'No acute disease' is technically supported by the Findings, the Impression is overly broad and fails to reflect the specific positive and borderline findings noted, making it an incomplete summary rather than a direct contradiction.",
+      "evidence": "Findings mention \"top normal\" heart and \"degenerative changes\"; Impression simply states \"No acute disease.\""
+    }
+  ]
+}

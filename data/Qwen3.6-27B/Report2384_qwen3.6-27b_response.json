@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the most significant finding identified in the Findings section: a large hiatal hernia. While routine negatives (no acute pulmonary disease) are correctly condensed, omitting a major structural abnormality renders the Impression clinically incomplete and potentially dangerous.",
+      "evidence": "Findings: 'A large hiatal hernia is noted.' Impression: '1. No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a notable inconsistency between the Findings and the Impression. The Findings explicitly identify a 'large hiatal hernia,' which is a significant anatomical finding, yet the Impression states 'No evidence of active disease.' While a hernia may not be 'active' in the infectious sense, describing the study as having no evidence of disease when a large structural pathology is present is misleading and fails to reflect the content of the Findings.",
+      "evidence": "Findings: 'A large hiatal hernia is noted.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'large hiatal hernia' but provides no recommendation for clinical correlation or further evaluation (e.g., GI consultation if symptomatic). Given the size descriptor ('large'), this is not a trivial incidental finding that can be ignored without comment in the impression.",
+      "evidence": "Findings: 'A large hiatal hernia is noted.' Impression: [No mention of hernia or follow-up]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'No evidence of active disease' implies a negative study for pathology, which under-hedges the presence of the hiatal hernia. It creates false certainty that the patient is free of significant findings.",
+      "evidence": "Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the mention of 'no acute cardiopulmonary disease' in the Impression, which is not explicitly stated in the Findings. The Findings mention 'heart and pulmonary are normal' which is a positive finding that should be reflected in the Impression.",
+      "evidence": "Findings: 'The heart and pulmonary are normal.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No acute acute cardiopulmonary disease' contains a redundant repetition of 'acute', which is unnecessary and reduces clarity.",
+      "evidence": "Impression: 'No acute acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal finding, which is appropriate, but the Impression does not clearly reflect the normal findings from the Findings, reducing the clarity and actionability of the report.",
+      "evidence": "Findings: 'The lungs appear clear. The heart and pulmonary are normal. The pleural spaces are clear. Mediastinal contours are normal.' Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

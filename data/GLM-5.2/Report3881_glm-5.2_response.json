@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits multiple clinically significant findings from the Findings section, including the elevated right hemidiaphragm, degenerative spine changes, and the newly inserted right-sided catheter/tube.",
+      "evidence": "Findings: \"Right hemidiaphragm remains elevated... Degenerative changes are present in the spine. Right -a- has been inserted since the previous study.\" vs Impression: \"1. No evidence of active disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain non-standard phrasing and apparent typographical errors that make the report ambiguous and difficult to interpret.",
+      "evidence": "\"Right -a- has been inserted since the previous study. The tip projects over the lower superior.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not align with the Findings. Stating there is 'no evidence of active disease' contradicts the presence of a newly inserted medical device and an elevated hemidiaphragm, which are actionable positive findings.",
+      "evidence": "Findings mention \"Right -a- has been inserted\" and \"Right hemidiaphragm remains elevated\", but Impression only states \"No evidence of active disease.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A newly inserted catheter/tube is documented in the Findings, but the Impression provides no conclusion regarding its presence or tip location, failing to address the clinical implication of this finding.",
+      "evidence": "Findings: \"Right -a- has been inserted since the previous study. The tip projects over the lower superior.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor terminology inconsistency between Findings and Impression. The Findings describe 'prominent right paratracheal soft tissues', while the Impression describes them as 'prominent right paratracheal opacities'. While clinically equivalent in this context, 'soft tissues' is more precise for mediastinal structures than 'opacities', which usually refers to lung parenchyma.",
+      "evidence": "Findings: 'Prominent right paratracheal soft tissues'; Impression: 'Prominent right paratracheal opacities'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies adenopathy (a clinically significant abnormality) but provides no recommendation for further evaluation, comparison with prior studies, or clinical correlation. Given that mediastinal adenopathy can indicate infection, malignancy, or inflammatory disease, a suggestion to compare with prior imaging or correlate clinically is standard and expected.",
+      "evidence": "Impression: '2. Prominent right paratracheal opacities representing adenopathy.' (No follow-up recommendation provided)"
+    }
+  ]
+}

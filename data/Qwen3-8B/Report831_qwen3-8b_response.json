@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'normal' cardiac silhouette, which is a routine negative but may be important in certain clinical contexts (e.g., assessing for cardiac enlargement in a patient with suspected heart failure).",
+      "evidence": "Findings: 'The cardiomediastinal silhouette is normal in size and contour.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation or follow-up language for a finding that, while normal, may require further evaluation in the context of the patient's clinical presentation (e.g., low lung volumes could be due to chronic obstructive pulmonary disease, restrictive lung disease, or other conditions).",
+      "evidence": "Impression: 'Low lung volumes, otherwise clear.'"
+    }
+  ]
+}

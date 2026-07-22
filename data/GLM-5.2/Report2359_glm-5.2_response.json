@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The final sentence of the Findings is grammatically garbled and contains a likely transcription error, making it confusing to read.",
+      "evidence": "This is - and may be due to left osteoarthritis or a remote right mild."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing regarding the AC joint is slightly wordy.",
+      "evidence": "The right acromioclavicular joint is mildly widened with respect to the left."
+    }
+  ]
+}

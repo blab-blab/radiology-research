@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'given history' is vague and non-standard. It implies clinical context not present in the report itself, creating ambiguity about what specific history supports the diagnosis of pneumonia.",
+      "evidence": "concerning for pneumonia, given history"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the paratracheal density as 'concerning for lymphadenopathy' (implying a need to rule out malignancy or significant pathology), while the Impression downgrades this to 'possibly reactive lymphadenopathy' without explaining the shift in concern level or providing comparative evidence.",
+      "evidence": "Findings: 'concerning for lymphadenopathy' vs Impression: 'possibly reactive lymphadenopathy'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'Followup evaluation to resolution is recommended' is ambiguous. It likely refers to the pneumonia, but it does not specify the modality (e.g., repeat CXR) or timing. Furthermore, it fails to address the paratracheal density; if it is truly just reactive, no follow-up is needed, but if it remains 'concerning,' a specific plan for that finding is missing.",
+      "evidence": "Followup evaluation to resolution is recommended."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'possibly reactive' in the impression is slightly weaker than the 'concerning for lymphadenopathy' in the findings. While not a contradiction, it shifts the clinical urgency without justification, potentially under-hedging the risk if the density is actually pathological.",
+      "evidence": "Findings: 'concerning for lymphadenopathy'; Impression: 'possibly reactive lymphadenopathy'"
+    }
+  ]
+}

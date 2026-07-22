@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the uncertainty regarding infection mentioned in the Findings, stating the diagnosis of atelectasis as definitive.",
+      "evidence": "Findings: \"...most mild subsegmental atelectasis though superimposed infection cannot be entirely excluded.\" vs Impression: \"Right upper lobe subsegmental atelectasis.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a \"right suprahilar density\" and \"elevation of the fissure\" with possible atelectasis, while the Impression definitively localizes this to the \"Right upper lobe\" without explicitly establishing the lobar location in the Findings.",
+      "evidence": "Findings: \"vague right suprahilar density\" vs Impression: \"Right upper lobe subsegmental atelectasis\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Given the equivocal finding and the inability to entirely exclude infection, there is no recommendation for clinical correlation or follow-up imaging to ensure resolution or further characterize the density.",
+      "evidence": "Findings: \"...superimposed infection cannot be entirely excluded.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses false certainty for an equivocal finding. By omitting the hedge regarding infection, it downgrades an uncertain, potentially actionable finding into a definitive diagnosis.",
+      "evidence": "Impression: \"Right upper lobe subsegmental atelectasis.\""
+    }
+  ]
+}

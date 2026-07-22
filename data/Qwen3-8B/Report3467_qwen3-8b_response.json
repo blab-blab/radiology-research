@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (calcification of the thoracic aorta) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There is calcification of the thoracic aorta.' Impression: 'No acute cardiopulmonary disease. No evidence of pneumonia.'"
+    }
+  ]
+}

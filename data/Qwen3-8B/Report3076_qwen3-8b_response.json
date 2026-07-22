@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of borderline enlarged heart size, which is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Accounting for technical factors heart size borderline enlarged.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A borderline finding (borderline enlarged heart) lacks any recommendation or follow-up language, which is clinically warranted.",
+      "evidence": "Impression: 'Low lung volumes, otherwise, no definite acute findings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'otherwise, no definite acute findings' is slightly wordy and could be more concise without losing meaning.",
+      "evidence": "Impression: 'Low lung volumes, otherwise, no definite acute findings.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'borderline enlarged' is used in the Findings, but the Impression does not reflect this with appropriate hedging, which could lead to underestimation of the finding's significance.",
+      "evidence": "Findings: 'Accounting for technical factors heart size borderline enlarged.'"
+    }
+  ]
+}

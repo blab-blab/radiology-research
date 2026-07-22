@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'partial right-sided loculation', but the Impression states 'mild right-sided loculation'. This is a noticeable inconsistency in the descriptor of the loculation that could alter clinical perception.",
+      "evidence": "Findings: 'partial right-sided loculation' vs Impression: 'mild right-sided loculation'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces 'atelectasis with volume loss' and attributes it to 'prior radiation or surgery', neither of which are mentioned or supported by the Findings (which only mention hilar retraction and rightward deviation).",
+      "evidence": "Impression: 'right apical thickening/atelectasis with volume loss, possibly related to prior radiation or surgery'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the 'right-sided superior hilar retraction and mild rightward deviation' explicitly mentioned in the Findings. While volume loss is implied in the Impression, the specific anatomic findings are lost.",
+      "evidence": "Findings: 'right-sided superior hilar retraction and mild rightward deviation'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to 'suggest clinical correlation' is generic and non-specific. Given the chronic/stable nature of the findings, it does not cause harm, but it lacks a concrete next step or specific clinical question to answer.",
+      "evidence": "Impression: 'Suggest clinical correlation.'"
+    }
+  ]
+}

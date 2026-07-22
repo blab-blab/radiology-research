@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild hypoinflation and bronchovascular crowding, which are clinically relevant and should be included in the summary.",
+      "evidence": "Findings: 'The lungs are hypoinflated with mild bronchovascular crowding.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'at electasis versus infiltrate' is unclear and could be misinterpreted, and the use of 'mild, opacity' is unnecessarily wordy.",
+      "evidence": "Impression: 'Low lung volumes with mild, left basilar opacity, atelectasis versus infiltrate.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the left basilar opacity, which could represent an actionable finding, such as further imaging or clinical correlation.",
+      "evidence": "Impression: 'Low lung volumes with mild, left basilar opacity, atelectasis versus infiltrate.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'at electasis versus infiltrate' introduces uncertainty without clear justification, and the report does not appropriately hedge the interpretation.",
+      "evidence": "Impression: 'Low lung volumes with mild, left basilar opacity, atelectasis versus infiltrate.'"
+    }
+  ]
+}

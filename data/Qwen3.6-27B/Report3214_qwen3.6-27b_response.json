@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, it fails to mention the 'marked interval increase in heart size' (cardiomegaly) and the 'small right pleural effusion'. While the pericardial effusion is the dominant finding, the pleural effusion and the acute change in cardiac silhouette are actionable details that should be reflected in the summary.",
+      "evidence": "Findings: 'marked interval increase in heart size... A small right pleural effusion the present.' Impression: 'Large pericardial effusion.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and awkward phrasing that reduce clarity. 'A small right pleural effusion the present' is syntactically incorrect (likely meant 'is present'). 'There is an marked' uses the wrong article.",
+      "evidence": "Findings: 'There is an marked interval increase... A small right pleural effusion the present.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in severity characterization. The Findings describe the heart configuration as 'compatible with pericardial effusion' (suggesting inference from shape) and note a 'small right pleural effusion'. The Impression jumps to 'Large pericardial effusion' without explicit measurement or description of size in the findings to support the descriptor 'Large', though this may be inferred from the 'marked increase'. However, the omission of the pleural effusion creates an inconsistency between the detailed findings and the summary.",
+      "evidence": "Findings: 'configuration, compatible with pericardial effusion... small right pleural effusion'. Impression: 'Large pericardial effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant pathological finding ('marked interval increase in heart size', 'pericardial effusion') but provides no recommendation for next steps. Given the potential urgency of a large pericardial effusion with cardiomegaly, a recommendation for clinical correlation, echocardiography, or urgent follow-up is warranted. The absence of any guidance is a critical omission.",
+      "evidence": "Impression: 'Large pericardial effusion.' (No further text)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use hedging language ('compatible with') regarding the nature of the cardiac enlargement, while the Impression states 'Large pericardial effusion' with false certainty. It does not acknowledge that the diagnosis is based on configuration rather than direct visualization of fluid volume or echo confirmation, nor does it address the uncertainty of whether the 'marked increase' is solely due to effusion vs. cardiomyopathy.",
+      "evidence": "Findings: 'configuration, compatible with pericardial effusion'. Impression: 'Large pericardial effusion.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mild hypoinflation, which is explicitly mentioned in the Findings, and fails to address the overall normality of the study, which is also stated in the Findings.",
+      "evidence": "Findings: 'Lungs are mildly hypoinflated but grossly clear of focal airspace disease, pneumothorax, or pleural effusion. Pulmonary vasculature is normal in caliber. There are no acute bony findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the mildly hypoinflated lungs, which could be due to chronic obstructive pulmonary disease (COPD) or other conditions requiring clinical correlation.",
+      "evidence": "Impression: 'Mildly hypoinflated, grossly clear lungs.'"
+    }
+  ]
+}

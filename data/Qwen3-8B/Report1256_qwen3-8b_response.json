@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of degenerative changes of the midthoracic spine, which is a clinically relevant detail that may impact the patient's overall assessment.",
+      "evidence": "Findings: 'Degenerative changes of the midthoracic spine are noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to address the degenerative changes of the midthoracic spine, which may require further evaluation or clinical correlation, especially if the patient presents with symptoms.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

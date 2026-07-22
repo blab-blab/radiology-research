@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings documented in the Findings section, specifically the tortuous aorta, the aortic stent graft, and the elevated left hemidiaphragm. While 'No acute findings' is an accurate summary of acute pathology, it fails to reflect the presence of these chronic but clinically relevant post-treatment and anatomical findings.",
+      "evidence": "Impression: No acute findings."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression does not follow from the totality of the Findings. The Findings explicitly describe several abnormal (though non-acute) findings, making the summary of 'No acute findings' technically incomplete rather than a direct, supported conclusion.",
+      "evidence": "Findings: 'Aortic stent graft overlies the descending thoracic aorta... The left hemidiaphragm remains mildly elevated.' vs Impression: 'No acute findings.'"
+    }
+  ]
+}

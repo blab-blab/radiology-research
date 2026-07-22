@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute abnormality') omits specific chronic findings noted in the Findings (aortic tortuosity/calcifications, bone demineralization). While these are not 'acute', a high-quality report should distinguish between 'no acute cardiopulmonary process' and incidental chronic findings to ensure they are not overlooked by the referring clinician. The current impression implies a completely normal study, burying the positive findings.",
+      "evidence": "Findings: 'Again noted is tortuosity and unfolding of the thoracic aorta. Aortic vascular calcifications. Bone demineralization.' Impression: 'No acute abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed positive findings in the body and the blanket negative summary in the impression. The phrase 'No acute abnormality' technically aligns with the lack of pneumonia/effusion, but it creates ambiguity regarding whether the chronic vascular and skeletal changes were considered part of the final assessment or ignored.",
+      "evidence": "Findings list specific abnormalities (aortic calcifications, bone demineralization) while Impression states 'No acute abnormality' without qualifying that chronic changes are present."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Bone demineralization,' which is a clinically significant finding often warranting mention of osteopenia/osteoporosis risk or correlation with clinical history. The Impression provides no guidance, recommendation, or even acknowledgment of this finding. For a finding that may require clinical follow-up (e.g., DEXA scan referral), the complete absence of any language in the Impression is a failure to address actionable/clinically relevant data.",
+      "evidence": "Findings: 'Bone demineralization.' Impression: 'No acute abnormality.'"
+    }
+  ]
+}

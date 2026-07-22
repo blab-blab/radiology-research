@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific chronic findings mentioned in the Findings section. While 'without acute process' covers the lack of pneumonia/effusion, it fails to acknowledge the 'Sequela of prior granulomatous disease' and 'Degenerative changes of the spine'. Although these are chronic/incidental, omitting them entirely from the summary can lead to confusion if a clinician is looking for an explanation of chronic symptoms or baseline abnormalities. A score of 2 is assigned because while the main acute status is captured, secondary clinically relevant details (chronic lung disease history) are understated/omitted.",
+      "evidence": "Findings: 'Sequela of prior granulomatous disease... Degenerative changes of the spine.' Impression: '1. Low volume study without acute process.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error or missing punctuation between two distinct sentences, making it slightly difficult to parse initially. 'Sequela of prior granulomatous disease Lung volumes are low...' runs together.",
+      "evidence": "'Sequela of prior granulomatous disease Lung volumes are low with central bronchovascular crowding...'"
+    }
+  ]
+}

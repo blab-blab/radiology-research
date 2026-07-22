@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant chronic findings mentioned in the Findings, specifically the left base pleural-parenchymal scarring and the left rib contour irregularities. While these are not acute emergencies, they are relevant positive findings that should be acknowledged in the summary to provide a complete picture of the patient's exam.",
+      "evidence": "Findings: \"left base pleural-parenchymal irregularity compatible with scarring... Chronic appearing left rib contour irregularities\" vs Impression: \"No acute findings\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's complete lack of mention of the chronic findings creates a slight disconnect between the detailed Findings and the overly brief Impression. The clinical takeaway is recoverable (the exam is chronic/stable), but the alignment is imperfect.",
+      "evidence": "Impression: \"No acute findings\""
+    }
+  ]
+}

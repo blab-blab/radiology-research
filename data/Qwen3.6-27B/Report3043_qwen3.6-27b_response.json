@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression focuses exclusively on the abnormality (blunting of costophrenic angle) but fails to explicitly summarize the negative findings for the lungs, heart, and mediastinum. While 'without acute pulmonary disease' is a common shorthand, the report does not use it. Given that the Findings explicitly state 'The lungs are clear' and 'heart... normal', omitting this summary in the Impression leaves the reader to infer the absence of other pathology rather than having it clearly stated as part of the overall conclusion.",
+      "evidence": "Findings: 'The heart and mediastinum are normal. The lungs are clear.' Impression: 'Mild blunted right costophrenic which could be due to effusion or scarring.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an equivocal finding ('could be due to effusion or scarring') but provides no recommendation for clinical correlation, comparison with prior studies, or follow-up. For a finding that is indeterminate between pathology (effusion) and benign change (scarring), standard practice suggests recommending comparison with prior imaging if available or clinical correlation to determine significance. The complete absence of next-step language for an uncertain finding warrants a lower score.",
+      "evidence": "Impression: 'Mild blunted right costophrenic which could be due to effusion or scarring.'"
+    }
+  ]
+}

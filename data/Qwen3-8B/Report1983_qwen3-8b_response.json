@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely. The report includes 'No comparison chest x-' in the Impression, but the Findings section is blank, making it impossible to assess whether any findings were present.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No comparison chest x-' is awkwardly phrased and could be interpreted as a missing or incomplete sentence, which may confuse the reader.",
+      "evidence": "Impression: No comparison chest x-. Well-expanded and clear lungs."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report does not provide any actionable recommendations for follow-up, which is appropriate for a normal or routine finding. However, the lack of a clear reason for the absence of findings may raise questions about the completeness of the study.",
+      "evidence": "Impression: No comparison chest x-. Well-expanded and clear lungs. Mediastinal contour within normal limits. No acute cardiopulmonary abnormality identified."
+    }
+  ]
+}

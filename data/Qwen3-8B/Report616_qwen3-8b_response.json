@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (broken 1st and 3rd-5 ribs) and fails to address the left hemidiaphragm elevation and interposition of the colon, which may have clinical significance.",
+      "evidence": "Findings: There are broken 1st and 3rd-5. ... Left hemidiaphragm is mildly elevated. Interposition of the colon in the left upper quadrant."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains incomplete and awkward phrasing, such as 'Central airways are.' This is unclear and lacks proper structure.",
+      "evidence": "Central airways are."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not reflect the broken ribs or the left hemidiaphragm elevation, which are clinically relevant findings that should be addressed.",
+      "evidence": "Findings: There are broken 1st and 3rd-5. ... Left hemidiaphragm is mildly elevated."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides no recommendation for the broken ribs or the left hemidiaphragm elevation, which may require further evaluation or follow-up.",
+      "evidence": "Impression: No acute pulmonary findings."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Normal cardiomediastinal silhouette' is unnecessarily wordy and could be more concise without losing meaning.",
+      "evidence": "Normal cardiomediastinal silhouette."
+    }
+  ]
+}

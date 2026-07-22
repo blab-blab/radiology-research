@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error in the Findings section omits a key verb, slightly impairing readability.",
+      "evidence": "...which may minimal right basilar airspace disease..."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge this finding as a possibility ('may [represent]'), but the Impression states it as a definitive diagnosis without acknowledging the uncertainty.",
+      "evidence": "Findings: \"...which may minimal right basilar airspace disease...\" vs Impression: \"Minimal right basilar airspace disease, right middle lobe.\""
+    }
+  ]
+}

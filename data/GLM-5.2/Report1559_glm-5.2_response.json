@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section ends abruptly with an incomplete sentence, missing the anatomical location of the degenerative disease.",
+      "evidence": "Severe degenerative disease of the."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states the finding is 'consistent worsening of known tumor', but there is no mention of a known tumor or prior oncologic history in the Findings to support this conclusion.",
+      "evidence": "consistent worsening of known tumor"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary but clinically relevant findings noted in the Findings, specifically the right hilar surgical clips and stable right-sided volume loss.",
+      "evidence": "Right hilar surgical clips. Stable right-sided volume loss."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a finding described as worsening tumor, there is no recommendation for clinical correlation, comparison with prior oncologic imaging, or further follow-up.",
+      "evidence": "consistent worsening of known tumor"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses confident language ('consistent worsening') for a finding that is only visualized on a single view ('seen on lateral view') and lacks supporting prior imaging context in the Findings, which warrants at least mild hedging.",
+      "evidence": "consistent worsening of known tumor"
+    }
+  ]
+}

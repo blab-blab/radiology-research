@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains findings (e.g., 'No change right upper lobe volume loss') that are not supported by or derived from a visible Findings section. The report structure is fundamentally broken as there is no descriptive body to summarize.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression asserts stability ('No change') for specific pathologies (volume loss, fibrosis, cavitation). Without a Findings section describing the current study's appearance or referencing prior studies explicitly in the text, these conclusions are unsupported by the provided text. One cannot verify 'no change' without the comparative data or description present in the Findings.",
+      "evidence": "Impression: ...No change right upper lobe volume loss and fibrosis. No change right upper lobe cavitation."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant chronic pathology (cavitation, fibrosis) but provides no clinical context or recommendation. While 'no change' implies stability, standard practice for known cavitary lesions often requires explicit confirmation of stability against specific prior dates or a statement that no acute intervention is needed, especially given the missing Findings section which should have detailed the comparison.",
+      "evidence": "Impression: No change right upper lobe cavitation."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('No change') regarding complex structural abnormalities without providing the evidentiary basis (the Findings) to support that certainty. This creates a false sense of precision because the reader cannot verify the comparison.",
+      "evidence": "Impression: No change right upper lobe volume loss and fibrosis."
+    }
+  ]
+}

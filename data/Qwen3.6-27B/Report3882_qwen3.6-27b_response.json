@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Generalized lung volumes' in the Findings is grammatically incomplete and non-standard radiology phrasing. It lacks a descriptor (e.g., 'low', 'reduced') to convey clinical meaning, relying on the Impression to clarify.",
+      "evidence": "Findings: 'Generalized lung volumes.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor terminology inconsistency regarding lung volumes. The Findings state 'Generalized lung volumes' (ambiguous/incomplete), while the Impression clarifies this as 'Generalized low lung lungs'. While the clinical intent is recoverable, the phrasing in the Findings does not align precisely with the conclusion.",
+      "evidence": "Findings: 'Generalized lung volumes.' vs Impression: 'Generalized low lung lungs'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('Question left basilar atelectasis versus infiltrate'). For a potential infiltrate (pneumonia), standard practice often includes a recommendation for clinical correlation or follow-up imaging if symptoms persist, especially when the distinction from atelectasis is uncertain. The absence of any guidance on how to manage this uncertainty (e.g., 'clinical correlation recommended' or 'follow-up CXR in X weeks') leaves the clinician without direction.",
+      "evidence": "Impression: 'Question concomitant left basilar opacity, may represent atelectasis or infiltrate.'"
+    }
+  ]
+}

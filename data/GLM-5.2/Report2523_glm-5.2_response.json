@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'no definite pleural effusion seen' introduces a mild hedge that leaves the presence of an effusion uncertain, but the Impression confidently concludes 'No acute cardiopulmonary findings'. If the effusion is genuinely uncertain, it should be acknowledged in the impression; if it is actually absent, the hedge in the findings is unnecessary.",
+      "evidence": "no definite pleural effusion seen"
+    }
+  ]
+}

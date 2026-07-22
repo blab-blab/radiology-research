@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the 'suggestion of a deep sulcus sign on the right' and the associated uncertainty regarding pneumothorax. While the calcified granuloma is benign, the potential pneumothorax is an acute, clinically significant finding that requires explicit mention or exclusion in the summary to ensure patient safety.",
+      "evidence": "Findings: 'There is suggestion of a deep sulcus sign on the right. No definite pleural line of pneumothorax visualized.' Impression: '1. No acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe an equivocal/uncertain finding ('suggestion of a deep sulcus sign'), while the Impression definitively states 'No acute cardiopulmonary process.' This creates a contradiction where the summary dismisses the uncertainty present in the detailed findings without addressing it.",
+      "evidence": "Findings: 'suggestion of a deep sulcus sign' vs Impression: 'No acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an uncertain finding suggestive of pneumothorax ('suggestion of a deep sulcus sign') but provides no recommendation for clinical correlation, repeat imaging, or further evaluation. Given the potential severity of a missed pneumothorax, omitting next steps is a critical failure in actionability.",
+      "evidence": "Findings: 'suggestion of a deep sulcus sign on the right.' Impression: [No mention of pneumothorax or follow-up]."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('No acute cardiopulmonary process') despite the Findings containing hedged, uncertain language regarding a potential pneumothorax. This represents false certainty about an uncertain finding.",
+      "evidence": "Findings: 'suggestion of... No definite pleural line' vs Impression: 'No acute cardiopulmonary process.'"
+    }
+  ]
+}

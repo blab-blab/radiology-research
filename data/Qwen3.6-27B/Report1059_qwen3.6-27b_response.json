@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Prior granulomatous disease' and the description of the aorta ('tortuous'). While these may be chronic/incidental, omitting them entirely from the summary when they are explicitly listed in the findings creates an incomplete picture of the patient's baseline status compared to the Findings section. The Impression focuses solely on the retrocardiac opacity.",
+      "evidence": "Findings: 'Prior granulomatous disease... tortuous aorta.' Impression: 'Stable retrocardiac airspace opacity.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency in scope. The Findings describe multiple entities (heart, aorta, lungs, pleura), while the Impression isolates only one. While not a direct contradiction of facts, it fails to reflect the full content of the Findings section in the summary, creating a slight disconnect between the detailed observation and the final takeaway.",
+      "evidence": "Findings list 'Stable cardiomediastinal silhouette with tortuous aorta' and 'Prior granulomatous disease', which are absent from the Impression."
+    }
+  ]
+}

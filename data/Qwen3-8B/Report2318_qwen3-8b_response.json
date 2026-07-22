@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing due to the 'nan' placeholder. The report fails to address the full clinical context.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, particularly in the description of the left lung findings.",
+      "evidence": "Lucency left chest compatible with relatively large pneumothorax and collapse of substantial portion of left lung."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The report contains a contradiction in the description of the left lung, as it is described as 'compatible with relatively large pneumothorax and collapse' but no mediastinal shift is noted, which is inconsistent with a large pneumothorax.",
+      "evidence": "Lucency left chest compatible with relatively large pneumothorax and collapse of substantial portion of left lung. No substantial mediastinal shift seen."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation for further imaging or clinical follow-up for a potentially significant finding such as a large pneumothorax.",
+      "evidence": "No comparison chest x- lungs. Lucency left chest compatible with relatively large pneumothorax and collapse of substantial portion of left lung. No substantial mediastinal shift seen. Right lung grossly clear."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'compatible with' which is a vague hedge, but the finding is described as 'relatively large pneumothorax' which suggests a level of certainty that may not be fully justified without further imaging.",
+      "evidence": "Lucency left chest compatible with relatively large pneumothorax and collapse of substantial portion of left lung."
+    }
+  ]
+}

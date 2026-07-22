@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of right costophrenic angle blunting/scarring, which was noted in the Findings.",
+      "evidence": "Findings: \"There is blunting of the right costophrenic unchanged scarring.\" | Impression: \"Bibasilar airspace disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing regarding the right costophrenic angle is grammatically confusing and non-standard, making it difficult to interpret whether the blunting is due to scarring or an effusion.",
+      "evidence": "There is blunting of the right costophrenic unchanged scarring."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of bibasilar airspace disease lacks any recommendation for clinical correlation or follow-up imaging to assess for improvement or worsening.",
+      "evidence": "Impression: Bibasilar airspace disease."
+    }
+  ]
+}

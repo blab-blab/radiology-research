@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence 'Lung volumes are.' is grammatically incomplete and ambiguous. It lacks a predicate adjective (e.g., low, normal, reduced), making the finding unclear.",
+      "evidence": "Lung volumes are."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe an 'opacity' which is non-specific, while the Impression definitively labels it a 'scar'. While this may be the radiologist's interpretation, the shift from descriptive finding to diagnostic conclusion without explicit justification in the text creates a minor inconsistency in how the evidence is presented versus concluded.",
+      "evidence": "Findings: opacity persists... Impression: Right midlung scar."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'scar' implies a definitive chronic etiology. Given that the finding is described only as an 'opacity' in the findings, using 'likely scarring' or 'suggestive of scarring' would be more calibrated unless prior comparison definitively ruled out other causes, which is not explicitly stated.",
+      "evidence": "Impression: Right midlung scar."
+    }
+  ]
+}

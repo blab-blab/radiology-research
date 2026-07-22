@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is written as a sentence fragment with an unnecessary definite article ('The'), which is slightly non-standard phrasing for a radiology report impression.",
+      "evidence": "The right lower lobe pneumonia"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For an acute abnormal finding like pneumonia, there is no recommendation for clinical correlation (e.g., to assess for infectious symptoms) or follow-up imaging to ensure resolution.",
+      "evidence": "The right lower lobe pneumonia"
+    }
+  ]
+}

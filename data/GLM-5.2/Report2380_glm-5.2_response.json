@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of right hemidiaphragm eventration, which is a clinically significant positive finding mentioned in the Findings.",
+      "evidence": "There is eventration of the right hemidiaphragm."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section is unnecessarily repetitive, restating the absence of focal airspace disease, pleural effusion, and pneumothorax twice.",
+      "evidence": "The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. [...] No focal airspace disease is seen. No pneumothorax or pleural effusion is noted."
+    }
+  ]
+}

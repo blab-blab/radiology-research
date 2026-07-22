@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding regarding heart size. The Findings explicitly state 'heart size is upper limits normal or mildly enlarged' and note that low volumes accentuate this. While the radiologist attributes some enlargement to technique, the possibility of mild cardiomegaly is a clinically significant observation that should be reflected in the summary (e.g., 'Heart size top-normal/mildly enlarged, likely accentuated by low lung volumes') rather than being completely dropped.",
+      "evidence": "Findings: 'The heart size is upper limits normal or mildly enlarged.' Impression: 'Low lung volumes with crowding. Mild left base atelectasis.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the level of detail between Findings and Impression regarding the cardiac silhouette. The Findings provide a nuanced assessment ('upper limits normal or mildly enlarged') linked to technical factors, while the Impression ignores this finding entirely. This creates a gap where the reader might assume the heart was normal if they only read the Impression, whereas the Findings suggest potential mild enlargement.",
+      "evidence": "Findings: 'The heart size is upper limits normal or mildly enlarged.' Impression: [No mention of heart size]"
+    }
+  ]
+}

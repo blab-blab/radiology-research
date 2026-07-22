@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'heart size upper limits of normal'. While not an acute emergency, it is a specific observation in the Findings that is not captured by the general summary of the lungs. A score of 3 is given because the main pathological finding (opacity) is present, but a secondary descriptive finding is dropped without being subsumed into a broader 'normal' statement.",
+      "evidence": "Findings: 'The heart size is upper limits of normal.' Impression: [Does not mention heart size]"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('mild streaky perihilar opacity') and offers a differential ('atypical pneumonia') but provides no recommendation for clinical correlation or follow-up. For equivocal pulmonary opacities, standard practice suggests recommending clinical correlation (e.g., symptoms, fever) or short-interval follow-up to ensure resolution, rather than leaving the clinician with an unactionable observation.",
+      "evidence": "Impression: 'Minimal perihilar opacity which could indicate an atypical pneumonia.' [No recommendation for clinical correlation or follow-up]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language 'could indicate' is appropriately hedged, but the shift from 'without confluent airspace opacity to suggest a bacterial pneumonia' (Findings) to 'atypical pneumonia' (Impression) narrows the differential significantly without explicit justification in the impression. While not a severe error, it slightly over-commits to a specific etiology (atypical vs viral vs edema) based on non-specific streaky opacities.",
+      "evidence": "Findings: 'without confluent airspace opacity to suggest a bacterial pneumonia' vs Impression: 'could indicate an atypical pneumonia'"
+    }
+  ]
+}

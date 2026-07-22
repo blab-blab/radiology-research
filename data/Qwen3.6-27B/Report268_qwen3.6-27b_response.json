@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Contains a grammatical error/typo ('and are normal') which creates unnecessary wordiness and slight confusion.",
+      "evidence": "Pulmonary vasculature and are normal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a non-specific 'opacity' while the Impression definitively diagnoses 'pneumonia'. While pneumonia is a common cause of opacity, the findings do not provide specific features (e.g., air bronchograms, consolidation pattern) to support this definitive diagnosis over other causes like atelectasis or mass. This represents a noticeable inconsistency in severity/specificity between the descriptive findings and the diagnostic conclusion.",
+      "evidence": "Findings: 'right upper lobe opacity' vs Impression: 'Right upper lobe pneumonia'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant finding (pneumonia) but provides no clinical guidance. Standard practice for diagnosing pneumonia on imaging typically includes recommending clinical correlation or follow-up imaging to ensure resolution, especially to rule out underlying malignancy if it does not clear. The complete absence of next-step language for a positive diagnostic finding is a failure in actionability.",
+      "evidence": "Impression: 'Right upper lobe pneumonia.' (No recommendation provided)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses false certainty. An 'opacity' on a single view or without specific descriptive qualifiers is not diagnostic of pneumonia with 100% certainty. The language should reflect probability (e.g., 'consistent with pneumonia') or recommend correlation, rather than stating it as an absolute fact unsupported by detailed findings.",
+      "evidence": "Impression: 'Right upper lobe pneumonia.'"
+    }
+  ]
+}

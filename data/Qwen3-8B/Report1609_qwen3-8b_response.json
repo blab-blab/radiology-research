@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings from the Findings, specifically the presence of calcified lymph nodes, which are important for differential diagnosis and follow-up.",
+      "evidence": "Findings: 'Calcified lymph in both.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or next steps for the focal atelectasis, which may require clinical correlation or further imaging.",
+      "evidence": "Impression: '1. Focal atelectasis to the left lung, posterior to the heart.'"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings section, specifically the healing fracture of the right 8th rib and the mild thoracic scoliosis. While routine negatives can be condensed, positive traumatic or structural findings should generally be reflected in the summary.",
+      "evidence": "Findings mention 'healing fracture of the posterolateral right 8th rib' and 'mild scoliosis', but Impression only lists the acute 7th rib fracture, sternal question, and effusions."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and sentence fragments that render parts of it incoherent. Phrases like 'would be to evaluate this finding' and 'There is and associated' are syntactically broken and ambiguous.",
+      "evidence": "Findings: 'would be to evaluate this finding.' Impression: 'would be needed to evaluate this.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the sternal issue as a 'questionable cortical defect', while the Impression describes it as 'Questionable anterior cortical disruption'. While semantically similar, the phrasing is inconsistent. More importantly, the Findings state the heart size and pulmonary vasculature appear normal, but the Impression does not explicitly confirm the absence of other acute cardiopulmonary pathology beyond the listed items, leaving a slight gap in the summary's completeness regarding the 'normal' aspects.",
+      "evidence": "Findings: 'questionable cortical defect involving the sternum'; Impression: 'Questionable anterior cortical disruption'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an acute rib fracture and pleural effusions but provides no clinical recommendations (e.g., pain control, monitoring for hemothorax expansion, or follow-up imaging). Furthermore, for the 'questionable' sternal finding, it states evaluation 'would be needed' but fails to specify *what* evaluation is needed (e.g., CT chest, dedicated sternal views), rendering the advice non-actionable.",
+      "evidence": "Impression: 'would be needed to evaluate this.' [No specific modality or timeline suggested for the acute fracture or effusions either.]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language regarding the sternal finding is vague and uncalibrated. Using 'questionable' in the findings but then stating evaluation 'would be needed' without specifying the nature of the uncertainty or the specific test to resolve it creates confusion about whether this is a likely fracture requiring urgent CT or a minor artifact.",
+      "evidence": "Findings: 'questionable cortical defect'; Impression: 'Questionable anterior cortical disruption... would be needed to evaluate this.'"
+    }
+  ]
+}

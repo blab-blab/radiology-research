@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely in the report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, with unclear phrasing that could confuse clinical interpretation.",
+      "evidence": "It is unchanged compared to a for the abdomen CT scan from. The 40% of the nodule is on the upper portion of the film."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains statements that are inconsistent with the Findings, particularly the reference to an 'abdomen CT scan' which is not mentioned in the Findings.",
+      "evidence": "It is unchanged compared to a for the abdomen CT scan from."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (calcified granuloma) is described without any recommendation or follow-up, which is inappropriate for a potentially actionable finding.",
+      "evidence": "2 cm calcified granuloma in the right midlung. Calcified right hilar lymph. No other nodules or masses."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The 40% of the nodule is on the upper portion of the film' is vague and lacks clinical relevance, making it confusing and unnecessary.",
+      "evidence": "The 40% of the nodule is on the upper portion of the film."
+    }
+  ]
+}

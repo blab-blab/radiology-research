@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank, meaning there is no supporting documentation for the conclusion reached in the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression cannot be verified against the Findings because the Findings section is blank, making the report internally unsupported.",
+      "evidence": "Findings: nan\n\nImpression: No active cardiopulmonary disease."
+    }
+  ]
+}

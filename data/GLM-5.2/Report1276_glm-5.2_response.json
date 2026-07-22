@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The calcific granulomas noted in the Findings are not mentioned or subsumed in the Impression.",
+      "evidence": "Findings: \"Calcific granulomas are present in the right upper lobe.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error/missing word in the Findings makes a sentence grammatically incomplete.",
+      "evidence": "\"The are unremarkable.\""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (bilateral pleural effusions) and fails to mention the stable 1.0 cm nodular opacity in the left midlung, which may be relevant for follow-up.",
+      "evidence": "Findings: 'There are bilateral pleural effusions posteriorly.'; Impression: 'Central pulmonary vascular congestion without edema, consolidation. bilateral pleural effusions.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains minor wordiness and awkward phrasing, such as 'Compared to prior chest radiograph from, there has been removal of right-sided tunneled dialysis catheter.'",
+      "evidence": "Findings: 'Compared to prior chest radiograph from, there has been removal of right-sided tunneled dialysis catheter.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for the bilateral pleural effusions or the stable nodular opacity, which may require clinical correlation or further imaging.",
+      "evidence": "Impression: 'Central pulmonary vascular congestion without edema, consolidation. bilateral pleural effusions.'"
+    }
+  ]
+}

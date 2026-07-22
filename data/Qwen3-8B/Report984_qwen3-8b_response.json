@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, specifically the 'low lung volumes' and 'scattered opacities in the bilateral lung bases', which are not reflected in the Impression.",
+      "evidence": "Findings: 'There are low lung volumes with bronchovascular crowding and scattered opacities in the bilateral lung bases.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for findings that may be clinically significant, such as the 'scattered opacities' and 'low lung volumes', which could suggest underlying pathology.",
+      "evidence": "Impression: '1. Pulmonary hypoinflation with bronchovascular crowding and minimal bibasilar subsegmental atelectasis.'"
+    }
+  ]
+}

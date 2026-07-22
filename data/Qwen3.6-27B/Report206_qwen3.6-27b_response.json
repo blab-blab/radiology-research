@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 2,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings, including the dilated/tortuous aorta, extensive atherosclerotic vascular disease in the femur and knee regions, and the ill-defined opacity in the right lung. It also fails to mention the borderline cardiomegaly.",
+      "evidence": "Findings: 'The aorta is dilated and tortuous... Extensive atherosclerotic vascular disease... Severe atherosclerotic changes'. Impression: Does not mention aorta, vascular disease, or right lung opacity."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction regarding the location of the chest finding. The Findings describe a mass in the 'lingula' (part of the left upper lobe), while the Impression describes it as a 'Left lower lobe nodule'. Additionally, the Findings state the femur images 'do not [show] the area of the hip fracture', implying incomplete visualization, but the Impression states 'No fracture the remaining portions', which is grammatically broken and potentially misleading regarding the completeness of the exam.",
+      "evidence": "Findings: 'masslike density over the lingula'. Impression: 'Left lower lobe nodule'."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and missing words that render parts of it incoherent or ambiguous. The sentence structure is broken, making it difficult to determine exactly what was seen or not seen.",
+      "evidence": "Findings: 'The femoral images do not the area of the hip fracture.' (Missing verb). Impression: 'No fracture the remaining portions of the femur.' (Missing verb/preposition)."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses strong language ('worrisome') for a finding described in the Findings as potentially non-malignant or indeterminate ('masslike density', 'partial obscuration'). Furthermore, the Findings note 'There may be some ill-defined opacity' (uncertain), but this uncertainty is completely dropped from the Impression, creating false certainty by omission.",
+      "evidence": "Findings: 'There may be some ill-defined opacity'. Impression: Omits this finding entirely while labeling the other mass 'worrisome'."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While a CT scan is recommended for the lung mass, the report fails to provide any recommendation or comment on the 'extensive' and 'severe' atherosclerotic vascular disease noted in the extremities, which is clinically significant. Additionally, the recommendation for the lung mass is vague ('scan for further evaluation') rather than specifying the modality (e.g., CT Chest with contrast) clearly, though this is partially mitigated by context.",
+      "evidence": "Findings: 'Extensive atherosclerotic vascular disease... Severe atherosclerotic changes'. Impression: No mention or recommendation regarding vascular disease."
+    }
+  ]
+}

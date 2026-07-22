@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the Impression. A complete radiology report must distinguish between detailed observations (Findings) and the summary conclusion (Impression). Without Findings, the Impression cannot be verified or contextualized.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing regarding pleural effusions is syntactically awkward and slightly ambiguous. The clause 'on the right, small on the left' interrupts the flow and makes it unclear if the right-sided effusion size was omitted or if the sentence structure is merely poor. It should clearly state the size/status of both sides separately.",
+      "evidence": "Persistent small bilateral pleural effusions, on the right, small on the left with some associated left basilar atelectasis."
+    }
+  ]
+}

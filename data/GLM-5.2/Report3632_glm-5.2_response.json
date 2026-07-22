@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings raised in the Findings, including atelectasis at the left lung base and stable bilateral apical pleural capping.",
+      "evidence": "Findings: \"opacities in the left lung base, atelectasis... Stable bilateral apical pleural capping.\" Impression: \"1. Small left pleural effusion.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a fragmented and grammatically incorrect phrase regarding the aortic finding that makes it ambiguous.",
+      "evidence": "\"Calcified aortic. opacities in the left lung base, atelectasis.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a 'left pleural effusion' without specifying size, but the Impression characterizes it as a 'Small left pleural effusion'. While clinically reasonable, the size descriptor is unsupported by the Findings text.",
+      "evidence": "Findings: \"left pleural effusion\" vs Impression: \"Small left pleural effusion\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is missing entirely (recorded as 'nan'), making it impossible to verify if the Impression accurately and completely reflects the reported findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'enlarged for technique' is slightly non-standard phrasing, though it is generally understood in radiology to mean the heart appears enlarged due to the projection or technique rather than true cardiomegaly.",
+      "evidence": "Heart size mildly enlarged for technique."
+    }
+  ]
+}

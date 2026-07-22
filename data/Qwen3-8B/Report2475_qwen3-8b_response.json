@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of a tortuous aorta, which is mentioned in the Findings section.",
+      "evidence": "Findings: 'Aorta tortuous.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'change' is vague and lacks specificity, making it unclear what change is being referenced.",
+      "evidence": "Impression: 'change.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No active cardiopulmonary disease' despite the Findings mentioning a slightly enlarged heart and a tortuous aorta, which could be considered clinically relevant.",
+      "evidence": "Findings: 'Heart size remains slightly large. Aorta tortuous.' Impression: 'No active cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for a slightly enlarged heart or tortuous aorta, which are potentially actionable findings.",
+      "evidence": "Impression: 'No active cardiopulmonary disease.'"
+    }
+  ]
+}

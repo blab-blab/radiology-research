@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of 'residuals of prior granulomatous infection' from the Findings, which may have important clinical implications, especially in the context of infectious or autoimmune disease.",
+      "evidence": "Findings: 'There are residuals of prior granulomatous infection.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to mention the 'residuals of prior granulomatous infection,' which may require clinical correlation or follow-up, especially if the infection is active or if there is a concern for reactivation or related conditions.",
+      "evidence": "Impression: 'No acute cardiopulmonary process.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of calcified left hilar lymph nodes. While these are likely benign/chronic given the context, they are a distinct positive finding mentioned in the Findings that is not reflected in the summary, which only addresses pulmonary disease and the spinal anomaly.",
+      "evidence": "Findings: 'There are calcified left hilar lymph.' Impression: '1. No acute pulmonary disease. 2. Possible old injury or developmental anomaly partially T12-L1.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is grammatically awkward and imprecise. 'Partially T12-L1' is not standard radiological terminology; it should specify the anatomical structure (e.g., vertebral bodies) and use clearer descriptors for the differential diagnosis.",
+      "evidence": "Impression: 'Possible old injury or developmental anomaly partially T12-L1.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings state the spinal finding is 'unchanged from the prior study,' which provides high confidence that it is chronic/benign. The Impression uses 'Possible' and lists a broad differential ('old injury or developmental anomaly'), which under-hedges the certainty provided by the stability on comparison. A more confident statement like 'Stable vertebral anomaly at T12-L1, likely congenital or old trauma' would be better calibrated.",
+      "evidence": "Findings: '...unchanged from the prior study.' Impression: 'Possible old injury or developmental anomaly...'"
+    }
+  ]
+}

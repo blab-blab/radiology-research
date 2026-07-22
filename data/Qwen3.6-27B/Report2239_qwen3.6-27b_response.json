@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The use of 'Maybe' is informal and non-standard for professional radiology reporting. Standard phrasing would be 'likely represents,' 'possibly due to,' or 'differential includes.' Additionally, the grammar in the findings ('There is interstitial prominence and is basilar...') is slightly awkward.",
+      "evidence": "\"Maybe due to pulmonary fibrosis, scarring and/or atelectasis.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'Comparison with outside previous films may be useful' is vague and passive. For indeterminate findings like interstitial prominence/airspace opacity where chronic vs acute etiology matters, a more specific directive such as 'Recommend comparison with prior imaging if available' or 'Clinical correlation recommended' is preferred to ensure the action is taken.",
+      "evidence": "\"Comparison with outside previous films may be useful.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'Maybe' is colloquial and imprecise. While it correctly indicates uncertainty, professional reports should use calibrated terms like 'indeterminate,' 'likely,' or 'cannot exclude' to convey the level of diagnostic confidence more accurately.",
+      "evidence": "\"Maybe due to pulmonary fibrosis...\""
+    }
+  ]
+}

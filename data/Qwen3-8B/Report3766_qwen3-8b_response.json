@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings such as atherosclerotic changes of the aorta and severe arthritic changes of the thoracic spine.",
+      "evidence": "Findings: 'There are atherosclerotic changes of the aorta. There are severe arthritic changes of the with mild arthritic changes of the thoracic spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatically incorrect and awkwardly phrased sentence that could confuse the reader.",
+      "evidence": "Findings: 'There are severe arthritic changes of the with mild arthritic changes of the thoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for findings that may have clinical significance, such as atherosclerotic changes and arthritic changes.",
+      "evidence": "Impression: 'No acute pulmonary disease.'"
+    }
+  ]
+}

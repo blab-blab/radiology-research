@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild degenerative changes of the spine. While often incidental, it is a distinct positive finding listed in the Findings section that is not subsumed by 'without an acute abnormality' (which typically refers to cardiopulmonary pathology). Omitting it makes the Impression slightly less complete than ideal, though clinically low risk.",
+      "evidence": "Findings: 'There mild degenerative changes of the spine.' Impression: 'Cardiomegaly and hiatal hernia without an acute abnormality identified.'"
+    }
+  ]
+}

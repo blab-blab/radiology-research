@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report contains no findings or impression text ('nan'), making it impossible to address any clinically important information. The structure is entirely missing.",
+      "evidence": "Findings: nan\nImpression: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is completely absent, rendering the report ambiguous and unusable for clinical interpretation.",
+      "evidence": "nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is no content to align; the absence of text prevents any meaningful consistency check between findings and impression.",
+      "evidence": "Findings: nan\nImpression: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No next steps or clinical implications are provided because the report is empty. This fails to address any potential findings that might have existed.",
+      "evidence": "nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "Uncertainty cannot be evaluated as there is no descriptive language or diagnostic conclusion present.",
+      "evidence": "nan"
+    }
+  ]
+}

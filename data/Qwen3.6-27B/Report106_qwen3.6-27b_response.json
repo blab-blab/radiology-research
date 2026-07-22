@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a grammatically incomplete sentence fragment that renders the text confusing and unprofessional. It ends with a comma and lacks a verb or conclusion.",
+      "evidence": "If there is concern for soft tissue bone or bony abnormality of the thorax,."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report introduces a conditional clause regarding 'soft tissue bone or bony abnormality' but fails to provide any specific recommendation (e.g., 'dedicated radiographs recommended') or complete the thought. This leaves the clinician without guidance on how to address potential skeletal concerns, which are often limited in standard chest X-rays.",
+      "evidence": "If there is concern for soft tissue bone or bony abnormality of the thorax,."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state that lungs are clear and heart size is normal, supporting 'No acute cardiopulmonary process.' However, the Impression abruptly introduces a caveat about bony abnormalities without corresponding findings in the main text describing limited evaluation of bones or specific equivocal bone findings. This creates a disconnect between the negative findings reported and the sudden warning in the impression.",
+      "evidence": "Findings: 'Lungs are clear.' vs Impression: 'If there is concern for soft tissue bone...'"
+    }
+  ]
+}

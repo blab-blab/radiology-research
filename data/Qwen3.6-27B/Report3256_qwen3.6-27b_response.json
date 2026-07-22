@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild cardiomegaly severity (Findings says 'mild', Impression just says 'Cardiomegaly') and completely omits the incidental finding of mild degenerative changes of the thoracic spine. While spinal degeneration is often routine, the loss of severity descriptor for the primary cardiac finding reduces precision.",
+      "evidence": "Findings: 'There is mild cardiomegaly.' Impression: 'Cardiomegaly...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'left basilar opacities' while the Impression interprets these as 'left basilar atelectasis'. While this is a standard and likely correct interpretation, the Impression introduces a specific diagnosis not explicitly stated in the Findings text, creating a minor disconnect between observation and conclusion without explicit bridging language.",
+      "evidence": "Findings: '...with left basilar opacities.' Impression: '...and left basilar atelectasis.'"
+    }
+  ]
+}

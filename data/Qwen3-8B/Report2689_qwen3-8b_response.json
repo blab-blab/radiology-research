@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of calcified granulomas and aortic calcifications, which are clinically significant findings in the Findings section.",
+      "evidence": "Findings: 'Calcified granulomas are present. Calcifications of the aortic are seen.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'This could be bony in origin but an underlying pulmonary lesion cannot be excluded.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is overly vague and lacks specificity, failing to provide a clear next step for the focal density.",
+      "evidence": "Impression: 'Otherwise scan of the chest.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'cannot be excluded' is slightly over-hedged for a finding that is not clearly uncertain, potentially downplaying the need for further evaluation.",
+      "evidence": "Impression: 'an underlying pulmonary lesion cannot be excluded.'"
+    }
+  ]
+}

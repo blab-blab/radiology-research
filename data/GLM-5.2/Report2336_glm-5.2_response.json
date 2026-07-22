@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of calcified mediastinal lymph nodes, which was specifically identified in the Findings.",
+      "evidence": "Findings: \"Calcified mediastinal identified.\" | Impression: \"Hyperinflated but clear lungs.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase describing the calcified mediastinal finding is missing a noun (e.g., lymph nodes), making it slightly non-standard and grammatically incomplete.",
+      "evidence": "\"Calcified mediastinal identified.\""
+    }
+  ]
+}

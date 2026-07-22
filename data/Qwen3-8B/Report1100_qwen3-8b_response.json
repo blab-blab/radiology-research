@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of bibasilar interstitial infiltrates, which is a key component of the pulmonary involvement and should be explicitly mentioned.",
+      "evidence": "Findings: 'Bibasilar interstitial infiltrates and bilateral costophrenic blunting are present.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up or further evaluation, which is needed for a finding that may represent an actionable clinical condition.",
+      "evidence": "Impression: 'Congestive heart failure with basilar pulmonary interstitial edema and bilateral pleural fluid.'"
+    }
+  ]
+}

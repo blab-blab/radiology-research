@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically significant findings. The report structure is fundamentally broken.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language in the Impression is grammatically incoherent and contains nonsensical phrases, likely due to data corruption or poor transcription. Phrases like 'Compared to,' and 'better appreciated of' are incomplete and ambiguous.",
+      "evidence": "Compared to, there is a left subpulmonic pleural effusion which is better appreciated of."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression references a comparison ('Compared to') but provides no baseline or prior study information in the text. Without Findings, there is no basis to confirm consistency.",
+      "evidence": "Compared to,"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the incoherent nature of the report and missing findings, no appropriate next steps can be derived or evaluated. The report fails to provide actionable clinical information.",
+      "evidence": "Entire report text"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents definitive statements ('There is a left subpulmonic pleural effusion') amidst grammatical errors that obscure the certainty of the findings. It is unclear if these are confirmed observations or artifacts of bad text generation.",
+      "evidence": "there is a left subpulmonic pleural effusion which is better appreciated of."
+    }
+  ]
+}

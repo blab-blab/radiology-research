@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains a critical grammatical error that omits the main verb and object, making it impossible to determine what happened to the heart and lungs. The Impression cannot fully reflect the Findings because the Findings are incomplete.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "A word is missing from the first sentence of the Findings, resulting in a grammatically incomplete and confusing statement.",
+      "evidence": "The heart and lungs have in the interval."
+    }
+  ]
+}

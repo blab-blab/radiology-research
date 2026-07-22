@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Heart size mildly enlarged for technique' is unnecessarily vague and could be more precise.",
+      "evidence": "Heart size mildly enlarged for technique"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (mildly enlarged heart) lacks any recommendation or follow-up language, which is clinically inappropriate.",
+      "evidence": "Heart size mildly enlarged for technique. No focal alveolar consolidation, no definite pleural effusion seen."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'mildly enlarged for technique' introduces uncertainty without clear justification, which may over-hedge a potentially significant finding.",
+      "evidence": "Heart size mildly enlarged for technique"
+    }
+  ]
+}

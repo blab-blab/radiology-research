@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, non-acute but clinically relevant findings mentioned in the Findings, specifically the tortuous aorta, levoscoliosis, and prior granulomatous disease.",
+      "evidence": "Findings: 'Stable tortuous aorta.' ... 'Levoscoliosis of the thoracolumbar spine.' ... 'Prior granulomatous disease.' vs Impression: 'Stable emphysematous lung changes. No acute abnormality seen.'"
+    }
+  ]
+}

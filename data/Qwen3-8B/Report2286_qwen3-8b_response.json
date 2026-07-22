@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (chronic opacities representing emphysema) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Chronic-appearing opacities are unchanged and represent emphysema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a finding that may have clinical significance (emphysema), despite being a chronic condition that may require monitoring or further evaluation.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

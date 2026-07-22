@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'endplate depressions of the vertebral bodies, compatible with cell changes', which is a clinically relevant finding that may suggest underlying pathology.",
+      "evidence": "Findings: 'Redemonstrated are endplate depressions of the vertebral bodies, compatible with cell changes.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the finding of endplate depressions, which may be clinically significant and warrant further investigation.",
+      "evidence": "Impression: '1. Stable chest with no acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

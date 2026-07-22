@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of scattered calcified granulomas, which is a clinically relevant detail that could have implications for differential diagnosis or follow-up.",
+      "evidence": "Scattered calcified granulomas bilaterally."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'favored to represent scarring' is unnecessarily vague and could be more precise, reducing clarity.",
+      "evidence": "Streaky left basilar opacities are favored to represent scarring."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for the scattered calcified granulomas or the chronic changes, despite their potential clinical significance.",
+      "evidence": "No acute cardiopulmonary findings. Chronic changes of emphysema and left basilar scarring."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'hyperexpanded lungs with flattened diaphragms and increased retrosternal clear space suggestive of emphysema' is wordy and could be more concise without losing meaning.",
+      "evidence": "Hyperexpanded lungs with flattened diaphragms and increased retrosternal clear space suggestive of emphysema."
+    }
+  ]
+}

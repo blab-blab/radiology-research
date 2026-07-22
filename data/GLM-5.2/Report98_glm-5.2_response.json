@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of basilar atelectasis and reduced lung volumes, instead summarizing the exam as having no active pulmonary disease.",
+      "evidence": "Findings: 'Reduced lung volumes with basilar atelectasis.' vs Impression: 'No acute or active cardiac, pulmonary or pleural disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight inconsistency between the Findings and Impression; while atelectasis can be chronic or non-acute, stating there is no 'active pulmonary disease' somewhat contradicts the presence of atelectasis and reduced lung volumes.",
+      "evidence": "Findings: 'Reduced lung volumes with basilar atelectasis.' vs Impression: 'No acute or active cardiac, pulmonary or pleural disease.'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of the dual-lumen catheter and its position. While not a pathological finding, noting the presence and location of indwelling medical devices is standard practice in radiology reporting to confirm proper placement or document status for clinical awareness. Its absence makes the report slightly less complete than ideal.",
+      "evidence": "Findings: 'distal tip dual-lumen catheter near the caval atrial junction.' Impression: [Does not mention catheter]"
+    }
+  ]
+}

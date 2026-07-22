@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically significant findings raised in the detailed description. The report structure is fundamentally broken as there are no findings to summarize.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'Reconstructed right clavicle' is ambiguous and non-standard. It is unclear if this refers to a post-surgical reconstruction (hardware/osteotomy), a healed fracture with callus formation, or an anatomical variant. Standard radiology language would specify 'post-operative changes,' 'healed fracture,' or 'ossification.'",
+      "evidence": "Reconstructed right clavicle."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'scarring in the left lung base' and a 'reconstructed right clavicle' but provides no clinical context, comparison to prior studies, or recommendation for follow-up. For scarring, stability vs. progression is clinically relevant; for reconstruction, noting if it is stable or complicated is standard. The absence of any guidance on these positive findings is a significant omission.",
+      "evidence": "scarring in the left lung base... Reconstructed right clavicle."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'Reconstructed' implies a definitive surgical history, but without prior imaging or clinical context provided in the findings, this assertion may be over-confident if based solely on current appearance (e.g., distinguishing between healed trauma and surgery can be difficult). However, given the brevity, it is treated as a statement of fact rather than an uncertain observation.",
+      "evidence": "Reconstructed right clavicle."
+    }
+  ]
+}

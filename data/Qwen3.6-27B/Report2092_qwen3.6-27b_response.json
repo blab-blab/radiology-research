@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report is incoherent and appears to be missing significant portions of text (likely due to transcription or generation errors), making it impossible to determine if all findings are addressed. The Impression is a sentence fragment.",
+      "evidence": "Impression: '2 cm noncalcified nodule in the right lower lobe would benefit from a.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is severely garbled, containing grammatical errors, nonsensical phrases, and sentence fragments that render the report unintelligible.",
+      "evidence": "Findings: 'There is of uncertain etiology but would benefit from followup at some concern for neoplasm. A is recommended.' Impression: '...would benefit from a.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings and Impression are both broken, but the Impression fails to summarize the clinical context provided in the Findings (e.g., uncertainty about etiology) because it is incomplete.",
+      "evidence": "Findings mention 'uncertain etiology' and 'concern for neoplasm', but Impression cuts off before stating any conclusion or recommendation."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No actionable next steps are provided because the recommendation sentence is incomplete ('A is recommended' / 'benefit from a'). A 2cm nodule requires specific follow-up guidance (e.g., CT chest, biopsy), which is absent.",
+      "evidence": "Findings: 'A is recommended.' Impression: '...would benefit from a.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report attempts to express uncertainty ('of uncertain etiology') but fails to do so coherently due to severe grammatical breakdown, preventing proper calibration of risk.",
+      "evidence": "Findings: 'There is of uncertain etiology but would benefit from followup at some concern for neoplasm.'"
+    }
+  ]
+}

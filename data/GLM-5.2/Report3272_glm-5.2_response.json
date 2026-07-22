@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary findings of right-sided old rib fractures and pleural thickening mentioned in the Findings.",
+      "evidence": "Old rib fractures and pleural thickening are present on the right."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'opacities' in both lower lobes, but the Impression specifically labels them as 'atelectasis' without explicitly stating this interpretation in the Findings.",
+      "evidence": "opacities are present in both lower lobes... Impression: Hypoinflation with bibasilar focal atelectasis."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Heart and pulmonary are normal' is slightly non-standard phrasing; 'pulmonary vasculature' or 'pulmonary hila' would be more precise.",
+      "evidence": "Heart and pulmonary are normal."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is the presence of a 5 mm right apical granuloma.",
+      "evidence": "Findings: nan\nImpression: Heart size is normal. Lungs are clear. 5 mm right apical granuloma overlying the anterior first right rib."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (5 mm granuloma) lacks any recommendation or follow-up language, which is clinically inappropriate.",
+      "evidence": "Findings: nan\nImpression: Heart size is normal. Lungs are clear. 5 mm right apical granuloma overlying the anterior first right rib."
+    }
+  ]
+}

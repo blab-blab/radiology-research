@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the most clinically significant finding: an 8mm opacity overlying the sixth anterior rib. While routine negatives (no effusion, no pneumothorax) can be condensed, a specific indeterminate opacity of this size requires explicit mention in the summary to ensure it is not missed by the referring clinician.",
+      "evidence": "Findings: 'There is an approximately 8mm opacity overlying the sixth anterior rib.' Impression: 'No acute cardiopulmonary finding.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiopulmonary finding,' which contradicts the Findings section that identifies an 8mm opacity. While the opacity may not be definitively 'acute' (it could be chronic or benign), describing the study as having 'no findings' when a specific abnormality is present creates a contradiction between the detailed observation and the summary conclusion.",
+      "evidence": "Findings: 'There is an approximately 8mm opacity...' vs Impression: 'No acute cardiopulmonary finding.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An 8mm pulmonary/rib opacity is an indeterminate finding that typically requires follow-up (e.g., comparison with prior imaging or short-interval CT) to rule out malignancy or infection. The report provides no recommendation for this significant finding, leaving the clinician without guidance on next steps.",
+      "evidence": "Findings: 'There is an approximately 8mm opacity...' Impression: [No mention of follow-up or comparison]."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive negative language ('No acute cardiopulmonary finding') in the Impression despite the presence of an uncharacterized 8mm opacity. This represents false certainty, as the nature of the opacity (benign vs. malignant, rib lesion vs. lung nodule) is not established, and thus 'no finding' is an inaccurate summary of the diagnostic uncertainty.",
+      "evidence": "Impression: 'No acute cardiopulmonary finding.'"
+    }
+  ]
+}

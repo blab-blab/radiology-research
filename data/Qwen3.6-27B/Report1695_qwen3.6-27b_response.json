@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'reversal of normal cervical lordosis' mentioned in the Findings. While this may be deemed positional or muscular spasm (benign), it is a distinct structural observation raised in the findings that is not captured in the summary, which focuses only on the density and general cardiopulmonary status.",
+      "evidence": "Findings: 'There is reversal of the normal cervical lordosis...' Impression: 'SOFT TISSUE NECK. Small 3 x 1 mm density... CHEST. No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a specific, albeit small and indeterminate, density ('possibly within one of the piriform sinuses') but provides no recommendation for clinical correlation or follow-up. Given the uncertainty ('possibly', 'seen on lateral exam only'), suggesting clinical correlation (e.g., ENT evaluation if symptomatic) would be appropriate to ensure the finding is not missed, rather than leaving it as an unaddressed equivocal finding.",
+      "evidence": "Findings: '3 mm x 1 mm density... possibly within one of the piriform sinuses.' Impression: 'Small 3 x 1 mm density possibly in a piriform sinus only seen on the lateral exam.'"
+    }
+  ]
+}

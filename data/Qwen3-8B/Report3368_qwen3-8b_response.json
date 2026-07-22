@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is completely missing, making it impossible to determine whether clinically significant findings from the Findings section are reflected in the summary.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report lacks clarity and concision due to the absence of an Impression, which is essential for summarizing key findings and their clinical relevance.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The absence of an Impression prevents any meaningful alignment between Findings and Impression, as there is no summary to compare.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No actionable language is provided because the Impression is missing, which is critical for guiding clinical follow-up or further investigation.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "Uncertainty handling cannot be assessed due to the absence of an Impression, which is necessary for evaluating how the report addresses uncertain findings.",
+      "evidence": "Impression: nan"
+    }
+  ]
+}

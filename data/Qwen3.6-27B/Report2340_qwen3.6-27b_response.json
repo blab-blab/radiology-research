@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states the abdomen is 'Negative' and shows 'No mechanical obstruction,' but it fails to mention the specific finding of 'multiple slightly distended loops' from stomach to rectum. While not an obstruction, this represents a positive finding (likely ileus or functional stasis) that is clinically relevant and distinct from a truly negative study. Omitting this detail understates the abdominal findings.",
+      "evidence": "Findings: 'Multiple slightly distended loops are present from stomach to rectum.' Impression: 'Abdomen. Negative.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression regarding the abdomen. The Findings describe specific abnormalities (distended loops), whereas the Impression labels the study as 'Negative.' While 'negative for obstruction' is consistent, labeling the entire abdominal section 'Negative' contradicts the presence of distended loops noted in the findings.",
+      "evidence": "Findings: 'Multiple slightly distended loops are present...' vs Impression: 'Abdomen. Negative.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'multiple slightly distended loops' which suggests ileus or functional obstruction. However, the Impression provides no clinical correlation or recommendation (e.g., 'clinical correlation for ileus' or 'correlate with abdominal exam'). Given that this is an abnormal finding requiring interpretation in the context of the patient's symptoms, the complete absence of guidance is a significant omission.",
+      "evidence": "Findings: 'Multiple slightly distended loops...' Impression: 'No mechanical obstruction.' (No further recommendation provided)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('Negative') for the abdomen despite the Findings describing 'slightly distended loops.' This creates false certainty that the abdomen is entirely normal, ignoring the equivocal/abnormal nature of the bowel gas pattern described.",
+      "evidence": "Impression: 'Abdomen. Negative.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section. Specifically, it fails to mention the 'stable mild thoracic levoscoliosis', 'multiple scattered round calcific densities' (old granulomatous disease), and 'moderate degenerative changes of the thoracic spine'. While routine negatives are correctly condensed, these positive structural findings are distinct from acute pulmonary disease and should be reflected in the summary to provide a complete clinical picture.",
+      "evidence": "Findings: 'Stable mild thoracic levoscoliosis... Multiple scattered round calcific densities... Moderate degenerative changes of the thoracic spine.' Impression: 'Stable cardiomegaly with no focal airspace disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings describe multiple stable chronic conditions (scoliosis, granulomas, degenerative changes) alongside the cardiomegaly. The Impression reduces the entire study to just cardiomegaly and negative lung parenchyma, effectively ignoring the other positive findings rather than summarizing them or grouping them under a broader 'stable chronic changes' statement. This creates a disconnect where the reader might assume the spine and granulomas were not noted if they only read the Impression.",
+      "evidence": "Findings list 4 distinct positive/stable findings; Impression only lists 1."
+    }
+  ]
+}

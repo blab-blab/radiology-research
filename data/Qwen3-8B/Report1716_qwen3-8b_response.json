@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely. The Findings section is empty, so the Impression cannot be evaluated for completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily vague and repetitive, with phrases like 'comparison, Well-expanded and clear lungs' that do not add meaningful clinical value.",
+      "evidence": "comparison,. Well-expanded and clear lungs."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings section, which is empty, making it impossible to assess consistency. The phrase 'Stable chest' is also vague and lacks context.",
+      "evidence": "No acute cardiopulmonary abnormality identified. Stable chest."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or follow-up language for any findings, despite the absence of findings. This is appropriate for a normal study, but the lack of clarity and structure makes it difficult to interpret the report's intent.",
+      "evidence": "No acute cardiopulmonary abnormality identified. Stable chest."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report contains no uncertain findings, so the use of hedging is not applicable. However, the report lacks any meaningful clinical context or interpretation.",
+      "evidence": "No acute cardiopulmonary abnormality identified. Stable chest."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the primary positive finding (moderate thoracic dextroscoliosis). While 'No acute changes' addresses the stability, it fails to explicitly state the presence of the scoliosis itself, which is a clinically significant anatomical abnormality that should be summarized in the impression for completeness.",
+      "evidence": "Findings: 'Moderate thoracic dextroscoliosis... Impression: No acute changes from prior imaging.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly describe a specific abnormality ('Moderate thoracic dextroscoliosis'), while the Impression uses a generic negative summary ('No acute changes'). While not a direct contradiction (since the scoliosis is stable), the Impression does not fully reflect the content of the Findings, creating a slight disconnect between the detailed observation and the high-level summary.",
+      "evidence": "Findings: 'Moderate thoracic dextroscoliosis' vs Impression: 'No acute changes'"
+    }
+  ]
+}

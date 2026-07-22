@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely missing (recorded as 'nan'), meaning there is no detailed radiographic description to support the Impression. Findings and Impression cannot be meaningfully separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'may be compatible with' is slightly wordy and non-standard; 'likely represents' or 'may represent' would be more concise.",
+      "evidence": "opacities in the left base may be compatible with scarring or subsegmental atelectasis"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of bilateral costophrenic blunting and fails to clearly reflect the distribution of the consolidation and atelectasis, which are important for clinical management.",
+      "evidence": "Findings: 'Consolidation and some atelectasis are present in the left lower lobe. Patchy interstitial infiltrates are also present in the right lower lobe. Bilateral costophrenic blunting is present. Heart and pulmonary are normal.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Bibasilar airspace disease, left worse right' is vague and does not clearly reflect the specific findings of consolidation, atelectasis, and interstitial infiltrates.",
+      "evidence": "Impression: 'Bibasilar airspace disease, left worse right. Bilateral pleural fluid.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The term 'Bibasilar airspace disease' is not directly supported by the findings, which describe consolidation and atelectasis in the left lower lobe and interstitial infiltrates in the right lower lobe, rather than a diffuse 'bibasilar' process.",
+      "evidence": "Impression: 'Bibasilar airspace disease, left worse right. Bilateral pleural fluid.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for the abnormal findings, which are significant and require clinical correlation or further imaging.",
+      "evidence": "Impression: 'Bibasilar airspace disease, left worse right. Bilateral pleural fluid.'"
+    }
+  ]
+}

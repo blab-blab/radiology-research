@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the status of medical devices (removal of central venous catheter and presence of enteric tube), which are clinically significant findings explicitly detailed in the Findings section. While routine negatives can be condensed, device status is actionable information for clinical care.",
+      "evidence": "Findings: 'interval removal of right-sided central venous catheter. Enteric tube is again noted...' Impression: '1. Low lung volumes with subsequent bronchovascular crowding and bibasilar atelectasis.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the description of the pulmonary findings. The Findings attribute the changes to 'Low lung volumes, causing streaky bibasilar atelectasis and bronchovascular crowding,' whereas the Impression lists 'bronchovascular crowding and bibasilar atelectasis' as subsequent to low lung volumes but omits the descriptor 'streaky' and slightly alters the causal phrasing. While not contradictory, it is less precise than a direct carry-over.",
+      "evidence": "Findings: 'Low lung volumes, causing streaky bibasilar atelectasis...' vs Impression: 'Low lung volumes with subsequent bronchovascular crowding and bibasilar atelectasis.'"
+    }
+  ]
+}

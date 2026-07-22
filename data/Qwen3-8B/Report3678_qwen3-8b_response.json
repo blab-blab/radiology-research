@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (interstitial markings slightly accentuated suggesting underlying chronic disease/emphysema) and misattributes the costophrenic blunting to pleural effusions/thickening without considering other causes.",
+      "evidence": "Findings: 'The interstitial markings are slightly accentuated suggesting underlying chronic disease/emphysema. No focal consolidation is seen.' Impression: 'Mild costophrenic blunting suggesting bilateral pleural effusions and/or thickening. No acute infiltrate.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'suggesting bilateral pleural effusions and/or thickening' is unnecessarily vague and could mislead the reader about the cause of costophrenic blunting.",
+      "evidence": "Impression: 'Mild costophrenic blunting suggesting bilateral pleural effusions and/or thickening.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the interstitial markings suggesting chronic disease/emphysema, which may require further evaluation or follow-up.",
+      "evidence": "Impression: 'No acute infiltrate.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'suggesting' for costophrenic blunting is appropriately hedged, but the attribution to pleural effusions/thickening without further clarification may overstate the certainty of the finding.",
+      "evidence": "Impression: 'Mild costophrenic blunting suggesting bilateral pleural effusions and/or thickening.'"
+    }
+  ]
+}

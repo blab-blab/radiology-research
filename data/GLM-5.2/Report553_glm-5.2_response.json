@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary positive findings that have clinical relevance. Hyperexpanded lungs can indicate underlying COPD or air trapping, and calcified granulomas are a notable incidental finding. Neither is reflected in the Impression.",
+      "evidence": "Findings: \"Scattered calcified granulomas. Hyperexpanded lungs.\" vs Impression: \"No acute cardiopulmonary process.\""
+    }
+  ]
+}

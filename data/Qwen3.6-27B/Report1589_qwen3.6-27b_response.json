@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the redemonstration of stable right hilar calcified lymph nodes. While these are likely benign/chronic, they are a specific positive finding mentioned in the Findings that is not explicitly captured in the summary, which focuses only on chronic lung disease and absence of acute issues. This is a minor omission of a secondary detail rather than a critical miss.",
+      "evidence": "Findings: 'There is redemonstration without significant change in right hilar calcified lymph.' Impression: 'Changes of chronic lung disease without acute cardiopulmonary abnormality identified.'"
+    }
+  ]
+}

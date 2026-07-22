@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the large hiatus hernia, which is a specific, clinically significant finding explicitly noted in the Findings. While 'No change' implies stability, it fails to identify *what* has not changed, leaving the reader unaware of the presence of a large hiatus hernia without re-reading the findings.",
+      "evidence": "Findings: 'No change in the large hiatus hernia.' Impression: 'No change. No visible active cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency regarding the scope of 'cardiopulmonary'. The Findings explicitly state the heart and pulmonary vasculature are normal, but also note a hiatus hernia (which is abdominal/GI but often reported in chest radiographs). The Impression states 'No visible active cardiopulmonary disease,' which technically excludes the hiatus hernia from the summary of abnormalities, creating a slight disconnect where the main non-cardiopulmonary finding is ignored in the final conclusion.",
+      "evidence": "Findings: 'Heart and pulmonary are normal. No change in the large hiatus hernia.' Impression: 'No visible active cardiopulmonary disease.'"
+    }
+  ]
+}

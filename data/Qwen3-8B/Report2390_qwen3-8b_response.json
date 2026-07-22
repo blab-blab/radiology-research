@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a borderline heart size, which is a clinically significant finding that should be reflected in the summary.",
+      "evidence": "Findings: 'The heart is borderline in size.' Impression: 'Stable left thoracotomy changes with left-sided volume loss. No acute interval change.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the borderline heart size, which could be a clinically relevant finding requiring further evaluation.",
+      "evidence": "Impression: 'Stable left thoracotomy changes with left-sided volume loss. No acute interval change.'"
+    }
+  ]
+}

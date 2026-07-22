@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding mentioned in the Findings. Healed granulomatous disease is an abnormal finding that should be carried forward into the Impression rather than being entirely omitted.",
+      "evidence": "Findings: \"There is evidence of healed granulomatous disease in the right hemithorax.\" Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute cardiopulmonary findings, which is technically consistent with the Findings since the granulomatous disease is healed (chronic). However, by completely omitting the granulomatous disease, the Impression does not fully reflect the positive findings documented.",
+      "evidence": "Findings: \"healed granulomatous disease\" vs Impression: \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

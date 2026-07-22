@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence 'The heart and lungs have in the interval' is grammatically incomplete and semantically meaningless. It appears to be a typo or transcription error (likely missing words like 'not changed' or 'remained stable'), rendering that portion of the report ambiguous and confusing.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the garbled first sentence of the Findings and the clear negative conclusion in the Impression. While the rest of the Findings ('Both lungs are clear... Heart and mediastinum normal') support the Impression, the initial fragment creates ambiguity about whether stability or change was intended, though the overall clinical takeaway (normal study) is recoverable from the subsequent sentences.",
+      "evidence": "Findings: 'The heart and lungs have in the interval.' vs Impression: 'No active disease.'"
+    }
+  ]
+}

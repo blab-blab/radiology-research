@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression section is entirely blank ('nan'), failing to summarize or address any of the clinically significant findings from the Findings section.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Impression is blank, it does not align with or follow from the Findings, resulting in a complete lack of consistency between the two sections.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Multiple abnormal and uncertain findings (e.g., possible pericardial effusion, pleural effusion, airspace disease) are present but lack any follow-up recommendations or suggestions for clinical correlation due to the missing Impression.",
+      "evidence": "Cardiomegaly and/or pericardial effusion. Right base opacity combination of pleural effusion and atelectasis/airspace disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in finding #2 is slightly awkward and non-standard, which could momentarily slow clinical interpretation, though the meaning remains understandable.",
+      "evidence": "Right base opacity combination of pleural effusion and atelectasis/airspace disease."
+    }
+  ]
+}

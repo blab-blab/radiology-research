@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely. The Findings section is blank, but the Impression does not reflect any findings that may have been present.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Please to be followed up as per history' is grammatically incorrect and unnecessarily wordy, which could confuse clinical interpretation.",
+      "evidence": "'Please to be followed up as per history'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific, actionable recommendation for a finding that is not clearly defined or present. The phrase 'Please to be followed up as per history' is vague and lacks specificity, especially since the Findings section is empty.",
+      "evidence": "'Please to be followed up as per history'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the status of the indwelling devices (PICC line and feeding tube), which are explicitly described in the Findings. While often considered routine, their position is clinically relevant for patient safety (e.g., ensuring PICC tip remains in SVC). Omitting them entirely from the summary reduces completeness.",
+      "evidence": "Findings: 'stable left PICC with tip overlying the mid SVC and large feeding tube courses below the diaphragm.' Impression: [Does not mention devices]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction regarding the left-sided findings. The Findings describe 'Left basilar consolidation', while the Impression describes it as 'Left basilar airspace disease'. More critically, the Findings state these are 'seen' (implying presence/persistence), but the Impression states they are 'unchanged'. While 'unchanged' implies persistence, the shift from specific 'consolidation' to vague 'airspace disease' combined with the lack of explicit confirmation that the consolidation itself is stable creates ambiguity. Additionally, the Findings say 'No focal consolidation' (likely referring to new/focal elsewhere) but then list 'Left basilar consolidation'. The Impression resolves this by calling it airspace disease, but the terminology shift between sections is inconsistent.",
+      "evidence": "Findings: 'Left basilar consolidation... seen.' vs Impression: 'Left basilar airspace disease... unchanged.'"
+    }
+  ]
+}

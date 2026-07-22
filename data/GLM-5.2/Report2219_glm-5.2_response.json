@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains no information ('nan'), making it impossible to verify if the Impression accurately reflects all documented findings. The Impression itself reads as a Findings section rather than a summary.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

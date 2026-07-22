@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains information not derived from or supported by a visible findings narrative. The report fails to distinguish between detailed observations and summary conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is telegraphic and lacks standard grammatical structure, making it difficult to parse quickly. It reads like a list of keywords rather than a coherent medical statement.",
+      "evidence": "Heart size normal lungs are clear. Right knee. Severe osteoarthritis all 3 compartments"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Severe osteoarthritis', which is a significant abnormal finding, but provides no clinical correlation or recommendation (e.g., comparison with prior studies, orthopedic consultation). Given the severity described, a lack of any guidance is a failure in actionability.",
+      "evidence": "Severe osteoarthritis all 3 compartments"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('Severe') for a major pathological finding without providing the descriptive evidence (Findings) that supports this level of certainty. This creates false certainty because the reader cannot verify the basis for the 'severe' classification.",
+      "evidence": "Severe osteoarthritis all 3 compartments"
+    }
+  ]
+}

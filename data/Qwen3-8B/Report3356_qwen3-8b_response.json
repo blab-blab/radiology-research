@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of a calcified granuloma in the right midlung, which is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'Calcified granuloma noted in the right midlung.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (calcified granuloma) is not addressed with any recommendation or clinical correlation, despite being a potentially important finding that may require follow-up.",
+      "evidence": "Findings: 'Calcified granuloma noted in the right midlung.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

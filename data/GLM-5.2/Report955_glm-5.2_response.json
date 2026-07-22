@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant positive finding noted in the Findings. The persistent prominent interstitial markings in the right upper lobe are not mentioned or alluded to in the summary.",
+      "evidence": "Findings: Persistent prominent interstitial markings of the right upper lobe. | Impression: No acute abnormality. Stable chest."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute abnormality', which slightly contradicts the presence of a persistent abnormal finding (prominent interstitial markings) in the Findings. While 'acute' is the key qualifier, summarizing a report with an abnormal finding simply as 'No acute abnormality' buries the positive finding.",
+      "evidence": "Findings: Persistent prominent interstitial markings... | Impression: No acute abnormality."
+    }
+  ]
+}

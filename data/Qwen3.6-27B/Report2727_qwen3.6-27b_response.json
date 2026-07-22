@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to mention significant chronic findings identified in the Findings (nodular densities/granulomatous disease and emphysema). Instead, it incorrectly states that no nodules were identified, effectively erasing a key finding from the summary.",
+      "evidence": "Findings: 'Nodular densities consistent with chronic granulomatous disease... Emphysema.' Impression: 'No pulmonary nodules identified.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings explicitly describe 'Nodular densities', while the Impression states 'No pulmonary nodules identified'. This is a critical error that undermines the report's reliability.",
+      "evidence": "Findings: 'Nodular densities consistent with chronic granulomatous disease.' Impression: 'No pulmonary nodules identified.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'nodular densities' and 'emphysema' in the findings but provides no clinical context, comparison to prior studies (to confirm stability), or follow-up recommendations in the impression. By stating 'No pulmonary nodules identified', it falsely implies no action is needed for these findings.",
+      "evidence": "Findings: 'Nodular densities... Emphysema.' Impression: 'Negative for acute cardiopulmonary disease. No pulmonary nodules identified.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty by denying the presence of nodules in the impression despite describing them in the findings. This is not a matter of hedging but of factual inconsistency that misrepresents the diagnostic certainty.",
+      "evidence": "Findings: 'Nodular densities...' Impression: 'No pulmonary nodules identified.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, specifically the spinal stimulator with tip overlying the T9 vertebral body, which is a significant finding that may have clinical implications.",
+      "evidence": "Findings: 'spinal stimulator is in with tip overlying the T9 vertebral body.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or follow-up for the spinal stimulator finding, which could have clinical relevance and may require further evaluation.",
+      "evidence": "Impression: 'Clear lungs.'"
+    }
+  ]
+}

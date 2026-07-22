@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a calcified transverse structure (likely referring to the aortic arch or similar vascular structure given context, though phrased oddly). While degenerative spine changes are often incidental and can be omitted from the impression if not acute, a calcified vascular structure is a distinct positive finding that was raised in the Findings but not reflected in the Impression summary. The Impression only lists cardiomegaly and hiatal hernia.",
+      "evidence": "Findings: 'The transverse is calcified.' Impression: '1. Mild cardiomegaly and moderate hiatal hernia.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The transverse is calcified' in the Findings is anatomically ambiguous and non-standard. It likely refers to the aortic arch or a specific vessel, but without specifying the structure (e.g., 'calcification of the aortic knob'), it is unclear what is being described. This reduces clarity.",
+      "evidence": "Findings: 'The transverse is calcified.'"
+    }
+  ]
+}

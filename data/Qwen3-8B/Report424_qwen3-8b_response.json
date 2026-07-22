@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding mentioned in the Findings: the 'probable nerve stimulator noted'.",
+      "evidence": "Findings: 'Probable nerve stimulator noted.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Probable nerve stimulator noted' is vague and could be more precise.",
+      "evidence": "Findings: 'Probable nerve stimulator noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a potentially significant finding ('probable nerve stimulator'), which may require clinical correlation.",
+      "evidence": "Impression: 'No Acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probable' is slightly over-hedged for a finding that may be clinically significant and warrants further clarification.",
+      "evidence": "Findings: 'Probable nerve stimulator noted.'"
+    }
+  ]
+}

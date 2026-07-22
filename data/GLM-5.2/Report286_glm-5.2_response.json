@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a positive finding mentioned in the Findings. A calcified granuloma (implied by 'calcified left suprahilar') is a clinically significant observation that should be reflected in the summary, even if it is a benign and routine finding.",
+      "evidence": "Findings: \"Calcified left suprahilar.\" vs Impression: \"No acute cardiopulmonary process.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase describing the calcification is incomplete and non-standard. It drops the noun (e.g., granuloma, lymph node, nodule), making it slightly ambiguous.",
+      "evidence": "\"Calcified left suprahilar.\""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'degenerative spur' which is not addressed in the Impression.",
+      "evidence": "Findings: 'Degenerative spur overlies the posterior inferior aspect one of the mid thoracic vertebral bodies.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'overlies the posterior inferior aspect one of the mid thoracic vertebral bodies' is awkwardly worded and could be more concise.",
+      "evidence": "Degenerative spur overlies the posterior inferior aspect one of the mid thoracic vertebral bodies."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the degenerative spur, which may require clinical correlation or follow-up.",
+      "evidence": "Degenerative spur overlies the posterior inferior aspect one of the mid thoracic vertebral bodies."
+    }
+  ]
+}

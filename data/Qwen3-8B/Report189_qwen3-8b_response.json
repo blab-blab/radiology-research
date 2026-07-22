@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of minimal left basilar opacity compatible with scarring or atelectasis, which is explicitly mentioned in the Findings.",
+      "evidence": "There is minimal left basilar opacity compatible with scarring or atelectasis."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'A noncontrast is indicated for further characterization' is unclear and lacks specificity, making it ambiguous what type of imaging is recommended.",
+      "evidence": "A noncontrast is indicated for further characterization."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression refers to '1 cm of apical opacity' but the Findings state 'a 1 cm focal opacity in the right lung apex'. The phrasing in the Impression is slightly inconsistent and less precise.",
+      "evidence": "There is a 1 cm focal opacity in the right lung apex incompletely evaluated by this exam."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'A noncontrast is indicated for further characterization' is vague and lacks specificity about the type of imaging or follow-up needed.",
+      "evidence": "A noncontrast is indicated for further characterization."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses 'scarring versus nodule' without appropriate hedging, which may imply false certainty about an uncertain finding.",
+      "evidence": "1 cm of apical opacity, scarring versus nodule."
+    }
+  ]
+}

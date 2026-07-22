@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of a stable right basilar calcified granuloma, which was specifically mentioned in the Findings.",
+      "evidence": "Stable right basilar calcified granuloma."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor typographical error in the Findings section where the word 'from' is left hanging at the end of a sentence.",
+      "evidence": "stable compared to prior examination from."
+    }
+  ]
+}

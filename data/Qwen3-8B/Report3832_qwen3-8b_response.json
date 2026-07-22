@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (calcified mediastinal lymph nodes) that is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'There are calcified mediastinal lymph.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address the cardiac size, which is explicitly stated in the Findings as 'The heart is not enlarged.'",
+      "evidence": "Findings: 'The heart is not enlarged.'"
+    }
+  ]
+}

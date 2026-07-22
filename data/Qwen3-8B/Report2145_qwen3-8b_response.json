@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, specifically the presence of a pulmonary nodule or other abnormality that may have been mentioned in the Findings section. The Impression is incomplete and fails to reflect the full clinical context.",
+      "evidence": "Findings: The cardiomediastinal silhouette is normal. The lungs are clear. There is no pneumothorax or pneumomediastinum. Visualized bony structures are normal."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is incomplete and ends abruptly with 'Normal chest x-.' This is ambiguous, unclear, and lacks the necessary conclusion to convey a complete clinical impression.",
+      "evidence": "Impression: Normal chest x-."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is inconsistent with the Findings because it does not fully capture or reflect the clinical context, and the abrupt ending suggests an incomplete or improperly formatted report.",
+      "evidence": "Impression: Normal chest x-."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any actionable language or recommendation, even though the Findings section may have contained findings that require follow-up. The absence of any recommendation is inappropriate for a report that may have contained abnormal findings.",
+      "evidence": "Impression: Normal chest x-."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report does not address uncertainty or provide any hedging for findings that may have been uncertain or equivocal. The abrupt ending and lack of conclusion suggest a failure to properly communicate the level of certainty or uncertainty in the findings.",
+      "evidence": "Impression: Normal chest x-."
+    }
+  ]
+}

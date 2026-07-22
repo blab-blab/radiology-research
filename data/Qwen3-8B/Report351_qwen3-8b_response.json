@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, such as hyperexpansion, minimal scarring, and stable aortic tortuosity, which are important for clinical management.",
+      "evidence": "Findings: 'The lungs and pleural spaces show no acute abnormality. Lungs are hyperexpanded. Minimal scarring in both lower lobes. Heart size and pulmonary vascularity within normal limits. Stable mild tortuosity of the descending thoracic aorta.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for findings such as hyperexpansion, minimal scarring, and aortic tortuosity, which may have clinical significance.",
+      "evidence": "Impression: '1. No acute pulmonary abnormality.'"
+    }
+  ]
+}

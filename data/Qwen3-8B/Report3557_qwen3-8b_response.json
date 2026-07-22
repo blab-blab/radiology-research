@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, specifically the presence of the PICC line and NG tube, which are important for clinical context and follow-up.",
+      "evidence": "Findings: 'Left PICC line and NG tube remain in.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the small bilateral pleural effusions, which may require further evaluation depending on clinical context.",
+      "evidence": "Impression: '1. Small bilateral pleural effusions.'"
+    }
+  ]
+}

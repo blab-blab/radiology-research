@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of surgical clips in the left mediastinum, which is a clinically relevant detail.",
+      "evidence": "Findings: 'There are surgical clips in the left mediastinum.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Mediastinal adenopathy noted but better evaluated on the CT.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the small left pleural effusion, which may require clinical correlation or follow-up.",
+      "evidence": "Impression: 'Small left pleural effusion. Mediastinal adenopathy noted but better evaluated on the CT.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The finding of 'abnormal convexity within the mediastinum represents adenopathy which is better demonstrated on the prior' is not clearly reflected in the Impression.",
+      "evidence": "Findings: 'Abnormal convexity within the mediastinum represents adenopathy which is better demonstrated on the prior.'"
+    }
+  ]
+}

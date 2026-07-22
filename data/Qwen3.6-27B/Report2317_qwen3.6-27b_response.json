@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of a calcified granuloma. While 'No active disease' correctly summarizes the absence of acute pathology, it fails to explicitly acknowledge the incidental benign finding identified in the Findings section. A score of 4 requires that clinically significant findings (even if benign/incidental) be reflected or clearly subsumed; omitting the mention of the granuloma entirely leaves the reader unaware that a specific nodule-like structure was seen and characterized, which is relevant for future comparison.",
+      "evidence": "Findings: 'A calcified granuloma is present...' Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor disconnect between the detailed Findings and the summary Impression. The Findings explicitly identify a structural abnormality (calcified granuloma), while the Impression provides only a negative conclusion ('No active disease') without referencing that finding. While not a direct contradiction, the Impression does not fully align with the content of the Findings by ignoring the positive identification.",
+      "evidence": "Findings mention 'calcified granuloma'; Impression states only 'No active disease'."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of mild cardiomegaly. While routine negatives are correctly condensed, a positive structural finding like an enlarged heart should be reflected in the summary to ensure it is not overlooked by the referring clinician.",
+      "evidence": "Findings: 'Heart size is mildly enlarged.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings explicitly state the heart is 'mildly enlarged,' but the Impression concludes there is 'No acute cardiopulmonary disease.' Cardiomegaly is a cardiopulmonary finding; stating there is no such disease contradicts the presence of the enlargement described in the body.",
+      "evidence": "Findings: 'Heart size is mildly enlarged.' Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

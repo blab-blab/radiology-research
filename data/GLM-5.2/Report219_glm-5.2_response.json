@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error in the Impression adds an unnecessary and non-standard character.",
+      "evidence": "No x- evidence of pulmonary metastatic disease."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states the chest is 'stable', but the Findings do not mention any prior comparison being made.",
+      "evidence": "Stable appearance of the chest."
+    }
+  ]
+}

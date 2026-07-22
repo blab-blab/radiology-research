@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of the midline sternotomy. While this is a chronic/post-surgical finding, it is a significant clinical context (post-cardiac surgery) that should ideally be acknowledged or at least not ignored if it impacts interpretation, though condensing negatives is acceptable. More importantly, the 'grossly normal' heart size is not explicitly contradicted but the focus shifts entirely to the opacity. The score is 3 rather than lower because the main acute finding is captured, but the clinical context of the sternotomy is lost in the summary.",
+      "evidence": "Findings: 'Midline sternotomy identified.' Impression: 'Posterior airspace opacity consistent with developing infection.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy between the descriptive language in Findings and the diagnostic conclusion in Impression. The Findings describe an 'Airspace opacity' (a neutral descriptive term) but do not characterize it as infectious. The Impression jumps to 'consistent with developing infection' without providing supporting features in the Findings section (such as air bronchograms, consolidation pattern, or clinical correlation mentioned in findings). This creates a slight disconnect where the conclusion is stronger than the raw data presented.",
+      "evidence": "Findings: 'Airspace opacity...' Impression: '...consistent with developing infection.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a finding ('developing infection') that typically requires clinical correlation or follow-up, especially in a post-sternotomy patient who may be immunocompromised or at higher risk. However, no recommendation is provided (e.g., 'clinical correlation recommended' or 'follow-up imaging to ensure resolution'). For an abnormal/uncertain finding like a new opacity, the absence of any next-step language is a significant omission.",
+      "evidence": "Impression: 'Posterior airspace opacity consistent with developing infection.' [No follow-up recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('consistent with') for a finding that is radiographically non-specific. An 'airspace opacity' on a lateral view can represent atelectasis, scarring, or infection. Without further characterization in the findings (e.g., 'consolidation', 'air bronchograms'), stating it is 'consistent with developing infection' implies a level of certainty not fully supported by the brief description provided. It should likely be hedged (e.g., 'suggestive of' or 'differential includes atelectasis vs infection') or accompanied by a recommendation for clinical correlation.",
+      "evidence": "Impression: 'Posterior airspace opacity consistent with developing infection.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the PICC line catheter tip position, which is an actionable finding documented in the Findings. It also omits the left lower lung patchy density, which is a secondary clinically relevant finding.",
+      "evidence": "Findings: \"PICC line catheter tip in the right atrium.\" and \"There are small areas of patchy density in the left lower lung.\" vs Impression: \"...strongly suggestive of acute pneumonia with right-sided pleural effusion.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'In view of the history findings are strongly suggestive of' is slightly wordy and non-standard compared to typical concise radiology phrasing.",
+      "evidence": "Impression: \"In view of the history findings are strongly suggestive of acute pneumonia...\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report notes a PICC line tip in the right atrium, which typically warrants a recommendation for line repositioning, but no follow-up or clinical correlation is suggested.",
+      "evidence": "Findings: \"PICC line catheter tip in the right atrium.\""
+    }
+  ]
+}

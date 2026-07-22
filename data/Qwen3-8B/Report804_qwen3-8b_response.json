@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of low lung volumes and the mention of increased interstitial opacity being consistent with pulmonary edema, which are clinically relevant and should be reflected in the summary.",
+      "evidence": "Findings: 'There is increased bilateral predominantly perihilar interstitial opacity, consistent with pulmonary edema.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not mention the finding of low lung volumes, which may be relevant in the context of pulmonary edema or other cardiopulmonary conditions.",
+      "evidence": "Findings: 'Low lung volumes are noted.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Increased bilateral interstitial opacity, consistent with mild interstitial edema' is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Increased bilateral interstitial opacity, consistent with mild interstitial edema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report does not provide any recommendation or next steps for the finding of increased interstitial opacity consistent with pulmonary edema, which is a potentially actionable finding.",
+      "evidence": "Impression: 'Increased bilateral interstitial opacity, consistent with mild interstitial edema.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The are unremarkable' is grammatically incorrect and may cause confusion, though it does not significantly alter the clinical meaning.",
+      "evidence": "Findings: 'The are unremarkable.'"
+    }
+  ]
+}

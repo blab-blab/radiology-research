@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant abnormal findings detailed in the Findings, specifically the cardiomegaly, prominent vascular pedicle, and central vascular congestion.",
+      "evidence": "Impression: No acute findings, see above."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute findings, which contradicts the presence of central vascular congestion and moderate cardiomegaly, which are actionable pathological findings rather than routine negatives.",
+      "evidence": "Findings: Moderate cardiomegaly... Mild central vascular congestion. Impression: No acute findings"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of central vascular congestion warrants clinical correlation or at least a specific mention in the impression to guide the referring clinician, but the report provides no follow-up guidance.",
+      "evidence": "Mild central vascular congestion. Impression: No acute findings, see above."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'see above' is non-standard and unnecessarily informal for an Impression, which should stand alone as a concise summary.",
+      "evidence": "No acute findings, see above."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'overt' to modify the absence of edema is slightly imprecise, as it leaves the interpreter uncertain whether subtle edema is actually present but just not definitively diagnosed.",
+      "evidence": "No overt edema or confluent lobar pneumonia."
+    }
+  ]
+}

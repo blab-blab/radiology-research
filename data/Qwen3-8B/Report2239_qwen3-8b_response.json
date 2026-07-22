@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of interstitial prominence and basilar patchy airspace opacity, which are explicitly mentioned in the Findings, and instead focuses on speculative differential diagnoses without clearly reflecting the main findings.",
+      "evidence": "Findings: 'There is interstitial prominence and is basilar patchy air space opacity.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat vague and could be more precise, particularly in the phrasing of 'nonspecific interstitial prominence and basilar patchy airspace disease' which is not a standard radiology term.",
+      "evidence": "Impression: 'Nonspecific interstitial prominence and basilar patchy airspace disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, despite the presence of an indeterminate finding. A more concrete recommendation, such as follow-up imaging or clinical correlation, would be appropriate.",
+      "evidence": "Impression: 'Comparison with outside previous films may be useful.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'maybe due to' introduces unnecessary hedging for a finding that is not clearly uncertain. The report should avoid speculative language unless the uncertainty is genuinely present.",
+      "evidence": "Impression: 'Maybe due to pulmonary fibrosis, scarring and/or atelectasis.'"
+    }
+  ]
+}

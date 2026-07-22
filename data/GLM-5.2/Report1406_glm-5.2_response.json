@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding. Hyperexpanded lungs are a notable finding that can indicate chronic lung disease (e.g., COPD) or air trapping, but it is entirely left out of the Impression.",
+      "evidence": "Findings: \"The lungs are hyperexpanded.\" vs Impression: \"1. No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight inconsistency between the Findings and Impression. While the Impression concludes there is no acute cardiopulmonary disease, the Findings explicitly document hyperexpanded lungs, which represents an abnormal (though likely chronic) cardiopulmonary finding.",
+      "evidence": "Findings: \"The lungs are hyperexpanded.\" vs Impression: \"1. No acute cardiopulmonary disease.\""
+    }
+  ]
+}

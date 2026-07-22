@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains no data ('nan'), making it impossible to verify if the Impression accurately reflects the documented observations. The report lacks a distinguishable Findings section.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A dense suprahilar nodule and mediastinal calcifications are noted, which typically warrant at least a recommendation for comparison with prior imaging to confirm stability and exclude active disease. No follow-up or correlation is suggested.",
+      "evidence": "Mediastinal calcifications and dense nodule in the left suprahilar lung suggest a previous granulomatous process."
+    }
+  ]
+}

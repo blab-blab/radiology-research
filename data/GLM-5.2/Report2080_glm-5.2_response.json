@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no underlying detailed observation to support the Impression. The report lacks the standard Findings/Impression structure.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is blank, the Impression is completely unsupported by any documented observations in the report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An indeterminate 3-4 mm nodular opacity is identified. While small, non-calcified nodules of this size typically require at least a note for routine follow-up per guidelines (e.g., Lung-RADS or Fleischner), no follow-up or clinical correlation is recommended.",
+      "evidence": "Conspicuous for size 3-4 mm nodular opacity projecting in right lung is probably a small calcified granuloma."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'Conspicuous for size 3-4 mm nodular opacity' is slightly non-standard and awkward, though it does not risk clinical misinterpretation.",
+      "evidence": "Conspicuous for size 3-4 mm nodular opacity projecting in right lung"
+    }
+  ]
+}

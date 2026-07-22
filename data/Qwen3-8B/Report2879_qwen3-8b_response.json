@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (borderline heart size) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Borderline heart size. Tortuous calcified aorta. No active pulmonary disease. Mild spondylosis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant or uncertain finding (borderline heart size) has no recommendation or follow-up language, which is inappropriate.",
+      "evidence": "Impression: 'No acute process.'"
+    }
+  ]
+}

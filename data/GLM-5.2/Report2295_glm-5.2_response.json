@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The calcified thoracic aorta is mentioned in the Findings but is not reflected in the Impression.",
+      "evidence": "Findings: \"The thoracic aorta is calcified.\" Impression: \"1. No acute intrathoracic abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Impression states there is no acute abnormality, which is clinically accurate, but it technically contradicts the Findings which do identify an abnormality (aortic calcification), even if chronic/incidental.",
+      "evidence": "Findings: \"The thoracic aorta is calcified.\" Impression: \"No acute intrathoracic abnormality.\""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of the 'vague density in the medial right lung apex' which is described as stable and likely representing overlying bony structures. This finding, while not clearly abnormal, is a secondary detail that could be clinically relevant in certain contexts (e.g., if the patient has a history of lung cancer or other suspicious findings).",
+      "evidence": "Vague density in the medial right lung apex most representing overlying shadows of bony structures, which is stable."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and repetitive, particularly in the phrase 'unchanged from prior exams' which is repeated in both the Findings and the Impression. This reduces clarity and conciseness.",
+      "evidence": "The superior thoracic spine is again noted, unchanged from prior. ... Emphysema and chronic bony abnormalities are unchanged from prior exams."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report does not provide any specific next steps or recommendations for the stable findings, even though the presence of emphysema and chronic bony abnormalities may warrant clinical correlation or follow-up, especially if the patient has a known history or risk factors.",
+      "evidence": "No evidence of pneumothorax. No focal airspace disease or pleural effusion. ... Emphysema and chronic bony abnormalities are unchanged from prior exams."
+    }
+  ]
+}

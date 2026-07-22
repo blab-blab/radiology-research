@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a significant grammatical error and incomplete sentence in the Findings section ('The are unremarkable'), which renders that specific statement ambiguous and unprofessional. While the overall meaning is likely intended to be 'normal', the missing subject makes it unclear what anatomical region was assessed (e.g., bones, soft tissues).",
+      "evidence": "The are unremarkable."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of atelectasis and the noted technical limitations (low lung volumes/rotation). While 'no acute cardiopulmonary process' covers the absence of pneumonia/effusion, it fails to reflect the presence of atelectasis, which is a positive finding mentioned in the Findings. Additionally, the calcified lymph node is a chronic finding that could be acknowledged or ignored, but the omission of the active finding (atelectasis) makes the summary incomplete.",
+      "evidence": "Findings: 'There is atelectasis.' Impression: 'Lung lines without evidence of acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression regarding the state of the lungs. The Findings explicitly identify 'atelectasis' and note 'low lung volumes,' whereas the Impression states 'Lung lines without evidence of acute cardiopulmonary process.' While atelectasis is often not considered an 'acute cardiopulmonary process' in the context of infection or heart failure, stating the lungs are clear/normal in the impression while noting atelectasis in the findings creates a slight disconnect. The impression should ideally acknowledge the atelectasis to be fully consistent with the detailed findings.",
+      "evidence": "Findings: 'There is atelectasis.' Impression: 'Lung lines without evidence of acute cardiopulmonary process.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of questionable old rib fractures, which could be important for patient management or follow-up.",
+      "evidence": "Findings: 'Questionable old left posterior third and fourth rib fractures.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the questionable rib fractures, which are potentially clinically significant.",
+      "evidence": "Impression: 'Subtle interstitial markings bilateral, may represent mild pulmonary edema or chronic interstitial changes.'"
+    }
+  ]
+}

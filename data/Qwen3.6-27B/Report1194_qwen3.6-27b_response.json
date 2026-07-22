@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the conclusions in the Impression. A radiology report must distinguish between observed findings and the final impression; here, they are conflated or the findings are missing entirely.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression identifies a significant abnormality ('Abnormal interstitial pattern') with a broad differential including infectious, inflammatory, or edematous causes. However, it provides no recommendation for clinical correlation, comparison with prior imaging, or further workup (e.g., CT chest), which is standard of care for such nonspecific but potentially serious findings.",
+      "evidence": "Abnormal interstitial pattern... differential diagnosis including chronic interstitial lung disease, infectious, inflammatory process..."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and repetitive in the Impression. Phrases like 'Not highly characteristic appearance of contusion or aspiration' are verbose negatives that could be condensed. The lack of a Findings section forces the Impression to carry the weight of description, making it cluttered.",
+      "evidence": "Not highly characteristic appearance of contusion or aspiration."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "While the report correctly hedges the interstitial pattern as 'nonspecific', the lack of context from Findings makes it difficult to judge if the confidence level is appropriate. However, the use of 'suggests' for the clavicle injury and 'differential diagnosis including' for the lung pattern is generally acceptable hedging for uncertain findings.",
+      "evidence": "Chronic appearing contour deformity... suggests old injury."
+    }
+  ]
+}

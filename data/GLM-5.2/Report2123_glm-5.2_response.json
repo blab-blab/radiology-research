@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary findings mentioned in the Findings, specifically the tortuous aorta and thoracic spine degenerative disc disease.",
+      "evidence": "Aorta is somewhat tortuous. Degenerative disc disease is present in the thoracic spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor grammatical error in the Findings section where 'Pulmonary are engorged' is missing the word 'vessels' or 'vasculature'.",
+      "evidence": "Pulmonary are engorged."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of pulmonary venous hypertension is an abnormal, actionable diagnosis, but the report lacks any recommendation for clinical correlation or follow-up imaging to evaluate the underlying cause.",
+      "evidence": "Cardiomegaly and pulmonary venous hypertension"
+    }
+  ]
+}

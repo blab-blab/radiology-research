@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of elevated right hemidiaphragm, which could be associated with diaphragmatic dysfunction, liver pathology, or other underlying conditions.",
+      "evidence": "Findings: 'Unchanged elevation of the right hemidiaphragm.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for follow-up, despite the presence of a potentially significant finding (elevated hemidiaphragm) that may require further evaluation.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

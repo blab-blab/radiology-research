@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (the healing rib fracture and vertebral body deformity) that may be related to the patient's known multiple myeloma.",
+      "evidence": "Findings: 'There is a healing fracture involving the left posterolateral 7th rib. There is deformity of the 8th vertebral body. These bony lesions may be secondary to the patient's known multiple myeloma.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by failing to mention the rib fracture and vertebral deformity, which are explicitly stated in the Findings section.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to address the potential clinical significance of the rib fracture and vertebral deformity, which may require further evaluation or correlation with the patient's known multiple myeloma.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not reflect the bony abnormalities described in the Findings, which could be relevant for the patient's underlying condition.",
+      "evidence": "Findings: 'There is a healing fracture involving the left posterolateral 7th rib. There is deformity of the 8th vertebral body.'"
+    }
+  ]
+}

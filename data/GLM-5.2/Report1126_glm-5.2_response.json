@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings mentioned in the Findings, specifically the osteopenia and the mild loss of a mid thoracic vertebral body height. While routine negatives are correctly condensed, these positive skeletal findings are not addressed or subsumed.",
+      "evidence": "Moderate degenerative changes of the thoracic spine. Osteopenia. Mild loss of of a mid thoracic vertebral body."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor typographical error (duplicated word) in the Findings section.",
+      "evidence": "Mild loss of of a mid thoracic vertebral body."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency regarding the severity of the right basilar atelectasis. The Findings describe it without a severity modifier, while the Impression labels it as 'minimal'.",
+      "evidence": "Findings: Scattered right basilar subsegmental atelectasis. Impression: Minimal right basilar subsegmental atelectasis."
+    }
+  ]
+}

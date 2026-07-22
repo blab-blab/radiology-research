@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the statement regarding pulmonary edema found in the Findings. It also fails to mention the spinal curvature or explicitly address the negative findings (no consolidation/effusion) which are clinically relevant for ruling out acute pathology.",
+      "evidence": "Findings: '...the typical findings of pulmonary edema.' Impression: 'Hyperinflated lungs, air trapping versus inspiratory.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Heart size within normal limits, the typical findings of pulmonary edema' is grammatically incoherent and ambiguous. It is unclear if this is a list item missing a verb, a contradiction, or a typo.",
+      "evidence": "'Heart size within normal limits, the typical findings of pulmonary edema.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings explicitly state 'the typical findings of pulmonary edema,' but the Impression ignores this entirely and focuses only on hyperinflation. This creates a direct contradiction between the detailed observations and the final summary.",
+      "evidence": "Findings: '...typical findings of pulmonary edema.' Impression: [No mention of edema]"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'typical findings of pulmonary edema' in the Findings but provides no recommendation for clinical correlation or further evaluation in the Impression. Pulmonary edema is a significant acute finding requiring immediate clinical attention.",
+      "evidence": "Findings: '...typical findings of pulmonary edema.' Impression: [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use definitive language ('the typical findings') for pulmonary edema, while the Impression uses hedging ('versus') only for the hyperinflation. The failure to address the certainty of the edema finding in the summary leaves the reader uncertain about the radiologist's confidence level regarding the most acute potential diagnosis.",
+      "evidence": "Findings: 'the typical findings of pulmonary edema' vs Impression: 'air trapping versus inspiratory'"
+    }
+  ]
+}

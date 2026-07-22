@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the calcified granuloma) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'calcified granuloma seen.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a calcified granuloma, which is a potentially significant finding that may require clinical correlation.",
+      "evidence": "Findings: 'calcified granuloma seen.' Impression: 'No acute pulmonary disease.'"
+    }
+  ]
+}

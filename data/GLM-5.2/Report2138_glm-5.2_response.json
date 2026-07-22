@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings from the Findings section, specifically the stable tortuous thoracic aorta, prior granulomatous disease, and healed rib fractures. While these are chronic/stable issues, they are relevant to the patient's medical record and should be briefly acknowledged in the summary rather than dismissed entirely by 'No acute abnormality seen.'",
+      "evidence": "Impression: No acute abnormality seen."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's blanket statement 'No acute abnormality seen' slightly understates the Findings. The focal opacity in the left midlung is specifically explained as a healing rib callus, which represents a subacute or healing process rather than strictly 'no abnormality', even if it is not acute.",
+      "evidence": "Focal opacity is noted in the left midlung overlying the 9th posterior rib which represents healing rib callus. [...] Impression: No acute abnormality seen."
+    }
+  ]
+}

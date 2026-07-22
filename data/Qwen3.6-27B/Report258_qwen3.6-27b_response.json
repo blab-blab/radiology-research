@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of obstructive lung disease (hyperinflation/flattened diaphragms) and degenerative spinal changes. While 'Hyperexpanded' is mentioned, the specific interpretation 'consistent with obstructive lung disease' provided in the Findings is lost, reducing clinical utility. Additionally, routine negatives are condensed appropriately, but the omission of the spine finding, while minor, contributes to a less complete summary.",
+      "evidence": "Findings: '...flattening of the diaphragms consistent with obstructive lung disease.' Impression: 'Hyperexpanded but clear lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in descriptive precision. The Findings explicitly interpret the hyperinflation as 'consistent with obstructive lung disease,' whereas the Impression only states 'Hyperexpanded.' While not a direct contradiction, the Impression fails to carry forward the specific clinical interpretation offered in the Findings, creating a slight disconnect in the level of diagnostic certainty conveyed.",
+      "evidence": "Findings: '...consistent with obstructive lung disease.' Impression: 'Hyperexpanded but clear lungs.'"
+    }
+  ]
+}

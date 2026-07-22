@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is the incidental TIPS stent. The Findings section is empty, but the Impression includes a finding that was not explicitly stated in the Findings, which is inconsistent with the structure of the report.",
+      "evidence": "Findings: nan\nImpression: ... TIPS stent incidentally noted."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the incidental TIPS stent, which may require follow-up or clarification, especially if it is a new finding or if there is clinical concern.",
+      "evidence": "Impression: ... TIPS stent incidentally noted."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute radiographic cardiopulmonary process' which effectively summarizes the negative findings. However, it omits the specific positive finding of 'Minimal right middle lobe atelectasis'. While atelectasis is often benign, it is a distinct abnormality identified in the Findings that is not captured by the general statement of 'no acute process', leading to an incomplete summary of the radiographic status.",
+      "evidence": "Findings: 'Minimal right middle lobe atelectasis.' Impression: '1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression regarding the cardiac silhouette. The Findings note the heart size is 'upper normal', which is a descriptive observation of borderline enlargement, whereas the Impression categorizes this under 'No acute... process'. While not a direct contradiction (as upper normal is not acute), the Impression fails to reflect the specific descriptor used in the Findings, creating a slight disconnect in precision.",
+      "evidence": "Findings: 'Heart size upper normal...' Impression: 'No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

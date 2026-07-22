@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section. Specifically, it fails to mention the skeletal abnormalities (thoracic spondylosis, mild dextroscoliosis) and prior surgical history (anterior cervical fusion). While these may be incidental, they are distinct positive findings that were explicitly described in the body of the report but completely absent from the summary conclusion. A score of 2 is assigned because the main pulmonary finding is captured, but secondary relevant details are omitted.",
+      "evidence": "Findings: 'Thoracic spondylosis. Mild dextroscoliosis of the spine. Prior anterior cervical fusion.' Impression: 'Emphysema without superimposed pneumonia.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor terminology inconsistency. The Findings describe specific radiographic signs ('hyperinflated with flattening of the diaphragms and tapering of the distal pulmonary vasculature') which are characteristic of emphysema/COPD, but do not use the word 'emphysema' itself. The Impression jumps directly to the diagnosis 'Emphysema'. While clinically consistent, the phrasing shifts from descriptive findings to a definitive diagnostic label without explicitly bridging that gap in the text, though this is common practice. It is scored 3 rather than 4 because the Findings describe the *signs* of emphysema while the Impression states the *disease*, creating a slight disconnect in explicit textual alignment, although not a contradiction.",
+      "evidence": "Findings: 'lungs are hyperinflated with flattening of the diaphragms...' vs Impression: 'Emphysema...'"
+    }
+  ]
+}

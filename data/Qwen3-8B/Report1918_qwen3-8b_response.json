@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the 1.5 cm nodular opacity) and fails to clearly distinguish between findings and impression.",
+      "evidence": "Findings: 'There is a 1.5 cm nodular opacity projecting over left hilum.' Impression: 'Prominence of left hilum which could be due to nodule/lymph node or superimposing blood.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and unnecessarily wordy, with unclear phrasing that could confuse clinical interpretation.",
+      "evidence": "Impression: 'Prominence of left hilum which could be due to nodule/lymph node or superimposing blood.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not clearly follow from the Findings, and the phrasing is inconsistent with the specific finding of a 1.5 cm opacity.",
+      "evidence": "Findings: 'There is a 1.5 cm nodular opacity projecting over left hilum.' Impression: 'Prominence of left hilum which could be due to nodule/lymph node or superimposing blood.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague and lacks specificity, failing to provide a clear next step for a potentially significant finding.",
+      "evidence": "Impression: 'In the absence of prior studies for comparison, chest for further evaluation.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language is overly vague and lacks appropriate hedging for a potentially significant finding, which could lead to misinterpretation.",
+      "evidence": "Impression: 'Prominence of left hilum which could be due to nodule/lymph node or superimposing blood.'"
+    }
+  ]
+}

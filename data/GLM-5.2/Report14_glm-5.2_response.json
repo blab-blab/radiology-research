@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, non-acute but clinically relevant findings mentioned in the Findings, specifically the mild hyperinflation and scattered chronic interstitial markings.",
+      "evidence": "Mild hyperinflation appears similar to prior. Scattered chronic appearing irregular interstitial markings... Impression: No acute findings"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings explicitly mention non-acute abnormalities, but the Impression states 'No acute findings' without acknowledging the chronic changes, creating a slight disconnect between the detailed findings and the summary.",
+      "evidence": "Scattered chronic appearing irregular interstitial markings... Impression: No acute findings"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'no definite pleural effusion seen' is slightly non-standard for a routine negative finding on a chest radiograph, where 'no pleural effusion' is typically sufficient unless there is a specific reason to suspect a subtle effusion.",
+      "evidence": "no definite pleural effusion seen"
+    }
+  ]
+}

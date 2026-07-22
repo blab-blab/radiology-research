@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (atherosclerotic calcification within the aorta and calcified granulomas) that could have clinical implications, especially in the context of chronic disease or infection.",
+      "evidence": "Findings: 'Atherosclerotic calcification within the aorta. Calcified granulomas in bilateral and overlying the T9 vertebral body(lateral view).'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'overlying the T9 vertebral body(lateral view)' is unnecessarily wordy and could be more concise without losing clarity.",
+      "evidence": "Findings: 'Calcified granulomas in bilateral and overlying the T9 vertebral body(lateral view).'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for findings that may have long-term significance, such as atherosclerotic calcification or calcified granulomas, which could be relevant in assessing chronic disease or infection.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

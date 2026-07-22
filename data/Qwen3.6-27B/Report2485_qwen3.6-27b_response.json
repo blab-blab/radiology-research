@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the primary finding of 'bilateral lower lung airspace disease' described in the Findings. While it mentions 'adjacent infiltrate or atelectasis', this phrasing subordinates the parenchymal disease to the effusions and fails to explicitly capture the extent ('bilateral lower lung') noted in the findings, potentially underestimating the severity of the pulmonary process.",
+      "evidence": "Findings: 'There is bilateral lower lung airspace disease.' Impression: '...with adjacent infiltrate or atelectasis.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight discrepancy in the characterization of the lung pathology. The Findings describe definite 'airspace disease', whereas the Impression hedges this as 'infiltrate or atelectasis'. While clinically related, the shift from a definitive description to an uncertain differential without new evidence in the impression section creates minor inconsistency.",
+      "evidence": "Findings: 'airspace disease' vs Impression: 'infiltrate or atelectasis'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant acute pathology (bilateral pleural effusions and airspace disease) but provides no recommendation for clinical correlation, further imaging (e.g., CT if diagnosis unclear), or follow-up. For such findings, a statement regarding clinical correlation or potential need for thoracentesis/CT is standard to guide management.",
+      "evidence": "Impression: 'Small to moderate sized bilateral pleural effusions with adjacent infiltrate or atelectasis.' (No recommendation provided)"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding mentioned in the Findings. The bilateral rib deformities and the uncertainty regarding their etiology are not reflected in the summary.",
+      "evidence": "Findings: \"Bilateral rib deformities are noted, possibly old fractures.\" Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically true that rib deformities/old fractures are not 'acute disease', the Impression's blanket statement buries the positive finding rather than explicitly acknowledging it, creating a slight disconnect between the detailed Findings and the summary.",
+      "evidence": "Findings: \"Bilateral rib deformities are noted...\" Impression: \"No acute disease.\""
+    }
+  ]
+}

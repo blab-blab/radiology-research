@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings section, specifically the stable ectasia of the thoracic aorta and the stable wedging of the anterior thoracic vertebral bodies. While routine negatives can be condensed, chronic structural abnormalities like aortic ectasia and vertebral compression fractures are actionable or relevant for clinical context and should be reflected in the summary.",
+      "evidence": "Findings: 'Stable ectasia of the thoracic aorta... Stable wedging of the anterior thoracic vertebral bodies.' Impression does not mention these."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and fragmented sentences that render it confusing and unprofessional. Specifically, 'Stable right upper mediastinal Bilateral small pleural effusions' is a nonsensical concatenation of two different findings. Additionally, 'within normal limits for contour' is awkward phrasing.",
+      "evidence": "'Stable right upper mediastinal Bilateral small pleural effusions and bibasilar airspace opacities.' and 'The heart size and mediastinal silhouette are within normal limits for contour.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the description of the mediastinum. The Findings state the 'mediastinal silhouette [is] within normal limits', yet also describe a 'Stable right upper mediastinal' opacity (identified as goiter in the Impression). While a goiter can coexist with a generally normal silhouette, the phrasing in Findings is contradictory and unclear regarding whether the mass distorts the silhouette or not.",
+      "evidence": "Findings: 'mediastinal silhouette are within normal limits' vs 'Stable right upper mediastinal [opacity]'."
+    }
+  ]
+}

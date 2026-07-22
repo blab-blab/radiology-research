@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (i.e., the anterior thoracic spine osteophytes), which may be important for musculoskeletal or chronic back-related concerns.",
+      "evidence": "Findings: 'Anterior osteophytes of the thoracic spine.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the anterior thoracic spine osteophytes, which may be a chronic or incidental finding that could warrant further evaluation if clinically relevant.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

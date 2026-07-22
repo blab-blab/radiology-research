@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of free intraperitoneal air, which is a key negative finding that could be relevant in certain clinical contexts (e.g., post-operative or trauma evaluation).",
+      "evidence": "Findings: 'There is no visible free intraperitoneal air under the diaphragm.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides no actionable recommendation for a normal study, which is appropriate, but the lack of any follow-up language for a normal study may be misleading if the report is used in a context where follow-up is expected (e.g., in a trauma or post-operative setting).",
+      "evidence": "Impression: '1. No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings present in the Findings section. Specifically, 'Sequelae of old granulomatous disease' and 'Degenerative changes in the spine' are not mentioned. While degenerative spine changes are often incidental, granulomatous sequelae can be clinically significant for differential diagnosis (e.g., distinguishing active infection from scarring) and should ideally be acknowledged or explicitly dismissed as chronic/stable in the summary.",
+      "evidence": "Findings: 'Sequelae of old granulomatous disease. ... Degenerative changes in the spine.' Impression: [Does not mention these findings]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and lacks capitalization, making it slightly harder to parse quickly. The phrase 'blunting of the left costophrenic consistent with...' is a sentence fragment missing a subject or verb structure compared to standard professional reporting.",
+      "evidence": "Findings: 'Lungs are clear. blunting of the left costophrenic consistent with a small left pleural effusion...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'airspace disease' associated with a pleural effusion, which suggests pneumonia or atelectasis. This is an acute/active finding that typically warrants clinical correlation (e.g., symptoms of infection) or follow-up imaging to ensure resolution. The Impression provides no recommendation for clinical correlation or follow-up, leaving the clinician without guidance on whether this represents active infection requiring treatment.",
+      "evidence": "Impression: '2. Small left pleural effusion with associated airspace disease.' [No recommendation for clinical correlation or follow-up provided]"
+    }
+  ]
+}

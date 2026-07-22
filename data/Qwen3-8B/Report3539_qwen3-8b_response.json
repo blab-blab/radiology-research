@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (i.e., the trachea is midline).",
+      "evidence": "Findings: 'The trachea is midline and.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence 'The trachea is midline and.' is incomplete and potentially confusing.",
+      "evidence": "Findings: 'The trachea is midline and.'"
+    }
+  ]
+}

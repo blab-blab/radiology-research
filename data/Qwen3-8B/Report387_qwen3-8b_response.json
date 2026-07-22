@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the questionable small right midlung nodule mentioned in the Findings, which is a clinically relevant detail.",
+      "evidence": "Findings: 'Questionable small right midlung nodule.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is vague and lacks specificity, particularly with the phrase 'thorax for further characterization' which is unclear and unactionable.",
+      "evidence": "Impression: 'Suspected left hilar mass with obstructive atelectasis. thorax for further characterization.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'thorax for further characterization' is inconsistent with the rest of the report and lacks clarity about what specific follow-up is needed.",
+      "evidence": "Impression: 'Suspected left hilar mass with obstructive atelectasis. thorax for further characterization.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague and lacks specific next steps, such as imaging or specialist referral, which is necessary for a questionable nodule and suspected mass.",
+      "evidence": "Impression: 'thorax for further characterization.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'suspected' for a finding that is not definitively confirmed may be over-hedging, and the questionable nodule is not clearly addressed with appropriate uncertainty language.",
+      "evidence": "Impression: 'Suspected left hilar mass with obstructive atelectasis.'"
+    }
+  ]
+}

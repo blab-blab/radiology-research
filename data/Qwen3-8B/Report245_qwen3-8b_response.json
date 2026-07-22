@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the routine negative findings (no effusion, no pneumothorax) that are explicitly mentioned in the Findings, and does not clearly distinguish between the main finding and routine negatives.",
+      "evidence": "Findings: 'There is no effusion or pneumothorax.' Impression: '1. Left upper lobe pneumonia.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section is poorly structured and contains grammatically incorrect phrasing, such as 'left upper lobe airspace disease most pneumonia,' which is unclear and unprofessional.",
+      "evidence": "Findings: 'Lungs demonstrate left upper lobe airspace disease most pneumonia.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings mention 'no effusion or pneumothorax,' but the Impression does not reflect this, creating a minor inconsistency in the overall summary.",
+      "evidence": "Findings: 'There is no effusion or pneumothorax.' Impression: '1. Left upper lobe pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommended next steps for a confirmed pneumonia, which is a clinically significant finding that warrants follow-up or treatment guidance.",
+      "evidence": "Impression: '1. Left upper lobe pneumonia.' No recommendation for further imaging, treatment, or clinical correlation."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "There is no indication of uncertainty in the findings, despite the phrasing 'airspace disease most pneumonia' which is imprecise and could imply uncertainty, but no hedging is used.",
+      "evidence": "Findings: 'Lungs demonstrate left upper lobe airspace disease most pneumonia.'"
+    }
+  ]
+}

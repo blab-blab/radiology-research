@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant details mentioned in the Findings, specifically the chronically increased interstitial markings and the borderline heart size.",
+      "evidence": "Findings: \"Chronically increased interstitial markings\" and \"Heart size is upper limits of normal\" vs. Impression: \"No acute radiographic cardiopulmonary process.\""
+    }
+  ]
+}

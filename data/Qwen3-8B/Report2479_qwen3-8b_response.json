@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of a right-sided chest identified whose distal tip projects over the SVC, which may be a significant finding (e.g., SVC compression or tumor), and does not address the elevated right hemidiaphragm or low lung volumes, which could be clinically significant.",
+      "evidence": "Findings: 'There is a right-sided chest identified whose distal tip projects over the SVC. Heart size is normal. Low lung volumes with elevated right hemidiaphragm. The lungs are grossly clear. No focal infiltrate. No pleural effusion or pneumothorax. Normal pulmonary vascularity. Normal mediastinal and hilar contours. Degenerative changes of the spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation for findings such as the right-sided chest projecting over the SVC, low lung volumes, and elevated right hemidiaphragm, which may require further investigation.",
+      "evidence": "Impression: 'Low lung volumes. No acute abnormality'"
+    }
+  ]
+}

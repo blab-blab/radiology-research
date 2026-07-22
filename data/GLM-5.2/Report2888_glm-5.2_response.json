@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary but clinically relevant findings mentioned in the Findings, specifically the tortuous descending aorta and spinal degenerative changes.",
+      "evidence": "Findings: \"Descending thoracic aorta is tortuous.\" and \"Degenerative changes are present in the spine.\" vs Impression: \"No evidence of active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no active disease, which is a reasonable summary of the pulmonary and cardiac findings, but it fails to acknowledge the documented abnormalities in the thoracic aorta and spine, making the overall conclusion feel slightly disconnected from the Findings.",
+      "evidence": "Impression: \"No evidence of active disease.\""
+    }
+  ]
+}

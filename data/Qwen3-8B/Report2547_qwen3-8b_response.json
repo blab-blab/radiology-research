@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'interval improvement' from the Findings, which is a clinically significant change over time.",
+      "evidence": "Findings: 'There is interval improvement in the right lower lobe airspace disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'mild residual or recurrent pneumonia' is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Improved right lower lobe consolidation with mild residual or recurrent pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is somewhat vague and lacks specificity about the timing or type of follow-up, which could lead to inconsistent clinical management.",
+      "evidence": "Impression: 'Recommend radiographic follow up after appropriate therapy to confirm resolution. If there is no improvement consider for further evaluation.'"
+    }
+  ]
+}

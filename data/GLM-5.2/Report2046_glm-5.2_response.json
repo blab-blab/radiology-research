@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains fragmented, garbled syntax with missing subjects and verbs, likely due to dropped text (e.g., a dropped recommendation like 'CT'). This makes the report confusing and unprofessional.",
+      "evidence": "would be to evaluate this finding. As the small right-sided pleural effusion is visible on both PA and lateral views."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression repeats the same grammatical error of a missing subject/verb, leaving an incomplete sentence.",
+      "evidence": "would be needed to evaluate this."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error in the Findings section.",
+      "evidence": "Heart size and pulmonary appear normal."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "A secondary clinically relevant finding (healing fracture of the 8th rib) mentioned in the Findings is omitted from the Impression.",
+      "evidence": "There appears to be a healing fracture of the posterolateral right 8th rib."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a questionable sternal cortical defect, an appropriate follow-up modality is implied but missing due to text deletion, rendering the recommendation non-actionable.",
+      "evidence": "would be needed to evaluate this."
+    }
+  ]
+}

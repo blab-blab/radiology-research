@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of right upper quadrant surgical clips mentioned in the Findings. While incidental, surgical clips are a permanent finding that should be reflected in the Impression to complete the summary of the radiographic observations.",
+      "evidence": "Findings: 'There are right upper quadrant surgical clips, perhaps from cholecystectomy.' vs Impression: 'No acute or active cardiac, pulmonary or pleural disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'perhaps' is slightly informal and under-calibrated for standard radiology phrasing. Given the typical appearance and location of surgical clips, 'likely' or 'presumably' would be more appropriate.",
+      "evidence": "perhaps from cholecystectomy"
+    }
+  ]
+}

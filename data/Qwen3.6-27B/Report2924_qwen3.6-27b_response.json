@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Contains a grammatical error/typo ('The are grossly normal') which creates ambiguity about what anatomical structure is being described, likely referring to the bony structures or abdomen given the context of free air, but it is unclear.",
+      "evidence": "The are grossly normal."
+    }
+  ]
+}

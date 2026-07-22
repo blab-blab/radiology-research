@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The nodular densities are mentioned in the Findings but are not reflected at all in the Impression.",
+      "evidence": "Findings: \"Nodular densities consistent with chronic granulomatous disease.\" Impression: \"Negative for acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression's conclusion of no acute disease is supported by the Findings, it completely ignores the chronic finding, making the summary partially incomplete rather than a direct, fully aligned reflection of the Findings.",
+      "evidence": "Findings mention \"Nodular densities\" but Impression only states \"Negative for acute cardiopulmonary disease.\""
+    }
+  ]
+}

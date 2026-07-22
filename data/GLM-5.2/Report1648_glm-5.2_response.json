@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the degenerative changes of the spine mentioned in the Findings. While incidental, it is a positive finding that should be briefly carried forward.",
+      "evidence": "Findings: \"There are degenerative changes of the spine.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "Stating that hyperexpanded lungs are 'suggestive of emphysema' may be slightly overconfident, as hyperexpansion can also be seen with asthma or chronic bronchitis. A slightly softer hedge like 'likely related to COPD' might be more calibrated.",
+      "evidence": "Impression: \"Mildly hyperexpanded lungs, suggestive of emphysema.\""
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings section is slightly awkward and non-standard. Specifically, 'There are opacities in the left, subsegmental atelectasis or scar' is grammatically disjointed; it likely intends to say 'Opacities in the left lung consistent with subsegmental atelectasis or scar.' This minor wordiness/grammar issue does not obscure meaning but falls short of precise standard phrasing.",
+      "evidence": "There are opacities in the left, subsegmental atelectasis or scar."
+    }
+  ]
+}

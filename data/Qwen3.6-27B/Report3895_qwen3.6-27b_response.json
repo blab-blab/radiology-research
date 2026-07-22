@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the hilar prominence as 'representing enlargement of the central pulmonary arteries' (a definitive statement of anatomy), whereas the Impression hedges this by stating it is 'raising the question of pulmonary hypertension' (a differential diagnosis). While not a direct contradiction, the shift from anatomical certainty in findings to diagnostic uncertainty in impression creates a slight disconnect in precision.",
+      "evidence": "Findings: '...representing enlargement of the central pulmonary arteries.' Impression: '...raising the question of pulmonary hypertension.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies two significant findings (pneumonia and potential pulmonary hypertension) but provides no recommendations for next steps. For pneumonia, clinical correlation or follow-up imaging is standard. For suspected pulmonary hypertension based on CT angiography signs, echocardiography is the standard non-invasive next step to confirm hemodynamics. The absence of any guidance leaves the clinician without direction.",
+      "evidence": "Impression: '1. Left lower lobe opacities representing pneumonia. 2. Enlargement of the central pulmonary arteries raising the question of pulmonary hypertension.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression states 'representing pneumonia' with high certainty for scattered opacities, which can have multiple etiologies (e.g., atelectasis, edema, hemorrhage). Without clinical context provided in the report, definitive diagnosis is an overstatement. Additionally, while 'raising the question of' is appropriate hedging for PH, the lack of recommendation to verify this uncertainty (via echo) means the uncertainty is not managed clinically.",
+      "evidence": "Impression: 'Left lower lobe opacities representing pneumonia.'"
+    }
+  ]
+}

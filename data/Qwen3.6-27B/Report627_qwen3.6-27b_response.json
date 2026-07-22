@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'thoracic aortic atherosclerotic calcifications'. While often incidental, this is a distinct positive finding noted in the Findings section that is not captured in the summary. Additionally, the term 'congestion' implies pathology (fluid overload) which may be an over-interpretation of 'prominence of pulmonary vasculature', but the primary structural issue is the omission of the aortic calcifications from the summary.",
+      "evidence": "Findings: 'Thoracic aortic atherosclerotic calcifications are noted.' Impression: 'Cardiomegaly and pulmonary vascular congestion.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight semantic shift between the Findings and Impression. The Findings describe 'prominence of the pulmonary vasculature' (a descriptive observation), while the Impression labels this as 'pulmonary vascular congestion' (a pathological diagnosis). While often used interchangeably in clinical shorthand, 'congestion' implies hemodynamic compromise which is a stronger claim than 'prominence'. This is a minor inconsistency in descriptor severity.",
+      "evidence": "Findings: 'prominence of the pulmonary vasculature' vs Impression: 'pulmonary vascular congestion'"
+    }
+  ]
+}

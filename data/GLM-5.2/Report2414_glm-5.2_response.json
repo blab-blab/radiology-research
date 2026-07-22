@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the stable borderline cardiac enlargement and the extensive posterior cervical spine fusion noted in the Findings. While cervical spine fusion is a chronic/incidental finding, borderline cardiomegaly is a clinically relevant finding that should be carried forward to the Impression.",
+      "evidence": "Findings: 'Stable borderline cardiac enlargement.' / Impression: omits this finding entirely."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error in the Findings section ('The be difficult') that slightly impedes readability, though the intended meaning is recoverable from context.",
+      "evidence": "Findings: 'The be difficult to completely exclude a superimposed pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An equivocal finding (possible superimposed pneumonia) lacks any specific recommendation for clinical correlation or follow-up imaging to resolve the uncertainty. A general suggestion for clinical correlation or short-term follow-up imaging would be warranted here.",
+      "evidence": "Impression: 'It would be difficult to completely exclude a superimposed pneumonia.'"
+    }
+  ]
+}

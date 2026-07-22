@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant secondary findings mentioned in the Findings, specifically the calcified lymph node, unfolded aorta, low lung volumes, and spine spondylosis.",
+      "evidence": "Findings: \"There is a AP duct is calcified lymph node. The aorta is unfolded... Low lung volumes due to exaggerated kyphosis... spine spondylosis.\" vs Impression: \"Cardiomegaly. No acute pulmonary disease process.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and awkward phrasing that make it difficult to interpret, specifically regarding the calcified lymph node.",
+      "evidence": "There is a AP duct is calcified lymph node."
+    }
+  ]
+}

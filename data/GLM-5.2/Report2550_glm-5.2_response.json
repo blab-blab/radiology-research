@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects the reported findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains multiple typographical errors and non-standard phrasing that significantly impair readability. 'Inspirational' is likely a typo for 'inspiration' or 'inflation'. 'No of acute cardiopulmonary disease' is missing a word (likely 'evidence'). 'Lung parenchyma is not clear' is vague.",
+      "evidence": "mildly improved inspirational. Lung parenchyma is not clear. ... No of acute cardiopulmonary disease."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because there are no Findings provided, the Impression is entirely unsupported by the preceding text.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The statement 'Lung parenchyma is not clear' is vague and does not adequately characterize the uncertainty or the nature of the finding (e.g., whether it is due to patient body habitus, poor inspiration, or underlying disease).",
+      "evidence": "Lung parenchyma is not clear."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a fragmented, redundant sentence ('Lungs clear. normal.') which is slightly non-standard and awkward, though it does not risk clinical misreading.",
+      "evidence": "Lungs clear. normal."
+    }
+  ]
+}

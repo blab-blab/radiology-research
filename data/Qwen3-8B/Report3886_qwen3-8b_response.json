@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (splenic calcification) that is explicitly mentioned in the Findings, and does not clearly distinguish between routine negatives and the secondary finding.",
+      "evidence": "Findings: 'Extensive left upper quadrant splenic calcification may reflect old granulomatous disease'; Impression: 'The heart size and cardiomediastinal silhouette are stable and within normal limits. Pulmonary vasculature appears normal. There is no focal air space consolidation. No pleural effusion or pneumothorax.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The splenic calcification is a secondary finding that may have clinical significance, but no specific recommendation or follow-up is provided, which is warranted given the potential for old granulomatous disease.",
+      "evidence": "Impression: 'Extensive left upper quadrant splenic calcification may reflect old granulomatous disease'"
+    }
+  ]
+}

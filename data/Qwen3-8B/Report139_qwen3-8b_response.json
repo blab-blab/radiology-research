@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of severe degenerative changes of the thoracic spine, which is a clinically significant finding.",
+      "evidence": "Severe degenerative changes of the thoracic spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and could be more concise without losing clarity.",
+      "evidence": "Contrast-enhanced examination would to further evaluate if clinically indicated."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is overly vague and lacks specificity for the lobulated opacity, which is a potentially significant finding.",
+      "evidence": "Contrast-enhanced examination would to further evaluate if clinically indicated."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'possibly consistent with' is appropriate, but the phrase 'would to further evaluate' is grammatically incorrect and may confuse the reader.",
+      "evidence": "Contrast-enhanced examination would to further evaluate if clinically indicated."
+    }
+  ]
+}

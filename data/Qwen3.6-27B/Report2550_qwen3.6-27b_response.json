@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically significant findings. The report lacks a proper descriptive body.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is grammatically broken and ambiguous. 'mildly improved inspirational' is not standard medical terminology (likely meant 'inspiratory effort'). 'No of acute cardiopulmonary disease' contains a typo ('of' instead of 'evidence of' or similar) that obscures meaning.",
+      "evidence": "Compared with prior examination mildly improved inspirational... No of acute cardiopulmonary disease."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction within the Impression itself. It states 'Lung parenchyma is not clear' but immediately follows with 'No acute airspace disease... No [evidence] of acute cardiopulmonary disease.' These statements are mutually exclusive in a standard clinical context; if there is no acute disease, the lungs should be described as clear or having only chronic changes, not vaguely 'not clear' without explanation.",
+      "evidence": "Lung parenchyma is not clear. No acute airspace disease... No of acute cardiopulmonary disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the contradictory and unclear nature of the findings ('not clear' vs 'no acute disease'), no appropriate next steps can be derived or recommended. The report fails to provide actionable guidance because it fails to define the clinical status.",
+      "evidence": "Lung parenchyma is not clear... No of acute cardiopulmonary disease."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty mixed with vague negation. It asserts 'No acute airspace disease' while simultaneously admitting the lungs are 'not clear,' creating confusion about whether pathology exists but is deemed non-acute, or if the description is simply erroneous.",
+      "evidence": "Lung parenchyma is not clear. No acute airspace disease"
+    }
+  ]
+}

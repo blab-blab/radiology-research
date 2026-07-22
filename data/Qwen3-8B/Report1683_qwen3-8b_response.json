@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings such as the presence of bilateral hilar and subcarinal adenopathy, which is explicitly mentioned in the Findings and is compatible with the patient's known sarcoidosis. The report also fails to mention the left clavicle deformity, which may be relevant for the clinical context.",
+      "evidence": "Findings: 'Right greater than left bilateral hilar and subcarinal adenopathy is again seen... There is a deformity of the left clavicle compatible with remote.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise. For example, 'No evidence of acute cardiopulmonary process' is unnecessarily vague and could be more direct.",
+      "evidence": "Impression: 'No evidence of acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the known hilar and subcarinal adenopathy, which is compatible with sarcoidosis. While the patient's condition may be stable, the report does not suggest any clinical correlation or monitoring, which is needed for a known diagnosis.",
+      "evidence": "Impression: 'Mediastinal and hilar adenopathy compatible with patient's known sarcoidosis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'probably artifactually large' introduces unnecessary hedging for a finding that is not clearly uncertain. The report could have stated this more confidently without over-hedging.",
+      "evidence": "Findings: 'The cardiac silhouette is prominent but probably artifactually large due to diminished lung volumes.'"
+    }
+  ]
+}

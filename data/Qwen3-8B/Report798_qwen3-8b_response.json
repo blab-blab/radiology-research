@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant detail from the Findings, namely the absence of pleural effusion, which is explicitly stated in the Findings but not reflected in the Impression.",
+      "evidence": "Findings: 'No pleural effusion.' Impression: 'No acute abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal finding, which is appropriate, but the absence of any language may be misinterpreted as a lack of thoroughness or as an omission of a potential finding.",
+      "evidence": "Impression: 'No acute abnormality.'"
+    }
+  ]
+}

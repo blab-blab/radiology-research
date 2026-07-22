@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific mention of the 1 cm nodular opacity in the right costophrenic angle, which was noted in the Findings as increased since the prior exam. This is a clinically significant detail that is left out of the summary.",
+      "evidence": "There is a 1 cm nodular opacity in the right costophrenic, increased since comparison examination."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a specific diagnosis of 'cystic fibrosis' that is not explicitly mentioned in the Findings. While the findings (cystic lesion, interstitial/nodular opacities) may be consistent with this diagnosis, the Impression appears to add clinical context not present in the Findings section.",
+      "evidence": "Findings of cystic fibrosis with increased interstitial and nodular opacities..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression concludes that the findings represent an 'acute exacerbation', but provides no recommendation for clinical correlation or follow-up imaging to monitor the acute changes or the enlarging 1 cm nodule.",
+      "evidence": "representing acute exacerbation on chronic changes of cystic fibrosis."
+    }
+  ]
+}

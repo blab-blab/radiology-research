@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several findings mentioned in the Findings section that are clinically relevant for baseline comparison or context, specifically the scoliosis and the previous surgical resection of the left 6th rib. While these may be chronic/incidental, omitting them entirely from the summary when they are explicitly noted in the findings creates an incomplete picture of the patient's anatomical status.",
+      "evidence": "Findings: 'Scoliosis is present involving the lumbar spine. There has been previous surgical resection of the left 6th rib.' Impression does not mention these."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in Impression point 3 contains a grammatical error ('Scattered of left base scarring/atelectasis') which makes the sentence awkward and slightly unclear. It should likely read 'Scattered left base scarring/atelectasis' or 'Scattered opacities consistent with...'.",
+      "evidence": "Impression: '3. Scattered of left base scarring/atelectasis.'"
+    }
+  ]
+}

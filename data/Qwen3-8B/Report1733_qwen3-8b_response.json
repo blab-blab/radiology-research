@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of left basilar opacity and atelectasis, which are explicitly mentioned in the Findings section, and fails to clearly distinguish between Findings and Impression.",
+      "evidence": "Findings: 'Again seen is a left basilar opacity compatible with some effusion and adjacent left basilar atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, particularly with the phrase 'Pulmonary detail obscured secondary to body habitus and superimposed soft tissue,' which is vague and not standard radiology phrasing.",
+      "evidence": "Pulmonary detail obscured secondary to body habitus and superimposed soft tissue."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'left basilar opacity compatible with some effusion and adjacent left basilar atelectasis' without explicitly stating the effusion, which is a clinically relevant detail that should be clearly addressed.",
+      "evidence": "Again seen is a left basilar opacity compatible with some effusion and adjacent left basilar atelectasis."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a potentially significant finding of left basilar opacity and atelectasis, which may require clinical correlation or further imaging.",
+      "evidence": "Overall, size of effusion appears slightly smaller. Right lung stable and grossly clear. No acute abnormalities since the previous chest radiograph."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'compatible with some effusion' is appropriately hedged, but the report lacks clarity on whether the effusion is present or merely suspected, which could affect clinical interpretation.",
+      "evidence": "Again seen is a left basilar opacity compatible with some effusion and adjacent left basilar atelectasis."
+    }
+  ]
+}

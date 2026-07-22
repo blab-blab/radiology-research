@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of aortic atherosclerotic vascular calcification, which is a clinically significant finding.",
+      "evidence": "Findings: 'There is aortic atherosclerotic vascular calcification.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The term 'emphysema' is used without clarification, which could be ambiguous or misinterpreted in the context of hyperexpanded lungs.",
+      "evidence": "Impression: 'Emphysema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the stable biapical opacities, which may require clinical correlation or follow-up.",
+      "evidence": "Impression: 'Stable biapical opacities, possibly scarring.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'possibly scarring' introduces uncertainty that may not be fully justified, potentially over-hedging a finding that could be stable or non-specific.",
+      "evidence": "Impression: 'Stable biapical opacities, possibly scarring.'"
+    }
+  ]
+}

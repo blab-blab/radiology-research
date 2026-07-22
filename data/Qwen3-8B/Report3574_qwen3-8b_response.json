@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the suspected artifact over the bilateral neck soft tissues and supraclavicular fossae, which is a clinically relevant finding that could impact diagnosis or further imaging.",
+      "evidence": "Findings: 'Suspected artifact over the bilateral neck soft tissues and supraclavicular fossae.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for further evaluation of the suspected artifact, which could be clinically relevant and warrants follow-up.",
+      "evidence": "Impression: 'Negative for acute abnormality.'"
+    }
+  ]
+}

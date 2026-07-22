@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains findings (effusions, edema) that are not supported by or derived from a visible descriptive section. The report structure is fundamentally broken as there is no distinction between observation and conclusion.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression lists specific pathological findings (pleural effusions, interstitial edema) that have no corresponding description in the Findings section. There is a complete disconnect between the two sections.",
+      "evidence": "Findings: nan ... Impression: Small bilateral pleural effusions..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant acute findings (pleural effusions, probable interstitial edema suggestive of heart failure or fluid overload) but provides no recommendation for clinical correlation, comparison with prior studies, or further management. This is a critical omission for actionable pathology.",
+      "evidence": "Impression: ...Probable interstitial edema... [End of report]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'less fibrosis' is ambiguous and non-standard. It is unclear if this means 'fibrosis is less likely than edema' or 'there is some fibrosis but it is minor'. This phrasing creates confusion regarding the chronicity of the lung changes.",
+      "evidence": "Probable interstitial edema, less fibrosis."
+    }
+  ]
+}

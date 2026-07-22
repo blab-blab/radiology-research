@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings. A large calcified granuloma, even if unchanged and benign, is a distinct abnormality that should be reflected in the summary rather than being entirely subsumed under a statement of 'no acute cardiopulmonary abnormalities'.",
+      "evidence": "Findings: \"Large calcified granuloma in the right lower lobe is unchanged.\" Impression: \"No acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings explicitly note a chronic abnormality (the granuloma), but the Impression states 'No acute cardiopulmonary abnormalities', which is not strictly incorrect but fails to acknowledge the documented finding.",
+      "evidence": "Findings: \"Large calcified granuloma...\" vs Impression: \"No acute cardiopulmonary abnormalities.\""
+    }
+  ]
+}

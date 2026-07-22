@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of bridging syndesmophytes/DISH. While 'No acute changes' covers the stability, it fails to explicitly state the presence of this chronic structural abnormality in the summary, which is clinically relevant for patient history and potential differential diagnosis (e.g., ankylosing spondylitis vs DISH). A score of 2 is assigned because the main finding (no acute disease) is captured, but a secondary clinically relevant detail (the specific spinal pathology) is understated/omitted in the impression.",
+      "evidence": "Findings: 'Bridging syndesmophytes are noted... This could indicate diffuse idiopathic skeletal hyperostosis.' Impression: 'No acute changes from prior imaging.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in specificity. The Findings describe specific chronic pathology (DISH/syndesmophytes) and borderline cardiac size, while the Impression provides only a generic statement of stability ('No acute changes'). While not a direct contradiction, the Impression does not fully reflect the descriptive content of the Findings regarding the nature of the non-acute findings.",
+      "evidence": "Findings detail 'Heart size upper limits of normal' and 'Bridging syndesmophytes', whereas Impression only states 'No acute changes'."
+    }
+  ]
+}

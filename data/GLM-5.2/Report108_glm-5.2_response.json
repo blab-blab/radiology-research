@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe increased perihilar markings bilaterally (or generally), but the Impression specifically localizes them to the 'left perihilar region', which is an unsupported addition.",
+      "evidence": "Findings: 'mild increase in perihilar markings' vs Impression: 'particularly in the left perihilar region'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the routine negative finding of pleural effusion. While routine negatives can be condensed, the Impression only carries forward 'No acute infiltrate' and leaves out the effusion.",
+      "evidence": "Findings: 'No acute infiltrate or pleural effusion are seen.' vs Impression: 'No acute infiltrate.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor grammatical error and missing punctuation in the Findings section, which slightly disrupts readability.",
+      "evidence": "The mediastinum is Within normal limits the lungs are hypoinflated."
+    }
+  ]
+}

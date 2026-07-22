@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of stent removal, which is explicitly mentioned in the Findings, and fails to mention the stable mild atherosclerotic calcifications of the aortic arch, which is a clinically relevant detail.",
+      "evidence": "Findings: 'Compared to prior examination, stent has been removed. Cardiomediastinal silhouette is stable and within normal limits. Stable mild atherosclerotic calcifications of the aortic are noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the stable atherosclerotic calcifications, which may be clinically relevant, especially in a patient with a history of stent placement.",
+      "evidence": "Impression: 'Interval removal of stent without acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

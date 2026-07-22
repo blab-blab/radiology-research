@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings from the Findings section, including stable thoracic levoscoliosis, multiple scattered calcific densities representing old granulomatous disease, and moderate degenerative changes of the thoracic spine.",
+      "evidence": "Findings: Stable mild thoracic levoscoliosis. Stable cardiomegaly. Multiple scattered round calcific densities represent old granulomatous disease. No pneumothorax or pleural effusion. No focal consolidation. Moderate degenerative changes of the thoracic spine."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the stable cardiomegaly or other findings, which may require clinical correlation or follow-up, especially if the cardiomegaly is of concern.",
+      "evidence": "Impression: Stable cardiomegaly with no focal airspace disease."
+    }
+  ]
+}

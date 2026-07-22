@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of the cardiac device (ICD/pacemaker) with intact leads, which is a clinically relevant finding that typically warrants documentation in the summary to establish a baseline and confirm proper positioning.",
+      "evidence": "Cardiac device overlies left chest, leads intact, tips overlying right atrium and right ventricle."
+    }
+  ]
+}

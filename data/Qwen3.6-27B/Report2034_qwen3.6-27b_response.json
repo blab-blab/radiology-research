@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'opacities in the right lower lung representing atelectasis versus scarring' and the significant change in 'subcutaneous soft tissue'. While 'No acute cardiopulmonary abnormality' covers the lack of pneumonia/effusion, it fails to address the indeterminate nature of the RLL opacities or the notable weight loss/cachexia indicator mentioned in findings.",
+      "evidence": "Findings: 'opacities in the right lower lung representing atelectasis versus scarring... Significantly decreased subcutaneous soft tissue'; Impression: '1. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a new finding ('Hyperlucent lungs') that is not explicitly stated in the Findings section. While hyperlucency might be inferred from 'decreased soft tissue' or 'cachexia', it is a distinct radiological observation that should be present in the Findings if it drives the Impression. Furthermore, the Findings describe 'opacities' (increased density) while the Impression focuses on 'hyperlucent lungs' (decreased density), creating a disjointed narrative where the specific abnormality (RLL opacity) is ignored in favor of a generalized background finding not previously detailed.",
+      "evidence": "Findings: 'opacities in the right lower lung...'; Impression: 'Hyperlucent lungs...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error/fragment ('opacities in the right lower lung representing atelectasis versus scarring') lacking a subject or verb, making it slightly harder to parse than standard phrasing.",
+      "evidence": "Findings: 'No focal airspace consolidation. opacities in the right lower lung...'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge the RLL opacities as 'atelectasis versus scarring'. However, the Impression resolves this uncertainty by simply stating 'No acute cardiopulmonary abnormality', which effectively dismisses the indeterminate finding without acknowledging the differential or suggesting correlation, potentially under-hedging the clinical significance of an unexplained opacity.",
+      "evidence": "Findings: 'atelectasis versus scarring'; Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

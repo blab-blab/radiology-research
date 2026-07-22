@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the 'postsurgical changes with mediastinal clips' finding from the Findings, which is a clinically relevant detail.",
+      "evidence": "Postsurgical changes with mediastinal clips and."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'postsurgical changes with mediastinal clips and' is incomplete and awkwardly phrased, reducing clarity.",
+      "evidence": "Postsurgical changes with mediastinal clips and."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the hyperaeration suggestive of COPD, which could benefit from a follow-up plan or clinical correlation.",
+      "evidence": "COPD. No acute abnormality."
+    }
+  ]
+}

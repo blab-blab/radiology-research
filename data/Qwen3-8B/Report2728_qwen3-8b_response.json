@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'hyperexpanded lungs' which is not mentioned in the Impression.",
+      "evidence": "Findings: 'Lungs remain hyperexpanded.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not clearly reflect the 'prominent pulmonary arteries' which may be relevant to the diagnosis of pulmonary arterial hypertension.",
+      "evidence": "Findings: 'Pulmonary arteries are prominent centrally.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'change COPD' is ambiguous and lacks clarity, potentially leading to misinterpretation.",
+      "evidence": "Impression: 'change COPD.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The term 'change COPD' is used without clear reference to prior imaging or clinical context, which may create confusion about whether this is a new diagnosis or a progression.",
+      "evidence": "Impression: 'change COPD.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or next step provided for the findings, which includes a possible diagnosis of pulmonary arterial hypertension and a chronic right middle lobe scar and atelectasis, which may require further evaluation or management.",
+      "evidence": "Impression: 'change COPD. Chronic right middle lobe scar and atelectasis. Pulmonary arterial hypertension.'"
+    }
+  ]
+}

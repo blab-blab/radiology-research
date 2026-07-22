@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the one positive finding mentioned in the Findings (the left lower lobe parenchymal scar). While 'No change' implies stability, the specific finding being followed should ideally be carried forward into the Impression.",
+      "evidence": "Findings: 'The parenchymal scar in the left lower lobe is unchanged...' vs Impression: 'No change. No active disease.'"
+    }
+  ]
+}

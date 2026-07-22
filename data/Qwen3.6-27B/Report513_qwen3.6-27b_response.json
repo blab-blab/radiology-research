@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section. Specifically, 'mild pulmonary hyperexpansion' (suggestive of COPD/air trapping) and 'moderate degenerative changes of the thoracic spine' are not mentioned. While routine negatives like effusion/pneumothorax can be condensed, positive incidental or chronic findings like hyperexpansion and significant degenerative changes should typically be acknowledged in the impression to ensure the referring physician is aware of them.",
+      "evidence": "Findings: 'Mild pulmonary hyperexpansion. Mild left apical pleural thickening. Moderate degenerative changes of the thoracic spine.' Impression: '1. Right and left atrial enlargement with cardiomegaly. No acute pulmonary abnormality demonstrated.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology regarding the cardiac findings. The Findings describe 'prominence of the right heart, consistent with right atrial enlargement' and 'suggesting left atrial enlargement'. The Impression states definitively 'Right and left atrial enlargement'. While clinically acceptable as a summary, it upgrades 'consistent with/suggesting' to definitive diagnosis without noting the uncertainty inherent in plain film assessment of chamber size.",
+      "evidence": "Findings: 'consistent with right atrial enlargement... suggesting left atrial enlargement.' Impression: 'Right and left atrial enlargement'"
+    }
+  ]
+}

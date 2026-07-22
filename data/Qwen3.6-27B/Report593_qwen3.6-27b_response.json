@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant chronic findings present in the Findings section. While 'No acute cardiopulmonary abnormality' covers the negative findings, it fails to mention the 'Mildly enlarged heart', 'Tortuous aorta', and 'Aortic calcifications'. These are actionable or relevant for clinical context (e.g., cardiovascular risk assessment) and should be reflected in the summary, even if condensed.",
+      "evidence": "Findings: 'Mildly enlarged heart. Tortuous aorta. Aortic calcifications.' Impression: 'No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency between the Findings and Impression regarding the cardiac status. The Findings explicitly note a 'Mildly enlarged heart', whereas the Impression states 'No acute radiographic cardiopulmonary process'. While cardiomegaly is often chronic, stating 'no... cardiopulmonary process' without qualifying that chronic changes are present can be misleading or contradictory to the specific positive finding of enlargement listed in the findings.",
+      "evidence": "Findings: 'Mildly enlarged heart.' Impression: 'No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

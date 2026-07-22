@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, it fails to mention the 'obstructive lung disease' (a key diagnostic interpretation of hyperexpansion), the 'previous lower spine cervical fusion', and 'degenerative changes in the spine'. While routine negatives can be condensed, positive structural abnormalities and specific diagnoses should be reflected in the summary.",
+      "evidence": "Findings: 'Previous lower spine cervical fusion... consistent with obstructive lung disease... Degenerative changes in the spine.' Impression: 'Hyperexpanded but clear lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in descriptive precision. The Findings explicitly interpret the hyperexpansion as 'consistent with obstructive lung disease', providing a specific clinical context. The Impression reverts to the generic descriptor 'Hyperexpanded' without retaining the diagnostic implication of COPD/obstructive disease, which slightly dilutes the clinical takeaway derived from the findings.",
+      "evidence": "Findings: '...flattening of the diaphragms consistent with obstructive lung disease.' Impression: 'Hyperexpanded but clear lungs.'"
+    }
+  ]
+}

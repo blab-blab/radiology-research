@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the comparison to the prior study, which was specifically noted in the Findings. Worsening findings on imaging are clinically significant and should be carried into the Impression.",
+      "evidence": "Findings: \"These are slightly more prominent than on the previous study.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain a non-standard, ambiguous phrase ('Right -A- is in.') that is confusing and lacks clear clinical meaning.",
+      "evidence": "Findings: \"Right -A- is in.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings localize the nodular opacities to the right upper lung zone, but the Impression drops 'upper' and refers only to the right lung zone, making the localization slightly less precise.",
+      "evidence": "Findings: \"right upper lung zone\" vs Impression: \"right lung zone\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies new/worsening vague nodular opacities and raises the possibility of pneumonia, but provides no specific follow-up recommendations (e.g., clinical correlation, sputum culture, or follow-up imaging) to guide next steps.",
+      "evidence": "Impression: \"...or possibly focal areas of peribronchial pneumonia.\""
+    }
+  ]
+}

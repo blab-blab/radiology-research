@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of pulmonary hypoinflation, which is a clinically significant finding, and fails to explicitly mention it in the summary. The phrase 'Otherwise, no acute intrathoracic abnormality' may imply that pulmonary hypoinflation is not considered clinically significant, which could be misleading.",
+      "evidence": "Findings: 'Pulmonary hypoinflation with bronchovascular crowding.' Impression: '1. Pulmonary hypoinflation. Otherwise, no acute intrathoracic abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the finding of pulmonary hypoinflation, which may be a sign of underlying respiratory or neuromuscular disease. The absence of a recommendation for further evaluation is inappropriate for a potentially significant finding.",
+      "evidence": "Impression: 'Otherwise, no acute intrathoracic abnormality.'"
+    }
+  ]
+}

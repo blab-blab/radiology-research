@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'asymmetric left suprahilar opacity' being potentially due to 'focal airspace disease or adenopathy', which is explicitly stated in the Findings. While the main finding is included, the secondary finding of 'no pleural effusion' and 'no pneumothorax' are not reflected in the Impression.",
+      "evidence": "Findings: 'No pleural effusion. No pneumothorax.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Correlate clinically as to or symptoms of infection' is awkwardly phrased and may be confusing to the reader. It should be more clearly worded as 'Correlate with clinical findings of infection' or similar.",
+      "evidence": "Impression: 'Correlate clinically as to or symptoms of infection.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'followup radiograph to document resolution' is vague and lacks specificity. It does not indicate the timing, modality, or whether further imaging is needed, which is important for actionable follow-up.",
+      "evidence": "Impression: 'Recommend followup radiograph to document resolution.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'consider focal airspace disease or adenopathy' is appropriate, but the phrase 'Correlate clinically as to or symptoms of infection' introduces unnecessary hedging and ambiguity. The language could be more precise and less vague.",
+      "evidence": "Impression: 'Correlate clinically as to or symptoms of infection.'"
+    }
+  ]
+}

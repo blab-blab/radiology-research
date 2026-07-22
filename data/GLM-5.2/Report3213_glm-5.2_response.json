@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While routine negatives are correctly subsumed under 'No acute cardiopulmonary disease', the calcified granuloma is a distinct finding that should be reflected in the summary.",
+      "evidence": "Findings: \"There is a calcified granuloma within the right middle lobe.\" | Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's blanket statement technically subsumes the one positive finding (the granuloma) without explicitly acknowledging it, making the alignment between Findings and Impression slightly imprecise.",
+      "evidence": "Findings: \"There is a calcified granuloma within the right middle lobe.\" | Impression: \"No acute cardiopulmonary disease.\""
+    }
+  ]
+}

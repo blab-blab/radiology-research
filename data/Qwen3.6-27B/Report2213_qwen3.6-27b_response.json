@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the most significant finding in the report: 'innumerable bilateral nodules'. While routine negatives can be condensed, a major abnormality like diffuse pulmonary nodules must be explicitly stated in the Impression.",
+      "evidence": "Findings: 'Innumerable bilateral nodules are identified...'; Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings describe a significant pathological burden ('innumerable bilateral nodules'), while the Impression states 'No acute disease', which implies a normal or benign study without addressing the massive abnormality described.",
+      "evidence": "Findings: 'Innumerable bilateral nodules...'; Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation for a significant, potentially serious finding. Even if the nodules are calcified (suggesting benignity), 'innumerable' nodules require clinical correlation or comparison with prior imaging to confirm stability and etiology. The absence of any guidance is a critical omission.",
+      "evidence": "Impression: 'No acute disease.' (No mention of nodules, no recommendation for comparison or follow-up)."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive negative language ('No acute disease') despite the presence of a major abnormality that requires characterization. This creates false certainty about the overall health of the patient's lungs, ignoring the uncertainty regarding the etiology and significance of the 'innumerable' nodules.",
+      "evidence": "Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a sentence fragment ('lingular scarring and/or atelectasis.') that lacks a verb, making it grammatically incomplete and slightly ambiguous in its integration with the rest of the text.",
+      "evidence": "Findings: '...There is no acute infiltrate or effusion. lingular scarring and/or atelectasis.'"
+    }
+  ]
+}

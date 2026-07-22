@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary findings of mild spine dextrocurvature and the normal heart size (with absence of pulmonary edema).",
+      "evidence": "Mild spine dextrocurvature noted. Heart size within normal limits, the typical findings of pulmonary edema."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'the typical findings of pulmonary edema' is awkwardly constructed and could be misread as stating pulmonary edema is present, rather than indicating the heart size is typical for a patient without edema.",
+      "evidence": "Heart size within normal limits, the typical findings of pulmonary edema."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe specific morphologic changes of hyperinflation (flattened diaphragm, increased retrosternal airspace), while the Impression introduces a slightly different clinical framing focusing on 'air trapping versus inspiratory' without explicitly mentioning the supporting anatomic signs.",
+      "evidence": "Findings: Hyperinflated lungs with flattened diaphragm and increased retrosternal airspace. / Impression: Hyperinflated lungs, air trapping versus inspiratory."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which mentions 'there suggestion of minimal bibasilar airspace disease/atelectasis'. This finding is not clearly reflected in the Impression.",
+      "evidence": "Findings: '...there suggestion of minimal bibasilar airspace disease/atelectasis.' Impression: 'Mild cardiomegaly. No overt edema.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'there suggestion of minimal bibasilar airspace disease/atelectasis' is awkwardly phrased and could be more concise and precise.",
+      "evidence": "Findings: '...there suggestion of minimal bibasilar airspace disease/atelectasis.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings mention 'lateral image is degraded by motion' but the Impression does not address this as a potential confounder or limitation in the interpretation.",
+      "evidence": "Findings: 'Lateral image is degraded by motion but there suggestion of minimal bibasilar airspace disease/atelectasis.' Impression: 'Mild cardiomegaly. No overt edema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the minimal bibasilar airspace disease/atelectasis, which could be a clinically relevant finding requiring follow-up.",
+      "evidence": "Impression: 'Mild cardiomegaly. No overt edema.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'there suggestion of minimal bibasilar airspace disease/atelectasis' is vague and lacks appropriate hedging, which could lead to overinterpretation.",
+      "evidence": "Findings: '...there suggestion of minimal bibasilar airspace disease/atelectasis.'"
+    }
+  ]
+}

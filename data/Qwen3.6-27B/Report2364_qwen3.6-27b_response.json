@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant chronic finding (hyperexpansion suggesting emphysema) by stating only 'No acute cardiopulmonary disease'. While the prompt notes that routine negatives can be condensed, hyperinflation/emphysema is a specific pathological finding distinct from 'acute' disease. Omitting it entirely from the summary risks the clinician missing evidence of underlying COPD or chronic lung pathology.",
+      "evidence": "Findings: 'There is hyperexpansion of the lungs suggesting underlying emphysema.' Impression: 'No acute cardiopulmonary disease'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology. The Findings state the heart and pulmonary [vessels] appear normal, while the Impression concludes there is no acute cardiopulmonary disease. While not a direct contradiction, the Impression fails to acknowledge the positive finding of hyperexpansion present in the Findings, creating a disconnect where the summary implies a completely normal study despite the presence of chronic changes.",
+      "evidence": "Findings: 'The heart and pulmonary appear normal... There is hyperexpansion...' vs Impression: 'No acute cardiopulmonary disease'"
+    }
+  ]
+}

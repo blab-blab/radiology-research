@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'mild blunting of the right costophrenic' and 'obscuration of the right cardiac border', which are clinically relevant signs often associated with effusion or consolidation. While the RML pneumonia is captured, the specific mention of costophrenic blunting suggests a potential small effusion that is not addressed in the summary.",
+      "evidence": "Findings: 'mild blunting of the right costophrenic... mild obscuration of the right cardiac.' Impression: 'Right middle lobe airspace disease...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and incoherent phrasing that make it difficult to read. Specifically, 'Airspace disease in expected location of right middle lobe also noted on the lateral view to No pleural effusion' is syntactically broken and confusing.",
+      "evidence": "'Airspace disease in expected location of right middle lobe also noted on the lateral view to No pleural effusion.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction regarding pleural fluid. The Findings state 'mild blunting of the right costophrenic' (suggesting effusion) but immediately follow with 'No pleural effusion'. The Impression ignores this discrepancy entirely, leaving the reader unsure if an effusion is present.",
+      "evidence": "Findings: 'mild blunting of the right costophrenic... No pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies pneumonia ('airspace disease') but provides no recommendation for follow-up imaging or clinical correlation (e.g., 'clinical correlation recommended' or 'follow-up CXR in 4-6 weeks to ensure resolution'). While not a critical error for an acute diagnosis, standard practice usually includes a brief note on follow-up for confirmed pneumonia.",
+      "evidence": "Impression: 'Right middle lobe airspace disease, which could represent pneumonia in the appropriate clinical setting.'"
+    }
+  ]
+}

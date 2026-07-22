@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the ICD device and leads, which is a clinically relevant finding documented in the Findings section. While the device is stable, its presence is typically carried forward in the Impression to ensure it is acknowledged in the patient's medical record.",
+      "evidence": "Findings: \"Left-sided /ICD device and leads are stable.\" | Impression: \"Stable cardiomegaly without acute cardiopulmonary disease.\""
+    }
+  ]
+}

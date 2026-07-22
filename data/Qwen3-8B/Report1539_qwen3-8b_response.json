@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the cardiac silhouette assessment, which is mentioned in the Findings but not reflected in the Impression.",
+      "evidence": "Findings: 'The cardiomediastinal silhouette is within normal limits.' Impression: 'Normal chest film.'"
+    }
+  ]
+}

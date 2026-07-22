@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up is vague and non-specific ('if clinically indicated') despite the presence of new, indeterminate pulmonary nodules which require specific management guidance (e.g., Fleischner Society guidelines for 5mm nodules). This fails to provide a concrete next step.",
+      "evidence": "Further evaluation of the thorax could be performed, if clinically indicated."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'may represent sequela of infection' is slightly awkward and non-standard; 'sequelae of prior infection' or 'post-inflammatory changes' would be more precise. Additionally, the sentence structure regarding the nodules in the findings ('measure approximately 5 mm... These are not well appreciated') is slightly disjointed.",
+      "evidence": "may represent sequela of infection"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report hedges significantly ('may represent', 'could represent') which is appropriate for indeterminate nodules, but the lack of a definitive follow-up plan leaves the uncertainty unresolved rather than managed. The hedge is calibrated correctly for the finding itself, but the clinical handling of that uncertainty is weak.",
+      "evidence": "may represent sequela of infection, but could represent neoplastic process"
+    }
+  ]
+}

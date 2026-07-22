@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of cardiomegaly ('Heart size remains slightly large'). While not the primary acute issue, it is a distinct clinical finding mentioned in the Findings that should be acknowledged or summarized to ensure completeness, especially since 'slightly large' implies a chronic or stable condition worth noting.",
+      "evidence": "Findings: 'Heart size remains slightly large.' Impression: 'Bilateral increasing consolidations...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Pulmonary normal' in the Findings is non-standard and potentially confusing given the preceding sentence describes significant consolidations. It likely intends to say 'Pulmonary vasculature is normal' or similar, but as written, it contradicts the presence of pneumonia.",
+      "evidence": "Findings: '...consolidations have developed... Pulmonary normal.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies acute multifocal pneumonia with interval worsening ('increasing consolidations'). This is a significant clinical finding that typically warrants specific recommendations such as clinical correlation, comparison with prior studies (if not already done implicitly), or follow-up imaging to ensure resolution. The Impression provides no guidance on next steps.",
+      "evidence": "Impression: 'Bilateral increasing consolidations, consistent with multifocal pneumonia.'"
+    }
+  ]
+}

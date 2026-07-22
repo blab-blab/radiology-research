@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, including the persistent mild elevation of the right hemidiaphragm and the suggestion of subtle patchy opacities in the lower lung bilaterally.",
+      "evidence": "Findings: 'There is persistent mild elevation right hemidiaphragm. There is suggestion of subtle patchy opacities in lower lung bilaterally.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise, though it remains understandable.",
+      "evidence": "Impression: 'COPD and chronic opacities more pronounced in the lower lung.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not fully align with the Findings, particularly regarding the 'suggestion of subtle patchy opacities' which is not explicitly addressed in the Impression.",
+      "evidence": "Findings: 'There is suggestion of subtle patchy opacities in lower lung bilaterally.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to provide any actionable next steps for the subtle patchy opacities or the persistent hemidiaphragm elevation, which are potentially significant findings.",
+      "evidence": "Impression: 'COPD and chronic opacities more pronounced in the lower lung.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'more pronounced in the lower lung' is appropriately hedged, as it reflects the suggestion of subtle patchy opacities rather than definitive findings.",
+      "evidence": "Impression: 'COPD and chronic opacities more pronounced in the lower lung.'"
+    }
+  ]
+}

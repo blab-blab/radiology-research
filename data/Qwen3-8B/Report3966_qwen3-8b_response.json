@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant details from the Findings, particularly in the left knee where the report mentions 'limits evaluation for an effusion or the patellofemoral joint space' which is not reflected in the Impression.",
+      "evidence": "Left knee: The of lateral view and limits evaluation for an effusion or the patellofemoral joint space."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains awkward phrasing and grammatical errors that reduce clarity, such as 'The of lateral view and limits evaluation for an effusion or the patellofemoral joint space.'",
+      "evidence": "Left knee: The of lateral view and limits evaluation for an effusion or the patellofemoral joint space."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings mention 'limits evaluation for an effusion or the patellofemoral joint space' but the Impression does not address this limitation, creating a disconnect between the Findings and the Impression.",
+      "evidence": "Left knee: The of lateral view and limits evaluation for an effusion or the patellofemoral joint space."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendations for the degenerative changes in the knees, despite these being significant findings that may require clinical correlation or follow-up.",
+      "evidence": "Right knee: Severe tricompartmental degenerative changes without fracture or dislocation. Left knee: Severe medial compartment degenerative changes."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'There are mild degenerative changes and thoracic spine' is unclear and lacks specificity, making it difficult to interpret the exact nature of the findings.",
+      "evidence": "Chest: There are mild degenerative changes and thoracic spine."
+    }
+  ]
+}

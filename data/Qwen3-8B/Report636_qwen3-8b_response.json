@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of granulomatous disease in the bilateral lungs, which is mentioned in the Findings section.",
+      "evidence": "Findings: 'Granulomatous disease in the bilateral. Subsegmental atelectasis in the left lower lung.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (granulomatous disease) is not addressed with any recommendation or follow-up language, which is required for abnormal or uncertain findings.",
+      "evidence": "Impression: 'Subsegmental atelectasis in the left lower lobe.'"
+    }
+  ]
+}

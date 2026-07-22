@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is absent due to the 'nan' placeholder. The dextroscoliosis is mentioned in the Impression, but the absence of actual Findings makes it impossible to assess whether all clinically significant findings are included.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report contains a clinically significant finding (dextroscoliosis) but provides no recommendation or next steps for further evaluation or management, which is required for actionable language.",
+      "evidence": "Impression: ... There is a dextroscoliosis of the thoracic spine."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding mentioned in the Findings. While 'No acute cardiopulmonary disease' accurately summarizes the negative findings, it fails to address the positive finding of significant thoracic spine degenerative changes, which should be carried forward into the Impression.",
+      "evidence": "Findings: \"There are significant degenerative changes of the thoracic spine.\" Impression: \"No acute cardiopulmonary disease.\""
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary descriptive detail in the Findings section to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression lists specific abnormalities (prominent ascending aorta, calcified left hilar) but the Findings section is empty. There is no textual basis in the Findings to support the statements in the Impression, creating a disconnect between the two sections.",
+      "evidence": "Findings: nan ... Impression: Prominent ascending aorta. Calcified left hilar."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Calcified left hilar' is grammatically incomplete and ambiguous. It likely refers to calcified lymph nodes or hilar structures, but the noun is missing, requiring the reader to infer the anatomy.",
+      "evidence": "Calcified left hilar."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'prominent ascending aorta' and 'calcified left hilar' structures but provides no recommendation for further evaluation (e.g., comparison with prior studies, CT angiography if acute symptoms are present, or noting stability). Given the potential clinical significance of aortic prominence, lack of guidance is a significant omission.",
+      "evidence": "Impression: Prominent ascending aorta. Calcified left hilar."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report states 'Prominent ascending aorta' as a definitive fact without qualifying the degree of prominence or referencing prior imaging to determine if this is new or stable. Without context, this finding carries uncertain clinical weight, yet it is presented with false certainty.",
+      "evidence": "Prominent ascending aorta."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (embolization overlying left upper quadrant) and fails to address the routine negatives in a clear manner.",
+      "evidence": "Findings: 'There is an embolization overlying left upper quadrant.' Impression: 'Bilateral opacities most prominent in the lower lobes representing airspace disease or edema.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, particularly in the description of the embolization and the nature of the bilateral opacities.",
+      "evidence": "Impression: 'Bilateral opacities most prominent in the lower lobes representing airspace disease or edema.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not mention the embolization, which is a clinically relevant finding in the Findings section, creating a minor inconsistency.",
+      "evidence": "Findings: 'There is an embolization overlying left upper quadrant.' Impression: 'Bilateral opacities most prominent in the lower lobes representing airspace disease or edema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the bilateral opacities or the embolization, which are potentially significant findings.",
+      "evidence": "Impression: 'Bilateral opacities most prominent in the lower lobes representing airspace disease or edema.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'representing airspace disease or edema' is overly vague and lacks appropriate hedging for uncertain findings.",
+      "evidence": "Impression: 'Bilateral opacities most prominent in the lower lobes representing airspace disease or edema.'"
+    }
+  ]
+}

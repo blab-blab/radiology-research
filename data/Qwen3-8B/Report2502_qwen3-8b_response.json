@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, specifically the small bilateral pleural effusions and the presence of a prosthetic valve, atherosclerotic changes, and arthritic changes.",
+      "evidence": "Findings: 'There are small bilateral pleural effusions. The heart is not significantly enlarged. There is a prosthetic valve. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Focal opacity in the right midlung zone worrisome for pneumonitis. 2. Mild pulmonary vascular congestion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the focal opacity, which is a new finding and potentially concerning.",
+      "evidence": "Impression: 'Focal opacity in the right midlung zone worrisome for pneumonitis. 2. Mild pulmonary vascular congestion.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'worrisome for pneumonitis' is an over-hedge for a new focal opacity, which may not be specific enough or clinically necessary without further context.",
+      "evidence": "Impression: 'Focal opacity in the right midlung zone worrisome for pneumonitis.'"
+    }
+  ]
+}

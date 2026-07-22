@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'strandy infiltrate' in favor of 'patchy infiltrate' and adds 'focal atelectasis' which is not mentioned in the Findings, potentially introducing a secondary finding not supported by the original report.",
+      "evidence": "Findings: 'A strandy infiltrate has developed in the left lower lobe.' Impression: 'Patchy left lower lobe infiltrate and focal atelectasis, consistent with pneumonitis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or further evaluation, despite the presence of a potentially significant finding (infiltrate), which could be indicative of an infectious, inflammatory, or neoplastic process.",
+      "evidence": "Impression: 'Patchy left lower lobe infiltrate and focal atelectasis, consistent with pneumonitis.'"
+    }
+  ]
+}

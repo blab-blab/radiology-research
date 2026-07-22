@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is an exact copy-paste of the Findings. It fails to synthesize or summarize the clinically significant points (stable cardiomegaly, postsurgical changes) into a concise conclusion. Per the calibration notes, an Impression must be a summary, not a transcript.",
+      "evidence": "Impression: sternotomy and mediastinal postsurgical changes. Stable cardiomegaly. Crowded bronchovascular and interstitial markings related to low lung volumes and technique. Grossly stable appearance of the lungs compared to prior exam without overt edema or gross airspace consolidation."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report is unnecessarily verbose because it repeats the entire narrative description in the Impression section rather than providing a brief, high-yield summary. This adds no clinical value and slows interpretation.",
+      "evidence": "The text in the Impression section is identical to the Findings section."
+    }
+  ]
+}

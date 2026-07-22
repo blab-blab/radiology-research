@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression uses the vague phrase 'Chronic changes as described' which fails to explicitly highlight specific clinically relevant chronic findings such as aortic ectasia/tortuosity or spinal degenerative changes. While these are stable and non-acute, omitting them entirely from the summary in favor of a generic label reduces the utility of the Impression for quick clinical review compared to listing the key positive findings.",
+      "evidence": "Impression: 'Chronic changes as described, no acute findings'"
+    }
+  ]
+}

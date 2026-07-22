@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary findings of the left shoulder arthroplasty and old left rib fractures. While these are chronic/incidental, they are clinically relevant details that should be acknowledged in the Impression to confirm they were identified and assessed.",
+      "evidence": "Findings: \"Left shoulder arthroplasty is noted. Old left rib fractures.\" vs Impression: \"No acute cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's singular focus on 'cardiopulmonary' findings creates a slight mismatch with the Findings, which also documented musculoskeletal/skeletal observations.",
+      "evidence": "Findings mention \"Left shoulder arthroplasty\" and \"Old left rib fractures\" which are not reflected in the \"cardiopulmonary\" Impression."
+    }
+  ]
+}

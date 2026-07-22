@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, it fails to mention 'Postsurgical changes of the right chest' and 'Mild elevation of the right hemidiaphragm'. While routine negatives (clear lungs) are correctly summarized, omitting post-surgical status and diaphragmatic elevation renders the Impression incomplete and potentially misleading regarding the patient's current anatomical state.",
+      "evidence": "Findings: 'Postsurgical changes of the right chest. Mild elevation of the right hemidiaphragm.' Impression: 'Clear lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a noticeable inconsistency between the detailed Findings and the sparse Impression. The Findings describe specific structural abnormalities (surgical changes, diaphragm elevation), while the Impression implies a completely normal study by only stating 'Clear lungs'. This creates a disconnect where the reader must rely entirely on the Findings for non-pulmonary context, as the Impression contradicts the presence of those findings by omission.",
+      "evidence": "Findings list multiple structural observations; Impression lists only pulmonary status."
+    }
+  ]
+}

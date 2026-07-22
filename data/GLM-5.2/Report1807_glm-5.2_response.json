@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is slightly awkward and non-standard, specifically the trailing list 'and interstitial accentuation, edema.'",
+      "evidence": "and interstitial accentuation, edema."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression describes the cardiomegaly as 'stable', but the Findings do not mention stability or provide a comparison to prior imaging to support this claim.",
+      "evidence": "Findings: \"The heart is mild enlarged.\" vs Impression: \"Mild stable cardiomegaly\""
+    }
+  ]
+}

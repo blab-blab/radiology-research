@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of a tortuous and atherosclerotic calcified thoracic aorta, which may have clinical implications for cardiovascular risk or follow-up.",
+      "evidence": "Findings: 'Cardiomediastinal silhouette is within normal limits for size, with redemonstration of tortuous and atherosclerotic calcified thoracic aorta.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend follow-up for a potentially significant finding of atherosclerotic thoracic aorta, which may require cardiovascular evaluation or monitoring.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

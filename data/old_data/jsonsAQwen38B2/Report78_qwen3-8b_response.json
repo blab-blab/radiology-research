@@ -1,0 +1,21 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing due to the 'nan' placeholder. The report fails to address the 'minimal basilar atelectasis on the left' in a meaningful way, which is a clinically relevant finding that should be reflected in the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for the 'minimal basilar atelectasis on the left', which is a potentially actionable finding. The absence of a recommendation for further evaluation or monitoring is inappropriate for a finding that may have clinical significance.",
+      "evidence": "Impression: Heart size normal. Right lung clear. Minimal basilar atelectasis on the left"
+    }
+  ]
+}

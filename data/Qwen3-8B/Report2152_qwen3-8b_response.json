@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'no suspicious focal air space opacity', which could be important for ruling out early or subtle pulmonary pathology.",
+      "evidence": "Findings: 'No pneumothorax, pleural effusion or suspicious focal air space opacity.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is overly brief and fails to reflect the full scope of the Findings, which include multiple negative findings that could be relevant in certain clinical contexts.",
+      "evidence": "Impression: 'Normal exam'"
+    }
+  ]
+}

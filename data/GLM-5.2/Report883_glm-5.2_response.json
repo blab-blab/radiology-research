@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no documented evidence supporting the Impression. The Findings and Impression cannot be meaningfully separated, and the report lacks a complete radiological evaluation.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No evidence of tuberculosis' is slightly non-standard for a general chest radiograph impression without specific clinical context. It is overly specific and might be better phrased as 'No acute cardiopulmonary findings' unless TB was the specific clinical indication.",
+      "evidence": "No evidence of tuberculosis"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression cannot be fully verified against the Findings because the Findings section is missing. Therefore, it is unsupported by the documented text of the report.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

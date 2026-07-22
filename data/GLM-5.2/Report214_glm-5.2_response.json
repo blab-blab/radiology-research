@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely missing (labeled 'nan'), making it impossible to verify if the Impression accurately reflects all documented observations.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The 3 remain intact' and 'A fourth remains disrupted' is highly ambiguous. It is unclear what anatomical structure or device is being referred to (e.g., sternal wires, pacing leads, vascular clips).",
+      "evidence": "The 3 remain intact... A fourth remains disrupted."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation for clinical correlation or follow-up regarding the 'disrupted' finding, which implies a potential complication or device failure.",
+      "evidence": "A fourth remains disrupted."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is missing, the Impression cannot be directly verified against the detailed radiographic observations, though it is internally coherent.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

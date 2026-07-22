@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of the PICC line in the right atrium and the mildly under-expanded lungs, which are clinically relevant findings that could impact management or interpretation of the pneumonia.",
+      "evidence": "Findings: 'PICC line catheter tip in the right atrium. Heart is not enlarged. Trachea and bronchi appear normal. Lungs are mildly under expanded. No pneumothorax. There are small areas of patchy density in the left lower lung. There is a larger area of patchy density in the right mid and lower lungs with right-sided pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend any specific follow-up or clinical correlation for the acute pneumonia, which is a significant finding that warrants further evaluation or management.",
+      "evidence": "Impression: 'In view of the history findings are strongly suggestive of acute pneumonia with right-sided pleural effusion.'"
+    }
+  ]
+}

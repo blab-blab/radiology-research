@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of thoracic spondylosis. While often incidental, it is a specific positive finding noted in the Findings section that is not captured in the summary 'Negative chest x-'. A score of 2 is assigned because the main clinical question (pneumonia/acute disease) is addressed, but a secondary detail is omitted.",
+      "evidence": "Findings: 'Thoracic spondylosis.' Impression: 'Negative chest x-. No evidence of pneumonia.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Negative chest x-' contains a typo or truncation ('x-'), which is unprofessional and slightly ambiguous, though the meaning is clear from context. It lacks standard phrasing like 'No acute cardiopulmonary abnormality'.",
+      "evidence": "Impression: 'Negative chest x-.'"
+    }
+  ]
+}

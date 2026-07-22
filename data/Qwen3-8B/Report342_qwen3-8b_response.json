@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild aortic tortuosity, which is a clinically relevant detail that could have implications for cardiovascular assessment.",
+      "evidence": "Findings: ... Mild tortuosity of the descending thoracic aorta."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation for the mild cardiomegaly, which may require further evaluation.",
+      "evidence": "Impression: 1. No acute pulmonary findings. 2. Mild cardiomegaly."
+    }
+  ]
+}

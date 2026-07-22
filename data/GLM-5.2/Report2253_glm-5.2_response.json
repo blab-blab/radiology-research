@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of bilateral breast prostheses, which is clinically relevant for future imaging and establishing a baseline.",
+      "evidence": "Findings: \"There are bilateral breast prostheses.\" | Impression: \"COPD.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a radiographic sign (hyperinflation), but the Impression assigns a specific clinical diagnosis (COPD) without noting the need for clinical correlation.",
+      "evidence": "Findings: \"There is hyperinflation of the lungs...\" | Impression: \"COPD.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "False certainty. Hyperinflation on a chest radiograph is a finding suggestive of obstructive lung disease, but stating 'COPD' as a definitive diagnosis without clinical correlation or acknowledging alternative causes (e.g., asthma) is overconfident.",
+      "evidence": "Findings: \"There is hyperinflation of the lungs but they are clear.\" | Impression: \"COPD.\""
+    }
+  ]
+}

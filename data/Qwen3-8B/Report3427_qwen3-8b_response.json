@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of a large pleural effusion, which is explicitly mentioned in the Findings but not reflected in the Impression.",
+      "evidence": "Findings: 'There are no of a large pleural effusion.' Impression: 'There is no evidence of acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No radiographic evidence for active tuberculosis a' is grammatically incorrect and lacks clarity, which could confuse the reader.",
+      "evidence": "Impression: 'No radiographic evidence for active tuberculosis a'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a normal or routine finding, which is appropriate, but the lack of any recommendation for a potentially abnormal finding (e.g., tuberculosis) is concerning, especially since the report does not address this uncertainty.",
+      "evidence": "Impression: 'There is no evidence of acute cardiopulmonary disease. No radiographic evidence for active tuberculosis a.'"
+    }
+  ]
+}

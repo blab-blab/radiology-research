@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant positive findings mentioned in the Findings, specifically the tortuous thoracic aorta and thoracic spine degenerative changes.",
+      "evidence": "Findings: \"There is tortuosity of the thoracic aorta, stable compared with prior... Degenerative changes in the thoracic spine.\" Impression: \"No acute cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression does not acknowledge the documented abnormalities, making the overall summary feel disconnected from the specific Findings.",
+      "evidence": "Findings mention \"tortuosity of the thoracic aorta\" and \"Degenerative changes\", but the Impression only states \"No acute cardiopulmonary process.\""
+    }
+  ]
+}

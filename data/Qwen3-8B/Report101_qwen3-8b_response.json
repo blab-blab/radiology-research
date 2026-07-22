@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'bilateral degenerative changes of the with probable chronic dislocation of the left humerus' as a separate item, though it is mentioned in the Findings. The phrasing is slightly less precise than ideal, and the 'probable chronic dislocation' is implied rather than stated outright.",
+      "evidence": "Findings: 'bilateral degenerative changes of the with probable chronic dislocation of the left humerus. Correlate clinically.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'bilateral degenerative changes of the with probable chronic dislocation of the left humerus' is awkward and could be more concise. The phrase 'of the with' is grammatically incorrect and unclear.",
+      "evidence": "Findings: 'bilateral degenerative changes of the with probable chronic dislocation of the left humerus.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report suggests 'clinical correlation' for the shoulder findings, which is appropriate, but the phrasing is somewhat vague. The report could have been more specific about the need for orthopedic evaluation or imaging if needed.",
+      "evidence": "Impression: '...possibly chronic. Suggest clinical correlation.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'possibly chronic' is appropriate for the uncertain nature of the shoulder dislocation, but the phrasing could be more precise. The term 'possibly' is used for a finding that is not clearly uncertain, which may slightly over-hedge.",
+      "evidence": "Findings: 'bilateral degenerative changes of the with probable chronic dislocation of the left humerus.'"
+    }
+  ]
+}

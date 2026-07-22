@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings mentioned in the Findings, specifically the right anterior soft tissue surgical clips and the configuration suggesting a prior right lumpectomy. These surgical changes represent the primary positive findings on the exam and should be reflected in the summary.",
+      "evidence": "Findings: \"No change right anterior soft tissue surgical clips. Configuration of breast shadows on the PA view suggests prior right lumpectomy.\" Impression: \"No active disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a missing verb in the first sentence of the Findings, leaving the sentence grammatically incomplete and slightly ambiguous.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's statement of 'No active disease' completely bypasses the specific positive surgical findings detailed in the Findings, creating a disconnect between the detailed observations and the final summary.",
+      "evidence": "Findings mention surgical clips and prior lumpectomy, but Impression only states \"No active disease.\""
+    }
+  ]
+}

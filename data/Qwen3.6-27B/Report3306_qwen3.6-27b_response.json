@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings present in the Findings section. Specifically, 'Aorta is atherosclerotic' and 'mediastinum is stable' are not reflected in the Impression. While routine negatives (clear lungs) can be condensed, positive incidental findings like aortic atherosclerosis are often considered clinically significant for cardiovascular risk stratification and should ideally be mentioned or explicitly excluded from the summary if deemed irrelevant, rather than silently dropped.",
+      "evidence": "Findings: 'Aorta is atherosclerotic.' Impression: 'Mild stable cardiomegaly.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in the descriptor for heart size. The Findings state the heart is 'borderline size,' while the Impression describes it as 'Mild stable cardiomegaly.' While clinically similar, 'borderline' implies uncertainty or normality at the upper limit, whereas 'cardiomegaly' confirms enlargement. Additionally, the term 'stable' in the Impression implies comparison with prior studies, but the Findings only state the mediastinum is stable, not explicitly stating the heart size is stable compared to prior exams (though it may be implied by context, it is not explicitly supported by the text provided).",
+      "evidence": "Findings: 'The heart is borderline size.' Impression: 'Mild stable cardiomegaly.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge calibration shifts from 'borderline' (uncertain/indeterminate) in the Findings to 'cardiomegaly' (definite abnormality) in the Impression. This represents a slight under-hedging or over-certainty in the conclusion, converting an equivocal finding into a definite diagnosis without explicit justification.",
+      "evidence": "Findings: 'borderline size' vs Impression: 'cardiomegaly'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the description of the cardiac generator position, which may be important for assessing cardiac anatomy or ruling out structural abnormalities.",
+      "evidence": "Findings: 'The cardiac generator overlies left upper thorax with tips overlying the right atrium and ventricles.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise without losing clarity, particularly the phrase 'No acute cardiopulmonary findings' could be more specific.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal finding, which is appropriate, but the absence of any actionable language for a borderline or uncertain finding (if any) is not addressed, which could be an oversight.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

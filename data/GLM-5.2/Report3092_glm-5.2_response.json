@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (levoscoliosis) that was explicitly documented in the Findings.",
+      "evidence": "Findings: 'Levoscoliosis of the thoracolumbar spine is present.' vs Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No evidence of active disease', which technically contradicts the presence of scoliosis noted in the Findings, even if the scoliosis is a chronic/structural finding rather than an acute active disease.",
+      "evidence": "Findings: 'Levoscoliosis of the thoracolumbar spine is present.' vs Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

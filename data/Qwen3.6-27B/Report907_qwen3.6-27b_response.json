@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, it fails to mention the 'interval development of multiple healed left rib fractures' and 'degenerative changes in the spine'. While these may be chronic or incidental, the interval change in rib fractures is a distinct finding that should be acknowledged in the summary to ensure the clinician is aware of the skeletal status, rather than being subsumed under a generic 'no active disease' statement which implies normalcy.",
+      "evidence": "Findings: 'interval development of multiple healed left rib fractures... Degenerative changes are present in the spine.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed findings and the broad summary. The Findings explicitly note structural abnormalities (rib fractures, degenerative changes), while the Impression states 'No evidence of active disease.' While technically true that these are not 'active' infectious or malignant processes, the phrasing creates a disconnect where the reader might assume the study was entirely normal if they only read the impression. It is slightly misleading to imply total normalcy when structural pathology exists.",
+      "evidence": "Findings: 'multiple healed left rib fractures... Degenerative changes'. Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an 'interval development' of multiple rib fractures. Even though they are described as 'healed', the fact that they are new (interval) raises questions about etiology (trauma vs. pathologic fracture). The Impression provides no guidance on whether clinical correlation is needed to determine the cause of these fractures, nor does it suggest comparing with prior imaging if not already done (though 'interval' implies comparison was done, the clinical implication of *why* they occurred is left hanging). For a finding of new fractures, even healed ones, a recommendation for clinical correlation regarding mechanism or underlying bone health is appropriate. The complete absence of any comment on this significant skeletal finding constitutes a failure to address actionable/clinically relevant details.",
+      "evidence": "Findings: 'interval development of multiple healed left rib fractures.' Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

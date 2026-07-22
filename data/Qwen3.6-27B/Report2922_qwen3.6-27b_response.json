@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, it fails to mention the 'Right hilar calcification suggests a previous granulomatous process' and does not explicitly characterize the hyperinflation as likely COPD/emphysema (given flattened diaphragms), instead offering a vague differential ('air trapping versus inspiratory') that ignores the strong morphological evidence for chronic lung disease.",
+      "evidence": "Findings: 'Right hilar calcification suggests a previous granulomatous process.' Impression: 'Hyperinflated lungs, air trapping versus inspiratory.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the characterization of the lung findings. The Findings describe classic signs of chronic obstructive pulmonary disease (hyperinflation, flattened diaphragm, increased retrosternal airspace), but the Impression hedges significantly by suggesting 'inspiratory' effort as an alternative to air trapping, which contradicts the specific anatomical changes described (flattened diaphragms are not typically caused by deep inspiration alone in a standard PA view context without other signs of over-inflation artifacts).",
+      "evidence": "Findings: 'Hyperinflated lungs with flattened diaphragm...' Impression: '...air trapping versus inspiratory.'"
+    }
+  ]
+}

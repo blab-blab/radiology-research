@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a severe grammatical error ('Lungs are.') that renders the sentence incomplete and ambiguous. It is unclear if the lungs are clear, abnormal, or if text is missing.",
+      "evidence": "\"Lungs are. opacities are present in the left lung base.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression diagnoses COPD, but the Findings section provides no evidence to support this (no mention of hyperinflation, bullae, or flattened diaphragms). The Findings mention 'opacities' which are interpreted as 'atelectasis' in the impression, but the link is weak due to the broken syntax in findings.",
+      "evidence": "Findings: \"Lungs are. opacities...\" vs Impression: \"Findings of COPD...\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report asserts a diagnosis of COPD with false certainty despite the absence of supporting descriptive findings in the text. Additionally, the broken sentence structure creates extreme uncertainty about the status of the rest of the lungs.",
+      "evidence": "\"Findings of COPD\" (unsupported by text)"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'opacities' and diagnoses 'atelectasis' but provides no recommendation for clinical correlation or follow-up to rule out pneumonia or other causes, which is standard for new pulmonary opacities.",
+      "evidence": "Impression: \"Findings of COPD and left base focal atelectasis.\" (No next steps provided)"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces a major diagnosis (COPD) that is not explicitly described in the Findings, failing to reflect the actual content of the findings section accurately.",
+      "evidence": "Impression mentions COPD; Findings do not describe emphysematous changes."
+    }
+  ]
+}

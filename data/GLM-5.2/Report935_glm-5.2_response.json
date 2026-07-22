@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank (nan), meaning there is no underlying detail to support the Impression. The two sections cannot be meaningfully separated or evaluated for completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression begins with a stray, incomplete word 'Comparison,.' which is non-standard and introduces ambiguity to the start of the sentence.",
+      "evidence": "Impression: Comparison,. Well-expanded..."
+    }
+  ]
+}

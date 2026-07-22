@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. 'Bilateral prominent lung vascularity medially' is an abnormal (or at least equivocal) finding noted in the Findings, but it is not mentioned in the Impression.",
+      "evidence": "Findings: \"Bilateral prominent lung vascularity medially, unchanged.\" vs Impression: \"1. No acute pulmonary disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There are minor typographical/grammatical errors in the Findings that slightly detract from standard phrasing, though they do not risk clinical misreading.",
+      "evidence": "\"and lateral chest examination was obtained\" (missing 'PA' or 'Frontal'), \"Aortic appear unremarkable\" (missing 'knob' or 'contours', or needs 'Aorta')."
+    }
+  ]
+}

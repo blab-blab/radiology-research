@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Specifically, no evidence of active tuberculous process' is slightly redundant and non-standard for a general chest X-ray report unless TB was the specific clinical question. While not ambiguous, it adds verbosity to an otherwise concise impression.",
+      "evidence": "Specifically, no evidence of active tuberculous process."
+    }
+  ]
+}

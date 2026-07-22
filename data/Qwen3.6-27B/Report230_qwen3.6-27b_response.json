@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically significant findings. The report lacks the necessary descriptive evidence to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression claims stability ('Stable cardiomediastinal silhouette', 'Stable lingular nodule') and absence of acute disease, but there are no Findings provided to compare against or support these assertions. The conclusion is unsupported by the body of the report.",
+      "evidence": "Findings: nan ... Impression: Stable cardiomediastinal silhouette."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'lingular nodule' and labels it 'presumably granuloma'. Without the Findings section to establish size, morphology, or prior comparison data, no appropriate follow-up recommendation (e.g., interval CT) can be validated or provided. The absence of specific guidance for a pulmonary nodule is a critical omission.",
+      "evidence": "Stable lingular nodule, presumably granuloma."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'presumably' is used to characterize the nodule as a granuloma. Without visual description or comparison in the Findings, this assertion is unfounded speculation rather than calibrated uncertainty based on evidence.",
+      "evidence": "presumably granuloma"
+    }
+  ]
+}

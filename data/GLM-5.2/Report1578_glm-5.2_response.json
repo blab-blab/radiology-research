@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant secondary findings mentioned in the Findings, specifically the low lung volumes and the surgical clips in the right upper abdomen.",
+      "evidence": "Findings: \"Low lung volumes and bronchovascular crowding.\" and \"Surgical clips are seen within the right upper abdomen.\" vs Impression: \"No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary process, which slightly contradicts the positive finding of low lung volumes with bronchovascular crowding, though the overall clinical takeaway of 'no acute disease' is still recoverable.",
+      "evidence": "Findings: \"Low lung volumes and bronchovascular crowding.\" vs Impression: \"No acute radiographic cardiopulmonary process.\""
+    }
+  ]
+}

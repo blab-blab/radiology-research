@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding (mild degenerative spine changes) that was explicitly noted in the Findings.",
+      "evidence": "Findings: 'Mild degenerative changes are present in the spine.' vs Impression: '1. No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no active disease, but the Findings mention low lung volumes and mild degenerative changes, which are physiological/pathological states that could be considered 'active' or at least relevant abnormalities, making the conclusion slightly imprecise.",
+      "evidence": "Findings: 'Low lung volumes are present.' and 'Mild degenerative changes are present...' vs Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

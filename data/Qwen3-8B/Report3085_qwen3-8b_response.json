@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of marrow pneumothorax, which is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Marrow pneumothorax, focal lung consolidation or pleural effusions.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (marrow pneumothorax) lacks any recommendation or follow-up language, which is clinically inappropriate.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'marrow pneumothorax' is non-standard and potentially confusing, though not ambiguous.",
+      "evidence": "Findings: 'Marrow pneumothorax, focal lung consolidation or pleural effusions.'"
+    }
+  ]
+}

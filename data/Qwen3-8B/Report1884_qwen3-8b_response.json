@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a mildly tortuous descending thoracic aorta, which is a clinically relevant detail that could have implications for vascular health.",
+      "evidence": "Findings: 'The descending thoracic aorta is mildly tortuous.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'comparison films' is vague and lacks specificity, and no further actionable steps are provided for the mildly tortuous aorta or degenerative spinal changes.",
+      "evidence": "Impression: 'Comparison films, if available, would be useful to determine if this is a chronic appearance.'"
+    }
+  ]
+}

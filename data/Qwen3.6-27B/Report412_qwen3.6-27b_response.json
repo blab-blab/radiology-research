@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several stable but clinically relevant findings mentioned in the Findings section, specifically the postsurgical changes (CABG), valve artifact, degenerative spine changes, and the stable rib contour abnormality. While 'No acute cardiopulmonary abnormality' covers the lack of new pathology, a complete impression for a patient with known chronic conditions usually summarizes the status of those specific chronic findings (e.g., stable postsurgical changes) rather than just listing the lung parenchyma issues.",
+      "evidence": "Findings: 'Postsurgical changes... CABG... Stable valve artifact... Degenerative changes... Contour abnormality... stable.' Impression: Only lists emphysema and fibrosis."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Nodular right lower lobe opacity, nipple' is syntactically ambiguous. It is unclear if this is a finding of a nodule that was determined to be a nipple shadow, or simply a statement that the nipple was visualized. Standard phrasing would be 'Right lower lobe nodular opacity corresponds to nipple shadow' or similar to clearly indicate it is an artifact/normal variant rather than a pathological nodule.",
+      "evidence": "Nodular right lower lobe opacity, nipple."
+    }
+  ]
+}

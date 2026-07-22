@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, 'mild cardiomegaly' and 'postop changes of CABG' are not mentioned in the summary. While routine negatives can be condensed, positive structural findings like cardiomegaly (even if mild) and surgical history context are typically expected in the impression for completeness, especially when they may influence clinical management or comparison with prior studies.",
+      "evidence": "Findings: 'Postop changes of CABG with mild cardiomegaly.' Impression: 'Right lower lobe infiltrate...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in terminology. The Findings describe an 'infiltrate,' while the Impression states the appearance is 'compatible with pneumonia.' While clinically linked, the Impression shifts from describing the radiographic finding to a specific etiological diagnosis without explicitly restating the finding itself as the primary subject, creating a slight disconnect between the observation and the conclusion.",
+      "evidence": "Findings: 'There is an infiltrate in the right lower lobe.' Impression: 'Right lower lobe infiltrate. In the appropriate clinical setting this appearance is compatible with pneumonia.'"
+    }
+  ]
+}

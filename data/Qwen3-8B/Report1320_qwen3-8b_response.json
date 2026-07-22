@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of a calcified granuloma, which is a significant and actionable finding that should be mentioned in the summary.",
+      "evidence": "Findings: 'Calcified granuloma is noted in the left upper lobe.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the calcified granuloma, which is a potentially significant finding that may require further evaluation or correlation with clinical history.",
+      "evidence": "Impression: 'Low lung volumes. No acute pulmonary disease.'"
+    }
+  ]
+}

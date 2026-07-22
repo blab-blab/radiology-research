@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings such as atherosclerotic changes of the aorta and arthritic changes of the skeletal structures, which are explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to address the atherosclerotic changes of the aorta and arthritic changes, which may have clinical implications requiring follow-up or further evaluation.",
+      "evidence": "Impression: 'No acute pulmonary disease.'"
+    }
+  ]
+}

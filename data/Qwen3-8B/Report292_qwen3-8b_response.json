@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of a 'vague area of airspace disease' and instead focuses on a raised concern for pneumonia, which is not explicitly stated in the Findings. The impression does not clearly reflect the 'vague' nature of the finding, which is a secondary but clinically relevant detail.",
+      "evidence": "Findings: 'There is a vague area of airspace disease identified within the right midlung on the PA view. This is not well-demonstrated on the lateral view.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'There is raises concern for pneumonia' is grammatically incorrect and unnecessarily wordy, which reduces clarity and conciseness.",
+      "evidence": "Impression: 'There is raises concern for pneumonia.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'raises concern for pneumonia' without explicitly linking it to the vague airspace disease described in the Findings, which could lead to confusion about the relationship between the findings and the impression.",
+      "evidence": "Findings: 'vague area of airspace disease', Impression: 'raises concern for pneumonia'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'Recommend followup after appropriate treatment to document complete resolution' is vague and lacks specificity. It does not clearly state the type of follow-up (e.g., imaging, clinical evaluation) or timeframe, which is needed for actionable guidance.",
+      "evidence": "Impression: 'Recommend followup after appropriate treatment to document complete resolution.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'raises concern for pneumonia' implies a higher level of certainty than is warranted given the 'vague' nature of the finding. This overstates the level of concern and could lead to unnecessary clinical action.",
+      "evidence": "Impression: 'There is raises concern for pneumonia.'"
+    }
+  ]
+}

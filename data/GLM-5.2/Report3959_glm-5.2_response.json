@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of sternotomy, which is a clinically relevant secondary finding that helps establish the patient's surgical history and should be carried forward.",
+      "evidence": "Findings: 'Sternotomy overlie the heart.' vs Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'Sternotomy overlie the heart' is slightly non-standard grammatically, though it does not risk clinical misinterpretation.",
+      "evidence": "Sternotomy overlie the heart."
+    }
+  ]
+}

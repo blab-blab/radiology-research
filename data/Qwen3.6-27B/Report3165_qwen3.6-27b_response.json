@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section, specifically the 'Right-sided rib fractures' and the 'Interval removal of left-sided intravenous catheter'. While routine negatives can be condensed, known trauma (fractures) and procedural status changes are actionable or relevant clinical details that should be reflected in the summary.",
+      "evidence": "Findings: 'Right-sided rib fractures again noted.' Impression: [Does not mention fractures]"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'opacities' that may represent 'infiltrate' (pneumonia) or effusion, which are potentially serious conditions requiring clinical correlation or treatment. However, the Impression provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies to assess progression, despite the finding being described as 'slightly improved'. For a potential infectious process, some guidance is warranted.",
+      "evidence": "Impression: 'Mildly improved opacities, which may represent atelectasis, infiltrate and/or pleural effusions.' [No recommendation provided]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error/missing subject in the sentence 'opacities obscuring the hemidiaphragms', making it unclear if this refers to bilateral or unilateral opacities without reading the context of 'slightly improved from prior exam'. It lacks a verb or determiner (e.g., 'Bilateral opacities...').",
+      "evidence": "Findings: 'opacities obscuring the hemidiaphragms, slightly improved from prior exam.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression lists three distinct possibilities ('atelectasis, infiltrate and/or pleural effusions') with equal weight. While differential diagnosis is appropriate, the phrasing 'may represent' is slightly vague given that the Findings noted improvement. A more calibrated statement might prioritize the most likely cause based on the improvement trend or explicitly state the difficulty in distinguishing these entities on this modality.",
+      "evidence": "Impression: '...which may represent atelectasis, infiltrate and/or pleural effusions.'"
+    }
+  ]
+}

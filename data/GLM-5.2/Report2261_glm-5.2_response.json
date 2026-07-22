@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary incidental findings mentioned in the Findings (azygos fissure and surgical clips). While these are routine and require no follow-up, they are clinically relevant details that should ideally be acknowledged in the summary.",
+      "evidence": "Incidental note of an azygos fissure. There are surgical clips... in the right upper quadrant."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'perhaps' is slightly under-calibrated for identifying surgical clips in the right upper quadrant, which are overwhelmingly from a prior cholecystectomy. 'Likely' would be a more appropriate descriptor.",
+      "evidence": "perhaps from cholecystectomy"
+    }
+  ]
+}

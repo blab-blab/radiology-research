@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary clinically relevant details mentioned in the Findings, specifically the normal cardiac/mediastinal silhouette and the absence of displaced fractures.",
+      "evidence": "Findings: \"The cardiac and mediastinal silhouette is normal... No evidence of displaced fractures.\" Impression: \"1. No evidence of pneumothorax or pneumomediastinum. 2. Clear lungs.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Missing punctuation between sentences makes the Findings slightly run-on and less readable.",
+      "evidence": "The cardiac and mediastinal silhouette is normal There is no evidence..."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error/wordiness in the findings section. The phrase 'Degenerative changes the spine' is missing a preposition (likely 'of') or article, making it slightly non-standard and awkward to read.",
+      "evidence": "Degenerative changes the spine."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a lucency along the peripheral right lung base, which is a secondary finding but still clinically relevant.",
+      "evidence": "Findings: 'There is a lucency along the peripheral right lung base, secondary to a skin fold.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up, despite the presence of a potentially incidental finding (skin fold lucency) that may require clarification or correlation with clinical context.",
+      "evidence": "Impression: 'Clear lungs. No acute cardiopulmonary findings.'"
+    }
+  ]
+}

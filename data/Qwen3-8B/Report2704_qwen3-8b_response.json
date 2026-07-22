@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The impression omits the key finding of a midright lung small calcified granuloma, which is a clinically significant finding that should be reflected in the impression.",
+      "evidence": "Findings: 'There is a midright lung small calcified granuloma.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is unnecessarily wordy and vague, particularly in the first point, which could slow clinical interpretation.",
+      "evidence": "Impression: '1. indeterminant small nodular opacities. May be granulomas or bone islands.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The impression mentions 'is recommended given the history of malignancy' without clearly linking this recommendation to the specific findings, creating a minor inconsistency in the reasoning.",
+      "evidence": "Impression: 'However, is recommended given the history of malignancy.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague and lacks specificity. The phrase 'is recommended given the history of malignancy' is not actionable and does not specify what the next steps should be.",
+      "evidence": "Impression: 'However, is recommended given the history of malignancy.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'indeterminant' is slightly over-hedged for a finding that is not clearly uncertain, and the recommendation is not clearly tied to the uncertainty.",
+      "evidence": "Impression: '1. indeterminant small nodular opacities. May be granulomas or bone islands.'"
+    }
+  ]
+}

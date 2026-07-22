@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of endplate changes in the spine mentioned in the Findings. While routine negatives are correctly condensed, positive findings should be carried forward into the Impression.",
+      "evidence": "Findings: \"There are endplate changes within the spine.\" | Impression: \"Clear lungs. No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression's summary statement ('No acute cardiopulmonary abnormality') is technically consistent with the cardiopulmonary findings, but it ignores the positive musculoskeletal finding, making the overall summary partially incomplete rather than perfectly aligned.",
+      "evidence": "Findings: \"There are endplate changes within the spine.\" | Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

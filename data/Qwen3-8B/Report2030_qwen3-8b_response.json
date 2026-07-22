@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of hyperinflation and fails to address the potential pleural calcification, which may be significant.",
+      "evidence": "Findings: 'There is hyperinflation lungs due to small calcification is seen posteriorly in the right which may be pleural.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is unclear and awkward, particularly the phrase 'hyperinflation lungs due to small calcification is seen posteriorly in the right which may be pleural.' This is unnecessarily wordy and confusing.",
+      "evidence": "Findings: 'There is hyperinflation lungs due to small calcification is seen posteriorly in the right which may be pleural.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'COPD' without linking it to the findings of hyperinflation or calcification, which may be relevant to the diagnosis.",
+      "evidence": "Impression: 'COPD. No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for a potentially significant finding (hyperinflation and pleural calcification), which is required for actionable language.",
+      "evidence": "Impression: 'COPD. No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'may be pleural' to describe the calcification, which is appropriately hedged, but the overall uncertainty is not clearly communicated in the Impression.",
+      "evidence": "Findings: 'There is hyperinflation lungs due to small calcification is seen posteriorly in the right which may be pleural.'"
+    }
+  ]
+}

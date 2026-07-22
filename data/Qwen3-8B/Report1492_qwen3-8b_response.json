@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of stable lucency in the right mid clavicle, which may be significant for follow-up or correlation with prior imaging.",
+      "evidence": "Findings: 'There is stable lucency in the right mid clavicle dating back to.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'dating back to' is vague and unnecessary, reducing clarity and concision.",
+      "evidence": "Findings: 'There is stable lucency in the right mid clavicle dating back to.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend follow-up for a potentially significant finding (stable lucency in the clavicle), which may require correlation with prior imaging or clinical context.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'heart and pulmonary are normal' is awkward and redundant, as 'pulmonary' is not a standard anatomical region.",
+      "evidence": "Findings: 'The heart and pulmonary are normal.'"
+    }
+  ]
+}

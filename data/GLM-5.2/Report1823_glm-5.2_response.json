@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains multiple typographical errors and garbled phrasing that make it difficult to read and slow down clinical interpretation.",
+      "evidence": "probably represents a granuloma although not it is not densely calcified. A low KV P chest radiograph can be obtained for confirmation as a there are no comparison studies available in the. If the patient has an outside chest radiograph, comparison can be and the report addended."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The end of the Impression cuts off mid-sentence, leaving the final thought incomplete.",
+      "evidence": "If there are questions regarding this interpretation, please."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the nodule as 'relatively dense' and 'not obviously calcified', while the Impression states it is 'not densely calcified'. This is a minor wording inconsistency regarding the descriptor of the nodule's density.",
+      "evidence": "Findings: 'relatively dense, but not obviously calcified' vs Impression: 'not it is not densely calcified'"
+    }
+  ]
+}

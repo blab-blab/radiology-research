@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is entirely missing (recorded as 'nan'), failing to summarize or address any of the findings from the Findings section.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Impression is missing, there is no summary to align with the Findings section, resulting in a complete lack of consistency between the two sections.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Without an Impression, there is no concluding statement or recommendation regarding the incidental findings (calcified granulomas, degenerative changes), resulting in a failure to provide clinical context or next steps.",
+      "evidence": "Impression: nan"
+    }
+  ]
+}

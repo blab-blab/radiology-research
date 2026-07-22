@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects all documented observations or to distinguish between the two sections.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor typographical and grammatical errors are present in the Impression, which slightly detracts from the professional standard of the report.",
+      "evidence": "may contain some enlarged lymph. Some calcified granulomas are seen with within the right lung."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While additional evaluation is appropriately advised for the suspicious lung mass, the recommendation is generic and lacks specificity (e.g., specifying CT chest with contrast or tissue sampling).",
+      "evidence": "Additional evaluation advised."
+    }
+  ]
+}

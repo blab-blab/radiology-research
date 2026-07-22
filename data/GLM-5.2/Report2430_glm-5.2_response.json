@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary findings mentioned in the Findings, specifically the calcified granuloma and the thoracic spine abnormalities (osteopenia, degenerative changes, scoliosis).",
+      "evidence": "Osteopenia and deformities, degenerative changes and scoliosis are present in the thoracic spine. Calcified granuloma is present in the left upper lobe."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains awkward phrasing, grammatical errors, and unnecessary wordiness, particularly in the final sentence.",
+      "evidence": "A chest CT scan would be needed to be to determine whether these have resolved or not visible on the chest x-."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a confusing typo regarding the prior scan.",
+      "evidence": "On component of a scan /, several nodules were identified."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While a follow-up chest CT is appropriately recommended to evaluate the unresolved nodules, the recommendation is generic and lacks specificity regarding the timeframe or clinical context (e.g., comparison to prior CT).",
+      "evidence": "A chest CT scan would be needed to be to determine whether these have resolved or not visible on the chest x-."
+    }
+  ]
+}

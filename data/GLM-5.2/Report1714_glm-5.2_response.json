@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary positive finding of spinal degenerative changes mentioned in the Findings. While routine negatives are correctly condensed, incidental positive findings should typically be carried forward.",
+      "evidence": "Findings: \"Degenerative changes are present in the spine.\" vs Impression: \"1. No evidence of active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no evidence of active disease, which implicitly covers the normal cardiopulmonary findings but does not acknowledge the positive finding of degenerative spine changes, creating a slight mismatch between the Findings and the Impression.",
+      "evidence": "Findings mention \"Degenerative changes are present in the spine\" which is not reflected in the Impression's conclusion of \"No evidence of active disease.\""
+    }
+  ]
+}

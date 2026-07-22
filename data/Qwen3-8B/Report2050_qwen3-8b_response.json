@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, which are not provided. The report lacks a clear connection between the Findings and the Impression, making it impossible to assess completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks standard radiology phrasing. Phrases like 'stable appearance of scarring' and 'numerous granulomas' are not clearly defined or contextualized.",
+      "evidence": "Stable appearance of scarring in the right upper lung associated with numerous granulomas."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not clearly align with the Findings, which are not provided. The lack of Findings makes it impossible to assess consistency.",
+      "evidence": "Impression: 1. Stable appearance of scarring in the right upper lung associated with numerous granulomas."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or next step for any of the findings, despite the presence of potentially significant findings such as scarring, granulomas, and opacities. This is especially concerning for findings that may require further evaluation.",
+      "evidence": "No focal air space opacities to suggest pneumonia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses vague language such as 'stable appearance of scarring' without indicating whether this is a known chronic condition or a new finding. This could lead to misinterpretation of the clinical significance.",
+      "evidence": "Stable appearance of scarring in the right upper lung associated with numerous granulomas."
+    }
+  ]
+}

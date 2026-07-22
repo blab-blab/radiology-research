@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing due to the 'nan' placeholder. The report lacks actionable follow-up for the 'borderline heart size' and 'tortuous calcified aorta' which may require further evaluation.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommended next steps for the 'borderline heart size' or 'tortuous calcified aorta', which are potentially significant findings that may require further imaging or clinical correlation.",
+      "evidence": "Impression: Borderline heart size. Tortuous calcified aorta. Elevated right diaphragm. Prominent hilar contours bilaterally. No acute pulmonary consolidation or pleural effusion."
+    }
+  ]
+}

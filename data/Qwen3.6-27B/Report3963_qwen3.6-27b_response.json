@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of surgical clips in the left breast and axilla. While these are likely incidental post-surgical changes, they are distinct findings noted in the Findings section that are not subsumed by 'No acute cardiopulmonary findings' (which refers to active disease). A score of 2 is given because while the main clinical question (acute cardiopulmonary disease) is answered, a secondary finding present in the text is dropped from the summary entirely.",
+      "evidence": "Findings: 'There are surgical clips in the left breast and axilla.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a severe grammatical error or transcription artifact ('There is a -A- terminating in the superior') that renders the sentence nonsensical and ambiguous. It is unclear if this refers to a catheter, line, or other device, making the report confusing and potentially unsafe.",
+      "evidence": "Findings: 'There is a -A- terminating in the superior.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiopulmonary findings,' which is consistent with the negative lung/heart findings, but it ignores the confusing artifact mentioned above. If '-A-' refers to a medical device (like a line), its presence might be clinically relevant context even if not 'acute disease.' The inconsistency lies in the Findings describing an entity that is neither clearly normal nor clearly pathological due to the error, while the Impression declares everything non-acute without addressing this ambiguity.",
+      "evidence": "Findings: 'There is a -A- terminating in the superior.' Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

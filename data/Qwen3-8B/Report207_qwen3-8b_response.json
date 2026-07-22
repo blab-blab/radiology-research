@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of acute bony abnormalities, which is mentioned in the Findings but not reflected in the Impression.",
+      "evidence": "Findings: 'No acute bony abnormalities.' Impression: 'No acute cardiopulmonary process. No obvious rib fractures.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for follow-up despite the presence of a potentially actionable finding (no acute bony abnormalities), which may require further evaluation depending on clinical context.",
+      "evidence": "Findings: 'No acute bony abnormalities.' Impression: 'No acute cardiopulmonary process. No obvious rib fractures.'"
+    }
+  ]
+}

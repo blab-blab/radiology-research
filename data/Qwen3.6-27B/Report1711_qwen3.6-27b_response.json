@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute findings') omits the specific anatomical abnormality identified in the Findings ('Left hemidiaphragm eventration'). While eventration is often chronic and not 'acute,' it is a distinct structural finding that should be explicitly mentioned in the impression to ensure the clinician is aware of the anatomy, rather than being subsumed under a generic negative statement which implies normalcy.",
+      "evidence": "Findings: 'Left hemidiaphragm eventration.' Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the summary Impression. The Findings explicitly note an abnormality (eventration), while the Impression states 'No acute findings' without qualifying that this refers only to acute pathology, potentially misleading a reader into thinking the study was entirely normal.",
+      "evidence": "Findings: 'Left hemidiaphragm eventration.' Impression: 'No acute findings'"
+    }
+  ]
+}

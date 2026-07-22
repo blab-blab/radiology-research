@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the left-sided tunneled catheter) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There is a left-sided tunneled catheter, the distal tip at the mid superior level.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A clinically relevant finding (the presence of a tunneled catheter) is not addressed with any recommendation or follow-up, despite its potential clinical significance.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

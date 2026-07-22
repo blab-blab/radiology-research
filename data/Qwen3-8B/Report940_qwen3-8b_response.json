@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of displaced rib fractures, which may be important in the context of trauma or chest injury.",
+      "evidence": "Findings: 'No displaced rib fractures visualized.' Impression: '1. No acute pulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for a finding that may be relevant in the context of trauma or chest injury, despite the presence of a potentially significant finding.",
+      "evidence": "Findings: 'No displaced rib fractures visualized.' Impression: '1. No acute pulmonary abnormality.'"
+    }
+  ]
+}

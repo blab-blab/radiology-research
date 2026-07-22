@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the only positive finding in the report (left lower lobe atelectasis) and instead highlights a routine negative finding (no consolidation).",
+      "evidence": "Findings: \"Left lower lobe density representing atelectasis.\" vs Impression: \"No focal lung consolidation.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The left lower lobe atelectasis is an actionable finding that may require clinical correlation or follow-up imaging to ensure resolution, but no next steps or recommendations are provided.",
+      "evidence": "Findings: \"Left lower lobe density representing atelectasis.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression focuses on the absence of consolidation while completely ignoring the presence of atelectasis, which is a related but distinct pathological process. This creates a misleading clinical takeaway.",
+      "evidence": "Findings: \"Left lower lobe density representing atelectasis. No focal area of consolidation...\" vs Impression: \"No focal lung consolidation.\""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks the detailed descriptive body required to support the Impression. The Impression contains all the diagnostic content, making it impossible to distinguish between raw observations and synthesized conclusions, violating the structural requirement for separate Findings and Impression sections.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant indeterminate findings ('Abnormal interstitial pulmonary pattern', 'dense right lung nodule') but provides no recommendation for further evaluation, comparison with prior studies, or clinical correlation. Given the differential includes pulmonary edema vs chronic disease and a new/indeterminate nodule, specific next steps are clinically necessary.",
+      "evidence": "Abnormal interstitial pulmonary pattern... dense right lung nodule suggest a previous granulomatous process."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is somewhat cluttered and grammatically awkward, particularly the list of surgical artifacts at the end which lacks clear syntactic connection to the preceding clauses.",
+      "evidence": "Heart size near top normal limits for technique, sternotomy, CABG clips, artifact of aortic valve surgery."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "While 'nonspecific' is an appropriate hedge for the interstitial pattern, the report fails to explicitly state that comparison with prior imaging is needed to determine if the 'dense right lung nodule' is stable (benign) or new. The uncertainty regarding the chronicity of the nodule is not adequately managed by a recommendation for comparison.",
+      "evidence": "Right hilar calcifications and dense right lung nodule suggest a previous granulomatous process."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of a calcified granuloma, which is a significant finding that may have implications for the patient's history or follow-up.",
+      "evidence": "Findings: 'Calcified granuloma right midlung.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to mention the calcified granuloma in the Impression, which is a clinically relevant finding that may require further evaluation or correlation with the patient's history, especially if the granuloma is newly identified or of uncertain significance.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The Findings section is empty, but the Impression includes only a small subset of potential findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant or uncertain finding has no recommendation at all. The report includes a calcified granuloma, which is a known incidental finding, but no follow-up or clinical correlation is suggested, which is inappropriate for a potentially significant finding.",
+      "evidence": "Impression: Heart normal. Lungs clear. Calcified left lower lobe 5 mm granuloma"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of patchy basilar atelectasis and low lung volumes, which are explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Lung volumes are low with central bronchovascular crowding and patchy basilar atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'low volume study' is vague and could be interpreted in multiple ways, making it less precise than standard radiology phrasing.",
+      "evidence": "Impression: 'Low volume study without definite acute process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation for follow-up or clinical correlation for the atelectasis and low lung volumes, which could be clinically significant.",
+      "evidence": "Impression: 'Low volume study without definite acute process.'"
+    }
+  ]
+}

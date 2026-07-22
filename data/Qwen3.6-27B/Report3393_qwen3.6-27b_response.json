@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the redemonstrated mild aortic tortuosity. While this is a chronic/incidental finding, it was explicitly noted in the Findings as 'redemonstrated,' implying clinical relevance or stability that should ideally be acknowledged or at least not ignored if other incidental findings are tracked. More critically, the Impression fails to summarize the negative findings (no effusion, no pneumothorax, normal heart) which, while routine, are part of the complete clinical picture provided in the Findings. However, per calibration notes, omitting routine negatives is acceptable if the main conclusion covers them. The primary issue here is that the Impression is extremely sparse, focusing only on the nodule and ignoring the rest of the exam's status (normal heart, clear lungs otherwise) which provides context for the 'uncertain origin' claim.",
+      "evidence": "Findings: 'Mild tortuosity aorta is redemonstrated.' Impression: '1. 7mm non calcified nodule...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is awkward and non-standard. 'in appearance' is vague filler language that adds no diagnostic value. It is unclear what specific aspect of the appearance warrants the recommendation beyond the fact that it is uncalcified/indeterminate.",
+      "evidence": "Impression: '7mm non calcified nodule, in appearance, recommend CT chest without contrast.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a dedicated CT chest is appropriate for an indeterminate 7mm nodule seen on X-ray. However, the phrasing lacks specificity regarding timing or protocol details (e.g., 'dedicated thin-section CT' vs just 'CT'). It is slightly generic but clinically reasonable. Scored 3 because while a recommendation is present and correct in direction, it could be more precise (e.g., specifying low-dose or thin-section for nodule characterization).",
+      "evidence": "Impression: 'recommend CT chest without contrast.'"
+    }
+  ]
+}

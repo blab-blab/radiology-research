@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of vascular calcification mentioned in the Findings. While routine negatives are correctly subsumed under 'No evidence of active disease', clinically significant positive findings should still be carried forward.",
+      "evidence": "Findings: \"Vascular calcification is noted.\" Impression: \"1. No evidence of active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no evidence of active disease, which is acceptable phrasing for the negative findings, but it creates a slight inconsistency by failing to acknowledge the one positive observation (vascular calcification) detailed in the Findings.",
+      "evidence": "Findings: \"Vascular calcification is noted.\" Impression: \"1. No evidence of active disease.\""
+    }
+  ]
+}

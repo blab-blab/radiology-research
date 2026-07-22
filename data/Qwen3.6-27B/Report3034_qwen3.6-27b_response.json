@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute findings') omits the specific positive finding of 'Multilevel cervical arthritis' noted in the Findings. While arthritis is often chronic, it is a distinct abnormality that should be acknowledged or summarized in the impression rather than being subsumed under a generic negative statement, especially since it is not an 'acute pulmonary' issue which might have been implied by context but is not stated.",
+      "evidence": "Findings: 'Multilevel cervical arthritis.' Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad Impression. The Findings explicitly identify an abnormality (arthritis), while the Impression states 'No acute findings' without qualifying that chronic degenerative changes are present. This creates a slight disconnect where the reader must look back at the findings to realize there *was* a finding, just not an acute one.",
+      "evidence": "Findings: 'Multilevel cervical arthritis.' Impression: 'No acute findings.'"
+    }
+  ]
+}

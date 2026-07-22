@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address the specific findings mentioned in the Findings section. It provides a generic negative conclusion ('No evidence of active disease') while ignoring the mention of 'Callus or granulomas' and the unintelligible phrase regarding the left side. A complete impression must reflect all clinically significant or noted findings.",
+      "evidence": "Findings: 'Callus or granulomas identified. Left -A- remains in.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is highly ambiguous and contains nonsensical phrases that prevent clinical interpretation. 'Left -A- remains in' is unintelligible (likely a transcription error or artifact), and 'Callus or granulomas identified' lacks anatomical localization, making it impossible to determine if this refers to bone healing or lung pathology.",
+      "evidence": "'Callus or granulomas identified. Left -A- remains in.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings note the presence of 'Callus or granulomas' (positive findings), but the Impression states there is 'No evidence of active disease,' effectively erasing the positive findings without explanation or integration.",
+      "evidence": "Findings: 'Callus or granulomas identified.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies potential pathology ('granulomas') or healing bone ('callus') but provides no guidance on whether these are incidental, require follow-up, or need further characterization. Given the ambiguity of the findings, a recommendation for clinical correlation or comparison with prior studies is essential but missing.",
+      "evidence": "Findings: 'Callus or granulomas identified.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty. By stating 'No evidence of active disease' in the impression, it dismisses the uncertain/positive findings noted in the body ('Callus or granulomas') without acknowledging the uncertainty or providing a differential. The unintelligible text further compounds the uncertainty which is not addressed.",
+      "evidence": "Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

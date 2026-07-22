@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report contains no findings or impression, making it entirely incomplete and unusable.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report is completely blank, providing no clinical information or language to evaluate.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Without any findings or impression, there is no clinical context or alignment to evaluate.",
+      "evidence": "Findings: nan Impression: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report provides no findings and therefore no actionable next steps or clinical recommendations.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "No findings are presented, so uncertainty cannot be documented or managed.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

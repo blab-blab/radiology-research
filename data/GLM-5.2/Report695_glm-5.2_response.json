@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces 'COPD', which is not mentioned or supported anywhere in the Findings. Additionally, clinically relevant positive findings such as the elevated right hemidiaphragm and aortic calcification/tortuosity are omitted from the Impression.",
+      "evidence": "Findings: \"persistent mild elevation right hemidiaphragm... aorta is calcified and tortuous.\" vs Impression: \"COPD and chronic opacities...\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'This is to be similar to scan' in the Findings is grammatically confusing and non-standard, making the intended meaning difficult to interpret.",
+      "evidence": "Findings: \"This is to be similar to scan.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by definitively diagnosing 'COPD' when the Findings make no mention of hyperinflation, bullae, or other radiographic signs of COPD. Furthermore, the Impression characterizes the opacities as 'chronic', whereas the Findings only describe them as 'subtle patchy opacities' that are 'similar to scan'.",
+      "evidence": "Findings: \"suggestion of subtle patchy opacities...\" vs Impression: \"COPD and chronic opacities...\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report mentions 'subtle patchy opacities' and an elevated hemidiaphragm but provides no recommendation for clinical correlation or comparison with prior imaging to establish the chronicity or significance of these findings.",
+      "evidence": "Findings: \"suggestion of subtle patchy opacities in lower lung bilaterally. This is to be similar to scan.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately use the hedge 'suggestion of' for subtle opacities, but the Impression drops this uncertainty entirely and states their presence and chronicity as definitive fact.",
+      "evidence": "Findings: \"suggestion of subtle patchy opacities\" vs Impression: \"chronic opacities\""
+    }
+  ]
+}

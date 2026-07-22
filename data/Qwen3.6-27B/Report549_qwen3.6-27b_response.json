@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'mild scarring at the right apex' and general left lung volume loss/pleural thickening details, focusing only on the left upper lobe stability. While these are chronic/stable findings, omitting the contralateral apical scarring entirely from the summary is slightly less precise than ideal, though not clinically dangerous given the 'no acute process' conclusion.",
+      "evidence": "Findings: 'Mild scarring at the right apex.' Impression: '1. No acute cardiopulmonary process. 2. Stable appearance of the left upper lobe.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains redundant and awkward phrasing that reduces concision and professionalism.",
+      "evidence": "'Cardiomediastinal silhouette is within normal limits normal appearance, similar to prior.' (Repetition of 'normal' and clunky syntax)"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Redundant statement regarding volume loss in the left lung.",
+      "evidence": "'Stable appearance of the left upper lung lobe with scarring, volume loss... Volume loss in the left lung, stable.'"
+    }
+  ]
+}

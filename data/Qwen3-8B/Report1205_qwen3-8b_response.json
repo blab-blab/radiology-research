@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is the normal heart size. While the routine negatives are included, the positive finding of normal heart size is not reflected in the Impression, which is a secondary but clinically relevant detail.",
+      "evidence": "Findings: Normal heart size. Clear lungs without pneumothorax or pleural effusion. Impression: Normal chest exam."
+    }
+  ]
+}

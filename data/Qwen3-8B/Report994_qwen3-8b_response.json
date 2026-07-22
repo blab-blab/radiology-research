@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the cardiac mediastinal silhouette being within normal limits. The report fails to reflect the 'cardiomediastinal silhouette is within normal limits' in the Impression, which is a key finding that should be summarized.",
+      "evidence": "Findings: 'The cardiomediastinal silhouette is within normal limits.' Impression: 'Negative chest.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a 'negative chest' finding, which is appropriate, but the Impression is overly brief and does not provide the necessary context for clinical interpretation. A more detailed summary would improve actionability.",
+      "evidence": "Impression: 'Negative chest.'"
+    }
+  ]
+}

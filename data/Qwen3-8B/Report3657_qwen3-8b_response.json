@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (vascular congestion in bilateral hilar areas) and ends abruptly with an incomplete sentence.",
+      "evidence": "Findings: 'There is vascular congestion in bilateral hilar areas.' Impression: '1. Hyperexpanded lungs. 2. Otherwise normal chest x-.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is grammatically incomplete and lacks clarity, with an unfinished sentence that could confuse the reader.",
+      "evidence": "Impression: '1. Hyperexpanded lungs. 2. Otherwise normal chest x-.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the hyperexpanded lungs and vascular congestion, which may have clinical significance.",
+      "evidence": "Impression: '1. Hyperexpanded lungs. 2. Otherwise normal chest x-.'"
+    }
+  ]
+}

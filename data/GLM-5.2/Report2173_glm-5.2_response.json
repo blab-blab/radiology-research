@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency between Findings and Impression regarding the degenerative changes. Findings specifies 'degenerative changes' to the thoracic spine, while the Impression labels it 'degenerative joint disease'.",
+      "evidence": "Findings: 'Unchanged degenerative changes to the thoracic spine.' vs Impression: 'Unchanged degenerative joint disease of the thoracic spine.'"
+    }
+  ]
+}

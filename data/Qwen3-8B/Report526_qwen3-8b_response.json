@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which mentions 'Fat seen within the fissure on the right.' This finding is not reflected in the Impression, which only mentions 'Minimal cardiomegaly' and 'Lungs are clear.'",
+      "evidence": "Findings: 'Fat seen within the fissure on the right.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant or uncertain finding (fat within the fissure) has no recommendation or follow-up language, which is inappropriate for a potentially clinically relevant finding.",
+      "evidence": "Impression: 'Minimal cardiomegaly. Lungs are clear. Fat seen within the fissure on the right.'"
+    }
+  ]
+}

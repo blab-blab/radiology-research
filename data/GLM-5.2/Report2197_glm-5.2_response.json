@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild fissure thickening mentioned in the Findings.",
+      "evidence": "Findings: \"There is mild thickening in the fissure.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error in the Findings section makes the sentence slightly awkward.",
+      "evidence": "Findings: \"There are opacities which appear to above the right fissure.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression specifies a location (anterior segment of the right upper lobe) that was not mentioned or established in the Findings.",
+      "evidence": "Findings: \"...above the right fissure.\" vs Impression: \"...right upper lobe anterior segment...\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An indeterminate opacity (atelectasis vs infiltrate) lacks any recommendation for clinical correlation or follow-up imaging to resolve the uncertainty.",
+      "evidence": "Impression: \"...which may represent atelectasis or infiltrate.\""
+    }
+  ]
+}

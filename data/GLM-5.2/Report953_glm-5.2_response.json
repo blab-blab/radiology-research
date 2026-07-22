@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant chronic findings explicitly noted in the Findings. While 'No acute cardiopulmonary abnormalities' accounts for the acute negatives, it fails to reflect the positive findings of cardiomegaly, aortic calcification/tortuosity, and chronic lung changes.",
+      "evidence": "Findings: 'Stable cardiomegaly. Calcified tortuous aorta... Stable chronic lung changes.' vs Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings describe stable chronic abnormalities (cardiomegaly, aortic disease, lung changes), but the Impression states 'No acute cardiopulmonary abnormalities' without acknowledging the presence of these chronic findings.",
+      "evidence": "Findings: 'Stable cardiomegaly... Stable chronic lung changes.' vs Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

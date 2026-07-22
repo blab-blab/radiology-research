@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (i.e., the absence of focal consolidation and suspicious opacities) and fails to address the broader clinical context of the prominent interstitial markings.",
+      "evidence": "Findings: 'There are no focal areas of consolidation. No suspicious pulmonary opacities.' Impression: 'Prominent interstitial markings, represent bronchiolitis. No focal areas of consolidation.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a finding that may have clinical significance (e.g., interstitial markings could suggest a range of conditions, including infection, inflammation, or interstitial lung disease).",
+      "evidence": "Impression: 'Prominent interstitial markings, represent bronchiolitis. No focal areas of consolidation.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is an exact copy-paste of the Findings. It fails to synthesize or prioritize clinically significant findings (specifically the interval increase in opacities and probable infiltrate) versus stable/incidental findings (granuloma, postsurgical changes). A high-quality report must distinguish between acute/active pathology requiring attention and chronic/stable background noise.",
+      "evidence": "Impression: 'Stable, nonenlarged cardiomediastinal silhouette. Left upper lobe calcified granuloma noted... Interval increased bilateral interstitial opacities, with probable left lower lobe infiltrate.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Interval increased bilateral interstitial opacities' and a 'probable left lower lobe infiltrate,' which are clinically significant findings suggestive of pneumonia or worsening pulmonary edema. However, the Impression provides no recommendation for clinical correlation, antibiotic therapy consideration, or follow-up imaging. This is a critical omission for an acute/interval change.",
+      "evidence": "Impression ends with '...probable left lower lobe infiltrate.' without any subsequent sentence recommending clinical correlation or management."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probable' for the infiltrate is appropriate hedging. However, by listing this acute finding alongside stable chronic findings (granuloma, postsurgical changes) without differentiation in the Impression, the urgency and significance of the uncertainty are diluted. While the word choice itself is not wrong, the structural presentation fails to highlight the clinical weight of the uncertain/acute finding.",
+      "evidence": "'...with probable left lower lobe infiltrate' listed immediately after stable chronic findings."
+    }
+  ]
+}

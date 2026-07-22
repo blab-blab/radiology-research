@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing due to the 'nan' placeholder. The report lacks a complete Findings section, making it impossible to assess whether all clinically significant findings are reflected.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report contains no recommendation or follow-up language for the findings of emphysema and biapical scarring and fibrosis, which are potentially significant and may require clinical correlation or further imaging.",
+      "evidence": "Impression: heart size normal. Emphysema. Biapical scarring and fibrosis unchanged"
+    }
+  ]
+}

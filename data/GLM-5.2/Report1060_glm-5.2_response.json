@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary positive findings of thoracic spondylosis and mild dextrocurvature of the spine mentioned in the Findings.",
+      "evidence": "Findings: \"Thoracic spondylosis. Mild dextrocurvature the spine.\" Impression: \"No acute process.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor grammatical omission in the Findings, missing the preposition 'of' between dextrocurvature and the spine.",
+      "evidence": "\"Mild dextrocurvature the spine.\""
+    }
+  ]
+}

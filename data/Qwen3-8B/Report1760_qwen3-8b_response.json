@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (mild cardiomegaly and small area of platelike atelectasis) that should be addressed.",
+      "evidence": "Findings: Mild cardiomegaly. Small area of platelike atelectasis in left mid lung. No pneumothorax or pleural effusion. Soft tissue and bony structures unremarkable."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend appropriate follow-up for a small area of platelike atelectasis and mild cardiomegaly, which may require further evaluation.",
+      "evidence": "Impression: No active disease."
+    }
+  ]
+}

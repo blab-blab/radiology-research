@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains findings (mass size, location, absence of effusion/adenopathy/bony abnormalities) that are not supported by or derived from a visible Findings section. The report structure is fundamentally broken as the two sections cannot be meaningfully separated or cross-referenced.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence recommending further imaging contains a grammatical error ('is the to determine') which creates ambiguity and unprofessional tone. It is unclear if 'the' refers to 'next step', 'goal', or is a typo for 'used'.",
+      "evidence": "CT scan is the to determine if there is any mediastinal adenopathy."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While a recommendation for CT is made, the phrasing is awkward and slightly imprecise. It states 'CT scan is the to determine...', which is not standard clinical language. A clearer instruction would be 'Recommend dedicated chest CT to evaluate for mediastinal adenopathy.' However, since a specific modality (CT) is suggested for a significant finding (3cm mass), it avoids the worst penalty of having no recommendation.",
+      "evidence": "CT scan is the to determine if there is any mediastinal adenopathy."
+    }
+  ]
+}

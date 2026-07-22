@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no detailed radiological description to support the Impression. Findings and Impression cannot be meaningfully separated or evaluated for completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies suspected pleural effusions and central vascular congestion, which are actionable findings that typically warrant clinical correlation or follow-up imaging, but no specific recommendations are provided.",
+      "evidence": "small bilateral pleural effusions suspected. There is central vascular congestion."
+    }
+  ]
+}

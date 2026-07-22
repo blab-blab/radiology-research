@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'increased in size compared to prior study' from the Findings, which is a clinically significant change that should be reflected in the summary.",
+      "evidence": "Findings: 'Lobulated right middle lobe mass measuring 4.5 x 6.8 cm, increased in size compared to prior study, most compatible with neoplasm.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Dr. notified of the critical results at on, by telephone and acknowledged receipt of these results' is unnecessarily wordy and contains a grammatical error ('at on'), which reduces clarity.",
+      "evidence": "'Dr. notified of the critical results at on, by telephone and acknowledged receipt of these results.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'CT of the chest/abdomen with intravenous contrast' is overly broad and lacks specificity. A more targeted recommendation, such as 'follow-up CT scan of the chest with contrast' or 'referral to oncology for further evaluation,' would be more appropriate.",
+      "evidence": "'Recommend CT of the chest/abdomen with intravenous contrast for further evaluation.'"
+    }
+  ]
+}

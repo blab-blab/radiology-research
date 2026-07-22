@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of the PICC line moving outward and its tip projecting over the SVC, which is a clinically significant detail that could impact patient management.",
+      "evidence": "Findings: 'The tip projects over the upper SVC. It has moved outward since the previous study.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity, particularly in the description of the PICC line movement.",
+      "evidence": "Impression: 'Outward of PICC line. Tip now projects over upper SVC.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation for the blunting of the right costophrenic angle, which may represent a pleural effusion or reaction, a potentially significant finding.",
+      "evidence": "Impression: 'Blunting of the right costophrenic. This may represent pleural effusion or pleural reaction.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' is appropriate for a non-specific finding, but the report could have used more precise language to reflect the uncertainty without over-hedging.",
+      "evidence": "Impression: 'Blunting of the right costophrenic. This may represent pleural effusion or pleural reaction.'"
+    }
+  ]
+}

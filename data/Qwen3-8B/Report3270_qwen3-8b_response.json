@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (endplate changes within the spine) that is mentioned in the Findings section.",
+      "evidence": "Findings: 'There are endplate changes within the spine.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a potentially significant finding (endplate changes), which may require further evaluation.",
+      "evidence": "Findings: 'There are endplate changes within the spine.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

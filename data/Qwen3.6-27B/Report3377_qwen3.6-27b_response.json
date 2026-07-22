@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report recommends a follow-up study for a completely normal examination. Per the scoring guidelines, making a recommendation for a clearly normal/incidental finding with no clinical basis is a 'clear overreach' and warrants a score of 1. There is no abnormality to justify repeating the exam.",
+      "evidence": "If patient's symptoms persist recommend repeat study chest in one."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'repeat study chest in one' is grammatically poor and ambiguous. It is unclear if 'one' refers to one day, one week, or one month. This lack of specificity slows clinical interpretation and creates confusion regarding the urgency of follow-up.",
+      "evidence": "recommend repeat study chest in one."
+    }
+  ]
+}

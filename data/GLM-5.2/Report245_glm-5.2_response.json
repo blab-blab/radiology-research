@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains typographical and grammatical errors, including missing words and incorrect phrasing, which slightly reduces clarity.",
+      "evidence": "and lateral chest examination was obtained... Aortic appear unremarkable... most pneumonia."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a diagnosis of pneumonia, there is no recommendation for clinical correlation (e.g., symptom correlation, follow-up imaging) to assess treatment response, which is typically warranted for actionable acute findings.",
+      "evidence": "Impression: 1. Left upper lobe pneumonia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'most pneumonia' is non-standard and improperly hedged; the intended phrase was almost certainly 'most consistent with pneumonia'.",
+      "evidence": "Lungs demonstrate left upper lobe airspace disease most pneumonia."
+    }
+  ]
+}

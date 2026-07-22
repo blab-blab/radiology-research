@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'stable slightly sclerotic posterior inferior of one of the midthoracic vertebral bodies' which is noted in the Findings but not clearly reflected in the Impression.",
+      "evidence": "Findings: 'Stable slightly sclerotic posterior inferior of one of the midthoracic vertebral bodies, seen on the lateral radiograph only. This most represents overlying degenerative spurring than metastasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Stable slightly sclerotic posterior inferior of one of the midthoracic vertebral bodies' is unnecessarily wordy and could be more concise without losing clarity.",
+      "evidence": "Findings: 'Stable slightly sclerotic posterior inferior of one of the midthoracic vertebral bodies, seen on the lateral radiograph only.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a finding that may require further evaluation, despite the mention of 'degenerative spurring' versus 'metastasis' which could imply a need for clinical correlation.",
+      "evidence": "Impression: 'This most represents overlying degenerative spurring than metastasis.'"
+    }
+  ]
+}

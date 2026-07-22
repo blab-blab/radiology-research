@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, specifically the normal heart size and unremarkable cardiomediastinal silhouette, which are important for clinical context.",
+      "evidence": "Findings: 'Heart size is normal. The cardiomediastinal silhouette is grossly unremarkable.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is unnecessarily brief and lacks clarity by omitting key findings that are explicitly stated in the Findings section.",
+      "evidence": "Impression: '1. No acute bony findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No actionable language is provided for normal findings, which is appropriate, but the lack of a meaningful impression for the rest of the findings is a significant issue.",
+      "evidence": "Impression: '1. No acute bony findings.'"
+    }
+  ]
+}

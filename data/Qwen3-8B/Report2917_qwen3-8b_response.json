@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (hyperinflation and bullae) that is explicitly mentioned in the Findings, and fails to clearly distinguish between findings and impression.",
+      "evidence": "Findings: 'Lungs are hyperexpanded. Bullae are present in the upper lobes. No focal infiltrates or masses in the lungs. Heart size normal.' Impression: 'COPD. No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for a finding that may represent a significant clinical condition (bullae and hyperinflation), which could be associated with underlying COPD or other pulmonary pathology.",
+      "evidence": "Impression: 'COPD. No acute disease.'"
+    }
+  ]
+}

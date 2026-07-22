@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings (mild blunting of the costophrenic angle) and fails to address the stable position of the central venous catheter, which is relevant in the context of a potential effusion.",
+      "evidence": "Findings: 'Mild blunting of the costophrenic bilaterally.' Impression: 'bilateral effusions.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings, which state 'no effusion' but the Impression concludes 'bilateral effusions'.",
+      "evidence": "Findings: 'No effusion.' Impression: 'bilateral effusions.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression concludes 'bilateral effusions' without any recommendation for further evaluation or clinical correlation, which is inappropriate for a finding that may require follow-up.",
+      "evidence": "Impression: 'bilateral effusions.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings, which state 'no effusion' but the Impression concludes 'bilateral effusions'.",
+      "evidence": "Findings: 'No effusion.' Impression: 'bilateral effusions.'"
+    }
+  ]
+}

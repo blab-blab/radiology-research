@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of the acute osseous abnormality, which is a clinically relevant finding that may require further evaluation.",
+      "evidence": "Findings: 'Acute osseous abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and could be more concise without losing clarity.",
+      "evidence": "Findings: 'No focal consolidation, pneumothorax, or large pleural effusion identified (blunting of costophrenic recesses bilaterally may represent small effusions or pleural thickening/scar.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the acute osseous abnormality, which may require further imaging or clinical correlation.",
+      "evidence": "Impression: 'Changes of chronic emphysematous lung disease without acute cardiopulmonary abnormality identified.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'blunting of costophrenic recesses bilaterally may represent small effusions or pleural thickening/scar' introduces uncertainty unnecessarily, as the report does not clearly state whether this is a definitive finding or a possibility.",
+      "evidence": "Findings: 'Blunting of costophrenic recesses bilaterally may represent small effusions or pleural thickening/scar.'"
+    }
+  ]
+}

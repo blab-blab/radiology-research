@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section, specifically mild cardiomegaly and tortuosity of the thoracic aorta. While routine negatives (pneumothorax) can be condensed, positive structural findings like cardiomegaly are typically considered clinically relevant for patient management and should be reflected in the summary.",
+      "evidence": "Findings: 'There is mild cardiomegaly. The thoracic aorta is tortuous.' Impression: [Does not mention heart size or aorta]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the description of the bibasilar disease. The Findings describe it as 'bibasilar' (implying bilateral) with 'asymmetric elevation of the right hemidiaphragm', while the Impression specifies 'greater on the right'. While not a direct contradiction, the Impression adds laterality emphasis ('greater on the right') that is implied but not explicitly quantified in the Findings text, creating a slight disconnect in precision.",
+      "evidence": "Findings: 'bibasilar airspace disease' vs Impression: 'Bibasilar airspace disease, greater on the right'"
+    }
+  ]
+}

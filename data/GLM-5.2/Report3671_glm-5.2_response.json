@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'similar to slightly improved from' is grammatically incomplete and awkward, missing the noun (e.g., 'prior exam') that it is comparing to.",
+      "evidence": "similar to slightly improved from"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The word 'grossly' is unnecessary padding in the Impression, as the Findings simply state the left lung is clear.",
+      "evidence": "Left lung grossly clear."
+    }
+  ]
+}

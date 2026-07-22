@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains severe grammatical errors and fragmented sentences that render it confusing and unprofessional. The phrase 'chest with intravenous contrast' is missing a verb (e.g., 'CT of the chest'), and the notification statement is garbled (''s was notified... at PM /').",
+      "evidence": "chest with intravenous contrast for further evaluation. 's was notified of this result at PM / and accepted receipt."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While a next step is suggested, the language is grammatically broken ('chest with intravenous contrast'), making it ambiguous whether a CT or other modality is requested. Additionally, for a large mass highly concerning for cancer, simply recommending 'further evaluation' with contrast CT is vague; standard of care often implies biopsy or staging workup, but the primary issue here is the lack of clear, actionable instruction due to poor phrasing.",
+      "evidence": "chest with intravenous contrast for further evaluation."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('highly concerning for primary lung cancer') which is appropriate for a large mass, but the lack of specific differential or acknowledgment of other possibilities (e.g., lymphoma, metastasis) in the impression, combined with the vague recommendation, creates an uncertainty gap. However, the main issue is that 'highly concerning' is a strong hedge that implies high probability without confirmation, which is acceptable, but the execution is poor.",
+      "evidence": "Large medial right upper lobe mass highly concerning for primary lung cancer."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a 'mass lesion' and the Impression calls it a 'mass', which is consistent. However, the Impression jumps to 'primary lung cancer' without explicitly linking the size/location to this specific suspicion in a way that accounts for other differentials mentioned or implied by the lack of biopsy data. The inconsistency is minor regarding the finding itself but notable in the leap from description to diagnosis.",
+      "evidence": "Findings: Large medial right upper lobe mass lesion... Impression: ...highly concerning for primary lung cancer."
+    }
+  ]
+}

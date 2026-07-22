@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'Calcified left midlung 5 mm granuloma and left hilar granulomas' which are not mentioned in the Impression.",
+      "evidence": "Findings: 'Calcified left midlung 5 mm granuloma and left hilar granulomas.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (granulomas) is not accompanied by any recommendation or follow-up, which is inappropriate for a radiology report containing potentially clinically relevant findings.",
+      "evidence": "Impression: 'Heart size is normal. Lungs are clear. Calcified left midlung 5 mm granuloma and left hilar granulomas. No effusions. No nodules or masses. No pneumonia. No bony abnormalities. Status post left shoulder replacement.'"
+    }
+  ]
+}

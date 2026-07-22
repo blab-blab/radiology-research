@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'Emphysema' as a primary finding, but the Findings section does not mention emphysema, hyperinflation, or bullae. This is an unsupported addition in the summary.",
+      "evidence": "Findings: 'There is no acute infiltrate...' (no mention of emphysema). Impression: '1. Emphysema...'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'mild prominence of the right paratracheal soft tissues' which was noted as stable but is a specific anatomical observation distinct from general mediastinal stability. While routine negatives are condensed, specific positive/stable findings like lymph node calcifications or soft tissue prominence are often relevant for longitudinal tracking and were dropped entirely.",
+      "evidence": "Findings: 'Mild prominence of the right paratracheal soft tissues... Calcified lymph are again identified.' Impression: Does not mention these."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'progressive deformity' of T9 that is 'worse than prior study'. This suggests a new or worsening vertebral compression fracture. Standard practice for a new/worsening fracture, especially in the context of osteopenia, often warrants clinical correlation regarding pain management, bone density evaluation (DEXA), or further imaging if malignancy is a concern, rather than just stating the fact. The lack of any recommendation for clinical correlation or follow-up on a progressive structural change is a missed opportunity for actionable guidance.",
+      "evidence": "Findings: 'deformity of T9 appears worse than prior study.' Impression: 'Progressive deformity... [no next steps listed]'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Calcified lymph are again identified' is grammatically awkward and non-standard. It should be 'Calcified lymph nodes' or 'Lymphadenopathy'.",
+      "evidence": "Findings: 'Calcified lymph are again identified.'"
+    }
+  ]
+}

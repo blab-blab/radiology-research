@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, which are not provided. The report is incomplete and lacks any meaningful content to evaluate structure completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and repetitive, with redundant phrases such as 'Normal X- of chest' which do not add meaningful clinical value.",
+      "evidence": "Normal heart size and normal mediastinal contours. Normal pulmonary vasculature. No of pleural effusions. No infiltrates. Normal X- of chest."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No actionable language is needed for a normal finding, and the absence of recommendation language is appropriate.",
+      "evidence": "Normal heart size and normal mediastinal contours. Normal pulmonary vasculature. No of pleural effusions. No infiltrates. Normal X- of chest."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "There is no uncertainty to hedge, and the report is entirely normal, so the use of confident language is appropriate.",
+      "evidence": "Normal heart size and normal mediastinal contours. Normal pulmonary vasculature. No of pleural effusions. No infiltrates. Normal X- of chest."
+    }
+  ]
+}

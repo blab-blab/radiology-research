@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings mentioned in the Findings, specifically the aortic ectasia/tortuosity and the calcified granulomas. While these are chronic/non-acute findings, they are relevant to the patient's medical record and should be briefly acknowledged in the summary rather than omitted entirely.",
+      "evidence": "Findings: \"stable mediastinal contours with aortic ectasia/tortuosity. Left hilar and left lower lobe calcifications indicate a previous granulomatous process.\" vs Impression: \"No acute findings\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's blanket statement does not fully align with the Findings. The Findings describe specific chronic abnormalities (aortic ectasia, granulomatous calcifications) which are technically 'findings', making the unqualified summary slightly imprecise, though the clinical takeaway of 'no acute process' is recoverable.",
+      "evidence": "Impression: \"No acute findings\""
+    }
+  ]
+}

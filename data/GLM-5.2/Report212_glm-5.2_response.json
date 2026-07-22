@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two clinically significant findings mentioned in the Findings: the hyperlucent apices and the healed remote left 9th rib fracture.",
+      "evidence": "Findings: 'Hyperlucent apices.' and 'Healed remote left 9th rib fracture.' vs Impression: '1. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The inclusion of 'Chest. Right shoulder.' as standalone text fragments at the beginning of the Impression is non-standard phrasing and adds unnecessary clutter.",
+      "evidence": "Impression: 'Chest. Right shoulder. 1. No acute...'"
+    }
+  ]
+}

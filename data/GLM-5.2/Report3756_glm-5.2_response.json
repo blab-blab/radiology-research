@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (unchanged opacity/scarring at the left lung base) mentioned in the Findings. While it is a chronic finding, it should still be reflected in the summary.",
+      "evidence": "Findings: \"Unchanged opacity in the left lung base, scarring.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings state the lungs are clear while also noting an opacity at the left lung base. The Impression's statement of 'No acute cardiopulmonary abnormality' correctly dismisses acute disease but glosses over the chronic finding.",
+      "evidence": "Findings: \"Unchanged opacity in the left lung base, scarring. Lungs are clear.\""
+    }
+  ]
+}

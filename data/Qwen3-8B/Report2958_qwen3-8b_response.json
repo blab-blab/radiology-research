@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding entirely, and the Findings section is missing, making it impossible to meaningfully separate Findings from Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise, though it remains understandable.",
+      "evidence": "Left lung clear. Heart size normal. No change right upper lobe volume loss and fibrosis. No change right upper lobe cavitation."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or follow-up language for findings that may require clinical correlation or further imaging, despite the presence of fibrosis and cavitation which could be clinically significant.",
+      "evidence": "No change right upper lobe volume loss and fibrosis. No change right upper lobe cavitation."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding. The multiple calcified granulomas are mentioned in the Findings but are not reflected in the Impression.",
+      "evidence": "Findings: \"Multiple calcified granulomas in the bilateral and lung parenchyma.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically true that calcified granulomas are not acute, summarizing a report that contains a positive finding solely as a negative impression creates a slight mismatch between the Findings and the Impression.",
+      "evidence": "Findings mention \"Multiple calcified granulomas\" but Impression only states \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error in the Findings section ('bilateral and lung parenchyma' likely intended to be 'bilateral lung parenchyma'), though this does not impede clinical interpretation.",
+      "evidence": "\"Multiple calcified granulomas in the bilateral and lung parenchyma.\""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the benign lucency in the distal left clavicle. While it is a benign finding, it is an abnormality explicitly mentioned in the Findings and should ideally be acknowledged in the Impression (e.g., 'with a benign-appearing lucency in the left clavicle') to complete the summary.",
+      "evidence": "Findings: \"Small round lucency in the distal left clavicle, appears benign.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The word 'torturous' is a misspelling/non-standard term; it should be 'tortuous'.",
+      "evidence": "Findings: \"Torturous/ectatic thoracic aorta.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the fracture is 'better seen on the right shoulder radiographs dated', while the Impression states it is 'better seen on today's radiograph of the shoulder'. This is a minor wording inconsistency regarding the referenced comparison study.",
+      "evidence": "Findings: \"better seen on the right shoulder radiographs dated.\" vs Impression: \"better seen on today's radiograph of the shoulder.\""
+    }
+  ]
+}

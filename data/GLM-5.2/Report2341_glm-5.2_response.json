@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While 'No acute process' adequately covers the normal cardiopulmonary findings, the incidental finding of thoracic spondylosis is not mentioned.",
+      "evidence": "Findings: \"Thoracic spondylosis.\" Impression: \"No acute process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is slightly incomplete rather than directly contradictory. It summarizes the negative acute findings but fails to reflect the positive incidental finding noted in the Findings.",
+      "evidence": "Findings: \"Thoracic spondylosis.\" Impression: \"No acute process.\""
+    }
+  ]
+}

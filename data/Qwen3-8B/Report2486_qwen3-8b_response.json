@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (prominent epipericardial fat) and the right rib deformities, which may have clinical significance.",
+      "evidence": "Findings: 'There is prominent epipericardial fat. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. Right 7th and 8th rib deformities are noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation or follow-up for the right rib deformities, which may require further evaluation.",
+      "evidence": "Impression: 'No radiographic evidence of acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

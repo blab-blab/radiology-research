@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, incidental findings mentioned in the Findings. While 'No acute process' appropriately covers the acute cardiopulmonary negatives, the specific positive findings of thoracic spondylosis and prior cholecystectomy are not reflected in the summary.",
+      "evidence": "Findings: \"Thoracic spondylosis. Prior cholecystectomy\" vs Impression: \"No acute process.\""
+    }
+  ]
+}

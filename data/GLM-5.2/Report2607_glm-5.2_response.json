@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no underlying documentation to support the statements made in the Impression. Findings and Impression cannot be meaningfully separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'secondary to voluntary considering patient's age' is awkward and non-standard. It likely intends to convey 'voluntary hyperinflation' (e.g., poor inspiratory effort or breath-holding) but is grammatically confusing.",
+      "evidence": "This may be secondary to voluntary considering patient's age."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'may be secondary to voluntary' is poorly calibrated and vague. It fails to confidently attribute the hyperinflation to a common technical artifact (poor inspiratory effort) and introduces unnecessary uncertainty regarding the finding.",
+      "evidence": "This may be secondary to voluntary considering patient's age."
+    }
+  ]
+}

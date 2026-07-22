@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report structure is fundamentally broken.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic details (heart size, lung clarity, granuloma) that are not present in the Findings section. There is no alignment because the source text for the findings is missing.",
+      "evidence": "Findings: nan vs Impression: Heart size is normal... 5 mm right apical granuloma"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A 5mm pulmonary nodule/granuloma is identified. While small, standard reporting usually includes a recommendation for comparison with prior imaging or routine follow-up depending on risk factors. However, the primary issue is that without Findings, we cannot assess if this was properly contextualized. More critically, the absence of Findings makes it impossible to judge if the actionability is appropriate relative to the full clinical picture described in the body.",
+      "evidence": "5 mm right apical granuloma... [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'granuloma' implies a benign etiology, but without the Findings section describing the morphology (calcification, margins), it is unclear if this characterization is supported. The confidence in calling it a granuloma cannot be verified against the visual evidence description.",
+      "evidence": "5 mm right apical granuloma"
+    }
+  ]
+}

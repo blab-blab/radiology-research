@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of hyperinflation and fails to address the suggestion to exclude tuberculosis, which is a clinically relevant point.",
+      "evidence": "Findings: 'There is no pneumothorax the lungs are hyperinflated.'; Impression: 'left upper lobe infiltrate.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a grammatical error and awkward phrasing ('There is no pneumothorax the lungs are hyperinflated') which reduces clarity.",
+      "evidence": "Findings: 'There is no pneumothorax the lungs are hyperinflated.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The term 'infiltrate' in the Impression is not clearly supported by the Findings, which mention 'patchy opacity' but do not explicitly state it is an infiltrate.",
+      "evidence": "Findings: 'There is patchy opacity in the left upper lobe.'; Impression: 'left upper lobe infiltrate.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a potentially significant finding (patchy opacity with tuberculosis as a possibility), which is a critical omission.",
+      "evidence": "Findings: 'Possibility of tuberculosis should be excluded.'; Impression: 'left upper lobe infiltrate.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'possibility of tuberculosis should be excluded' which is vague and lacks appropriate hedging for an uncertain diagnosis.",
+      "evidence": "Findings: 'Possibility of tuberculosis should be excluded.'"
+    }
+  ]
+}

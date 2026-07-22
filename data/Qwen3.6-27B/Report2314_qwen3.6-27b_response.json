@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces a diagnosis (COPD) that is not supported by or mentioned in the Findings. The Findings are also grammatically broken, making it impossible to determine if all relevant anatomy was assessed.",
+      "evidence": "Findings: 'The lungs are. opacities are present...' vs Impression: 'Findings of COPD...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and sentence fragments that render the text ambiguous and difficult to interpret clinically.",
+      "evidence": "'The lungs are. opacities are present in the right costophrenic.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and Impression. The Findings mention 'opacities' but do not describe hyperinflation, bullae, or other signs of COPD. The Impression asserts COPD without evidence in the text.",
+      "evidence": "Findings: 'No focal infiltrates.' Impression: 'Findings of COPD...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any clinical guidance for the 'opacities' or the asserted 'COPD'. Given the ambiguity and potential pathology, no recommendation for comparison or further evaluation is provided.",
+      "evidence": "Impression: 'Findings of COPD with right costophrenic focal atelectasis.' (No next steps listed)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('Findings of COPD') for a condition that is not described in the findings, representing false certainty. Additionally, the nature of the 'opacities' is left completely undefined.",
+      "evidence": "'Findings of COPD'"
+    }
+  ]
+}

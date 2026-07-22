@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary structural component of detailed observations.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic conclusions (normal heart, fibronodular scarring) that are completely unsupported by the empty Findings section. There is no logical link between the observation and the conclusion.",
+      "evidence": "Findings: nan ... Impression: The heart size is normal. There is minimal fibronodular scarring right apex"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'fibronodular scarring' (a potentially significant finding often associated with prior TB or other granulomatous disease) but provides no recommendation for comparison with prior imaging or clinical correlation, which is standard practice for such findings.",
+      "evidence": "There is minimal fibronodular scarring right apex"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is grammatically awkward and lacks professional polish ('minimal fibronodular scarring right apex, otherwise lungs clear' is a run-on fragment rather than a complete sentence).",
+      "evidence": "There is minimal fibronodular scarring right apex, otherwise lungs clear"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents definitive diagnoses without the supporting evidence required to justify that certainty. Without findings, the confidence level cannot be calibrated.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

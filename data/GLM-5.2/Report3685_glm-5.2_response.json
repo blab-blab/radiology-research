@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings documented in the Findings section, specifically the calcified thoracic aorta, tracheal deviation secondary to a goiter, and advanced degenerative change of the thoracic spine.",
+      "evidence": "Impression: \"No acute cardiopulmonary findings.\" omits Findings: \"Calcified thoracic aorta. Mild rightward deviation of the trachea... secondary to a goiter... Advanced degenerative change of the thoracic spine.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression does not directly contradict the Findings, stating 'No acute cardiopulmonary findings' is slightly imprecise because a goiter causing tracheal deviation is a cardiopulmonary (airway) finding, even if it is chronic and non-acute.",
+      "evidence": "Findings: \"Mild rightward deviation of the trachea, unchanged from comparison, secondary to a goiter.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (arthritic changes of the skeletal structures).",
+      "evidence": "Findings: 'Arthritic changes of the skeletal structures are noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation or follow-up for the arthritic changes, which may be clinically relevant depending on context.",
+      "evidence": "Impression: 'No acute pulmonary disease. No gross evidence for rib fracture.'"
+    }
+  ]
+}

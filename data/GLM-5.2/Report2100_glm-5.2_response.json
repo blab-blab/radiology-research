@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the questionable cavitary lesion in the right lower lobe, which is an uncertain but clinically significant finding that warrants communication and follow-up.",
+      "evidence": "Findings: \"Questionable thin-walled cavitary lesion in the right lower lobe, only seen on the AP view and may represent artifact.\" Impression: \"1. No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute cardiopulmonary findings, which contradicts the presence of an aortic calcification and a questionable cavitary lesion detailed in the Findings.",
+      "evidence": "Findings: \"Atherosclerotic calcification of the aorta.\" and \"Questionable thin-walled cavitary lesion...\" Impression: \"1. No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a questionable cavitary lesion that may represent a true finding versus an artifact, there is no recommendation for clinical correlation or further imaging (e.g., a lateral view or CT) to resolve the uncertainty.",
+      "evidence": "Findings: \"Questionable thin-walled cavitary lesion in the right lower lobe, only seen on the AP view and may represent artifact.\""
+    }
+  ]
+}

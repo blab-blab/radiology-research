@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific mention of stable calcified granulomas/lymph nodes and the intact sternotomy. While these are chronic/stable findings, omitting them entirely from the summary when they were explicitly detailed in the Findings reduces completeness slightly, though the main acute concerns (cardiomegaly, atelectasis) are captured.",
+      "evidence": "Findings: 'Unchanged appearance of left perihilar calcified lymph and left basilar calcified granuloma.' Impression does not mention these."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error that makes the sentence awkward and slightly ambiguous ('The negative for...'). It should read 'Negative for...' or 'There is no...'. Additionally, 'prominent interstitial markings' in findings becomes 'prominent bibasilar airspace opacities' in the impression, which is a slight shift in terminology that could cause minor confusion, though the conclusion (atelectasis) clarifies it.",
+      "evidence": "Findings: 'The negative for pneumothorax, focal infiltrate, or large pleural effusion.'"
+    }
+  ]
+}

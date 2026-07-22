@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the degenerative changes of the thoracic spine mentioned in the Findings. While minor, this is a secondary finding that was not carried forward or generalized.",
+      "evidence": "Degenerative changes of the thoracic spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error in the Findings section ('There is streaky airspace opacities' should be 'There are').",
+      "evidence": "There is streaky airspace opacities in the left suprahilar..."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces 'focal atelectasis' which was not explicitly mentioned in the Findings. While it may be the intended cause of the streaky opacities, it represents an unsupported addition.",
+      "evidence": "Findings: streaky airspace opacities... Impression: focal atelectasis and scarring."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The presence of streaky airspace opacities in a patient with emphysema may warrant a recommendation for clinical correlation (e.g., to evaluate for infection) or comparison with prior imaging, but no follow-up language is provided.",
+      "evidence": "streaky airspace opacities in the left suprahilar and lingular regions."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression states 'focal atelectasis and scarring' with certainty, whereas the Findings only described 'streaky airspace opacities' without definitively attributing them to atelectasis.",
+      "evidence": "Findings: streaky airspace opacities... Impression: focal atelectasis and scarring."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings. The Findings explicitly state that the heart size is within normal limits and cardiomediastinal contours are normal, but the Impression only states 'No active tuberculosis' without addressing the normal findings, which are clinically relevant in the context of a comprehensive chest imaging evaluation.",
+      "evidence": "Findings: 'Heart size within normal limits and cardiomediastinal contours are normal. Lungs are clear bilaterally. No focal consolidations. No pleural effusions or pneumothorax. Bony structures and soft tissues are unremarkable.'"
+    }
+  ]
+}

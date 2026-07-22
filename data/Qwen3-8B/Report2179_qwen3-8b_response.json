@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (flattening of the bilateral hemidiaphragms), which may indicate underlying pathology such as diaphragmatic paralysis or chronic obstructive pulmonary disease.",
+      "evidence": "Findings: Flattening of the bilateral hemidiaphragms. Lungs are clear. Soft tissues and bony structures unremarkable. No pneumothorax or effusion."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, despite the presence of a potentially significant finding (flattened hemidiaphragms) that may require further investigation.",
+      "evidence": "Impression: Mild hyperexpansion. No acute process."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant secondary findings mentioned in the Findings, specifically the status post valve replacement/sternotomy and residuals of prior granulomatous infection.",
+      "evidence": "Findings: \"The patient is status post valve replacement. sternotomy intact... Residuals of prior granulomatous infection.\" Impression: \"1. Stable cardiomegaly without evidence for acute pulmonary process.\""
+    }
+  ]
+}

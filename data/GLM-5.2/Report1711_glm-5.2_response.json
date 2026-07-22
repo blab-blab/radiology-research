@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (Left hemidiaphragm eventration) that was explicitly noted in the Findings.",
+      "evidence": "Findings: \"Left hemidiaphragm eventration.\" Impression: \"No acute findings\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute findings', which is technically consistent with the lack of acute pulmonary pathology, but it completely ignores the positive anatomical finding of diaphragmatic eventration, making the summary misleading.",
+      "evidence": "Findings: \"Left hemidiaphragm eventration.\" Impression: \"No acute findings\""
+    }
+  ]
+}

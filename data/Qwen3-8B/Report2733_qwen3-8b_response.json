@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the routine negative findings from the Findings section, which are clinically relevant and should be summarized rather than omitted.",
+      "evidence": "Findings: 'The heart size and mediastinal silhouette are within normal limits for contour. No pneumothorax or pleural effusions. The are intact.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, which is needed for an uncertain finding such as 'concerning for pneumonia'.",
+      "evidence": "Impression: 'Bibasilar airspace opacities, right greater than left. These findings are concerning for pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'concerning for pneumonia' is a strong statement without sufficient hedging, which may overstate the certainty of the finding.",
+      "evidence": "Impression: 'These findings are concerning for pneumonia.'"
+    }
+  ]
+}

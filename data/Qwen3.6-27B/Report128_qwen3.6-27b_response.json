@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings section, including hyperinflation (suggestive of COPD/emphysema), old granulomatous disease, and atherosclerotic vascular disease. While 'stable' implies comparison, the specific nature of the chronic lung changes (fibrosis vs hyperinfection) is not fully captured, potentially missing actionable context for respiratory management.",
+      "evidence": "Findings mention: 'Lungs are overall hyperexpanded... Sequelae of old granulomatous disease... atherosclerotic vascular disease.' Impression only states: 'Overall stable appearance... suggesting pulmonary fibrosis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a severe grammatical error that renders the sentence incomplete and confusing. The phrase 'This appearance is overall not significantly' lacks a predicate adjective (e.g., 'changed'), making it impossible to determine if the author meant 'not significantly changed' or something else.",
+      "evidence": "\"This appearance is overall not significantly.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in specificity. The Findings describe 'prominent interstitial markings... suggesting pulmonary fibrosis' and note the appearance is 'not significantly [changed]'. The Impression summarizes this as 'stable appearance... suggesting pulmonary fibrosis.' While not a direct contradiction, the Impression fails to explicitly confirm the stability of the *fibrosis* specifically versus just the general chest appearance, though 'stable appearance' generally covers it. The main issue here is the broken sentence in findings making consistency hard to verify perfectly.",
+      "evidence": "Findings: 'This appearance is overall not significantly.' Impression: 'Overall stable appearance...'"
+    }
+  ]
+}

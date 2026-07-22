@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there are no detailed radiographic observations provided to support the Impression. The report lacks basic structural completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is missing, the Impression is completely unsupported. It is impossible to verify if the conclusions (no active disease, healing scapular fracture) align with the imaging observations.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A healing scapular fracture is an actionable finding that typically warrants some form of clinical correlation or orthopedic follow-up to ensure proper union, but no specific next steps are recommended.",
+      "evidence": "Healing scapular fracture."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No active disease' is non-specific and vague for a radiology report. It does not clearly define what was evaluated or ruled out (e.g., pneumonia, malignancy, active fracture).",
+      "evidence": "No active disease."
+    }
+  ]
+}

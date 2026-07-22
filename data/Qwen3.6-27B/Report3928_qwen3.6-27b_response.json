@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute process') fails to reflect specific chronic findings noted in the Findings (aortic calcification, prior granulomatous disease, thoracic spondylosis). While these are not acute, omitting them entirely from the summary means the report does not address everything clinically important raised in the Findings, particularly if the clinician needs confirmation of known chronic conditions or incidental findings.",
+      "evidence": "Findings: 'Aortic calcification. Prior granulomatous disease... Thoracic spondylosis.' Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings list specific positive observations (calcifications, degenerative changes), while the Impression provides a blanket negative statement ('No acute process') that implicitly dismisses these positives without acknowledging them. While not a direct contradiction of fact, it creates a disconnect where the detailed findings are not synthesized into the conclusion.",
+      "evidence": "Findings list specific abnormalities; Impression states only 'No acute process'."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Prior granulomatous disease' and 'Aortic calcification'. While often incidental, the complete absence of any recommendation language (e.g., 'no further imaging required' or 'clinical correlation') for these specific findings, combined with a vague impression, leaves the clinician without guidance on whether these are new or stable. More critically, if 'Prior granulomatous disease' implies active concern or needs comparison, the lack of any directive is a failure in actionability for uncertain/chronic findings that might need context.",
+      "evidence": "Findings: 'Prior granulomatous disease.' Impression: 'No acute process.' (No recommendation provided)."
+    }
+  ]
+}

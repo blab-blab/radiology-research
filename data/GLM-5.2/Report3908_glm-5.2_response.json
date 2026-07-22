@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary, chronic finding that was explicitly raised in the Findings.",
+      "evidence": "Findings: 'Multilevel thoracic spondylosis is again demonstrated.' vs Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression does not contradict the Findings, it is slightly less complete than ideal by leaving out the documented incidental skeletal finding, making the alignment slightly imprecise.",
+      "evidence": "Findings mention 'Multilevel thoracic spondylosis' which is absent from the Impression."
+    }
+  ]
+}

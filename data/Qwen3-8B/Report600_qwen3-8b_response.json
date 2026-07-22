@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (calcified left hilar lymph/granulomas) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Calcified left hilar lymph /granulomas.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for the calcified hilar lymph/granulomas, which may be a chronic finding but could still warrant clinical correlation, especially if the patient has a history of tuberculosis or other granulomatous disease.",
+      "evidence": "Impression: 'Negative for acute abnormality.'"
+    }
+  ]
+}

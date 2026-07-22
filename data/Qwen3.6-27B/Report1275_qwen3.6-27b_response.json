@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks a detailed description of the anatomy and pathology. The Impression contains all the diagnostic information, making it impossible to distinguish between raw observations and synthesized conclusions. This violates the structural requirement that Findings and Impression be clearly distinguishable.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'if findings localize to this region' is vague and clinically ambiguous. It is unclear what specific clinical findings or symptoms the radiologist is referring to, creating confusion about the certainty of the fracture diagnosis.",
+      "evidence": "Age-indeterminate contour deformity of the right lateral 8th rib, if findings localize to this region, suspect acute fracture."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a suspected acute rib fracture and lung opacities (atelectasis vs other) but provides no specific recommendation for follow-up imaging (e.g., dedicated rib series or CT if clinical suspicion remains high) or clinical correlation, despite the uncertainty expressed.",
+      "evidence": "suspect acute fracture... central and basilar opacities most suggestive of atelectasis."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'if findings localize to this region' is non-standard and imprecise. It mixes radiological observation with clinical correlation in a way that obscures the radiologist's actual level of confidence in the imaging appearance itself.",
+      "evidence": "if findings localize to this region, suspect acute fracture"
+    }
+  ]
+}

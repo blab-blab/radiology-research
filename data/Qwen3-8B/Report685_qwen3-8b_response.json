@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mild degenerative changes of the thoracic spine, which is mentioned in the Findings section.",
+      "evidence": "Lateral view reveals mild degenerative changes of the thoracic spine."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the mild degenerative changes of the thoracic spine, which may require clinical correlation or further imaging.",
+      "evidence": "Lateral view reveals mild degenerative changes of the thoracic spine."
+    }
+  ]
+}

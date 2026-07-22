@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (the presence of central and basilar opacities most suggestive of atelectasis) and fails to clearly distinguish between Findings and Impression.",
+      "evidence": "Findings: 'Very low lung volumes, central and basilar opacities most suggestive of atelectasis.' Impression: 'Age-indeterminate contour deformity of the right lateral 8th rib, if findings localize to this region, suspect acute fracture.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, particularly in the description of the rib deformity and the interpretation of the lung opacities.",
+      "evidence": "'Age-indeterminate contour deformity of the right lateral 8th rib, if findings localize to this region, suspect acute fracture.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces uncertainty about the rib deformity without clearly linking it to the Findings, creating a disconnect between the two sections.",
+      "evidence": "Findings: 'Age-indeterminate contour deformity of the right lateral 8th rib...' Impression: 'if findings localize to this region, suspect acute fracture.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the atelectasis or the rib deformity, which are both clinically relevant findings.",
+      "evidence": "Findings: 'Very low lung volumes, central and basilar opacities most suggestive of atelectasis.' Impression: 'No recommendation provided.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'if findings localize to this region' introduces unnecessary uncertainty without clear justification, which could affect clinical interpretation.",
+      "evidence": "'Age-indeterminate contour deformity of the right lateral 8th rib, if findings localize to this region, suspect acute fracture.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding mentioned in the Findings.",
+      "evidence": "Findings states 'There are calcified hilar lymph bilaterally' but the Impression makes no mention of this."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces 'atelectasis' as a diagnostic consideration, which was not described or suggested in the Findings.",
+      "evidence": "Findings mentions 'bibasilar airspace opacities' while Impression states 'bibasilar atelectasis and/or airspace disease'."
+    }
+  ]
+}

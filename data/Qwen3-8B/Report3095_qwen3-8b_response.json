@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mildly enlarged heart size, which is a clinically significant finding that should be reflected in the summary.",
+      "evidence": "Findings: 'Heart size is mildly enlarged.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks specific next steps for a finding that may suggest interstitial edema or infection, which could require further evaluation or follow-up.",
+      "evidence": "Impression: 'Findings concerning for interstitial edema or infection.'"
+    }
+  ]
+}

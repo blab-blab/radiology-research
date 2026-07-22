@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of arthritic changes in the spine, failing to reflect all clinically significant observations from the Findings.",
+      "evidence": "Findings: \"Arthritic changes are seen throughout the spine and both.\" Impression: \"No active disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings sentence is abruptly truncated, cutting off after 'both' and leaving the sentence grammatically incomplete and ambiguous.",
+      "evidence": "Arthritic changes are seen throughout the spine and both."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No active disease', which implicitly dismisses the arthritic changes noted in the Findings as inactive/incidental without explicitly acknowledging them, creating a minor disconnect between the sections.",
+      "evidence": "Findings: \"Arthritic changes are seen...\" vs Impression: \"No active disease.\""
+    }
+  ]
+}

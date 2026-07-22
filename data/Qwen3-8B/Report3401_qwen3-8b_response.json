@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the presence of a bullet in the left chest wall) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'A bullet is present in the posterior soft tissues of the left chest wall, stable compared to prior examination.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (the presence of a bullet) is not addressed with any recommendation or follow-up, which is clinically inappropriate.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant findings present in the Findings section. Specifically, 'degenerative disc disease' and 'aortic tortuosity' are noted in the findings but not reflected in the impression. While routine negatives can be condensed, incidental positive findings like degenerative changes or vascular anomalies should ideally be acknowledged or explicitly excluded from the summary if they are deemed non-contributory to the acute diagnosis, rather than silently dropped.",
+      "evidence": "Findings: 'Aorta is somewhat tortuous. Degenerative disc disease is present in the thoracic spine.' Impression: 'Cardiomegaly and pulmonary venous hypertension'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings section contains a grammatical error/typo ('Pulmonary are engorged') which is slightly non-standard and ambiguous (likely meant 'Pulmonary vessels' or 'Pulmonary vasculature'). While the meaning is recoverable, it reduces precision.",
+      "evidence": "Findings: 'Pulmonary are engorged.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant pathology (cardiomegaly and pulmonary venous hypertension) but provides no clinical correlation or next steps. For findings suggestive of heart failure or fluid overload, standard practice often includes a recommendation for clinical correlation (e.g., 'clinical correlation for heart failure') or comparison with prior studies to assess chronicity vs. acute change. The complete absence of any recommendation language for these significant abnormalities is a deficiency.",
+      "evidence": "Impression: 'Cardiomegaly and pulmonary venous hypertension' [No follow-up or clinical correlation suggested]"
+    }
+  ]
+}

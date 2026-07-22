@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'low volume lungs' which may be significant in certain clinical contexts (e.g., chronic obstructive pulmonary disease, interstitial lung disease, or other restrictive lung diseases).",
+      "evidence": "Findings: 'Low volume lungs.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for a finding that may have clinical significance, despite being labeled as 'no acute abnormality'.",
+      "evidence": "Impression: 'No acute abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the mention that the cardiomegaly and pulmonary vascularity are unchanged. This omission could lead to misinterpretation of the stability of the findings.",
+      "evidence": "Findings: 'Cardiomegaly is present. This is unchanged. There is mild prominence of the pulmonary vascularity which is unchanged.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a finding that may represent a significant or evolving condition (e.g., cardiomegaly), which is a clinically relevant finding that may require further evaluation.",
+      "evidence": "Impression: '1. Cardiomegaly with mild vascular prominence. No change.'"
+    }
+  ]
+}

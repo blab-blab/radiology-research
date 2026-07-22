@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'left base streaky opacity due to scarring or discoid atelectasis' mentioned in the Findings. While this may be considered chronic/stable, it is a distinct positive finding that is not subsumed by the general statement 'no acute cardiac or pulmonary disease process', potentially leading to confusion if the clinician expects all findings to be listed.",
+      "evidence": "Findings: 'There is left base streaky opacity due to scarring or discoid atelectasis.' Impression: 'Otherwise no acute cardiac or pulmonary disease process identified.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence structure in the first point of the Impression is grammatically broken and ambiguous. It states 'However, is recommended given the history of malignancy' but fails to specify *what* is recommended (e.g., CT scan, follow-up). This creates significant ambiguity regarding the next steps.",
+      "evidence": "Impression: '1. indeterminant small nodular opacities. May be granulomas or bone islands. However, is recommended given the history of malignancy.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a clinically significant uncertainty (indeterminate nodules in a patient with malignancy history) but fails to provide a specific recommendation. It uses the passive/fragmented phrase 'is recommended' without specifying the modality, timing, or type of follow-up (e.g., 'CT chest for further characterization'). This is a critical failure in actionability for an equivocal finding.",
+      "evidence": "Impression: 'However, is recommended given the history of malignancy.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'indeterminant' is used (likely a typo for indeterminate), and while the differential (granulomas vs bone islands) is provided, the lack of a concrete plan to resolve this uncertainty leaves the clinical risk undefined. The hedging is present but not calibrated with an appropriate resolution path.",
+      "evidence": "Impression: 'indeterminant small nodular opacities. May be granulomas or bone islands.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of left basilar opacity representing chronic fibrosis/scar, which is a secondary but important finding that should be mentioned in the Impression.",
+      "evidence": "Findings: 'Left basilar opacity represents chronic fibrosis/scar.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the chronic fibrosis/scar, despite its potential relevance for clinical follow-up or correlation with the patient's history.",
+      "evidence": "Impression: 'Stable cardiomegaly without acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

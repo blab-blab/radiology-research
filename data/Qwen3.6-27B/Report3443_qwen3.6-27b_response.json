@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary descriptive evidence to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression makes specific diagnostic claims (winged scapula, soft tissue injury) that are completely unsupported by the Findings section, which contains no data. There is a total disconnect between the evidence provided and the conclusion drawn.",
+      "evidence": "Findings: nan ... Impression: Winged right scapula consistent with supporting structure soft tissue injury."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report expresses false certainty about a diagnosis ('consistent with... injury') without providing any observational findings to justify this confidence. It is impossible to calibrate uncertainty when no findings are described.",
+      "evidence": "Winged right scapula consistent with supporting structure soft tissue injury."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a potential injury (soft tissue injury associated with winged scapula) but provides no recommendation for clinical correlation, orthopedic consultation, or further imaging to assess the extent of the injury or nerve involvement.",
+      "evidence": "Winged right scapula consistent with supporting structure soft tissue injury."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'supporting structure soft tissue injury' is vague and non-standard radiological terminology. It is unclear which specific muscles or tendons are implicated (e.g., serratus anterior, trapezius).",
+      "evidence": "supporting structure soft tissue injury"
+    }
+  ]
+}

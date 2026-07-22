@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. An 8mm calcified granuloma is a specific positive finding that should be mentioned in the Impression, even if it is benign and requires no follow-up.",
+      "evidence": "Findings: \"8mm calcified granuloma in the right base.\" Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While stating 'No acute cardiopulmonary findings' is technically true since a calcified granuloma is a chronic/benign finding, the Impression does not clearly acknowledge the presence of the granuloma described in the Findings.",
+      "evidence": "Findings: \"8mm calcified granuloma in the right base.\" Impression: \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

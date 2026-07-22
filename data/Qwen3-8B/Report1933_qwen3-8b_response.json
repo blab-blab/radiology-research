@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (aortic ectasia) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Aorta is ectatic.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (aortic ectasia) lacks any recommendation or follow-up language, which is clinically inappropriate.",
+      "evidence": "Findings: 'Aorta is ectatic.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

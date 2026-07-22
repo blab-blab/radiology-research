@@ -1,0 +1,26 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 5,
+    "actionability_language": 3,
+    "uncertainty_handling": 5
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of aortic ectasia and atherosclerosis, which is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'The aorta is ectatic and atherosclerotic but stable.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the aortic ectasia and atherosclerosis, which are clinically significant findings that may require follow-up.",
+      "evidence": "Impression: 'Unchanged degenerative and atherosclerotic changes of the thoracic aorta.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The use of 'sternotomy are again noted' is grammatically incorrect and could be more concise.",
+      "evidence": "Findings: 'sternotomy are again noted.'"
+    }
+  ]
+}

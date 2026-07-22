@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is slightly wordy and awkward, particularly the clause 'if desired one may consider', which is unnecessary padding.",
+      "evidence": "if desired one may consider CT for further characterization."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a CT to characterize a stable, dense nodular opacity that may be granulomatous is slightly non-specific regarding the timeline and necessity of the follow-up.",
+      "evidence": "if desired one may consider CT for further characterization."
+    }
+  ]
+}

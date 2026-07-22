@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of pacemaker leads, which is a clinically significant device finding mentioned in the Findings. While not an acute pathology, it is a key structural detail often required for clinical context (e.g., lead position verification). The score is 3 rather than 2 because the primary diagnostic conclusion (pneumonia) is captured, but the omission of the device status makes it less complete.",
+      "evidence": "Findings: 'Pacemaker leads are within the right atrium and ventricle.' Impression: [Does not mention pacemaker]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and awkward phrasing that reduce clarity. Specifically, 'Lungs demonstrate there is...' is wordy and non-standard. The opening sentence fragment 'and lateral chest examination was obtained' is also poor style.",
+      "evidence": "Findings: 'and lateral chest examination was obtained... Lungs demonstrate there is right lower lobe airspace disease'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant acute finding (pneumonia with effusion) but provides no recommendation for follow-up, clinical correlation, or treatment monitoring. For an acute infectious process, standard practice often includes suggesting clinical correlation or follow-up imaging to ensure resolution, especially given the 'suspicious' nature noted in findings. The complete absence of next-step language for a positive acute diagnosis is a significant deficiency.",
+      "evidence": "Impression: '1. Right lower lobe airspace disease and small effusion probably representing pneumonia.' [No follow-up or clinical correlation suggested]"
+    }
+  ]
+}

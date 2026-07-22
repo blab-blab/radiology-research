@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits important contextual information from the Findings, such as the location of the airspace disease (behind the right hemidiaphragm) and the fact that it is seen on both PA and lateral views, which are clinically relevant details.",
+      "evidence": "Findings: 'There is airspace disease in the right lower lobe seen behind the right hemidiaphragm on PA view. This is also well seen on lateral view.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend any follow-up or next steps for a confirmed pneumonia, which is a significant clinical finding that warrants management guidance.",
+      "evidence": "Impression: 'The right lower lobe pneumonia'"
+    }
+  ]
+}

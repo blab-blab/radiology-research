@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the 5 mm nodular opacity on the left upper lung) and fails to clearly distinguish between findings and impression, making it difficult to assess the full clinical context.",
+      "evidence": "Findings: ... a 5 mm nodular opacity projecting over the left upper lung at the level of AP. These findings could be further evaluated if clinically indicated."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity, particularly in the description of the 13-14 mm ring-shaped opacity.",
+      "evidence": "13 - 14 mm ring-shaped opacity with central lucency, seen with certainty on PA view only, projects over right midlung."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions the 5 mm nodular opacity but does not clearly link it to the rest of the findings, creating a minor inconsistency in how findings are presented.",
+      "evidence": "These findings could be further evaluated if clinically indicated. No acute airspace disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is generic and lacks specificity, failing to provide a clear, actionable next step for the 5 mm nodular opacity.",
+      "evidence": "These findings could be further evaluated if clinically indicated."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'uncertain if this represents something within the lung or external to the patient' is appropriately hedged, but the phrasing is slightly vague and could be more precise.",
+      "evidence": "Uncertain if this represent something within the lung or external to the patient."
+    }
+  ]
+}

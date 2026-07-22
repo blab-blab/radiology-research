@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is missing entirely (marked as 'nan'), making it impossible to verify if the Impression addresses all clinically significant findings raised in the body of the report. The report lacks the standard structure where detailed observations are separated from the summary.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'right chest tip' is non-standard and ambiguous radiological terminology. It likely refers to the tip of a right-sided central venous catheter, but without explicit mention of a line or tube in the text, this phrasing is confusing and requires inference.",
+      "evidence": "right chest tip in the high SVC"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'no definite pleural effusion' implies uncertainty about a negative finding. While technically hedging, standard reporting usually states 'no pleural effusion' if none is seen, or specifies the limitation (e.g., 'small effusion difficult to exclude'). This phrasing is slightly weaker than ideal for a clear negative.",
+      "evidence": "no definite pleural effusion seen"
+    }
+  ]
+}

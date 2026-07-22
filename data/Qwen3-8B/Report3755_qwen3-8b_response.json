@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (diffuse idiopathic skeletal hyperostosis) that was explicitly mentioned in the Findings.",
+      "evidence": "Bridging syndesmophytes are noted throughout visualized thoracolumbar spine. This could indicate diffuse idiopathic skeletal hyperostosis. This is similar to prior imaging."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (possible diffuse idiopathic skeletal hyperostosis) is not addressed with any recommendation or follow-up, which is clinically inappropriate.",
+      "evidence": "Bridging syndesmophytes are noted throughout visualized thoracolumbar spine. This could indicate diffuse idiopathic skeletal hyperostosis. This is similar to prior imaging."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "This could indicate diffuse idiopathic skeletal hyperostosis. This is similar to prior imaging."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the sternal fracture, which is a clinically significant finding mentioned in the Findings.",
+      "evidence": "There is a fracture of superior sternotomy unchanged."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The pulmonary and mediastinum' is grammatically awkward and non-standard; it should typically be 'The pulmonary vasculature and mediastinum' or 'The lungs and mediastinum'.",
+      "evidence": "The pulmonary and mediastinum are within normal limits."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a 'suspected... airspace opacity', while the Impression states 'Possible... pneumonia'. While related, this represents a slight mismatch in terminology (radiographic pattern vs. clinical diagnosis) without explicitly bridging the two.",
+      "evidence": "suspected right lower lobe airspace opacity... Possible right lower lobe pneumonia"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a suspected/possible pneumonia, there is no recommendation for clinical correlation (e.g., to correlate with symptoms like fever or cough) to help confirm the diagnosis.",
+      "evidence": "Possible right lower lobe pneumonia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'possible' is slightly less calibrated than 'suspected' (from the Findings) for an opacity that is actually visualized but uncertain in nature, though this does not drastically alter the clinical picture.",
+      "evidence": "Possible right lower lobe pneumonia."
+    }
+  ]
+}

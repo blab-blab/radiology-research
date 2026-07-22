@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, specifically the degenerative changes in the acromioclavicular joints and soft tissue findings in the right upper extremity.",
+      "evidence": "Findings: 'There are degenerative changes within the bilaterally and left acromioclavicular joint. in the soft tissues of the right upper extremity.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains grammatical errors and awkward phrasing, such as 'in the soft tissues of the right upper extremity' which is unclear and unnecessarily wordy.",
+      "evidence": "Findings: 'in the soft tissues of the right upper extremity.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the degenerative changes, which may require further evaluation or monitoring.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The osseous structures are intact' is unnecessarily wordy and could be more concise.",
+      "evidence": "Findings: 'The osseous structures are intact.'"
+    }
+  ]
+}

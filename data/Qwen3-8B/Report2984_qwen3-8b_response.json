@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of calcified lymph node and spondylosis, which are mentioned in the Findings section.",
+      "evidence": "Findings: 'AP duct is calcified lymph node. spine spondylosis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'AP duct is calcified lymph node' is unclear and awkwardly phrased, making it difficult to interpret the exact finding.",
+      "evidence": "Findings: 'AP duct is calcified lymph node.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The term 'cardiomegaly' is used in the Impression, but the Findings mention 'cardiac silhouette remains moderately enlarged,' which is a more precise description. This slight inconsistency is minor but present.",
+      "evidence": "Findings: 'Cardiac silhouette remains moderately enlarged.' Impression: 'Cardiomegaly.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the finding of moderate cardiomegaly, which may require further evaluation or follow-up.",
+      "evidence": "Impression: 'Cardiomegaly. No acute pulmonary disease process.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'moderately enlarged' is used in the Findings, but the Impression uses 'cardiomegaly' without specifying the degree, which could lead to over- or underestimation of the clinical significance.",
+      "evidence": "Findings: 'Cardiac silhouette remains moderately enlarged.' Impression: 'Cardiomegaly.'"
+    }
+  ]
+}

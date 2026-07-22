@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the prominent interstitial markings and the catheter tubing, both of which are clinically relevant findings mentioned in the Findings.",
+      "evidence": "Findings: 'Prominent interstitial markings.' and 'Catheter tubing present in the upper midabdomen.' vs. Impression: 'Small bilateral pleural effusions.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indwelling catheter and prominent interstitial markings but provides no recommendation for clinical correlation or comparison with prior imaging to assess for changes or etiology.",
+      "evidence": "Catheter tubing present in the upper midabdomen."
+    }
+  ]
+}

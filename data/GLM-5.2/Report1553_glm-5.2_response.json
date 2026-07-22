@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary finding mentioned in the Findings. While routine negatives are correctly condensed, the presence of spine marginal osteophytes is a positive finding that should be briefly reflected in the summary.",
+      "evidence": "Findings: \"There are spine marginal osteophytes.\" Impression: \"Stable chest. No acute disease process identified.\""
+    }
+  ]
+}

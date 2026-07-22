@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings such as the sternotomy, atherosclerotic changes of the aorta, and arthritic changes, which are important for clinical management and follow-up.",
+      "evidence": "Findings: 'There has been a sternotomy. The heart is not significantly enlarged. There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the sternotomy, atherosclerotic changes, or arthritic changes, which are relevant for patient management.",
+      "evidence": "Impression: 'No acute pulmonary disease.'"
+    }
+  ]
+}

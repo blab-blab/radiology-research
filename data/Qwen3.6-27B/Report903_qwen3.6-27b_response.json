@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, 'interstitial thickening' is a distinct pathological finding that is not synonymous with COPD (which typically presents with hyperexpansion and bullae). By labeling everything as 'Stable changes of COPD', the report fails to address the interstitial disease process, which may require different clinical management or further characterization.",
+      "evidence": "Findings: 'There is interstitial thickening bilaterally... Two bullae are seen...' vs Impression: 'Stable changes of COPD.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a semantic inconsistency between the specific findings and the summary. The Findings describe 'interstitial thickening' (suggestive of interstitial lung disease, fibrosis, or edema) and 'bullae/hyperexpansion' (suggestive of emphysema/COPD). The Impression collapses these distinct entities into a single diagnosis of COPD. While hyperexpansion supports COPD, interstitial thickening is not a standard feature of uncomplicated COPD and implies a co-morbidity or alternative diagnosis that is ignored in the summary.",
+      "evidence": "Findings: 'interstitial thickening bilaterally' ... Impression: 'Stable changes of COPD.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'interstitial thickening', which is an abnormal and potentially progressive finding. However, the Impression provides no recommendation for clinical correlation, comparison with older studies (beyond the vague 'stable' claim in the impression which isn't backed by specific metrics in the findings), or further imaging to characterize the interstitial disease. For a significant finding like bilateral interstitial thickening, a lack of any guidance on next steps is a critical omission.",
+      "evidence": "Findings: 'interstitial thickening bilaterally' ... Impression: 'Stable changes of COPD.' (No mention of ILD workup or correlation)."
+    }
+  ]
+}

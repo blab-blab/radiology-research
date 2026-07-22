@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains multiple severe typographical and grammatical errors that make the findings difficult to interpret, including nonsensical phrases.",
+      "evidence": "To the pulmonary interstitium is not clear, making it the vasculature somewhat indistinct... Recommend noncontrasted enhanced for evaluation... There are small calcified left hilar lymph."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a new, highly specific differential diagnosis (sarcoidosis) that is not mentioned or supported by the Findings. The Findings only vaguely suggest 'parenchymal nodules' based on indistinct vasculature.",
+      "evidence": "Findings: This may reflect parenchymal nodules. vs Impression: possibly reflecting underlying pulmonary sarcoidosis"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of small calcified left hilar lymph nodes (likely a typo for 'lymph nodes'), which is a clinically relevant secondary finding.",
+      "evidence": "Findings: There are small calcified left hilar lymph."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for CT imaging is garbled and lacks a specific timeframe. Additionally, asking if the patient has known malignancy risk factors is an appropriate clinical question but is phrased awkwardly as a directive.",
+      "evidence": "Recommend noncontrasted enhanced for evaluation of this nodule. Does this patient have known factors for malignancy?"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'possibly reflecting underlying pulmonary sarcoidosis' is poorly calibrated. While hilar lymph nodes and nodules can suggest sarcoidosis, jumping to this specific diagnosis without mentioning it in the Findings represents an overreach in diagnostic certainty.",
+      "evidence": "possibly reflecting underlying pulmonary sarcoidosis"
+    }
+  ]
+}

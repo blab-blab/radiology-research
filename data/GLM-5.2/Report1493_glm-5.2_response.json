@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects all clinically significant findings or if anything was omitted.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is blank, the Impression is entirely unsupported by the preceding text. There is no way to align the two sections.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor typographical error missing a word, though the intended meaning is still recoverable.",
+      "evidence": "if patient is at high for lung cancer"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a CT scan is appropriately cautious but lacks specificity regarding the type of CT (e.g., dedicated chest CT, with or without contrast) and the timeframe for follow-up.",
+      "evidence": "CT scan may be informative if patient is at high for lung cancer."
+    }
+  ]
+}

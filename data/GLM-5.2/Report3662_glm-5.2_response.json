@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, stable clinical findings mentioned in the Findings. While routine negatives are correctly summarized, specific documented findings like the calcified granuloma and degenerative changes are not reflected.",
+      "evidence": "Findings: \"Bilateral calcified hilar/perihilar lymph. Left lateral lung calcified granuloma... Stable degenerative changes of the thoracic spine.\" vs Impression: \"1. No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression begins with the redundant phrase 'Chest radiograph.' which is unnecessary filler.",
+      "evidence": "Impression: \"Chest radiograph. 1. No acute radiographic cardiopulmonary process.\""
+    }
+  ]
+}

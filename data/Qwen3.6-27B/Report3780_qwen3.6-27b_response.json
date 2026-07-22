@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically significant findings. The report structure is fundamentally broken.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language in the Impression is grammatically incoherent and contains severe typos, rendering it ambiguous and difficult to interpret. Phrases like 'Small conspicuous for size nodular density projecting in region of left costophrenic a calcified granuloma' are syntactically broken.",
+      "evidence": "Small conspicuous for size nodular density projecting in region of left costophrenic a calcified granuloma, was visible on chest x- from."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The report claims 'No acute abnormalities' and 'Stable appearing chest', but the description of the nodule is so garbled ('conspicuous for size... a calcified granuloma') that it is unclear if this represents a new finding, a stable finding, or an error. The contradiction between 'no acute abnormalities' and the presence of a 'conspicuous' density (if not clearly identified as benign/stable) creates confusion.",
+      "evidence": "No acute abnormalities since the previous chest radiograph... Small conspicuous for size nodular density"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the incoherent description of the pulmonary nodule, no appropriate next steps (such as comparison with prior imaging or CT follow-up) are clearly recommended. The report fails to provide actionable guidance for a potentially significant finding.",
+      "evidence": "was visible on chest x- from."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('No acute abnormalities') while simultaneously presenting a poorly described, 'conspicuous' finding. The uncertainty regarding the nature of the nodule is not properly hedged or clarified; instead, it is buried in broken syntax.",
+      "evidence": "Small conspicuous for size nodular density... No acute abnormalities"
+    }
+  ]
+}

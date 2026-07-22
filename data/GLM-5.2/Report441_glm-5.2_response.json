@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (calcified granulomas) mentioned in the Findings. While these represent benign, chronic disease, they are a positive finding that should be reflected in the summary to avoid the appearance of an oversight.",
+      "evidence": "Findings: \"Multiple scattered calcified pulmonary nodules, sequela of prior granulomatous disease.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary abnormality, which is technically supported by the Findings, but it fails to acknowledge the presence of the chronic pulmonary nodules, creating a slight disconnect between the detailed findings and the final summary.",
+      "evidence": "Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

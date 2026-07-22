@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary clinically relevant finding of asymmetric elevation of the right hemidiaphragm, burying it under the general statement of low lung volume.",
+      "evidence": "Findings: \"asymmetric elevation of the right hemidiaphragm, of uncertain chronicity\" vs Impression: \"Low lung volume exam. Otherwise, no acute findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'no acute findings', which slightly contradicts the uncertainty expressed in the Findings regarding the chronicity of the hemidiaphragm elevation; an acute process (e.g., subpulmonic effusion or phrenic nerve palsy) cannot be entirely excluded based on the text.",
+      "evidence": "Findings: \"of uncertain chronicity\" vs Impression: \"no acute findings\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of an elevated hemidiaphragm of uncertain chronicity warrants a recommendation for clinical correlation or comparison with prior imaging to determine chronicity, but none is provided.",
+      "evidence": "Findings: \"asymmetric elevation of the right hemidiaphragm, of uncertain chronicity\""
+    }
+  ]
+}

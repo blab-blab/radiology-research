@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the cardiac finding as 'Cardiomegaly' but omits the specific detail regarding the 'enlarged right atrium' mentioned in the Findings. While cardiomegaly is the primary takeaway, the specific chamber enlargement is a clinically significant detail that distinguishes the etiology (e.g., pulmonary hypertension vs. left heart failure) and should ideally be reflected or at least not ignored if it was explicitly noted as an abnormality.",
+      "evidence": "Findings: '...with enlarged right atrium.' Impression: 'Cardiomegaly...'"
+    }
+  ]
+}

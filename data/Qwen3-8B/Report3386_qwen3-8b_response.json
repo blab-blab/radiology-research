@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of acute infiltrates, effusions, and pneumothorax, which are not clearly reflected in the Impression.",
+      "evidence": "Findings: 'There are no acute infiltrates, effusions. There is no evidence of pneumothorax.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical recommendations for a normal chest x-ray, which is inappropriate for a normal finding that requires no follow-up.",
+      "evidence": "Impression: 'Normal chest x-'"
+    }
+  ]
+}

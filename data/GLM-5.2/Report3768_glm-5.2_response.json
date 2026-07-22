@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild cardiomegaly, which is a clinically significant positive finding that should be reflected in the summary.",
+      "evidence": "Findings: \"Mild cardiomegaly.\" Impression: \"Chronic lung disease with no acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is 'no acute cardiopulmonary abnormality', which slightly contradicts the Findings by burying the acute/active finding of mild cardiomegaly as a negative.",
+      "evidence": "Findings: \"Mild cardiomegaly.\" Impression: \"...no acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

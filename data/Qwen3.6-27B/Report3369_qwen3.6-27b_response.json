@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mediastinal shift to the left. In the context of a large pneumothorax, mediastinal shift indicates tension physiology, which is a critical clinical detail that must be highlighted in the summary.",
+      "evidence": "Findings: 'Mediastinum is shifted to the left...'; Impression: 'Large right pneumothorax with associated complete collapse of the right lower lobe.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight discrepancy in terminology. The Findings describe the right lower lobe as 'totally opaque,' while the Impression describes it as 'complete collapse.' While likely referring to the same pathology (atelectasis), 'opaque' can also imply consolidation or effusion, whereas 'collapse' is specific. More importantly, the Impression fails to mention the mediastinal shift noted in the Findings, creating an incomplete picture of the hemodynamic status.",
+      "evidence": "Findings: 'right lower lobe is totally opaque'; Impression: 'complete collapse of the right lower lobe'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report describes a large pneumothorax with mediastinal shift (tension pneumothorax), which is a life-threatening emergency. The Impression provides no recommendation for immediate intervention (e.g., chest tube placement, urgent clinical correlation). For such a critical finding, the absence of any actionability language or urgency indicator is a significant failure.",
+      "evidence": "Impression: 'Large right pneumothorax with associated complete collapse of the right lower lobe.'"
+    }
+  ]
+}

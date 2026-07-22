@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of hyperinflation, which is a key feature of COPD and should be explicitly mentioned.",
+      "evidence": "Findings: 'Lungs are hyperexpanded.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not address the eventration of the left hemidiaphragm, which may be relevant for differential diagnosis or follow-up.",
+      "evidence": "Findings: 'The eventration of the left hemidiaphragm identified previously is largely unchanged since the previous computed tomogram.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Findings of COPD with no acute changes' is vague and lacks specificity, which could lead to misinterpretation.",
+      "evidence": "Impression: 'Findings of COPD with no acute changes.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for follow-up or management, despite the presence of a chronic condition (COPD) and a previously noted finding (eventration).",
+      "evidence": "Impression: 'Findings of COPD with no acute changes.'"
+    }
+  ]
+}

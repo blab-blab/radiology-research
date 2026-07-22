@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the detailed description. The report lacks the necessary descriptive body to support the summary.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression lists specific pathological findings (tortuous calcified aorta, elevated right diaphragm, prominent hilar contours) that are not present in the Findings section. There is no textual basis in the Findings to support these conclusions, creating a complete disconnect between the two sections.",
+      "evidence": "Findings: nan ... Impression: Tortuous calcified aorta. Elevated right diaphragm."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies potentially significant findings such as 'prominent hilar contours' and 'elevated right diaphragm' but provides no recommendation for clinical correlation, comparison with prior studies, or further imaging. Given the ambiguity of these findings without context, a lack of guidance is a critical omission.",
+      "evidence": "Impression: Prominent hilar contours bilaterally. Elevated right diaphragm."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents definitive diagnoses ('Tortuous calcified aorta', 'Elevated right diaphragm') without any supporting descriptive evidence in the Findings section. This creates false certainty because the reader cannot verify if these are actual observations or errors, and there is no hedging to account for the missing data.",
+      "evidence": "Impression: Borderline heart size. Tortuous calcified aorta."
+    }
+  ]
+}

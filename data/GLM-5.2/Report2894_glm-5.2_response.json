@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the documented catheter and tube positions, which are clinically significant actionable findings that typically require documentation in the summary to confirm correct placement.",
+      "evidence": "Findings: \"The tracheostomy tube is in stable position. Right subclavian catheter tip is in the lower SVC. The left upper extremity PICC tip is in the mid SVC.\" Impression: \"1. No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error in the Findings section that makes the sentence slightly ambiguous.",
+      "evidence": "\"Surgical overlie the soft tissues of the neck.\""
+    }
+  ]
+}

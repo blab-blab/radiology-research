@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression focuses solely on the pulmonary opacity and omits the secondary finding of aortic calcification. While often incidental, omitting it entirely from the summary when it was explicitly noted in the findings is slightly less precise than ideal for a complete report.",
+      "evidence": "Findings: 'Mild calcification of the aortic.' Impression: [Does not mention aorta]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and non-standard phrasing ('There is a airspace', 'calcification of the aortic' instead of 'aorta'). The Impression lacks capitalization and punctuation, reducing professional clarity.",
+      "evidence": "Findings: 'There is a airspace opacity... Mild calcification of the aortic.' Impression: 'airspace opacity in the left upper lung which may represent...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('may represent streaky atelectasis or resolving pneumonia') but provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies. For a potentially active process like pneumonia, suggesting clinical correlation is standard practice.",
+      "evidence": "Impression: 'airspace opacity in the left upper lung which may represent streaky atelectasis or resolving pneumonia.' [No next steps provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' is appropriate for uncertainty, but the differential (atelectasis vs. pneumonia) is presented without context on likelihood. While not a major error, it could be slightly more calibrated by indicating which is more likely based on morphology if visible, or simply stating 'indeterminate opacity'.",
+      "evidence": "Impression: '...which may represent streaky atelectasis or resolving pneumonia.'"
+    }
+  ]
+}

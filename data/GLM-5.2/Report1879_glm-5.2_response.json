@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a specific negative finding for tuberculosis that is not explicitly mentioned in the Findings section. While 'no cavitations' and 'no focal airspace disease' support this conclusion, explicitly naming tuberculosis in the Impression without mentioning it in the Findings is a minor inconsistency.",
+      "evidence": "Impression: \"Specifically, no radiographic evidence of tuberculosis.\""
+    }
+  ]
+}

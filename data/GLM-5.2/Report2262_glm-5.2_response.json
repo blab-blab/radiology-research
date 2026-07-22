@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error and missing anatomical reference in the Findings section. 'The are intact' is missing a noun (likely 'bones'), and the sentence is grammatically incomplete.",
+      "evidence": "The are intact."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An abnormal finding (basal airspace opacity) is identified but lacks any recommendation for clinical correlation or follow-up imaging to determine the etiology (e.g., pneumonia, atelectasis, infarct).",
+      "evidence": "right basilar airspace opacity."
+    }
+  ]
+}

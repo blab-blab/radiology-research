@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a grammatical error and incomplete sentence structure in the first sentence ('stable from' is cut off or missing the comparison object), which creates ambiguity and reduces professional polish.",
+      "evidence": "The cardiomediastinal silhouette is normal in size in appearance and stable from."
+    }
+  ]
+}

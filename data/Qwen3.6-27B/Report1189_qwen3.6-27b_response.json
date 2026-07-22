@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant incidental findings mentioned in the Findings. Specifically, 'Evidence of prior granulomatous disease' and 'Mild degenerative changes of the thoracic spine' are not reflected in the summary. While these may be chronic/incidental, omitting them entirely from the Impression when they are explicitly noted in the Findings creates a gap where the reader might assume a completely normal study if they only read the Impression, or miss the context of prior disease.",
+      "evidence": "Findings: 'Evidence of prior granulomatous disease... Mild degenerative changes of the thoracic spine.' Impression: '1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings explicitly note non-acute abnormalities (granulomatous disease, degenerative changes), but the Impression states 'No acute radiographic cardiopulmonary process' without qualifying that chronic/incidental findings were present. While not a direct contradiction of fact, it fails to align the summary with the full content of the findings section, implying a normal study rather than an acute-negative study with incidental chronic findings.",
+      "evidence": "Findings list specific chronic changes; Impression summarizes only as 'No acute... process' without acknowledging the presence of the chronic findings."
+    }
+  ]
+}

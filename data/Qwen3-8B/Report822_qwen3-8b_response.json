@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of persistent bilateral lower lobe opacities and subsegmental atelectasis/scarring, which are explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'persistent bilateral lower lobe opacities, subsegmental atelectasis and scarring.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression uses redundant and verbose phrasing, such as 'Bibasilar subsegmental atelectasis or scarring,' which could be more concise and precise.",
+      "evidence": "Impression: 'Bibasilar subsegmental atelectasis or scarring.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation for the persistent opacities and atelectasis, which are potentially significant findings.",
+      "evidence": "Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not mention the hyperexpansion of the lungs, which is a key finding and may be clinically relevant.",
+      "evidence": "Findings: 'The lungs remain hyperexpanded.'"
+    }
+  ]
+}

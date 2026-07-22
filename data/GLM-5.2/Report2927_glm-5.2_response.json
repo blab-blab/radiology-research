@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects the radiographic observations.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'overlies the common bile duct' is completely disconnected from the preceding sentence about paratracheal calcifications and is unsupported by any findings. It introduces a contradictory or erroneous statement.",
+      "evidence": "Right paratracheal calcifications due to old histoplasmosis. overlies the common bile duct."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a punctuation/grammatical error with a lowercase fragment starting a sentence, and the final phrase is confusingly appended without context.",
+      "evidence": ". overlies the common bile duct."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'S-shaped spine curvature' (scoliosis). While this may be incidental, it is a distinct anatomical abnormality noted in the Findings. A score of 4 requires every clinically significant or notable finding to be reflected; omitting a structural deformity entirely from the summary reduces completeness.",
+      "evidence": "Findings: 'S-shaped spine curvature noted.' Impression: 'Cardiomegaly, no acute pulmonary findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in severity descriptors. The Findings describe the heart as 'mildly enlarged,' while the Impression uses the broader term 'Cardiomegaly.' While not contradictory, the Impression loses the specific qualifier ('mild') provided in the detailed findings.",
+      "evidence": "Findings: 'Heart size mildly enlarged.' Impression: 'Cardiomegaly'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (large hiatal hernia) and a secondary finding (degenerative spine changes) that were explicitly raised in the Findings.",
+      "evidence": "Findings: \"A large hiatal hernia is noted.\" and \"Degenerative changes are present in the spine.\" vs Impression: \"1. No evidence of active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no active disease, which is slightly inconsistent with noting a 'large' hiatal hernia, an anatomical abnormality that can be clinically symptomatic or actionable.",
+      "evidence": "Findings: \"A large hiatal hernia is noted.\" vs Impression: \"No evidence of active disease.\""
+    }
+  ]
+}

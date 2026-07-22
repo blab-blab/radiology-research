@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding mentioned in the Findings. The location of a central venous catheter ('right chest tip') is an actionable finding that should be documented in the Impression to confirm correct placement and exclude complications.",
+      "evidence": "Findings: \"The right chest tip is visualized in the mid SVC.\" | Impression: \"No acute disease.\""
+    }
+  ]
+}

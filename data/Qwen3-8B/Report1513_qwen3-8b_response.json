@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of calcified granulomatous disease, which is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'Calcified granulomatous disease noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a calcified granulomatous lesion, which may be clinically relevant depending on the context (e.g., TB, sarcoidosis, etc.).",
+      "evidence": "Impression: 'Mild streakiness, subsegmental atelectasis versus early infiltrate right lower lobe.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is somewhat vague and uses a dichotomy ('subsegmental atelectasis versus early infiltrate') without providing a clear, concise conclusion.",
+      "evidence": "Impression: 'Mild streakiness, subsegmental atelectasis versus early infiltrate right lower lobe.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'versus' implies uncertainty, but the report does not clearly hedge or qualify the interpretation, which could lead to misinterpretation.",
+      "evidence": "Impression: 'Mild streakiness, subsegmental atelectasis versus early infiltrate right lower lobe.'"
+    }
+  ]
+}

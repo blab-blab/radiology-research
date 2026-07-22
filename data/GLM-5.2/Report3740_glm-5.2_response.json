@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "For a probable pneumonia, there is no recommendation for clinical correlation (e.g., to assess for fever or cough) to help confirm the diagnosis and guide management.",
+      "evidence": "Impression: Probable right lower lobe pneumonia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings describe a definitive 'diffuse airspace opacity', but the Impression diagnoses 'probable pneumonia'. While pneumonia is the most common cause, using 'probable' slightly under-hedges the finding by not acknowledging other etiologies (e.g., atelectasis, aspiration) that can present identically on a single radiograph.",
+      "evidence": "Findings: diffuse right lower lobe airspace opacity... Impression: Probable right lower lobe pneumonia."
+    }
+  ]
+}

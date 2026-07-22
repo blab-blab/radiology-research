@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary findings of the left basilar airspace opacity (attributed to epicardial fat/soft tissues) and DISH of the thoracic spine. While these are benign/incidental, they are clinically relevant details that should be reflected in the summary.",
+      "evidence": "Findings: \"Left basilar airspace opacity secondary to epicardial fat and overlying soft tissues. DISH of the thoracic spine is noted.\" Impression: \"Stable cardiomegaly. Clear lungs.\""
+    }
+  ]
+}

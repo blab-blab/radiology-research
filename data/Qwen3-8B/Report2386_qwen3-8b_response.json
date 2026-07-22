@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings, specifically the presence of calcified pulmonary nodules and the hyperexpanded lungs consistent with COPD.",
+      "evidence": "Findings: 'There is an 8 mm calcified nodule in the left midlung. There is also a 7 mm calcified nodule near the left hilum. Hyperexpanded lungs consistent with chronic obstructive pulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend follow-up for the calcified nodules, which, while not immediately concerning, may warrant monitoring or further evaluation, especially given their location and size.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a left lower lobe calcified granuloma, which is a clinically relevant and potentially actionable finding.",
+      "evidence": "Findings: Left lower lobe calcified granuloma. Heart size normal. No pleural effusion or pneumothorax. Mild medial right atelectasis. Mild emphysema."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the mild medial right atelectasis, which may require clinical correlation or follow-up.",
+      "evidence": "Impression: Emphysema and mild medial right atelectasis. No acute process."
+    }
+  ]
+}

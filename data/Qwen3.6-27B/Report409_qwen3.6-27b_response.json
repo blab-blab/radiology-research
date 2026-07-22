@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'calcified granulomas' and the assessment of cardiac size ('upper limits of normal'). While these are likely chronic/stable, omitting the specific mention of unchanged hilar calcifications in a report explicitly noting them as 'redemonstration' is slightly less precise than ideal for completeness, though not clinically dangerous.",
+      "evidence": "Findings: 'Unchanged calcified granulomas... Cardiomediastinal size is the upper limits of normal.' Impression: 'Interstitial markings bilaterally, pulmonary fibrosis, unchanged.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error/fragment at the end ('Pulmonary vasculature is normal. intact.') which creates ambiguity and poor flow.",
+      "evidence": "Findings: '...Pulmonary vasculature is normal. intact.'"
+    }
+  ]
+}

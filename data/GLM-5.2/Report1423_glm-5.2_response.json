@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant findings mentioned in the Findings, specifically the calcified breast implants and aortic vascular calcifications.",
+      "evidence": "Calcified breast implants obscure some detail. Vascular calcifications aorta."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency between the Findings and Impression regarding the heart size. 'Upper limits normal' is slightly different from 'borderline cardiomegaly', though the clinical takeaway is similar.",
+      "evidence": "Findings: \"Heart size upper limits normal.\" Impression: \"Borderline cardiomegaly\""
+    }
+  ]
+}

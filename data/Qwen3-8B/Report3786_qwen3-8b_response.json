@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of slightly enlarged heart size, which is mentioned in the Findings.",
+      "evidence": "Findings: 'Heart size remains slightly large.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for the consolidations, which are new and potentially significant findings.",
+      "evidence": "Impression: 'Bilateral increasing consolidations, consistent with multifocal pneumonia.'"
+    }
+  ]
+}

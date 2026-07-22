@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings detailed in the Findings, specifically the tortuous aorta, the central venous catheter tip in the right atrium, and the rib deformities. These are buried or entirely ignored by the generic summary.",
+      "evidence": "Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'No acute disease' technically does not contradict the Findings, it fails to reflect the positive findings present (CVC tip, aortic tortuosity, rib deformities), making the Impression an incomplete and misleading representation of the exam.",
+      "evidence": "Findings mention \"Right chest tip is visualized at the proximal right atrium\" and \"deformities of the left lateral 7th and 8th ribs\" vs Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The right chest catheter tip is visualized at the proximal right atrium. While often acceptable, if it was recently placed or advanced, clinical correlation to ensure proper positioning might be warranted. Additionally, the rib deformities have genuine uncertainty ('possibly healing or old fractures') that could benefit from clinical correlation or comparison to prior exams, but no specific guidance is provided.",
+      "evidence": "Findings: \"Right chest tip is visualized at the proximal right atrium.\" and \"possibly healing or old fractures.\""
+    }
+  ]
+}

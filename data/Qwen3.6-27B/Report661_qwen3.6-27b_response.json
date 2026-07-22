@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, it fails to mention the presence of a spinal stimulator (an important medical device) and degenerative changes in the thoracic spine. While routine negatives like clear lungs are summarized, positive incidental or relevant findings should be reflected in the impression for completeness.",
+      "evidence": "Findings: 'Spinal stimulator in... Degenerative changes in the thoracic spine.' Impression: 'Clear lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings describe multiple anatomical regions (spine, lungs, heart/mediastinum), but the Impression only addresses the lungs. While not a direct contradiction of facts, it creates an incomplete picture where the reader might assume no other findings were noted if they only read the impression.",
+      "evidence": "Findings mention 'Spinal stimulator' and 'Degenerative changes', which are absent from the Impression."
+    }
+  ]
+}

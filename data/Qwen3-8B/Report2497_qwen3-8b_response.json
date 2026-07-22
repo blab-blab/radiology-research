@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding entirely, and the Findings section is missing entirely, making it impossible to determine what findings were present.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is ambiguous, incomplete, and lacks clarity, making it impossible to interpret the intended findings or recommendations.",
+      "evidence": "Impression: Bilateral enlargement of the, lymphadenopathy. Consider correlation with a of the chest. Sarcoidosis would be a consideration, less lymphoproliferative /lymphoma."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains inconsistencies and grammatical errors that make it impossible to determine whether the findings are supported or if there is a contradiction.",
+      "evidence": "Impression: Bilateral enlargement of the, lymphadenopathy. Consider correlation with a of the chest. Sarcoidosis would be a consideration, less lymphoproliferative /lymphoma."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no specific, actionable recommendation for the findings, and the report lacks any guidance on next steps or clinical correlation.",
+      "evidence": "Impression: Bilateral enlargement of the, lymphadenopathy. Consider correlation with a of the chest. Sarcoidosis would be a consideration, less lymphoproliferative /lymphoma."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report contains unclear and potentially misleading language that does not appropriately reflect the level of uncertainty or confidence in the findings.",
+      "evidence": "Impression: Bilateral enlargement of the, lymphadenopathy. Consider correlation with a of the chest. Sarcoidosis would be a consideration, less lymphoproliferative /lymphoma."
+    }
+  ]
+}

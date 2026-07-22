@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is missing entirely (marked as 'nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report structure is fundamentally broken.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language contains grammatical errors and awkward phrasing that reduce professionalism and clarity, such as 'Diffuse bronchial calcification and with mild atherosclerotic calcification' (redundant/incorrect conjunction) and lowercase start of sentence 'there is degenerative changes'.",
+      "evidence": "Diffuse bronchial calcification and with mild atherosclerotic calcification. ... there is degenerative changes at the joints."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to 'repositioning with a slight advancement' for a PICC line tip near the SVC junction is clinically debatable (often this position is acceptable), but more importantly, the report recommends 'clinical correlation' for COPD findings which are already clearly described as 'due to COPD'. This is vague and unnecessary hedging for a clear chronic finding.",
+      "evidence": "Large lung volumes with widened AP diameter of the chest, due to COPD; recommend clinical correlation."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'possible fusion in the lower cervical region' uses appropriate hedging for an uncertain finding, but the overall report lacks clear distinction between acute/urgent issues and chronic/incidental ones, potentially causing confusion about what requires immediate attention versus routine management.",
+      "evidence": "Degenerative changes of the cervical spine with possible fusion in the lower cervical region."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression focuses entirely on the cardiac findings but omits mention of the bibasilar atelectasis noted in the Findings. While atelectasis is often a minor/incidental finding, it is a distinct positive finding present in the report body that is not subsumed by the cardiac summary. A score of 3 is given because the main clinical concern (cardiac) is captured, but a secondary finding is dropped without being condensed into a general 'no acute pulmonary disease' statement.",
+      "evidence": "Findings: 'Mild bibasilar dependent atelectasis.' Impression: 'Cardiomegaly with globular appearance...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant finding (globular heart suggesting pericardial effusion or cardiomyopathy) but provides no recommendation for next steps. Given the differential includes conditions requiring different management (e.g., echocardiogram for effusion/cardiomyopathy), a specific recommendation such as 'Clinical correlation and echocardiography recommended' is appropriate. The absence of any guidance leaves the clinician without direction on how to characterize the globular appearance.",
+      "evidence": "Impression: 'Considerations would include pericardial effusion or dilated cardiomyopathy.' [No follow-up recommendation provided]"
+    }
+  ]
+}

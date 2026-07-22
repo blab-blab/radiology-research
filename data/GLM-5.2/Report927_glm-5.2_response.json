@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The stable tortuosity of the thoracic aorta is mentioned in the Findings but is not reflected in the Impression.",
+      "evidence": "Findings: \"Stable tortuosity of the thoracic aorta.\" | Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Findings explicitly mention a chronic finding (aortic tortuosity), but the Impression's blanket statement of 'No acute cardiopulmonary abnormality' implies a completely negative study without acknowledging the documented non-acute finding.",
+      "evidence": "Findings: \"Stable tortuosity of the thoracic aorta.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

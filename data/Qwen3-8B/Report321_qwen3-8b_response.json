@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of opacities overlying the left lung base, which may be clinically relevant and could suggest artifact or anatomical variation.",
+      "evidence": "opacities overlying the left lung base on the frontal reflect epicardial fat and overlying breast tissue."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not mention the subsegmental atelectasis, which is explicitly stated in the Findings, though it is included in the Impression. However, the report fails to address the diffuse degenerative changes of the spine, which may be relevant in the context of the patient's overall condition.",
+      "evidence": "There are diffuse degenerative changes of the spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'opacities overlying the left lung base on the frontal reflect epicardial fat and overlying breast tissue' is unnecessarily wordy and could be more clearly phrased for better readability.",
+      "evidence": "opacities overlying the left lung base on the frontal reflect epicardial fat and overlying breast tissue."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend follow-up for the subsegmental atelectasis, which may require clinical correlation or further imaging depending on the clinical context.",
+      "evidence": "Impression: No acute findings. Left mid lung subsegmental atelectasis."
+    }
+  ]
+}

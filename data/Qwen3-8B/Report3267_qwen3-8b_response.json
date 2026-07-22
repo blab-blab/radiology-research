@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the presence of a normal chest radiograph, which is not reflected in the Impression. The Findings mention normal structures, but the Impression only states 'No evidence of acute thoracic,' which is overly vague and does not capture the full clinical context of a normal study.",
+      "evidence": "Findings: 'The cardiomediastinal contours, lungs, pleura, osseous structures and visualized upper abdomen are normal.' Impression: 'No evidence of acute thoracic.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal finding, which is appropriate, but the Impression is overly vague and does not convey the clinical significance of a normal study. The phrase 'No evidence of acute thoracic' is imprecise and could be misinterpreted as suggesting the absence of all pathology, rather than a normal study.",
+      "evidence": "Impression: 'No evidence of acute thoracic.'"
+    }
+  ]
+}

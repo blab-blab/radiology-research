@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'change COPD' is non-standard and grammatically awkward, which slightly detracts from the professional quality of the report.",
+      "evidence": "Impression: change COPD."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'opacification', while the Impression specifically labels it as 'scar and atelectasis'. While plausible, this introduces a diagnostic interpretation in the Impression that wasn't explicitly stated in the Findings.",
+      "evidence": "Findings: No change in the right middle lobe opacification. / Impression: Chronic right middle lobe scar and atelectasis."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings note that pulmonary arteries are 'prominent centrally', but the Impression states 'Pulmonary arterial hypertension' as a definitive diagnosis. Prominent central pulmonary arteries are an imaging finding suggestive of PAH, but stating it as a definitive diagnosis in the Impression without hedge words (e.g., 'suggestive of') represents slight over-certainty.",
+      "evidence": "Findings: Pulmonary arteries are prominent centrally. / Impression: Pulmonary arterial hypertension."
+    }
+  ]
+}

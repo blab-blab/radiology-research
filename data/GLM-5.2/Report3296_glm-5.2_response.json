@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of a calcified left hilar node mentioned in the Findings. While often benign, it is a distinct positive finding that should be reflected in the summary.",
+      "evidence": "Findings: \"Calcified left hilar node.\" | Impression: \"Clear lungs. No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality', which broadly covers the finding, but the specific positive finding of the calcified node is lost, creating a minor mismatch between the detailed Findings and the summary.",
+      "evidence": "Findings: \"Calcified left hilar node.\" | Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

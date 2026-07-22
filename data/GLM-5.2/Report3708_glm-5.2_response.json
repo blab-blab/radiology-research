@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant details mentioned in the Findings, specifically the decreased lung volumes and the stable degenerative changes of the thoracic spine.",
+      "evidence": "Findings: \"Lung volumes are decreased... Grossly stable mild degenerative changes of the right lower thoracic spine.\" vs Impression: \"No acute pulmonary disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor grammatical error/omission in the first sentence of the Findings, making it slightly non-standard.",
+      "evidence": "Lung volumes are decreased from, and there is resultant bronchovascular crowding."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'No definite pleural effusion' introduces a mild hedge for what is otherwise a routine negative finding on a standard radiograph. 'No pleural effusion' would be more standard.",
+      "evidence": "No definite pleural effusion or pneumothorax."
+    }
+  ]
+}

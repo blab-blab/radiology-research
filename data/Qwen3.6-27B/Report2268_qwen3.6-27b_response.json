@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically significant findings raised in the detailed description. The report lacks the necessary structural component (Findings) to support the summary.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Suspicion for at bilateral pleural effusions' is grammatically incorrect and awkward. It should be phrased as 'Suspicion for bilateral pleural effusions' or 'Findings suspicious for bilateral pleural effusions'. The inclusion of 'at' creates confusion.",
+      "evidence": "Suspicion for at bilateral pleural effusions."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Suspicion for... bilateral pleural effusions' and 'Cardiomegaly' but provides no recommendation for clinical correlation, comparison with prior studies, or further imaging (e.g., ultrasound) to confirm the presence of effusions. Given the uncertainty ('suspicion'), a next step is warranted.",
+      "evidence": "Suspicion for at bilateral pleural effusions. No acute airspace disease."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'Suspicion for' indicates uncertainty, but the report fails to clarify if this is based on limited views or technical factors. While not a severe error, the lack of context for the uncertainty (e.g., 'likely small effusions' vs 'cannot exclude') makes the calibration slightly ambiguous without the Findings section.",
+      "evidence": "Suspicion for at bilateral pleural effusions."
+    }
+  ]
+}

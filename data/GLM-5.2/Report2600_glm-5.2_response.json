@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of the cervical spine retention hardware, which is a clinically relevant secondary finding noted in the Findings.",
+      "evidence": "Findings: \"Note of placement of a retention in the lower cervical spine.\" | Impression: \"No active disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain a grammatically incomplete sentence ('have in the interval') and use non-standard terminology ('retention') for what is likely spinal hardware or a cervical catheter, making the report ambiguous.",
+      "evidence": "The heart and lungs have in the interval. [...] Note of placement of a retention in the lower cervical spine."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific size (1.6 cm) and precise location (right upper lobe between anterior second and third ribs) provided in the Findings. While it captures the main finding, losing the dimension makes it harder for the clinician to assess risk or compare with future studies without re-reading the full report.",
+      "evidence": "Findings: 'vague 1.6 cm nodular opacity... right upper lobe'; Impression: 'Vague nodular opacity in the right lobe'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in laterality specificity. The Findings specify the 'right upper lobe', but the Impression generalizes this to 'right lobe'. While not a direct contradiction, it reduces precision and consistency with the detailed findings.",
+      "evidence": "Findings: 'right upper lobe'; Impression: 'right lobe'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'followup to resolution' is vague and potentially inappropriate for a 1.6 cm indeterminate nodule. Standard guidelines (e.g., Fleischner) typically recommend specific follow-up intervals (e.g., CT in 3 months) or further characterization, rather than an open-ended 'resolution' which implies it must disappear completely, which may not be the case for a benign nodule. It lacks specificity regarding modality and timing.",
+      "evidence": "Impression: 'Recommend followup to resolution.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'could represent' is appropriate hedging for an indeterminate finding. However, the lack of specific guidance on how to resolve this uncertainty (e.g., distinguishing between infiltrate and nodule via short-interval follow-up) leaves the clinical implication slightly ambiguous.",
+      "evidence": "Findings: 'could represent focal infiltrate or lung nodule'; Impression: 'could represent focal infiltrate or nodule.'"
+    }
+  ]
+}

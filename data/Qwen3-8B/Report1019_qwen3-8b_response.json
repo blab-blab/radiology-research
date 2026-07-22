@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of acute bony abnormalities, and fails to address the potential significance of the blunting of the right costophrenic sulcus.",
+      "evidence": "Findings: 'No acute bony abnormalities.' Impression: 'Blunting of the right costophrenic sulcus could be secondary to a effusion versus scarring. No focal airspace consolidation.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'could be secondary to a effusion versus scarring' is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Blunting of the right costophrenic sulcus could be secondary to a effusion versus scarring.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a potentially significant finding (blunting of the costophrenic sulcus), which could represent a small effusion or scarring, both of which may require further evaluation.",
+      "evidence": "Impression: 'Blunting of the right costophrenic sulcus could be secondary to a effusion versus scarring. No focal airspace consolidation.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'could be secondary to a effusion versus scarring' is appropriately hedged for an uncertain finding, but the phrasing is slightly awkward and could be more precise.",
+      "evidence": "Impression: 'Blunting of the right costophrenic sulcus could be secondary to a effusion versus scarring.'"
+    }
+  ]
+}

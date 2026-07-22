@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant findings of scarring and emphysematous changes, which are explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'scarring and emphysematous changes noted.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No acute disease' is vague and lacks specificity, which could lead to misinterpretation of the clinical status.",
+      "evidence": "Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the noted scarring and emphysematous changes, which may be clinically significant.",
+      "evidence": "Findings: 'scarring and emphysematous changes noted.' Impression: 'No acute disease.'"
+    }
+  ]
+}

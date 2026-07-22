@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding entirely, and the Findings section is empty, making it impossible to determine what was observed.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is ambiguous, vague, and lacks standard radiology phrasing, making it difficult to interpret the findings.",
+      "evidence": "Decrease ill-defined mixed lucent and opaque area in the right lateral lung base with small remaining and minimal associated right lateral costophrenic blunting."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts or is unsupported by the Findings, which are entirely missing, making alignment impossible.",
+      "evidence": "Impression: Decrease ill-defined mixed lucent and opaque area in the right lateral lung base with small remaining and minimal associated right lateral costophrenic blunting."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or follow-up language for any abnormal or uncertain findings, which is inappropriate for a report with potentially significant findings.",
+      "evidence": "Impression: Decrease ill-defined mixed lucent and opaque area in the right lateral lung base with small remaining and minimal associated right lateral costophrenic blunting."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report lacks any hedging or clarification for uncertain findings, and the language is not calibrated appropriately for the ambiguity of the findings.",
+      "evidence": "Decrease ill-defined mixed lucent and opaque area in the right lateral lung base with small remaining and minimal associated right lateral costophrenic blunting."
+    }
+  ]
+}

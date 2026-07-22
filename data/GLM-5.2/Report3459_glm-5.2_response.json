@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings documented in the Findings, specifically the lower cervical fusion, calcified nodules consistent with chronic granulomatous disease, and DISH of the thoracic spine.",
+      "evidence": "Impression: Negative for acute cardiopulmonary disease."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression accurately summarizes the acute cardiopulmonary status, it fails to reflect the musculoskeletal and chronic findings, making it an incomplete summary of the radiological exam rather than a direct contradiction.",
+      "evidence": "Findings: Stable appearance of lower cervical fusion... DISH of the thoracic spine. | Impression: Negative for acute cardiopulmonary disease."
+    }
+  ]
+}

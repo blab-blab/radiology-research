@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), making it impossible to verify if the Impression addresses all raised points. The report lacks a proper narrative description of the study, relying entirely on the Impression for content, which violates standard structure where Findings should detail observations and Impression should summarize them.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant grammatical errors and awkward phrasing that impede clarity. 'No of pleural effusions' is ungrammatical (likely meant 'No pleural effusions'). 'Consider with high resolution technique' is syntactically broken. The sentence structure is disjointed.",
+      "evidence": "No of pleural effusions... consider with high resolution technique."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a logical contradiction between the statement 'Normal heart size' and the subsequent mention of 'generalized mild interstitial changes'. While not mutually exclusive, the report fails to reconcile whether the 'interstitial changes' are acute or chronic. More critically, the phrase 'Similar changes appear to have been present scan focused on the abdomen' is confusingly phrased, implying a comparison to a prior study without clearly stating that a prior study was reviewed or available for comparison in this specific report's context.",
+      "evidence": "Normal heart size... There appears to be generalized mild interstitial changes... Similar changes appear to have been present scan focused on the abdomen."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'consider with high resolution technique' is vague and grammatically poor. It should explicitly state 'Consider dedicated HRCT of the chest for further evaluation.' However, it does provide a direction for next steps regarding the indeterminate interstitial changes.",
+      "evidence": "For more detailed evaluation of the lung parenchyma consider with high resolution technique."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'appears to be' and 'appear to have been present' is appropriate for uncertain or comparative findings, but the lack of clear distinction between current acute findings and chronic changes creates ambiguity. The report hedges on the presence of disease ('appears to be') but then definitively states 'No lung masses visualized', which is acceptable, but the overall uncertainty about the nature (acute vs chronic) of the interstitial changes is not well-calibrated due to poor phrasing.",
+      "evidence": "There appears to be generalized mild interstitial changes... Similar changes appear to have been present"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of aortic calcifications, which was explicitly noted in the Findings.",
+      "evidence": "Findings: 'There are calcifications of the aortic.' / Impression: [No mention of aortic calcifications]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain a grammatically incomplete sentence regarding the aortic calcifications, missing the noun (e.g., 'aortic knob' or 'aortic arch').",
+      "evidence": "'There are calcifications of the aortic.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a vague, incomplete phrase regarding the recommended next step, missing the word 'CT' or 'radiograph'.",
+      "evidence": "'chest would be useful for further evaluation.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the nodular density as being located at the 'medial right lung base', but the Impression refers to it as a 'right middle lobe pulmonary nodule'. While the medial right base can project near the right middle lobe, this represents a slightly imprecise anatomical translation between the two sections.",
+      "evidence": "Findings: 'medial right lung base' vs Impression: 'right middle lobe pulmonary nodule'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While recommending further evaluation is appropriate for this finding, the recommendation is non-specific and lacks the precise modality (e.g., CT chest) that would be standard for further characterization.",
+      "evidence": "'chest would be useful for further evaluation.'"
+    }
+  ]
+}

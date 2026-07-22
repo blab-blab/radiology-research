@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of a 'noncalcified pulmonary nodule' which is not included in the Impression. However, the report provided does not actually include such a finding, so this issue may be based on a misunderstanding. The report does not mention any nodule, so this issue is not applicable. The main issue is that the Impression does not explicitly mention the 'borderline enlarged cardiac silhouette' or other findings that may be present, but since the Findings section is brief and only mentions normal findings, the Impression is appropriately concise.",
+      "evidence": "Findings: 'Heart size and pulmonary vascularity within normal limits. No focal infiltrate, pneumothorax or pleural effusion identified.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression does not provide any actionable language or recommendation for a normal finding, which is appropriate. However, the report lacks any mention of follow-up or further evaluation for a normal finding, which is not required. The issue here is that the report does not include any abnormal findings that would require a recommendation, so the lack of actionability is not a problem. The score is based on the assumption that the report is meant to be a follow-up or comparison, but the report as presented is normal and does not require further action.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

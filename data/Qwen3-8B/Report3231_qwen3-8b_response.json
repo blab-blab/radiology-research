@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (right paratracheal thickening and bilateral hilar enlargement) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There is right paratracheal thickening and bilateral hilar enlargement corresponding to lymphadenopathy and pulmonary arterial enlargement visualized on chest in.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'corresponding to lymphadenopathy and pulmonary arterial enlargement visualized on chest in' is unnecessarily wordy and unclear.",
+      "evidence": "Findings: 'corresponding to lymphadenopathy and pulmonary arterial enlargement visualized on chest in.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression does not provide any actionable next steps for the mediastinal findings, which include lymphadenopathy and pulmonary arterial enlargement.",
+      "evidence": "Impression: 'Abnormal appearance of the mediastinum as discussed below.'"
+    }
+  ]
+}

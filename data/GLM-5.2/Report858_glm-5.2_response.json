@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding mentioned in the Findings. While routine negatives are correctly summarized, the evidence of previous granulomatous disease is an abnormal finding that should be reflected in the final Impression.",
+      "evidence": "Findings: \"There is evidence of previous granulomatous disease.\" Impression: \"No acute or active cardiac, pulmonary or pleural disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's broad statement of \"No acute or active... pulmonary... disease\" ignores the stated pulmonary finding of previous granulomatous disease, creating a minor disconnect between the two sections.",
+      "evidence": "Findings mention \"previous granulomatous disease\" but the Impression states \"No acute or active... pulmonary... disease\" without explicitly acknowledging the prior granulomatous disease."
+    }
+  ]
+}

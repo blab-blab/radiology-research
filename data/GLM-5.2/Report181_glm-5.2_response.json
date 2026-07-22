@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding that was explicitly identified in the Findings.",
+      "evidence": "Findings: 'Eventration of the right hemidiaphragm.' vs Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Missing punctuation makes the first sentence a run-on, slightly reducing readability.",
+      "evidence": "Normal heart size mediastinal contours."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no abnormality, which contradicts the positive finding of diaphragmatic eventration in the Findings.",
+      "evidence": "Findings note 'Eventration of the right hemidiaphragm' but Impression concludes 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

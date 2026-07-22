@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of a 'dense right upper lung nodule suggest a previous granulomatous process'. This finding could be important for clinical correlation or follow-up.",
+      "evidence": "Findings: 'Mediastinal calcification and dense right upper lung nodule suggest a previous granulomatous process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a potentially significant finding (previous granulomatous process), which is a critical omission for actionable care.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings'"
+    }
+  ]
+}

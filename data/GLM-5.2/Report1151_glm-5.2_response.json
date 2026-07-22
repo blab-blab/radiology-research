@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error/abbreviation in the Impression cuts off the word 'x-ray' (or similar), resulting in non-standard phrasing.",
+      "evidence": "Stable chest x-, without acute cardiopulmonary findings."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the cardiomediastinal silhouette as 'normal', but the Impression labels it as 'stable', which implies a prior comparison that is not referenced in the Findings.",
+      "evidence": "Findings: \"cardiomediastinal silhouette normal\" vs Impression: \"Stable chest x-\""
+    }
+  ]
+}

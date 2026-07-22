@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of degenerative changes in the thoracic spine. While often incidental, it is a distinct positive finding mentioned in the Findings section that is not subsumed by the primary pulmonary conclusion.",
+      "evidence": "Findings: 'Degenerative changes in the thoracic spine.' Impression: [Omitted]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase '7 nodular density' is grammatically incorrect and ambiguous. It likely intends to say '7-mm nodular density' or 'a 7 mm nodule', but as written, it reads like a count of seven densities or a typo that obscures the size measurement.",
+      "evidence": "Findings: 'There is a 7 nodular density...'; Impression: '7 nodular density...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The location description in the Impression ('left costophrenic') is anatomically incomplete compared to the Findings ('left lung base'). 'Costophrenic' usually refers to the angle or recess; specifying 'angle' or 'recess' would be more precise, though 'lung base' is acceptable.",
+      "evidence": "Findings: 'left lung base'; Impression: 'left costophrenic'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a CT scan is appropriate for an indeterminate nodule, but the phrasing in the Findings ('could be performed') is passive and weak compared to the direct recommendation in the Impression. While the Impression corrects this, the overall report lacks specificity regarding the type of CT (e.g., dedicated chest CT vs general body) or timing, which could be more precise.",
+      "evidence": "Findings: 'The CT scan without IV contrast could be performed...'; Impression: 'Recommend CT scan for further evaluation.'"
+    }
+  ]
+}

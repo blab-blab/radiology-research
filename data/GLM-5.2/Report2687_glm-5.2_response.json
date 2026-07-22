@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant findings mentioned in the Findings, specifically the presence of surgical clips and multilevel degenerative changes of the thoracic spine.",
+      "evidence": "Surgical clips overlying the left breast soft tissues. Multilevel degenerative changes of the thoracic spine."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of a right costophrenic angle blunting, which is a sign of pleural effusion, and misrepresents the left lower lobe infiltrate as 'patchy airspace disease' without acknowledging the possibility of a more specific diagnosis.",
+      "evidence": "Findings: 'Right costophrenic is blunted. In the left lower lobe a patchy infiltrate is present. The pulmonary are normal.' Impression: 'Large right pleural effusion and patchy left lower lobe airspace disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression describes a 'large right pleural effusion' based on a 'blunted costophrenic angle,' which is not a definitive sign of a large effusion and may be a minor or incidental finding. This creates a discrepancy between the Findings and the Impression.",
+      "evidence": "Findings: 'Right costophrenic is blunted.' Impression: 'Large right pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a potentially significant finding (pleural effusion and infiltrate), which is a critical omission for actionable care.",
+      "evidence": "Impression: 'Large right pleural effusion and patchy left lower lobe airspace disease.' No recommendation for further imaging, clinical correlation, or specialist consultation."
+    }
+  ]
+}

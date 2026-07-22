@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section, specifically the calcified lymph node (suggestive of prior granulomatous disease), the unfolded aorta, and the spinal spondylosis. While 'no acute pulmonary disease' covers the lung parenchyma, it does not account for the mediastinal or skeletal abnormalities noted.",
+      "evidence": "Findings: 'AP duct is calcified lymph node... spine spondylosis.' Impression: 'Cardiomegaly. No acute pulmonary disease process.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a severe grammatical error or typo ('There is a AP duct is calcified lymph node') that renders the sentence incoherent and ambiguous. It is unclear if this refers to an aortic duct, a specific vessel, or is simply a garbled attempt to describe a calcified lymph node.",
+      "evidence": "\"There is a AP duct is calcified lymph node.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the cardiac silhouette is 'moderately enlarged,' while the Impression simply states 'Cardiomegaly.' While not a direct contradiction, the loss of severity descriptor ('moderate') reduces precision. More importantly, the incoherent sentence in the findings makes it difficult to verify if all mediastinal findings were consistently interpreted.",
+      "evidence": "Findings: 'Cardiac silhouette remains moderately enlarged.' Impression: 'Cardiomegaly.'"
+    }
+  ]
+}

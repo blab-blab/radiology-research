@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank (labeled 'nan'), making it impossible to verify if the Impression accurately reflects all documented findings or if findings and impression are properly separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The final sentence is grammatically awkward and runs together, making it slightly difficult to read. It should be punctuated to separate the assessment of projection from the recommendation.",
+      "evidence": "This may be projectional followup films may be helpful."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A recommendation for follow-up imaging is provided for an uncertain finding, which is appropriate, but the phrasing is generic and lacks specificity regarding the timeframe or type of follow-up film.",
+      "evidence": "followup films may be helpful"
+    }
+  ]
+}

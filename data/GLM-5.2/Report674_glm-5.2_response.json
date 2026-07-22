@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of low lung volumes, instead only providing a general 'No acute abnormality' statement.",
+      "evidence": "Impression: No acute abnormality. Low volumes..."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains garbled, templated boilerplate text that is nonsensical and severely detracts from the clarity and professionalism of the report.",
+      "evidence": "Low volumes for the opportunity to assist in the care of your patient. If there are any questions about this examination please., certified radiologist, at."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'Low volumes' appears abruptly in the Impression but is syntactically orphaned from the rest of the sentence due to corrupted text, making the takeaway slightly inconsistent in its presentation.",
+      "evidence": "Low volumes for the opportunity to assist..."
+    }
+  ]
+}

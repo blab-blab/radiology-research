@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, such as the mild degenerative changes in the thoracic spine and the fact that the bilateral costophrenic angles are excluded from the image on the PA view.",
+      "evidence": "Findings: 'Mild degenerative changes throughout the thoracic spine. The bilateral costophrenic are excluded from the image on the PA view.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains grammatical errors and awkward phrasing, such as 'The bilateral costophrenic are excluded from the image on the PA view' which is grammatically incorrect and unclear.",
+      "evidence": "Findings: 'The bilateral costophrenic are excluded from the image on the PA view.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to address the mild degenerative changes in the thoracic spine, which may be clinically relevant, and provides no recommendation for further evaluation or follow-up.",
+      "evidence": "Impression: 'Chest radiograph. 1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'are intact without acute osseous abnormality' is awkwardly phrased and lacks clarity, making it difficult to interpret the exact finding.",
+      "evidence": "Findings: 'are intact without acute osseous abnormality.'"
+    }
+  ]
+}

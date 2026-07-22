@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a significant typographical error ('inability' instead of 'abnormality') which renders the Impression nonsensical and ambiguous. This is not minor wordiness but a failure in basic language precision that risks clinical misinterpretation.",
+      "evidence": "\"No acute cardiopulmonary inability.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the intent of the Impression likely aligns with the Findings (no acute disease), the use of the word 'inability' creates a semantic contradiction or nonsense statement that does not logically follow from the findings. The reader must infer the intended meaning rather than reading a consistent conclusion.",
+      "evidence": "Findings describe stable chronic changes (granuloma, degenerative spine) and normal acute markers; Impression states 'No acute cardiopulmonary inability'."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The PICC line tip is located in the innominate vein rather than the optimal position (cavoatrial junction/SVC). While the finding is accurately reported, a brief recommendation for clinical correlation or follow-up imaging to ensure proper tip advancement would be appropriate.",
+      "evidence": "Left-sided PICC line has been placed in the interval with tip in the innominate vein."
+    }
+  ]
+}

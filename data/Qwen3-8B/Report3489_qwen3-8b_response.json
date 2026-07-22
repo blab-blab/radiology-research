@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the presence of a 'normal' cardiac silhouette, which is not a finding but a descriptor of normalcy. The report fails to address the 'normal' finding as a negative for acute abnormality, which is redundant and lacks specificity.",
+      "evidence": "Findings: 'The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion. Normal.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that is described as 'normal' but could be considered a borderline or non-urgent finding. The absence of any actionable language is inappropriate for a report that could have a subtle abnormality or a finding that may require further evaluation.",
+      "evidence": "Impression: 'Negative for acute abnormality.'"
+    }
+  ]
+}

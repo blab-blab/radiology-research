@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the normal cardiac contour and fails to mention the absence of pneumothorax, which are routine but clinically relevant findings that should be included in a summary if they are part of the overall assessment.",
+      "evidence": "Findings: Normal cardiac contour. Right sided pleural effusion. Clear left lung. No pneumothorax."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next step for the right-sided pleural effusion, which is a clinically significant finding that may require further evaluation or management.",
+      "evidence": "Impression: 1. Right sided pleural effusion."
+    }
+  ]
+}

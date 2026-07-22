@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression lists specific negative findings (no pneumothorax/effusion) but fails to explicitly state that the remainder of the lungs are clear or that cardiac contours are normal. While 'Right middle lobe infiltrate' is the main finding, a complete impression should ideally summarize the overall status (e.g., 'Right middle lobe pneumonia; otherwise unremarkable chest') rather than just listing negatives and the positive finding without a concluding summary of the rest of the exam.",
+      "evidence": "Impression: 1. No pneumothorax or pleural effusion. 2. Right middle lobe infiltrate."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'Right middle lobe infiltrate' (pneumonia) but provides no recommendation for clinical correlation, follow-up imaging to ensure resolution, or comparison with prior studies. For an acute finding like pneumonia, suggesting clinical correlation or follow-up is standard practice to ensure treatment efficacy and rule out underlying pathology if it persists.",
+      "evidence": "Impression: 2. Right middle lobe infiltrate."
+    }
+  ]
+}

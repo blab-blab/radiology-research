@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of an 'old right-sided rib fracture'. While this is a chronic/incidental finding, it is explicitly noted in the Findings. A score of 2 is assigned because while the main acute assessment (lungs/heart) is covered, a specific positive finding from the body text is dropped entirely without being subsumed into a general 'no acute osseous abnormality' statement.",
+      "evidence": "Findings: 'Old right-sided rib fracture is noted.' Impression: Does not mention ribs or fractures."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a new finding ('mild ectasia') that is not present in the Findings section. The Findings only state 'The aorta is tortuous.' Adding 'ectasia' (dilation) creates a contradiction/unsupported addition, as dilation was not described or measured in the body text.",
+      "evidence": "Findings: 'The aorta is tortuous.' Impression: 'Aortic tortuosity and mild ectasia.'"
+    }
+  ]
+}

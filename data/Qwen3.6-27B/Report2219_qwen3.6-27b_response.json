@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning no clinical data was provided to evaluate. The Impression contains findings that cannot be verified against a source text, making the report structurally incomplete and unusable.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression describes specific anatomical findings (normal heart, granuloma) that have no corresponding description in the Findings section. There is a complete disconnect between the two sections.",
+      "evidence": "Findings: nan ... Impression: The heart size and cardiomediastinal silhouette are within normal limits."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'Left hilar and medial left base granuloma' but provides no recommendation for follow-up, comparison with prior imaging, or clinical correlation. Given that this is an abnormal finding presented without context of stability, a lack of guidance is a significant omission.",
+      "evidence": "Left hilar and medial left base granuloma."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report states the presence of a granuloma with false certainty. Without prior imaging for comparison or specific morphological descriptors (e.g., calcified, stable), it is impossible to confirm this is a benign granuloma rather than an active lesion or malignancy. The language lacks appropriate hedging or qualification regarding the nature of the finding.",
+      "evidence": "Left hilar and medial left base granuloma."
+    }
+  ]
+}

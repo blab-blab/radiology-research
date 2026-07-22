@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings state 'mild atelectasis' without specifying laterality, but the Impression specifies 'bibasilar' atelectasis. While bibasilar is a common default, it is technically an addition rather than a direct reflection of the Findings text.",
+      "evidence": "Findings: \"Mild atelectasis.\" vs Impression: \"Bibasilar atelectasis.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the descriptor for atelectasis between the Findings and Impression. The severity ('mild') is omitted in the Impression, and the location ('bibasilar') is added.",
+      "evidence": "Findings: \"Mild atelectasis.\" vs Impression: \"Bibasilar atelectasis.\""
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors, missing words, and incoherent sentences that render parts of it unintelligible. Phrases like 'denser and than normal', 'The are normal', and 'from elsewhere are scan with contrast be of further' are not standard radiology phrasing and create significant ambiguity.",
+      "evidence": "\"Right paratracheal stripe is denser and than normal. The are normal... If there are no previous chest x- from elsewhere are scan with contrast be of further.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for next steps is syntactically broken and fails to provide a clear, actionable instruction. It does not clearly state that a CT scan should be performed; instead, it presents a fragmented conditional clause that is difficult to interpret clinically.",
+      "evidence": "\"If there are no previous chest x- from elsewhere are scan with contrast be of further.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "While the main finding (paratracheal abnormality) is in the impression, the report fails to clearly distinguish findings from impressions due to poor structure and missing text. The statement 'The are normal' in findings leaves it unclear which structures were evaluated as normal, potentially omitting clinically relevant negative findings (e.g., lungs, pleura) from the summary.",
+      "evidence": "\"The are normal.\" / \"Lungs clear...\" vs Impression only mentioning mass."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'possibly lymphadenopathy' is appropriate for the finding, but the overall uncertainty is exacerbated by the incoherent language. The report fails to clearly communicate the level of certainty regarding the need for further imaging due to the broken syntax.",
+      "evidence": "\"Right paratracheal mass, possibly lymphadenopathy.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology: Findings describe a 'denser... stripe' (suggesting thickening or prominence), while Impression calls it a 'mass'. While not a direct contradiction, the jump from stripe density to mass without clear justification in the findings text creates a slight disconnect.",
+      "evidence": "Findings: \"Right paratracheal stripe is denser\" vs Impression: \"Right paratracheal mass\""
+    }
+  ]
+}

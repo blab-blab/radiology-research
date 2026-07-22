@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary descriptive body text that supports the conclusions in the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language in the Impression is grammatically broken and nonsensical, particularly item 4. It reads like a transcription error or corrupted text rather than a coherent medical statement.",
+      "evidence": "Esophagogastric to the in, the distal tip coursing inferiorly into the stomach"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is no Findings section to align with. The Impression contains contradictory or confusing statements regarding devices (e.g., mentioning an esophagogastric tube's position while simultaneously stating a catheter was removed, without clear distinction between the two entities in the broken syntax).",
+      "evidence": "Esophagogastric to the in... Previously noted esophagogastric flexion catheter has been removed"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the incoherence of the report, no appropriate next steps can be derived. The mention of 'small pleural effusions' and 'atelectasis or scarring' lacks context from findings to determine if follow-up is needed, but the primary issue is that the report is unreadable.",
+      "evidence": "Blunting of the costophrenic suggestive of small pleural effusions."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The uncertainty is not clinical but textual. The phrase 'atelectasis or scarring' is a standard differential, but the surrounding text ('Esophagogastric to the in') renders the entire impression unreliable for clinical decision-making.",
+      "evidence": "Patchy and streaky bibasilar atelectasis or scarring"
+    }
+  ]
+}

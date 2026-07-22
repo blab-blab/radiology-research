@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of prior granulomatous disease, which may have implications for differential diagnosis or follow-up.",
+      "evidence": "Findings: 'Prior granulomatous disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is incomplete and lacks clarity, ending abruptly with 'Negative chest x-.' This is ambiguous and does not convey a complete clinical summary.",
+      "evidence": "Impression: 'Negative chest x-.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable language or follow-up recommendation for the prior granulomatous disease, which may require clinical correlation or further investigation.",
+      "evidence": "Findings: 'Prior granulomatous disease.' Impression: 'Negative chest x-.'"
+    }
+  ]
+}

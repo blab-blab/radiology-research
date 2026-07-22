@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the midline sternotomy, which is a clinically significant post-surgical finding noted in the Findings.",
+      "evidence": "Findings: \"Midline sternotomy identified.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression assigns a definitive etiology (infection) to a finding that was only described morphologically (airspace opacity) in the Findings, without explicitly mentioning other common post-operative causes like atelectasis or edema.",
+      "evidence": "Findings: \"Airspace opacity...\" vs Impression: \"...consistent with developing infection.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For an abnormal finding in a post-surgical patient that is presumed to be infection, there is no recommendation for clinical correlation (e.g., WBC, fever, vital signs) or follow-up imaging to ensure resolution.",
+      "evidence": "Impression: \"Posterior airspace opacity consistent with developing infection.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language is inappropriately confident. An airspace opacity on a single view in a post-operative patient could represent atelectasis, aspiration, or edema; stating it is 'consistent with developing infection' is falsely certain.",
+      "evidence": "Impression: \"...consistent with developing infection.\""
+    }
+  ]
+}

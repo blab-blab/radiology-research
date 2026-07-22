@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the right apical calcified granuloma, which is a clinically relevant finding that could be incidental or related to a prior infection.",
+      "evidence": "Right apical calcified granuloma noted."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Right basal acute airspace disease. Please correlate clinically for pneumonia."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'correlate clinically for pneumonia' is vague and lacks specificity, especially given the presence of chronic interstitial changes that may suggest COPD.",
+      "evidence": "Right basal acute airspace disease. Please correlate clinically for pneumonia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'acute airspace disease' is somewhat definitive without clear evidence of acute process, and the term 'may reflect COPD' is not sufficiently hedged given the uncertainty of the chronic interstitial pattern.",
+      "evidence": "Right basal acute airspace disease. Please correlate clinically for pneumonia. 2. Chronic interstitial pattern, may reflect COPD."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary structural components (Findings vs Impression) to be evaluated for completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains severe grammatical errors and typos that render parts of the report ambiguous or nonsensical. Specifically, 'Most represents 's lung' is incoherent.",
+      "evidence": "Most represents 's lung."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There are no Findings to compare against the Impression, so consistency cannot be established. Furthermore, the internal logic of the Impression is broken due to typos.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any clinical context or next steps for the noted 'minimal interstitial prominence' and 'hyperexpanded lungs'. Given the poor quality of the text, it is unclear if these are incidental or require follow-up, but no guidance is offered.",
+      "evidence": "Hyperexpanded lungs with minimal interstitial prominence."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('Heart size normal', 'No nodules') despite the lack of a detailed findings section to support these conclusions. The incoherent phrase 'Most represents 's lung' suggests an attempt at hedging or explanation that failed completely.",
+      "evidence": "Most represents 's lung."
+    }
+  ]
+}

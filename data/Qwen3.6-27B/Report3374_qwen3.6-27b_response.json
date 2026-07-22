@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors, typos, and nonsensical phrases that render parts of it confusing or unreadable. Specifically, 'Chest CT may be of further' is an incomplete sentence fragment, and 'level Veriphy message sent' appears to be a transcription error or system artifact rather than clinical content.",
+      "evidence": "\"Chest CT may be of further. level Veriphy message sent.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There are punctuation errors and awkward phrasing in the Findings section, such as double commas and redundant negation structures.",
+      "evidence": "\"The heart,, and mediastinum are normal.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While a recommendation for further imaging is present (which is appropriate for an indeterminate nodule), the language is broken and vague ('may be of further'). It fails to provide specific guidance on timing, type (e.g., dedicated chest CT vs. contrast), or follow-up interval, which is necessary for clinical actionability.",
+      "evidence": "\"Chest CT may be of further.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the nodule as 'not calcified' (a specific radiological descriptor), while the Impression describes it as 'of uncertain identity'. While not a direct contradiction, the shift from descriptive anatomy to vague characterization without linking the two clearly is slightly inconsistent in tone and precision.",
+      "evidence": "Findings: \"nodule that is not calcified\" vs Impression: \"nodule of uncertain identity\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'of uncertain identity' is non-standard and vague. Standard radiology terminology would use 'indeterminate' or 'non-calcified nodule, etiology unclear'. The broken sentence structure further obscures the level of certainty regarding the need for follow-up.",
+      "evidence": "\"Left lower lobe nodule of uncertain identity.\""
+    }
+  ]
+}

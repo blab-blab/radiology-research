@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings documented in the Findings, specifically the tortuous aorta and prior granulomatous disease.",
+      "evidence": "Findings: 'Stable cardiomediastinal silhouette with tortuous aorta. Prior granulomatous disease.' vs Impression: 'Stable retrocardiac airspace opacity.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An abnormal finding (retrocardiac airspace opacity) is noted as stable, but lacks any recommendation for clinical correlation or comparison with prior imaging to ensure stability is accurately assessed.",
+      "evidence": "Impression: 'Stable retrocardiac airspace opacity.'"
+    }
+  ]
+}

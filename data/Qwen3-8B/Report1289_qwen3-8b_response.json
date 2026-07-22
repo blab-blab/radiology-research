@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings (i.e., the low lung volumes and blunted costophrenic angles) and misrepresents the pulmonary findings as 'normal' when they are not.",
+      "evidence": "Findings: 'One are low. Both costophrenic are blunted. Pulmonary are normal. No visible infiltrates in the aerated lungs.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and imprecise, with unclear phrasing such as 'One are low' and 'Both costophrenic are blunted', which could confuse the reader.",
+      "evidence": "Findings: 'One are low. Both costophrenic are blunted.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by stating 'Bilateral large pleural effusion' while the Findings do not mention effusion at all, and instead describe 'Pulmonary are normal'.",
+      "evidence": "Findings: 'Pulmonary are normal. No visible infiltrates in the aerated lungs.' Impression: 'Bilateral large pleural effusion'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend any follow-up or next steps for a significant finding (pleural effusion), which is required for actionable language.",
+      "evidence": "Impression: 'Bilateral large pleural effusion, possibly from pleuritis or sympathetic from the known pancreatitis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'possibly from pleuritis or sympathetic from the known pancreatitis' introduces unnecessary speculation and over-hedges the diagnosis, which could delay appropriate management.",
+      "evidence": "Impression: 'Bilateral large pleural effusion, possibly from pleuritis or sympathetic from the known pancreatitis.'"
+    }
+  ]
+}

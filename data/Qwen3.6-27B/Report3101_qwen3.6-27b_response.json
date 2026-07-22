@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant incidental findings noted in the Findings section. While 'No evidence of active disease' covers the negative pulmonary/cardiac findings, it fails to mention the presence of an abdominal stent, spinal degenerative changes, aortic tortuosity, or calcified granulomas. Although these are often benign/incidental, omitting the stent entirely from the summary can be problematic for clinical context (e.g., vascular history), and standard practice usually includes a brief mention of significant incidental findings in the impression.",
+      "evidence": "Findings: 'Stent is noted in the abdomen... Degenerative changes are present in the spine... The thoracic aorta is tortuous.' Impression: '1. No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency between the detailed Findings and the broad Impression. The Findings explicitly list multiple structural abnormalities (stent, degenerative changes, tortuosity, granulomas), while the Impression states 'No evidence of active disease.' While not a direct contradiction (as these are chronic/incidental), the Impression phrasing is slightly misleading as it implies a completely normal study rather than a study with incidental chronic findings but no acute pathology.",
+      "evidence": "Findings: 'Stent is noted... Degenerative changes... tortuous aorta.' Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

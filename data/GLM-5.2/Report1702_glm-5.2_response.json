@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant positive finding. The borderline enlargement of the heart mentioned in the Findings is not carried forward into the Impression.",
+      "evidence": "Findings: \"Borderline enlargement of the heart.\" Impression: \"1. No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings identify a positive finding (borderline cardiomegaly), but the Impression's conclusion of 'No acute radiographic cardiopulmonary process' implies a completely normal study without explicitly acknowledging or summarizing the cardiac finding.",
+      "evidence": "Findings: \"Borderline enlargement of the heart.\" vs Impression: \"No acute radiographic cardiopulmonary process.\""
+    }
+  ]
+}

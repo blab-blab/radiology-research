@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of a calcified granuloma. While benign, incidental findings are typically carried forward in the Impression so that clinicians are aware of it for future reference and comparison.",
+      "evidence": "Findings: 'Calcified granuloma within the right lung base.' Impression: 'Clear lungs. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency between Findings and Impression. 'The lungs are clear' is shortened to 'Clear lungs', which does not change the clinical meaning but is a slightly non-standard phrasing for an Impression.",
+      "evidence": "Findings: 'The lungs are clear.' Impression: 'Clear lungs.'"
+    }
+  ]
+}

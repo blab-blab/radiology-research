@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression subsumes the atherosclerotic aorta and 'top normal' heart size under a general statement of 'chronic changes', which is acceptable but slightly less precise than ideal.",
+      "evidence": "Impression: Chronic changes without acute disease."
+    }
+  ]
+}

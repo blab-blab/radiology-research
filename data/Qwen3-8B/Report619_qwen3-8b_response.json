@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (interval sternotomy with intact midline sternotomy), which is a significant procedural detail that may impact clinical management.",
+      "evidence": "Findings: 'There has been interval sternotomy with intact midline sternotomy.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Cardiomegaly, however no acute cardiopulmonary findings' is awkwardly phrased and lacks clarity, with unnecessary hedging and poor flow.",
+      "evidence": "Impression: 'Cardiomegaly, however no acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by stating 'no acute cardiopulmonary findings' while the Findings mention 'heart is near top normal in size with unfolding of the aorta'—this creates confusion about the actual cardiac status.",
+      "evidence": "Findings: 'The heart is near top normal in size with unfolding of the aorta.' Impression: 'no acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the finding of 'cardiomegaly' or the interval sternotomy, which are both clinically relevant and may require further evaluation.",
+      "evidence": "Impression: 'Cardiomegaly, however no acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'however' and 'no acute cardiopulmonary findings' in a way that may imply certainty where there is none, especially given the mention of 'cardiomegaly' which could be a subtle or evolving finding.",
+      "evidence": "Impression: 'Cardiomegaly, however no acute cardiopulmonary findings.'"
+    }
+  ]
+}

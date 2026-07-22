@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not explicitly address the 'opacities in the lung bases' mentioned in the Findings, leaving it unclear if they represent atelectasis, artifact, or parenchymal disease.",
+      "evidence": "Findings: 'opacities in the lung bases.' Impression: 'No evidence of acute parenchymal abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a sentence fragment with improper capitalization, and the phrasing of the bullet fragment locations is slightly awkward.",
+      "evidence": "Findings: 'opacities in the lung bases. There are fragments overlying the posterior left chest, right neck base and fragments in the left costophrenic.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression regarding the lung bases. The Findings state there are 'opacities', while the Impression concludes there is 'No evidence of acute parenchymal abnormality' without explicitly reconciling the opacities.",
+      "evidence": "Findings: 'opacities in the lung bases' vs Impression: 'No evidence of acute parenchymal abnormality'"
+    }
+  ]
+}

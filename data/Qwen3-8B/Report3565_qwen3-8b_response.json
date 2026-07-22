@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the routine negative findings (no pneumothorax, no pleural effusion) that are explicitly mentioned in the Findings, and does not clearly distinguish between findings and impression.",
+      "evidence": "Findings: 'No pneumothorax or pleural effusion demonstrated.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is unnecessarily wordy and lacks precision, particularly in the description of the right middle lobe opacification.",
+      "evidence": "Findings: 'There is redemonstration of complete opacification of the right middle lobe no significant associated volume loss.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for a finding that is described as 'most consistent with pneumonia,' which is a clinical diagnosis rather than a radiological finding.",
+      "evidence": "Impression: 'Stable right middle lobe consolidation, most consistent with pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'most consistent with pneumonia' implies a degree of certainty that may not be fully justified, especially since the report does not provide additional imaging or clinical context to support this conclusion.",
+      "evidence": "Impression: 'Stable right middle lobe consolidation, most consistent with pneumonia.'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is the absence of any abnormality. However, the report fails to address the presence of any abnormal findings, which is not the case here. The report is overly brief and does not reflect the Findings in a meaningful way.",
+      "evidence": "Findings: Heart size and vascularity normal. Lungs are clear. No effusions or pneumothorax. Impression: Normal chest."
+    }
+  ]
+}

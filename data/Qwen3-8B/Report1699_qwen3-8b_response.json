@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the small left pleural effusion and fails to mention the increased retrosternal clear space suggesting chronic obstructive pulmonary disease, which are clinically relevant findings in the Findings section.",
+      "evidence": "Findings: 'There is a small left pleural effusion. Increased retrosternal clear space suggesting chronic obstructive pulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'mild mentally without pulmonary edema' is unclear and grammatically incorrect, making the finding ambiguous and difficult to interpret.",
+      "evidence": "Findings: 'There is mild mentally without pulmonary edema.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression refers to 'left parapneumonic pleural effusion' without explicitly linking it to the airspace consolidation in the left lower lobe, which could confuse the reader about the relationship between the findings.",
+      "evidence": "Findings: 'There is a small left pleural effusion. Focal airspace consolidation is visualized in the superior segment of the left lower lobe... Increased retrosternal clear space suggesting chronic obstructive pulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a follow-up chest x-ray is somewhat vague and lacks specificity regarding timing or clinical context, which could lead to inconsistent follow-up.",
+      "evidence": "Impression: 'Based on patient's age, a followup chest x- to document resolution is recommended.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'most typical for pneumonia' without any hedging, which may imply certainty about a finding that could be equivocal, especially given the presence of a pleural effusion and possible chronic obstructive pulmonary disease.",
+      "evidence": "Impression: 'Left lower lobe, superior segment, airspace consolidation, radiographic appearance most typical for pneumonia.'"
+    }
+  ]
+}

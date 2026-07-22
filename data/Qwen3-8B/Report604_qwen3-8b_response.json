@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (PICC line placement) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'The tip is in the upper right atrium.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (PICC line placement in the upper right atrium) lacks any recommendation or clinical correlation, which is required for actionable language.",
+      "evidence": "Impression: '1. No evidence of active disease.'"
+    }
+  ]
+}

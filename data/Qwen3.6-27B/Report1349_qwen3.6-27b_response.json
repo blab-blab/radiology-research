@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific mention of the calcified granuloma. While this is a benign incidental finding that does not require active management, it is a distinct positive finding identified in the Findings section. A score of 4 requires every clinically significant finding to be reflected; while 'active disease' covers the negatives, the presence of the granuloma is a specific observation that is technically omitted from the summary statement, though this omission is minor and unlikely to cause clinical harm.",
+      "evidence": "Findings: 'Calcified granuloma is identified.' Impression: '1. No evidence of active disease.'"
+    }
+  ]
+}

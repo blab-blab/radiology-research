@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding regarding the central venous catheter tip position. While often routine, a tip 'approximating the right atrium' is clinically actionable (risk of arrhythmia/perforation) and should be mentioned or explicitly dismissed as acceptable in the summary if deemed normal. Additionally, the numbering in the Impression is flawed (two items labeled '2'), which reduces structural clarity.",
+      "evidence": "Findings: 'Right-sided internal jugular central venous catheter with tip approximating the right atrium.' Impression: '1. Left midlung opacity... 2. Stable left base opacities... 2. Postsurgical changes...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a new finding ('Left midlung opacity, not well seen on prior exam') suggestive of airspace disease (pneumonia/infection) but provides no recommendation for clinical correlation or follow-up. For a new opacity potentially representing infection, suggesting clinical correlation is standard practice to ensure appropriate treatment.",
+      "evidence": "Impression: '1. Left midlung opacity, not well seen on prior exam, may represent focus of airspace disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a numbering error (two items labeled '2'), which creates confusion about the structure and priority of findings.",
+      "evidence": "Impression: '... 2. Stable left base opacities, scarring or atelectasis. 2. Postsurgical changes as above.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'may represent focus of airspace disease' is appropriately hedged for an indeterminate opacity, but the lack of context regarding patient symptoms (which would guide whether this is likely pneumonia vs. atelectasis) leaves the uncertainty slightly unanchored. However, given the limited info in findings, the hedge itself is acceptable, though the lack of actionability makes the uncertainty clinically risky.",
+      "evidence": "Impression: '...may represent focus of airspace disease.'"
+    }
+  ]
+}

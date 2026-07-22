@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute findings') omits clinically significant chronic findings described in the Findings, specifically 'mild hyperinflation' and 'scattered chronic appearing irregular interstitial markings'. While these are not acute emergencies, they represent underlying pathology (e.g., COPD, fibrosis) that should be summarized or acknowledged in the impression to ensure the referring clinician is aware of the patient's baseline status, rather than implying a completely normal study.",
+      "evidence": "Findings: 'Mild hyperinflation appears similar to prior... Scattered chronic appearing irregular interstitial markings' vs Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly note the presence of 'hyperinflation' and 'interstitial markings'. The Impression states 'No acute findings', which is technically true regarding acuity, but creates a slight disconnect by failing to reflect that the study is not entirely normal. A more consistent impression would be 'No acute cardiopulmonary process. Chronic interstitial changes and mild hyperinflation unchanged.'",
+      "evidence": "Findings describe specific chronic abnormalities; Impression implies a generic negative result without qualifying the chronic nature of the visible findings."
+    }
+  ]
+}

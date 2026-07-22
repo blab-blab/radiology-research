@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'mild bilateral costophrenic blunting' (pleural thickening/scarring) and 'degenerative changes of the thoracic spine'. While these are often incidental, the pleural findings were explicitly described in the Findings. More importantly, the Impression fails to distinguish between the chronic emphysema and the acute/subacute 'streaky airspace opacities', grouping them together without clarifying which is the primary concern requiring attention.",
+      "evidence": "Findings: 'Mild bilateral costophrenic blunting represents pleural thickening and scarring.' Impression: 'Emphysematous changes with streaky opacities...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight inconsistency in anatomical description. The Findings describe opacities in the 'left suprahilar' region, while the Impression describes them as 'left perihilar'. While clinically similar, 'suprahilar' (above the hilum) and 'perihilar' (around the hilum) are distinct locations. Additionally, the Findings do not explicitly state 'focal atelectasis', though they describe 'streaky airspace opacities' which often represent it; the Impression introduces this specific diagnosis without explicit support in the text provided.",
+      "evidence": "Findings: 'left suprahilar'; Impression: 'left perihilar'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'streaky airspace opacities' which can represent infection, atelectasis, or other pathology. The Impression labels them as 'focal atelectasis and scarring' but provides no recommendation for clinical correlation or follow-up to rule out pneumonia or other acute processes, especially in a patient with emphysema who may be immunocompromised or have compromised respiratory reserve. A statement like 'clinical correlation recommended' is appropriate here.",
+      "evidence": "Impression: '...streaky opacities in the left perihilar and lingular regions, focal atelectasis and scarring.' [No follow-up recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression asserts 'focal atelectasis and scarring' with high certainty. However, 'streaky airspace opacities' are non-specific and could represent early pneumonia or aspiration, particularly in the lingula. By definitively labeling them as benign (atelectasis/scarring) without hedging (e.g., 'likely atelectasis') or suggesting correlation, the report risks under-treating a potential infection.",
+      "evidence": "Findings: 'streaky airspace opacities'; Impression: 'focal atelectasis and scarring'"
+    }
+  ]
+}

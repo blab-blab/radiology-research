@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific finding mentioned in the Findings section. While 'stable lucency' may be incidental, it is an explicit observation in the text that is not addressed or subsumed by the general statement of 'no acute cardiopulmonary disease'. A score of 2 is given because the main negative findings are captured, but a secondary detail (the clavicle finding) is dropped entirely without explanation.",
+      "evidence": "Findings: 'There is stable lucency in the right mid clavicle...'; Impression: 'No acute cardiopulmonary disease'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant grammatical errors and incomplete sentences that render it confusing and unprofessional. Specifically, 'heart and pulmonary are normal' is missing a noun (likely 'vasculature' or 'arteries'), and the sentence regarding the clavicle ends abruptly with 'dating back to.' without providing a date or reference.",
+      "evidence": "'The heart and pulmonary are normal.' ... 'dating back to.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency where the Findings describe a specific abnormality (lucency in the clavicle) which implies a chronic or stable condition, but the Impression declares 'No acute cardiopulmonary disease' without acknowledging this finding. While not a direct contradiction of the *acute* status, it creates a disconnect between the detailed findings and the summary.",
+      "evidence": "Findings mention 'stable lucency'; Impression states 'No acute cardiopulmonary disease' ignoring the bone finding."
+    }
+  ]
+}

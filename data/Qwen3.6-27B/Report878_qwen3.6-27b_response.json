@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the Impression. A complete radiology report must distinguish between the detailed observations (Findings) and the summary conclusion (Impression). Without Findings, the Impression cannot be verified or clinically contextualized.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression begins with the word 'Comparison,' which is a fragment and grammatically incomplete. It is unclear if this refers to a comparison with prior studies (which is implied by 'as before') or if it is a typo. Standard phrasing would integrate the comparison context into the sentence structure rather than listing it as a standalone noun.",
+      "evidence": "Comparison, Hyperexpansion and changes of COPD as before."
+    }
+  ]
+}

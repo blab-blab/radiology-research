@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state that the 'left upper lobe' cavity has decreased in size, but the Impression states that the 'right upper lobe' cavity is decreasing. This is a direct contradiction regarding laterality.",
+      "evidence": "Findings: 'The cavity and the left upper lobe has decreased in size.' vs Impression: 'Decreasing right upper lobe cavity.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is grammatically awkward and slightly ambiguous. 'The cavity and the left upper lobe has decreased in size' conflates a specific lesion (cavity) with an anatomical region (lobe), making it unclear if the entire lobe volume decreased or just the cavity within it.",
+      "evidence": "Findings: 'The cavity and the left upper lobe has decreased in size.'"
+    }
+  ]
+}

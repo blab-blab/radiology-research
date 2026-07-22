@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The Findings section is blank, but the Impression includes 'No of active cardiopulmonary disease' which is redundant and possibly a typo, suggesting the report may have been improperly formatted or incomplete.",
+      "evidence": "Findings: nan; Impression: ... No of active cardiopulmonary disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No of pleural effusions' is grammatically incorrect and unclear, which could lead to misinterpretation.",
+      "evidence": "No of pleural effusions"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No of active cardiopulmonary disease' is redundant and likely a typo, as 'no active cardiopulmonary disease' would be more appropriate and concise.",
+      "evidence": "No of active cardiopulmonary disease"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report contains no actionable language or recommendations, which is appropriate for a normal finding, but the lack of clarity and redundancy in the Impression may hinder clinical interpretation.",
+      "evidence": "Normal heart size. Normal pulmonary vasculature. Normal mediastinal contours. Lung parenchyma is clear. No airspace disease. No pulmonary edema. No of pleural effusions. No of active cardiopulmonary disease. Unchanged."
+    }
+  ]
+}

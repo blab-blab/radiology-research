@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (normal heart size) and does not clearly address the significance of the streaky airspace disease.",
+      "evidence": "Findings: 'Heart size within normal limits. Streaky airspace disease is demonstrated on the lateral examination. No pneumothorax or pleural effusion.' Impression: 'Streaky air space disease may represent infiltrate.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for an indeterminate finding, which is required for actionable language.",
+      "evidence": "Impression: 'Streaky air space disease may represent infiltrate.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' is slightly over-hedged for a finding that is not clearly uncertain, potentially downplaying the need for further evaluation.",
+      "evidence": "Impression: 'Streaky air space disease may represent infiltrate.'"
+    }
+  ]
+}

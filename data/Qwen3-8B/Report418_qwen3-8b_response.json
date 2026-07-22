@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (stable enlargement of the cardiac silhouette) and fails to address the stable densities in the left base, which may be relevant in the context of chronic lung disease or prior injury.",
+      "evidence": "Findings: 'Stable enlargement of the cardiac silhouette, stable mediastinal and hilar contours, surgical clips and CABG markers. Stable densities in the left base compatible with scarring or chronic subsegmental atelectasis. No focal alveolar consolidation, no definite pleural effusion seen. Right hilar calcifications suggest a previous granulomatous process. No typical findings of pulmonary edema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides no recommendation for the stable cardiac enlargement or the stable densities in the left base, which may require further evaluation, especially if the patient has a known history of cardiac or pulmonary disease.",
+      "evidence": "Impression: 'No acute findings'"
+    }
+  ]
+}

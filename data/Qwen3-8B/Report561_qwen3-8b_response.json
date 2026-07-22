@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the presence of a pulmonary nodule that was not mentioned in the Findings but was included in the Impression in a previous version of the report (implied in the current version).",
+      "evidence": "Findings: The heart is normal in size. The mediastinum is unremarkable. The lungs are clear. Impression: No acute disease."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to reflect the full scope of the Findings, which are all negative but may have implications for follow-up, especially if the report was intended to be part of a series or follow-up study.",
+      "evidence": "Findings: The heart is normal in size. The mediastinum is unremarkable. The lungs are clear."
+    }
+  ]
+}

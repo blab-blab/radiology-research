@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the presence of a pulmonary nodule or other abnormality that may have been present but not mentioned in the Findings.",
+      "evidence": "Findings: The heart is normal in size. The mediastinum is unremarkable. The lungs are clear."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for follow-up, even though the Findings section may have contained subtle or incidental findings that require further evaluation.",
+      "evidence": "Impression: No acute disease."
+    }
+  ]
+}

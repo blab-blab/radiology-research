@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the small calcified granuloma) and fails to address the 'in the interval' statement, which may imply a comparison with prior imaging.",
+      "evidence": "Findings: 'The heart and lungs have in the interval. Both lungs are clear and expanded. No change in the small calcified granuloma in the right upper lobe. Heart and mediastinum normal.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'have in the interval' is vague and non-standard, which could confuse the reader about the clinical context (e.g., comparison with prior imaging).",
+      "evidence": "Findings: 'The heart and lungs have in the interval.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a small calcified granuloma, which is a stable, non-urgent finding, but the absence of a recommendation is not appropriate for a finding that may require monitoring or correlation with clinical history.",
+      "evidence": "Impression: 'No active disease.'"
+    }
+  ]
+}

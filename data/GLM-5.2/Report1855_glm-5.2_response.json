@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the apparent deformity of the right humeral surgical neck, which is a clinically significant finding that warrants mention and follow-up.",
+      "evidence": "There is an apparent deformity of the right humeral surgical neck. This is not seen on the comparison. Correlate clinically with history of fracture."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression drops the actionable recommendation provided in the Findings regarding clinical correlation for the humeral neck deformity, and fails to suggest follow-up for the indeterminate 6mm lung nodule.",
+      "evidence": "Correlate clinically with history of fracture."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge the humeral finding as an 'apparent deformity', but the Impression omits it entirely rather than carrying forward the appropriately calibrated uncertainty.",
+      "evidence": "apparent deformity of the right humeral surgical neck"
+    }
+  ]
+}

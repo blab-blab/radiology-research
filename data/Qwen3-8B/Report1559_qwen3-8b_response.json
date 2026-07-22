@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'right hilar surgical clips' and 'severe degenerative disease of the' which are clinically relevant and should be addressed.",
+      "evidence": "Findings: 'Right hilar surgical clips. Severe degenerative disease of the.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Increasing density in the superior segment the left lower lobe, seen on lateral view' is grammatically incorrect and lacks clarity.",
+      "evidence": "Impression: 'Increasing density in the superior segment the left lower lobe, seen on lateral view'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression refers to 'known tumor' without explicitly stating that the increasing density is consistent with a tumor, which introduces an assumption not clearly supported by the Findings.",
+      "evidence": "Impression: 'Increasing density in the superior segment the left lower lobe, seen on lateral view, consistent worsening of known tumor.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides no actionable recommendation for the increasing density or the worsening of the known tumor, which is clinically significant and requires follow-up.",
+      "evidence": "Impression: 'Increasing density in the superior segment the left lower lobe, seen on lateral view, consistent worsening of known tumor.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'consistent worsening of known tumor' implies certainty about the progression of the tumor, which may not be fully supported by the Findings, especially since the report does not specify the nature of the known tumor or its prior course.",
+      "evidence": "Impression: 'Increasing density in the superior segment the left lower lobe, seen on lateral view, consistent worsening of known tumor.'"
+    }
+  ]
+}

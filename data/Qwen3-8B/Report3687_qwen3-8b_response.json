@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, including normal cardiac size, mediastinal contours, clear right lung, and partially visualized IVC and surgical changes.",
+      "evidence": "Findings: 'Heart size and mediastinal contours are within normal limits given AP projection. The right lung appears clear. There is a partially visualized IVC on the lateral view. There are partially visualized surgical changes the cervical spine compatible with prior fusion procedure.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Minimal patchy left basilar atelectasis or infiltrate.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or next steps for a finding that may require clinical correlation or follow-up, despite being a potential early infiltrate or atelectasis.",
+      "evidence": "Impression: 'Minimal patchy left basilar atelectasis or infiltrate.'"
+    }
+  ]
+}

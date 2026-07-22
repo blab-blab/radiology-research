@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the newly placed cardiac device, which is a clinically relevant finding documented in the Findings.",
+      "evidence": "Since the prior study, there has been placement of an electronic cardiac device overlying the left chest wall..."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical errors and awkward phrasing in the Impression reduce clarity and standard radiology phrasing.",
+      "evidence": "High resolution is recommended to confirm this. Prior from reveals no evidence of interstitial lung disease."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states the prior study revealed no evidence of ILD, but the Findings section only mentions 'increasing' opacity and 'since the prior study', implying the baseline finding existed but worsened.",
+      "evidence": "Findings: There is increasing primarily basilar interstitial reticular opacity. [...] Impression: Prior from reveals no evidence of interstitial lung disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for high-resolution imaging is appropriate but lacks specificity (e.g., does not specify High-Resolution CT or HRCT).",
+      "evidence": "High resolution is recommended to confirm this."
+    }
+  ]
+}

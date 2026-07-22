@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the second clinically significant finding: the indeterminate 8 mm opacity adjacent to the left heart border. While the primary RUL mass is addressed, the potential second mass (or artifact) requires mention or exclusion in the summary to ensure complete clinical awareness.",
+      "evidence": "Findings: 'an 8 mm opacity is adjacent to the left of the heart... another mass on the left cannot be excluded.' Impression: 'right upper lobe mass...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight inconsistency in severity characterization. The Findings describe the RUL lesion as an 'uncalcified mass' without explicit suspicion language, whereas the Impression escalates this to 'suspicious for neoplasm.' While clinically reasonable given the size and interval development, the Impression adds a level of diagnostic certainty not explicitly stated in the descriptive findings.",
+      "evidence": "Findings: '3 cm uncalcified mass' vs Impression: 'suspicious for neoplasm'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for CT of the chest, abdomen, and head is appropriate for staging a suspected lung malignancy. However, it does not address the indeterminate left-sided opacity mentioned in the findings. A more precise recommendation might specify that the CT will also help characterize the left-sided opacity, or explicitly state that the left finding needs further evaluation if the CT doesn't clarify it.",
+      "evidence": "Impression: 'CT of chest abdomen and head would be helpful for further evaluation.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('suspicious for neoplasm') for a finding described in the Findings as simply an 'uncalcified mass' that developed in the interval. While likely correct, the jump from descriptive to diagnostic suspicion is slightly abrupt without intermediate hedging (e.g., 'concerning for malignancy'). Conversely, the uncertainty regarding the left-sided opacity ('cannot be excluded') is not carried forward into the impression at all.",
+      "evidence": "Findings: 'another mass on the left cannot be excluded' vs Impression: [Silence on left side]"
+    }
+  ]
+}

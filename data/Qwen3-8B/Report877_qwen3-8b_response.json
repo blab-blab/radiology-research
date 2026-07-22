@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of surgical clips and mitral valve replacement, which are clinically relevant findings that could impact clinical management.",
+      "evidence": "Findings: 'sternotomy appear intact. Surgical clips overlying the mediastinum. Mitral valve replacement seen.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for further evaluation or clinical correlation for findings that may represent interstitial edema or a small effusion, which are potentially actionable.",
+      "evidence": "Impression: '1. Mildly prominent interstitial markings, which could represent interstitial edema. 2. Mild blunting of the posterior sulcus, which could represent a small effusion.'"
+    }
+  ]
+}

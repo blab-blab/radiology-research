@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the evidence of CABG, which is a clinically significant secondary finding that should be reflected in the summary.",
+      "evidence": "Findings: \"There is evidence of CABG.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a finding suspicious for pneumonia, there is no recommendation for clinical correlation (e.g., correlation with symptoms or WBC count) to guide next steps.",
+      "evidence": "Impression: \"1. Left lower lobe airspace disease suspicious for pneumonia.\""
+    }
+  ]
+}

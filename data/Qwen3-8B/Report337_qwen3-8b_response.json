@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (minimal opacities at the posterior sulci) and fails to address the granulomas and sulci mentioned in the Findings.",
+      "evidence": "Findings: 'Minimal opacities at the posterior sulci. A few septal lines of the left lateral sulcus. Otherwise, The lungs are clear with granulomas and sulci.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and repetitive, with unclear phrasing such as 'The lungs are clear with granulomas and sulci' which is confusing and lacks precision.",
+      "evidence": "Findings: 'Otherwise, The lungs are clear with granulomas and sulci.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not align with the Findings, as it fails to mention the minimal opacities and granulomas, which are clinically relevant.",
+      "evidence": "Impression: 'No pneumothorax. Similar appearance.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the minimal opacities and granulomas, which are potentially significant findings that may require further evaluation.",
+      "evidence": "Impression: 'No pneumothorax. Similar appearance.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses vague language ('similar appearance') without appropriate hedging for uncertain findings, which could lead to misinterpretation.",
+      "evidence": "Impression: 'No pneumothorax. Similar appearance.'"
+    }
+  ]
+}

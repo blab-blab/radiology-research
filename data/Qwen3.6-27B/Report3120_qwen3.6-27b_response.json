@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Specifically, no pneumothorax' is redundant and slightly verbose. Since 'No acute cardiopulmonary abnormalities' already implies the absence of pneumothorax (a major acute finding), explicitly singling it out adds wordiness without adding clinical value, especially when other negatives like effusion are not similarly highlighted.",
+      "evidence": "1. No acute cardiopulmonary abnormalities. Specifically, no pneumothorax."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies rib fractures that are 'age-indeterminate'. For traumatic injuries of indeterminate age, standard practice often suggests clinical correlation to determine acuity (e.g., comparing with prior imaging if available, or correlating with mechanism of injury/pain) to guide management. The impression provides no recommendation for comparison or clinical correlation, which is a missed opportunity for actionable guidance on an uncertain finding.",
+      "evidence": "Fractures of the posterior left 4th, 5th, and 6th ribs, age-indeterminate."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report uses incomplete phrasing, omitting the word 'arch' after 'aortic'. While 'right aortic' is generally understood in context to mean a right aortic arch, standard radiology terminology should include the full anatomic term to avoid any ambiguity.",
+      "evidence": "Stable appearance of the right aortic."
+    }
+  ]
+}

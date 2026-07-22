@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the tracheostomy tube, which is a clinically significant and actionable finding that requires verification of position. It also omits the mild degenerative changes of the spine, a secondary finding that should ideally be acknowledged.",
+      "evidence": "Findings: 'The tracheostomy tube tip is 5 cm above the carina.' / Impression: '1. No focal airspace consolidation. 2. Prominent bilateral interstitial opacities, stable from prior radiographs.'"
+    }
+  ]
+}

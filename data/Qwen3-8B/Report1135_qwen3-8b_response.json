@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the stable small calcified granuloma in the left base, which is a clinically relevant finding that should be mentioned, even if it is not an acute finding.",
+      "evidence": "Findings: 'Stable small calcified granuloma left base. No acute findings/opacities/infiltrates noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to mention the stable granuloma, which may require clinical correlation, especially if the patient has a history of tuberculosis or other granulomatous diseases.",
+      "evidence": "Impression: 'No radiographic evidence of acute cardiopulmonary disease'"
+    }
+  ]
+}

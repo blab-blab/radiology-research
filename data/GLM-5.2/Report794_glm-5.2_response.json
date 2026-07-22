@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The Findings mention postoperative changes in the left humerus, but the Impression only concludes 'No acute cardiopulmonary process' without acknowledging the skeletal finding.",
+      "evidence": "Postoperative changes seen in the left humerus. [...] Impression: No acute cardiopulmonary process."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's exclusive focus on the cardiopulmonary system leaves the skeletal finding mentioned in the Findings unaddressed, creating a slight disconnect between the two sections.",
+      "evidence": "Postoperative changes seen in the left humerus. [...] Impression: No acute cardiopulmonary process."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant positive findings mentioned in the Findings, specifically the presence of a cardiac device and degenerative changes in the thoracic spine.",
+      "evidence": "Findings: \"There is a left chest wall cardiac generator with 2 leads... There are degenerative changes in the thoracic spine.\" vs Impression: \"No acute cardiopulmonary finding.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The description of the second pacemaker lead is truncated and vague, missing the anatomical structure it is projecting over (presumably the right ventricle).",
+      "evidence": "one projecting over the right"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (borderline heart size) and fails to address the hyperexpansion of the lungs and flattening of the diaphragms, which are important for clinical management.",
+      "evidence": "Findings: 'Borderline heart size. Hyperexpansion of the lungs with flattening of the diaphragms.' Impression: 'No acute abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise, though it remains understandable.",
+      "evidence": "Findings: 'Sternotomy appear intact. Borderline heart size. Aortic calcification noted. Calcified mediastinal lymph unchanged. Negative for focal pulmonary consolidation, pleural effusion, or pneumothorax. There is hyperexpansion of the lungs with flattening of the diaphragms. Degenerative changes are present in the spine.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by stating 'No acute abnormality' while the report includes findings that may suggest chronic or subacute conditions (e.g., borderline heart size, hyperexpansion, degenerative changes).",
+      "evidence": "Findings: 'Borderline heart size. Hyperexpansion of the lungs with flattening of the diaphragms. Degenerative changes are present in the spine.' Impression: 'No acute abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or further evaluation for findings that may have clinical significance, such as borderline heart size, hyperexpansion, or degenerative changes.",
+      "evidence": "Impression: 'No acute abnormality.'"
+    }
+  ]
+}

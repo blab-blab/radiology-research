@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section, specifically the thoracic spine abnormalities (osteopenia, deformities, degenerative changes, scoliosis) and the calcified granuloma. While these may be incidental, a complete impression should acknowledge them or explicitly state they are unchanged/incidental to avoid implying they were missed.",
+      "evidence": "Findings: 'Osteopenia and deformities... Calcified granuloma is present...' Impression: [Only discusses lung nodules]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors, typos, and incoherent phrasing that significantly hinder readability. Phrases like 'On component of a scan /,' 'chest x-.', and 'to be to determine' are confusing and unprofessional.",
+      "evidence": "'On component of a scan /,' ... 'visible on the chest x-.' ... 'needed to be to determine'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology. The Findings refer to 'previous CT scan' and 'chest CT scan', while the Impression refers to 'chest x-' (likely meaning X-ray). While the clinical intent (comparing current X-ray to prior CT) is recoverable, the phrasing is inconsistent and confusing.",
+      "evidence": "Findings: 'previous CT scan' ... Impression: 'visible on the chest x-.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedging regarding the missing nodules ('This may be due to having resolved or simply not being visible') is appropriate for the modality limitation, but the phrasing is clumsy. It correctly identifies uncertainty without false certainty.",
+      "evidence": "'This may be due to having resolved or simply not being visible on the chest x-.'"
+    }
+  ]
+}

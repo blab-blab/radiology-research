@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings: the mention of 'deformity is noted at the upper thoracic vertebral body' is included in the Impression, but the 'interval development of a large right-sided pleural effusion' is not clearly linked to the clinical context of the deformity, and no recommendation is made for further evaluation of the deformity.",
+      "evidence": "Findings: 'There has been interval development of a large right-sided pleural effusion... deformity is noted at the upper thoracic vertebral body.' Impression: 'Interval development of large right-sided pleural effusion. deformity noted at the upper thoracic vertebral body relates to deformity described on previous CT scan.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'deformity noted at the upper thoracic vertebral body relates to deformity described on previous CT scan' is unnecessarily wordy and could be more concise without losing meaning.",
+      "evidence": "Impression: 'deformity noted at the upper thoracic vertebral body relates to deformity described on previous CT scan.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up on the pleural effusion or the thoracic deformity, which are both clinically significant findings that may require further imaging or clinical correlation.",
+      "evidence": "Impression: 'Interval development of large right-sided pleural effusion. deformity noted at the upper thoracic vertebral body relates to deformity described on previous CT scan.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'deformity noted at the upper thoracic vertebral body' is repetitive and could be more clearly stated without unnecessary repetition.",
+      "evidence": "Impression: 'deformity noted at the upper thoracic vertebral body relates to deformity described on previous CT scan.'"
+    }
+  ]
+}

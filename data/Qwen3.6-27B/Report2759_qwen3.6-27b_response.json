@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No focal air is prominent consolidation' is grammatically awkward and non-standard. It appears to be a conflation of 'no focal airspace opacity' and 'no prominent consolidation'. While the meaning (absence of pneumonia/consolidation) is recoverable, the phrasing is slightly confusing.",
+      "evidence": "No focal air is prominent consolidation."
+    }
+  ]
+}

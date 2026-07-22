@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and incoherent phrasing that make it difficult to read and interpret. Sentences are fragmented or nonsensical.",
+      "evidence": "\"To the pulmonary interstitium is not clear, making it the vasculature somewhat indistinct...\" and \"There are small calcified left hilar lymph.\" (missing noun 'nodes') and \"Recommend noncontrasted enhanced for evaluation\" (missing noun 'CT' or 'scan')."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address the finding regarding the prior chest CT. The Findings state that nodules were identified on a prior CT, which is clinically significant context for the current indeterminate nodule, but this is omitted from the summary.",
+      "evidence": "Findings: \"nodules were identified on the prior chest CT.\" Impression: Does not mention prior CT findings or comparison results."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for the 1 cm nodule is vague and syntactically broken. It asks a clinical question rather than providing a directive, and the imaging recommendation is incomplete.",
+      "evidence": "\"Recommend noncontrasted enhanced for evaluation of this nodule. Does this patient have known factors for malignancy?\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report jumps to a specific diagnosis (sarcoidosis) based on vague findings ('indistinct vasculature') without sufficient evidence or appropriate hedging, creating false certainty about an etiology that could be edema, infection, or technical artifact.",
+      "evidence": "\"Somewhat indistinct pulmonary interstitium possibly reflecting underlying pulmonary sarcoidosis\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the nodule as 'not present on the prior' (implying new), but also mention nodules were seen on prior CT. The Impression does not reconcile whether this specific 1cm nodule is new or persistent, creating ambiguity about its nature.",
+      "evidence": "Findings: \"does not appear to be present on the prior\" vs \"nodules were identified on the prior chest CT\""
+    }
+  ]
+}

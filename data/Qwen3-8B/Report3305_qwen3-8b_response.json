@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of a right PICC line with tip overlying the right brachiocephalic vein, which may have important implications for clinical management.",
+      "evidence": "Findings: 'There is a right PICC with tip overlying the right brachiocephalic vein.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not address the streaky bibasilar opacities, which may represent subsegmental atelectasis or other pathologies requiring further evaluation.",
+      "evidence": "Findings: 'There are streaky bibasilar opacities.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'the appearance subsegmental atelectasis' is awkwardly phrased and could be more concise and precise.",
+      "evidence": "Impression: 'Streaky bibasilar opacities; the appearance subsegmental atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the streaky bibasilar opacities or the enlarged cardiac silhouette, which are potentially significant findings.",
+      "evidence": "Impression: 'Streaky bibasilar opacities; the appearance subsegmental atelectasis. 2. Enlarged cardiac silhouette. 3. Mildly elevated right hemidiaphragm.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses confident language for findings that may require further clarification, such as 'subsegmental atelectasis' without any hedging, which may not be fully supported by the findings.",
+      "evidence": "Impression: 'Streaky bibasilar opacities; the appearance subsegmental atelectasis.'"
+    }
+  ]
+}

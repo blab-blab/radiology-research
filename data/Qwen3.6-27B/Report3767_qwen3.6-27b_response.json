@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning no detailed observations are recorded. The Impression lists specific negative findings (normal heart size, no consolidation, etc.) that cannot be verified or traced back to a documented examination in the Findings section. Clinically significant details are missing from the primary descriptive section.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a fundamental disconnect between the Findings and Impression. The Impression asserts specific normalities (e.g., 'Heart size... within normal limits'), but the Findings section provides no evidence or description to support these conclusions. The report lacks internal logical flow because the conclusion is not derived from stated premises.",
+      "evidence": "Findings: nan ... Impression: Heart size, mediastinal silhouette, pulmonary vascularity are within normal limits."
+    }
+  ]
+}

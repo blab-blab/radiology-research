@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a 'calcified nodule in the left lower lobe', but the Impression recharacterizes this as a 'Calcified left paraesophageal versus intrapulmonary lymph node'. This represents a noticeable inconsistency between the two sections.",
+      "evidence": "Findings: '22 x 14 mm calcified nodule in the left lower lobe' vs Impression: 'Calcified left paraesophageal versus intrapulmonary lymph node'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific size of the nodule/lymph node. Given that a 22 mm lesion is relatively large, documenting the size in the Impression is a clinically relevant detail that should not be omitted.",
+      "evidence": "Findings: '22 x 14 mm calcified nodule' -> Impression: 'Calcified left paraesophageal versus intrapulmonary lymph node' (size dropped)"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor grammatical error in the Findings section where the word 'are' lacks a preceding noun, resulting in a slightly non-standard phrase.",
+      "evidence": "'Pulmonary vasculature and are normal.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'versus' in the Impression is slightly non-standard for radiology reporting; phrasing such as 'likely representing a... lymph node' might be more appropriate to convey the diagnostic suspicion for a calcified nodule in this context.",
+      "evidence": "'Calcified left paraesophageal versus intrapulmonary lymph node.'"
+    }
+  ]
+}

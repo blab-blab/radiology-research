@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is a run-on sentence that awkwardly combines the primary findings, making it slightly less readable.",
+      "evidence": "Patchy airspace disease on the lateral view, probably within the right lower lobe, a pneumonia superimposed on severe underlying emphysema."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation uses the word 'process' instead of 'pneumonia' or 'infiltrate', which is a slightly non-standard phrasing, though the clinical intent to ensure radiographic resolution is clear.",
+      "evidence": "Recommend following this process to resolution."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of calcified granulomatous disease, which is a clinically significant observation that should be carried forward to the summary.",
+      "evidence": "Findings: \"Calcified granulomatous disease noted.\" | Impression: \"Mild streakiness, subsegmental atelectasis versus early infiltrate right lower lobe.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression refers to the 'right lower lobe' while the Findings describe the 'right base'. While often used interchangeably in practice, this is a slight imprecision in anatomical localization.",
+      "evidence": "Findings: \"mild streakiness in the right base\" | Impression: \"right lower lobe\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An equivocal finding (atelectasis versus early infiltrate) lacks any recommendation for clinical correlation or follow-up imaging to resolve the uncertainty.",
+      "evidence": "Impression: \"Mild streakiness, subsegmental atelectasis versus early infiltrate right lower lobe.\""
+    }
+  ]
+}

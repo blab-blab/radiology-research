@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the study as having 'No acute cardiopulmonary findings' but omits mention of the 'stable scarring in the right upper lobe'. While this is a chronic, stable finding and not an emergency, it is a specific positive finding noted in the Findings section. A score of 4 requires every clinically significant finding to be reflected; omitting a known abnormality (even if stable) slightly reduces precision compared to explicitly stating 'Stable RUL scarring; no acute cardiopulmonary process.' However, since it is stable and non-acute, it does not drop to a 2.",
+      "evidence": "Findings: 'There is stable scarring in the right upper lobe.' Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

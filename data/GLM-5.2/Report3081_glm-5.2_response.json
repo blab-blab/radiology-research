@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The tortuous and ectatic aorta is an abnormal finding mentioned in the Findings, but it is not reflected in the Impression.",
+      "evidence": "Findings: \"The aorta is tortuous and ectatic.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Impression states there are no acute cardiopulmonary findings, which implicitly subsumes the aortic finding as non-acute, but fails to acknowledge the abnormal aorta explicitly.",
+      "evidence": "Findings: \"The aorta is tortuous and ectatic.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

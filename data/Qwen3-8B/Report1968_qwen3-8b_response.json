@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of a technically limited exam due to patient positioning, which is a clinically relevant limitation affecting diagnostic confidence.",
+      "evidence": "Findings: 'The lateral view is nondiagnostic due to patient positioning.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is unnecessarily itemized with numbered points, which is less concise and could be more streamlined for clarity.",
+      "evidence": "Impression: '1. Technically limited exam. 2. No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the technically limited exam, which could impact the clinical interpretation and management of the patient.",
+      "evidence": "Impression: '1. Technically limited exam. 2. No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

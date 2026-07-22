@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant typos and grammatical errors that obscure meaning. 'These 't contours' is unintelligible (likely meant 'tracheal' or 'mediastinal'). The sentence 'Metastatic disease is possible, however given the nonsclerotic appearance, is not' is grammatically broken and confusing.",
+      "evidence": "These 't contours appear normal... Metastatic disease is possible, however given the nonsclerotic appearance, is not."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a vertebral fracture of unknown age and explicitly states that metastatic disease is 'possible'. Despite this uncertainty and potential clinical significance (malignancy vs. trauma), the report provides no recommendation for further evaluation (e.g., MRI, bone scan, or comparison with prior imaging) to determine the etiology or age of the fracture.",
+      "evidence": "The age of this fracture is unknown... Metastatic disease is possible... [No follow-up recommended]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language regarding metastatic disease is contradictory and poorly calibrated. It states metastasis is 'possible' but then immediately says it 'is not' (likely a typo for 'is not likely' or 'cannot be excluded'), creating confusion about the radiologist's actual level of suspicion. This undermines the utility of the hedge.",
+      "evidence": "Metastatic disease is possible, however given the nonsclerotic appearance, is not."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in how the vertebral fracture is described. The Findings state 'The age of this fracture is unknown,' while the Impression states 'Without a comparison study, the age of this fracture is unknown.' While not a direct contradiction, the Impression adds a conditional clause ('Without a comparison study') that implies the age *could* be known if studies were available, whereas the Findings present it as an absolute unknown based on the current image. More importantly, the broken grammar in the Impression makes the consistency of the conclusion regarding metastasis difficult to verify.",
+      "evidence": "Findings: 'The age of this fracture is unknown.' vs Impression: 'Without a comparison study, the age of this fracture is unknown.'"
+    }
+  ]
+}

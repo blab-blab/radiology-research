@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces several findings (normal heart size, stable mediastinum, no consolidation/effusion/pneumothorax) that are not mentioned anywhere in the Findings. Additionally, the Findings and Impression sections appear to be swapped or disconnected, making it difficult to separate what was actually observed from the summary.",
+      "evidence": "Findings: 'Increased interstitial opacities non-specific.' vs Impression: 'Heart size normal. Stable mediastinal silhouette. No lobar consolidation...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings pose a clinical question regarding the etiology of the opacities ('Question edema or atypical infection?'), but the Impression ignores this entirely and simply states the finding as a 'Mild increased reticular interstitial opacity' without acknowledging the differential or the question raised.",
+      "evidence": "Findings: 'Question edema or atypical infection?' vs Impression: 'Mild increased reticular interstitial opacity.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For an abnormal, non-specific finding with a broad differential including edema or atypical infection, there is no recommendation for clinical correlation, comparison with prior imaging, or further workup to resolve the uncertainty.",
+      "evidence": "Findings: 'Increased interstitial opacities non-specific. Question edema or atypical infection?'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately use a question mark to indicate uncertainty, but the phrasing is informal and non-standard for a radiology report.",
+      "evidence": "Question edema or atypical infection?"
+    }
+  ]
+}

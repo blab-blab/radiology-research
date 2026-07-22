@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity.",
+      "evidence": "Heart size near top normal limits, aortic calcifications and ectasia/tortuosity."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No recommendation or follow-up is provided for a finding that may require clinical correlation, such as aortic ectasia/tortuosity.",
+      "evidence": "No typical findings of pulmonary edema."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is completely missing, which prevents proper evaluation of the report's completeness.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

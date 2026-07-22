@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific, documented abnormality (vertebral wedge deformity) that was explicitly noted in the Findings. While 'No acute cardiopulmonary disease' correctly summarizes the negative pulmonary/cardiac findings, it fails to acknowledge the skeletal finding, which is clinically relevant for patient history and potential pain management, even if unchanged.",
+      "evidence": "Findings: 'There is slight wedge deformity of the mid to lower thoracic vertebral body...'; Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings describe both cardiopulmonary status and skeletal status, but the Impression only addresses the cardiopulmonary status. While not a direct contradiction (the heart/lungs are indeed normal), the Impression does not fully reflect the totality of the reported findings, creating a gap between what was seen and what was summarized.",
+      "evidence": "Findings include vertebral deformity; Impression limits summary to 'cardiopulmonary disease'."
+    }
+  ]
+}

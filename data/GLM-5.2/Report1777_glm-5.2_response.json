@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the documented finding of exaggerated thoracic kyphosis. While often a chronic/age-related finding, it is a distinct positive observation in the Findings that is not addressed or subsumed in the Impression.",
+      "evidence": "Exaggerated thoracic kyphosis."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain a grammatically incomplete sentence describing the lucency along the left ventricle, missing a verb (e.g., 'is seen').",
+      "evidence": "lucency along the left ventricular related to interface between the heart and aerated lung."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a typo, cutting off the word 'x-ray' as 'x-'.",
+      "evidence": "followup chest x-,"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up imaging is generic and lacks a specific timeframe for reassessment.",
+      "evidence": "Consideration may be given for followup chest x-, following appropriate therapy."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings describe 'patchy opacities' which are then diagnosed with high certainty as 'pneumonia' in the Impression. While clinically reasonable, this represents a slight overstatement of certainty for a radiographic finding that can represent other etiologies (e.g., atelectasis, aspiration) without clinical correlation.",
+      "evidence": "Right upper lobe pneumonia."
+    }
+  ]
+}

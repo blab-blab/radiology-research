@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section, specifically the 'prominent interstitial opacities which may represent changes associated with fibrosis' and the 'calcified granuloma'. While routine negatives can be condensed, potential fibrosis is a significant chronic finding that requires acknowledgment or exclusion in the summary.",
+      "evidence": "Findings: 'There are prominent interstitial opacities which may represent changes associated with fibrosis.' Impression: [Does not mention fibrosis or interstitial opacities]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors, nonsensical phrasing ('The primordial was employed'), and redundant repetition of the finding in both sections without adding value. The language is confusing and unprofessional.",
+      "evidence": "Impression: 'The primordial was employed to notify the referring physicians of this critical finding.' Findings: 'anterior segment of upper lobe, rounded focal density. could be lung nodule.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the main finding (RUL density) is consistent, the Impression labels it a 'critical finding' requiring immediate notification, whereas the Findings describe it more neutrally as a 'round density' that 'could be lung nodule'. The escalation to 'critical' in the impression is not supported by the descriptive language in the findings, which lacks features of acute distress (e.g., large mass, invasion).",
+      "evidence": "Findings: 'There is round density... could be lung nodule.' Impression: 'notify the referring physicians of this critical finding.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide specific clinical next steps for an indeterminate pulmonary nodule (e.g., comparison with prior imaging, CT follow-up). Instead, it uses vague administrative language ('notify... of critical finding') which is not a clinical recommendation. Additionally, no guidance is given for the potential fibrosis.",
+      "evidence": "Impression: 'The primordial was employed to notify the referring physicians of this critical finding.' [No mention of comparison, follow-up interval, or further characterization]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses overly definitive and alarming language ('critical finding') for a finding described in the Findings as uncertain ('could be lung nodule'). This represents false certainty/over-hedging in the wrong direction (creating panic rather than appropriate caution).",
+      "evidence": "Findings: 'could be lung nodule.' Impression: 'this critical finding.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The Findings section is empty, so the Impression cannot be evaluated for completeness in relation to the findings, but the absence of Findings section itself is a structural issue.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommended next steps for a finding that is potentially significant (atypical infection), which is a critical omission for actionable language.",
+      "evidence": "Impression: ... differential diagnosis includes atypical infection. No definite pleural effusion seen. Heart size within normal limits, no typical findings of pulmonary edema."
+    }
+  ]
+}

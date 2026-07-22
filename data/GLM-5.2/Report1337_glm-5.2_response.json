@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects the detailed observations of the study.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression cannot be evaluated against the Findings because no Findings were provided, breaking the fundamental radiology reporting structure.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is formatted as a numbered list of routine negative findings rather than a concise summary. Routine negatives are itemized individually instead of being condensed into a single concluding statement.",
+      "evidence": "3. Lungs appear grossly clear. No evidence of pneumonia. 4. Heart and pulmonary appear normal 5. Pleural spaces are clear 6. Mediastinal contours appear normal"
+    }
+  ]
+}

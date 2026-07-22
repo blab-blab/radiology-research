@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical errors and nonsensical phrasing appear in both the Findings and Impression, likely due to incomplete dictation or text editing (e.g., 'from.').",
+      "evidence": "interval increase in size of the cardiac silhouette from."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Incorrect terminology is used to describe the heart, referring to it as 'cardiac fluid' rather than the cardiac silhouette or heart.",
+      "evidence": "The cardiac fluid is now mildly enlarged."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression carries over the nonsensical 'from' text fragment, reducing readability.",
+      "evidence": "Cardiomegaly which appears from with probable mild pulmonary edema."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of a tortuous descending thoracic aorta. While often an incidental age-related finding, it is a distinct observation that is not acknowledged in the summary.",
+      "evidence": "Descending thoracic aorta is tortuous."
+    }
+  ]
+}

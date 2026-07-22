@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While 'No acute findings' correctly subsumes the normal cardiopulmonary results, it entirely fails to reflect the positive finding of thoracic spondylosis mentioned in the Findings.",
+      "evidence": "Findings: 'Thoracic spondylosis.' | Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency between Findings and Impression. The Findings note a chronic but positive abnormality (spondylosis), but the Impression states 'No acute findings' without explicitly acknowledging the chronic finding, which could be slightly misleading if read in isolation.",
+      "evidence": "Findings: 'Thoracic spondylosis.' | Impression: 'No acute findings.'"
+    }
+  ]
+}

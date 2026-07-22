@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant findings. Both the evidence of prior granulomatous disease and the mild degenerative changes of the thoracic spine are mentioned in the Findings but are not carried forward into the Impression.",
+      "evidence": "Findings: \"Evidence of prior granulomatous disease... Mild degenerative changes of the thoracic spine.\" vs Impression: \"1. No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary process, which is supported by the Findings, but it completely ignores the positive cardiopulmonary finding of prior granulomatous disease, making the summary incomplete relative to the Findings.",
+      "evidence": "Findings: \"Evidence of prior granulomatous disease.\" vs Impression: \"No acute radiographic cardiopulmonary process.\""
+    }
+  ]
+}

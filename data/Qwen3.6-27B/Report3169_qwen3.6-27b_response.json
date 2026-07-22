@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Granulomas' and 'Small sized heart'. While these may be incidental, granulomas are a distinct radiological finding often requiring mention or dismissal in the summary to ensure completeness, especially when other chronic changes (emphysema) are present. The omission is not critical but reduces precision.",
+      "evidence": "Findings: 'Granulomas. Small sized heart.' Impression: 'Appearance suggests emphysema. Apical capping...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains fragmented, non-standard phrasing ('unremarkable' appearing as a standalone fragment at the end) and awkward syntax ('Minimal apical capping slightly greater at the left'). The Impression contains grammatical errors ('followup chest x- films') and unclear timing instructions ('approximately 4 months in').",
+      "evidence": "Findings: '...slightly greater at the left. unremarkable.' Impression: '...followup chest x- films to confirm stability and approximately 4 months in.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up is vague regarding the specific interval ('approximately 4 months in' is syntactically confusing—does it mean *in* 4 months, or a duration of 4 months?). Additionally, recommending comparison with prior films is standard, but the phrasing lacks professional polish. It is not a severe overreach (score 1) because follow-up for new/uncertain apical capping is reasonable, but the lack of specificity and poor grammar lowers the score.",
+      "evidence": "Recommend comparison with prior films or followup chest x- films to confirm stability and approximately 4 months in."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'Appearance suggests emphysema' is appropriately hedged for a CXR finding. However, the Impression states 'Apical capping... Recommend comparison... to confirm stability'. This implies uncertainty about whether this is new or chronic. The hedge is acceptable, but the phrasing 'suggests' combined with a specific follow-up plan creates a slight mismatch in tone between diagnostic confidence and management caution.",
+      "evidence": "Impression: 'Appearance suggests emphysema... Recommend comparison... to confirm stability'"
+    }
+  ]
+}

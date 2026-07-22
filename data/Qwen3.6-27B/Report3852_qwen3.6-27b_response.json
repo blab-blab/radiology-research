@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, 'eventration of the right hemidiaphragm' is a distinct anatomical abnormality that should be mentioned in the summary to ensure the referring clinician is aware of it, rather than being subsumed under a generic 'no acute cardiopulmonary findings' statement which implies normalcy.",
+      "evidence": "Findings: 'Eventration of the right hemidiaphragm.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad Impression. The Findings explicitly identify an abnormality (eventration), while the Impression states there are 'no acute cardiopulmonary findings.' While eventration is often chronic/non-acute, stating 'no findings' creates ambiguity about whether the diaphragmatic issue was noted or ignored. A better phrasing would be 'No acute cardiopulmonary process; incidentally noted right hemidiaphragm eventration.'",
+      "evidence": "Findings: 'Eventration of the right hemidiaphragm.' Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

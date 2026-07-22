@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the postoperative status as 'Postoperative left upper lobe' but omits the specific mention of the rib fracture/post-op changes in the left fifth rib and the residual sutures. While these are likely incidental/expected post-op findings, the phrasing is slightly imprecise compared to the Findings which detail both bony and soft tissue/suture changes. However, since no acute disease is present, this omission does not significantly impact clinical safety, warranting a 3 rather than a lower score.",
+      "evidence": "Findings: 'Postoperative changes are present in the left fifth rib. Residual radiopaque sutures...' vs Impression: 'Postoperative left upper lobe.'"
+    }
+  ]
+}

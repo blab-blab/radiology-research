@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing due to the 'nan' placeholder. The Findings section should be evaluated for completeness, but in this case, it is empty, making it impossible to assess whether all clinically significant findings are reflected.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next steps for the identified findings, including cardiomegaly, large right effusion, and compressive atelectasis or infiltrate. This is particularly concerning for a large effusion, which may require urgent intervention.",
+      "evidence": "Impression: Cardiomegaly. Left lung clear. Large right effusion. Compressive atelectasis or infiltrate in the right base"
+    }
+  ]
+}

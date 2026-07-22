@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary findings mentioned in the Findings, specifically the mild tortuosity of the thoracic aorta and degenerative changes of the thoracic spine. While routine negatives are correctly condensed, these specific positive findings are not reflected.",
+      "evidence": "There is mild tortuosity of the thoracic aorta... There are degenerative changes of the thoracic spine."
+    }
+  ]
+}

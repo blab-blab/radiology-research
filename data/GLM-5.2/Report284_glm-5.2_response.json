@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary findings regarding contrast within the renal collecting systems and the left colon, which are clinically relevant observations noted in the Findings.",
+      "evidence": "Contrast within the bilateral renal collecting systems. Contrast also probably within the left colon."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'Negative for acute abnormality', which slightly contradicts the Findings that note contrast in the renal collecting systems and left colon (an abnormal or atypical finding for a standard radiograph, depending on clinical context).",
+      "evidence": "Findings: Contrast within the bilateral renal collecting systems... Impression: Negative for acute abnormality."
+    }
+  ]
+}

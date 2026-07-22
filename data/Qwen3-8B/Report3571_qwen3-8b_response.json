@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of degenerative changes in the thoracic spine, which is a clinically relevant detail that could impact the patient's overall assessment.",
+      "evidence": "Findings: 'Degenerative changes in the thoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for follow-up or clinical correlation for the right hemidiaphragm elevation, which may be a clinically significant finding requiring further evaluation.",
+      "evidence": "Impression: 'Right hemidiaphragm elevation. No acute cardiopulmonary process.'"
+    }
+  ]
+}

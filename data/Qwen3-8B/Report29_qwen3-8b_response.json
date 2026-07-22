@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section (i.e., 'extensive airspace disease in the left base') which is not addressed in the Impression.",
+      "evidence": "Findings: ... 'Extensive airspace disease in the left base.' Impression: 'Borderline heart size. Elevated left diaphragm. Clear right lung. Tracheostomy tube tip above the carina.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding ('extensive airspace disease in the left base') is not accompanied by any recommendation or follow-up language, which is clinically inappropriate.",
+      "evidence": "Findings: ... 'Extensive airspace disease in the left base.' Impression: 'Borderline heart size. Elevated left diaphragm. Clear right lung. Tracheostomy tube tip above the carina.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The last sentence in the Findings is a grammatically incomplete fragment, making it ambiguous as to what is being described as 'grossly normal'.",
+      "evidence": "are grossly normal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression describes the finding as 'worsening' and suggests 'worsening malignancy', but the Findings do not mention any prior comparison or state that the opacification is worsening.",
+      "evidence": "Worsening masslike opacification of right apex, suggesting worsening malignancy..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a significant and highly suspicious finding such as a masslike opacification suggesting malignancy, there is no recommendation for the next appropriate diagnostic step (e.g., CT chest with contrast, tissue sampling, or clinical correlation).",
+      "evidence": "suggesting worsening malignancy or malignancy with postobstructive pneumonia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'suggesting' is appropriate, but the phrase 'worsening malignancy or malignancy' is slightly awkward and repetitive, though it does not significantly alter the clinical interpretation.",
+      "evidence": "suggesting worsening malignancy or malignancy with postobstructive pneumonia."
+    }
+  ]
+}

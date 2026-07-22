@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild cardiomegaly ('Heart is mildly heart enlarged'), focusing only on the pulmonary edema. While related, the structural cardiac finding is distinct from the parenchymal changes and should be included for completeness.",
+      "evidence": "Findings: 'Heart is mildly heart enlarged.' Impression: '1. Findings consistent with mild congestive heart failure.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'mildly heart enlarged' is grammatically awkward and non-standard; 'mild cardiomegaly' or 'mildly enlarged cardiac silhouette' would be more precise.",
+      "evidence": "Findings: 'Heart is mildly heart enlarged.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies findings suggestive of acute pathology (congestive heart failure/edema) but provides no recommendation for clinical correlation, comparison with prior studies, or follow-up. Given the potential urgency of CHF, a statement regarding clinical correlation is warranted.",
+      "evidence": "Impression: '1. Findings consistent with mild congestive heart failure.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'consistent with' implies a definitive diagnosis based on imaging alone. While likely, radiology reports typically use 'suggestive of' or 'findings compatible with' to acknowledge that clinical context is required for the final diagnosis of CHF.",
+      "evidence": "Impression: 'Findings consistent with mild congestive heart failure.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains incomplete sentences and dangling words due to apparent typographical errors, which slightly detracts from readability.",
+      "evidence": "upward retraction of the, similar to the prior study."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression ends abruptly with a dangling preposition, indicating a typographical error.",
+      "evidence": "No gross interval change from."
+    }
+  ]
+}

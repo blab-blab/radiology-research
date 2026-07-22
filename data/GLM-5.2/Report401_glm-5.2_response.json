@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state there is no 'large pleural effusion' and only mention 'blunting of the left costophrenic' angle, but the Impression states definitively that there is a 'pleural effusion'. This is a contradiction, as costophrenic angle blunting can be a minor effusion or related to the interstitial disease, and the Findings explicitly exclude a large effusion.",
+      "evidence": "Findings: \"Blunting of the left costophrenic... no pneumothorax or large pleural effusion.\" Impression: \"...with pleural effusion.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a finding of diffuse interstitial lung disease and a potential pleural effusion, there is no recommendation for clinical correlation or further imaging (such as a chest CT) to characterize these significant abnormalities.",
+      "evidence": "Impression: \"Diffuse interstitial lung disease with pleural effusion.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not specify the laterality of the pleural abnormality (left) that was mentioned in the Findings.",
+      "evidence": "Findings: \"Blunting of the left costophrenic.\" Impression: \"...with pleural effusion.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language for a pleural effusion when the Findings only describe costophrenic angle blunting, which is an indirect sign that warrants a slight hedge (e.g., 'small left pleural effusion' or 'left pleural effusion versus blunting').",
+      "evidence": "Impression: \"...with pleural effusion.\""
+    }
+  ]
+}

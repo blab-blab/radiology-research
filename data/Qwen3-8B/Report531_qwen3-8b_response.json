@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding of right thorax volume loss and left-to-right mediastinal shift, which are important for clinical management and may indicate underlying pathology such as pulmonary hypertension or congenital heart disease.",
+      "evidence": "Findings: 'Right thorax volume loss with some degree of left-to-right mediastinal shift. Relative hyperlucency of left lung, compensatory hyperinflation. Diminutive right hilar silhouette, compatible with absence of right pulmonary artery, as noted on prior CT.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity, particularly in the description of the mediastinal shift and hyperlucency.",
+      "evidence": "Findings: 'Right thorax volume loss with some degree of left-to-right mediastinal shift. Relative hyperlucency of left lung, compensatory hyperinflation.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend any follow-up or clinical correlation for a potentially significant finding, such as the absence of the right pulmonary artery, which may require further evaluation or specialist consultation.",
+      "evidence": "Impression: 'Negative for acute abnormality.'"
+    }
+  ]
+}

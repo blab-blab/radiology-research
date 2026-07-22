@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the status of the right lung and the positioning of critical lines/tubes (ETT, IJ catheter), which are clinically significant findings in an ICU/acute care context. While routine negatives can be condensed, device placement verification is a key actionable finding that should be reflected or explicitly stated as stable/unremarkable if not detailed.",
+      "evidence": "Findings mention 'Right lung clear' and specific tube positions; Impression only discusses left lung pathology and chest tubes."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a new positive finding ('Persistent patchy left lung airspace disease') that is not explicitly described in the Findings section. The Findings describe 'improved aeration' and 'improvement in pleural fluid' but do not characterize the remaining parenchymal opacity as 'patchy airspace disease.' This creates a contradiction where the Impression asserts a specific pathology not supported by the text of the Findings.",
+      "evidence": "Findings: 'Interval improved aeration...'; Impression: 'Persistent patchy left lung airspace disease is noted.'"
+    }
+  ]
+}

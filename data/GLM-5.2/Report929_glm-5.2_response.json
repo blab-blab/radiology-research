@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces 'COPD' which is not mentioned or supported anywhere in the Findings.",
+      "evidence": "Findings: 'No change lung.' vs Impression: 'Findings of COPD'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No change lung' is fragmented and non-standard, making it unclear if it refers to no change since a prior exam or an absence of pulmonary disease.",
+      "evidence": "Findings: 'No change lung.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'focal atelectasis', which is a specific diagnosis that contradicts the Findings, which only vaguely mention 'opacities' and explicitly state 'No focal infiltrates'.",
+      "evidence": "Findings: 'opacities are present... No focal infiltrates.' vs Impression: 'right lung base focal atelectasis'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses false certainty by giving a definitive diagnosis of 'atelectasis' for what is described only as an 'opacity' in the Findings, which is an uncertain/non-specific descriptor.",
+      "evidence": "Findings: 'opacities are present' vs Impression: 'focal atelectasis'"
+    }
+  ]
+}

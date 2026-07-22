@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of hyperexpanded lungs, which is a significant abnormality that should be addressed.",
+      "evidence": "Findings: 'Lungs are hyperexpanded.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a potentially significant finding of hyperexpanded lungs, which may indicate underlying pathology such as COPD or obstructive lung disease.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

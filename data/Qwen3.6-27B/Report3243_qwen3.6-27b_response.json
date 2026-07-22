@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors, sentence fragments, and nonsensical phrases that render it confusing and unprofessional. Phrases like 'There are no of a large pleural effusion' and 'Result notification Primordial' are incoherent.",
+      "evidence": "\"There are no of a large pleural effusion.\", \"are unremarkable.\", \"Result notification Primordial.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'extensive bilateral reticulonodular interstitial opacities' which is a significant abnormal finding requiring clinical correlation or further workup (e.g., comparison with prior imaging, infectious workup). The impression provides no specific recommendation for next steps, only an incoherent notification status.",
+      "evidence": "\"concerning for atypical infection. Result notification Primordial.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is fragmented and incomplete ('are unremarkable' lacks a subject). The Impression fails to clearly summarize the negative findings (heart size, effusion, pneumothorax) in a coherent manner due to the poor quality of the text.",
+      "evidence": "\"Heart is not enlarged. are unremarkable.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'concerning for atypical infection' suggests a specific differential, but given the poor quality of the report and lack of clinical context provided in the text, this level of specificity is unsupported. Furthermore, 'Primordial' appears to be a hallucination or severe typo (possibly meant 'Preliminary' or referring to a notification system), creating false certainty/confusion about the status of the report.",
+      "evidence": "\"concerning for atypical infection. Result notification Primordial.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'Normal heart size' and later 'Heart is not enlarged', which is redundant but consistent. However, the Impression mentions 'Compared to,' with no prior study referenced in the text, creating an inconsistency between the claim of comparison and the absence of comparative data.",
+      "evidence": "\"Compared to, there are extensive...\""
+    }
+  ]
+}

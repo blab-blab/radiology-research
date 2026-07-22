@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'borderline enlarged' heart size. While this is a minor/secondary finding often subsumed under general statements, it was explicitly noted in the Findings as a specific observation ('Accounting for technical factors heart size borderline enlarged'). A score of 4 requires every clinically significant or explicitly noted abnormality to be reflected; omitting it entirely rather than including it in a summary phrase (e.g., 'borderline cardiomegaly, likely positional') results in a slight loss of precision/completeness.",
+      "evidence": "Findings: 'Accounting for technical factors heart size borderline enlarged.' Impression: 'Low lung volumes, otherwise, no definite acute findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in how the cardiac finding is handled. The Findings explicitly identify borderline cardiomegaly (attributed to technical factors), while the Impression states 'no definite acute findings' without acknowledging this specific borderline abnormality. While not a direct contradiction (since borderline cardiomegaly isn't necessarily 'acute'), the Impression fails to mirror the specific nuance provided in the Findings regarding the heart size.",
+      "evidence": "Findings: 'heart size borderline enlarged.' Impression: 'no definite acute findings.'"
+    }
+  ]
+}

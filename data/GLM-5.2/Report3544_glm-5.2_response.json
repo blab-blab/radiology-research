@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression lacks a comma or appropriate punctuation to separate the primary finding from the summary of negatives, making it slightly awkward to read.",
+      "evidence": "Bronchovascular crowding versus atelectasis within the right lung base otherwise no acute cardiopulmonary disease."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the opacities generally without specifying a side, whereas the Impression localizes them specifically to the right lung base.",
+      "evidence": "Findings: \"opacities reflecting atelectasis versus bronchovascular crowding.\" vs Impression: \"within the right lung base\""
+    }
+  ]
+}

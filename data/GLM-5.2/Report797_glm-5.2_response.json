@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the tortuous aorta, which is a clinically significant finding mentioned in the Findings.",
+      "evidence": "Findings: \"Tortuous aorta.\" | Impression: \"1. Cardiomegaly without lung infiltrates.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a typographical error in the Findings section, resulting in a vague, incomplete sentence.",
+      "evidence": "\"The are grossly normal.\""
+    }
+  ]
+}

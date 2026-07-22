@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression begins with a stray, orphaned word 'change.' that is confusing and lacks context, likely a transcription error.",
+      "evidence": "Impression: change. Hypoinflation..."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The term 'Hypoinflation' is non-standard compared to the phrasing used in Findings; 'low lung volumes' is the preferred terminology.",
+      "evidence": "Hypoinflation with no visible active cardiopulmonary disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical omission, missing the word 'vasculature' or 'vessels'.",
+      "evidence": "Pulmonary are normal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency in terminology for the same finding between Findings and Impression.",
+      "evidence": "Findings: \"Lung volumes are low\" vs Impression: \"Hypoinflation\""
+    }
+  ]
+}

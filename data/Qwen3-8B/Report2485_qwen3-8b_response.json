@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of bilateral lower lung airspace disease, which is a clinically significant abnormality.",
+      "evidence": "Findings: 'There is bilateral lower lung airspace disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for a significant finding (bilateral pleural effusions with possible underlying lung disease).",
+      "evidence": "Impression: 'Small to moderate sized bilateral pleural effusions with adjacent infiltrate or atelectasis.'"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'multiple scattered small nodules throughout the lungs most represents calcified granulomas'. This finding is not clearly reflected in the Impression.",
+      "evidence": "Findings: 'Multiple scattered small nodules throughout the lungs most represents calcified granulomas. No nodules or masses.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, particularly in the phrase 'most represents calcified granulomas', which is awkward and unclear.",
+      "evidence": "Findings: 'Multiple scattered small nodules throughout the lungs most represents calcified granulomas.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'no nodules or masses' but then states 'multiple scattered small nodules throughout the lungs', creating a contradiction.",
+      "evidence": "Findings: 'Multiple scattered small nodules throughout the lungs... No nodules or masses.' Impression: 'No nodules or masses.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the finding of calcified granulomas, which may be incidental but could also be part of a larger clinical picture.",
+      "evidence": "Impression: 'Review of -CT demonstrates calcified granulomas scattered throughout the lungs.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'most represents' which is an over-hedge for a finding that is not uncertain, but rather a conclusion based on imaging findings.",
+      "evidence": "Findings: 'Multiple scattered small nodules throughout the lungs most represents calcified granulomas.'"
+    }
+  ]
+}

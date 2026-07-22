@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding (left midlung scarring/atelectasis) and an incidental finding (T-spine osteophytes) mentioned in the Findings. While routine negatives can be condensed, positive findings should generally be reflected in the summary.",
+      "evidence": "Findings: 'There is stable scarring or atelectasis in the left midlung.' / Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary abnormality, which is technically consistent with the Findings noting the abnormality is 'stable'. However, by omitting the finding entirely, the Impression risks understating the presence of the chronic abnormality.",
+      "evidence": "Findings: 'stable scarring or atelectasis' / Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

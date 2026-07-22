@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and sentence fragments that render the text incoherent and difficult to interpret. Specifically, 'Right paratracheal prominence represents tortuous' is a fragment missing the noun (likely 'vessels'), and 'lung volumes' appears as an orphaned phrase.",
+      "evidence": "Right paratracheal prominence represents tortuous. lung volumes."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression repeats the grammatical error from the Findings, failing to correct or clarify the meaning of 'tortuous' without a noun.",
+      "evidence": "Right paratracheal prominence represents tortuous."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'Heart size within normal limits,' but the Impression does not explicitly confirm this negative finding, instead focusing on the paratracheal prominence. While not a direct contradiction, the omission of the heart size conclusion in the summary when it was explicitly measured is a minor inconsistency in completeness relative to the specific measurements taken.",
+      "evidence": "Findings: Heart size within normal limits... Impression: [No mention of heart size]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'represents tortuous' is used with false certainty despite being grammatically incomplete. It is unclear what structure is tortuous (vessels? esophagus?). The lack of a noun makes the finding ambiguous rather than confidently described.",
+      "evidence": "Right paratracheal prominence represents tortuous."
+    }
+  ]
+}

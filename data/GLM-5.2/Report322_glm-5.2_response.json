@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, but clinically relevant, positive findings mentioned in the Findings. Both the chronic interstitial markings and the degenerative changes of the spine are dropped entirely, being subsumed under a general negative statement.",
+      "evidence": "Findings: \"Chronic appearing interstitial markings... Degenerative changes of the spine.\" vs Impression: \"1. No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a missing period and slightly non-standard phrasing in the Findings, which creates a minor run-on effect between sentences.",
+      "evidence": "Chronic appearing interstitial markings The lungs are normally inflated and clear."
+    }
+  ]
+}

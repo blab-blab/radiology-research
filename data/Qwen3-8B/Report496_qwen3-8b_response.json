@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of multiple synovial osteochondromas, which is a clinically relevant detail that could impact management.",
+      "evidence": "Findings: ...multiple synovial osteochondromas. Impression: ...Advanced degenerative joint disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report uses redundant phrasing and could be more concise without losing clarity.",
+      "evidence": "Impression: 1. Chest. No active disease. 2. Left knee. Advanced degenerative joint disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the left knee findings, which could be clinically relevant given the presence of synovial osteochondromas.",
+      "evidence": "Impression: ...Advanced degenerative joint disease."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not clearly address the 'no change marked narrowing' finding, which may be clinically significant.",
+      "evidence": "Findings: ...No change marked narrowing, large osteophyte formation, multiple synovial osteochondromas."
+    }
+  ]
+}

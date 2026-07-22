@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings from the Findings section, including the S-shaped thoracolumbar scoliosis, T-spine osteophytes, and calcified hilar lymph nodes, which are important for clinical correlation and management.",
+      "evidence": "Findings: 'There is S-shaped thoracolumbar scoliosis. There are T-spine osteophytes. opacity in the left lower lobe represents atelectasis or scarring. There is no pneumothorax. There is no large pleural effusion. The cardiomediastinal silhouette is within normal limits. There is no lobar pneumonia. There are calcified hilar lymph.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the atelectasis/scarring finding, which may require clinical correlation or follow-up, especially given the presence of other findings like scoliosis and osteophytes.",
+      "evidence": "Impression: 'opacity in left lung base represents atelectasis or scarring.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'stable cardiomegaly' and does not clearly reflect the 'probable mild interstitial edema' from the Findings, which is a clinically significant uncertainty.",
+      "evidence": "Findings: 'There is stable cardiomegaly with pulmonary vascular congestion and probable mild interstitial edema.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is unnecessarily itemized and repetitive, with redundant phrasing that could be more concise without losing clarity.",
+      "evidence": "Impression: '1. Cardiomegaly, vascular congestion and probable mild interstitial edema. 2. Bibasilar airspace disease, bilateral pleural effusions, right greater than left.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation for the significant findings such as 'probable mild interstitial edema' and 'bibasilar airspace disease', which may require further investigation.",
+      "evidence": "Impression: '1. Cardiomegaly, vascular congestion and probable mild interstitial edema. 2. Bibasilar airspace disease, bilateral pleural effusions, right greater than left.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probable mild interstitial edema' is appropriately hedged for an uncertain finding, but the lack of a clear recommendation for further evaluation is a missed opportunity for actionable language.",
+      "evidence": "Findings: 'There is stable cardiomegaly with pulmonary vascular congestion and probable mild interstitial edema.'"
+    }
+  ]
+}

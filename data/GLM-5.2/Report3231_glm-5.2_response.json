@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states mediastinal findings are 'discussed below', but there is no text below the Impression. The abnormal findings (lymphadenopathy, hilar enlargement, aortic tortuosity) are omitted from the Impression.",
+      "evidence": "Impression: 2. Abnormal appearance of the mediastinum as discussed below."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a truncated, non-standard phrase that makes the sentence grammatically incomplete and confusing.",
+      "evidence": "...visualized on chest in."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression references a discussion 'below' that does not exist, creating a disconnect between the Findings and the Impression's summary.",
+      "evidence": "Impression: 2. Abnormal appearance of the mediastinum as discussed below."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Significant abnormal findings (hilar lymphadenopathy, pulmonary arterial enlargement) are noted as stable but receive no recommendation for clinical correlation or further imaging (e.g., CT correlation) to ensure they are appropriately evaluated.",
+      "evidence": "There is right paratracheal thickening and bilateral hilar enlargement corresponding to lymphadenopathy and pulmonary arterial enlargement visualized on chest in."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'corresponding to lymphadenopathy and pulmonary arterial enlargement' is slightly awkward in its certainty, as radiographic hilar enlargement is often an equivocal finding that requires CT to confidently distinguish between lymphadenopathy and vascular enlargement.",
+      "evidence": "corresponding to lymphadenopathy and pulmonary arterial enlargement"
+    }
+  ]
+}

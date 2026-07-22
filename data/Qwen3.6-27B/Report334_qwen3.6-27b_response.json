@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary structural components (Findings vs Impression) to be evaluated for completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression sentence is grammatically incomplete and cuts off abruptly, rendering the language ambiguous and confusing. It fails to complete the thought regarding the location or nature of the atelectasis/infiltrate.",
+      "evidence": "Persistent partial middle lobe atelectasis and infiltrate seen on the lateral"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a fundamental contradiction between the empty Findings section and the detailed Impression. The Impression contains specific clinical data that has no source in the provided text, making the report internally inconsistent.",
+      "evidence": "Findings: nan ... Impression: Heart size is normal..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'persistent... infiltrate' but provides no recommendation for clinical correlation, follow-up imaging, or treatment. Given the incomplete sentence, it is unclear if this is an acute finding requiring action, but the lack of any guidance on a potentially significant finding (infiltrate) is a critical omission.",
+      "evidence": "Persistent partial middle lobe atelectasis and infiltrate seen on the lateral"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents definitive statements ('Heart size is normal', 'unchanged') without supporting findings, and ends with an incomplete sentence that leaves the status of the 'infiltrate' entirely uncertain. The abrupt cutoff prevents any assessment of uncertainty calibration.",
+      "evidence": "seen on the lateral"
+    }
+  ]
+}

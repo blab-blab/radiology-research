@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the absence of any abnormal findings, which is redundant and not informative. The report fails to address any potential actionable or uncertain findings, which are absent in this case, but the lack of specificity in the Impression could be misleading in a more complex case.",
+      "evidence": "Findings: Both lungs are clear and expanded. Heart and mediastinum normal. Impression: No active disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any explicit recommendation for follow-up, even though the findings are normal and no further action is required. While this is technically correct, the absence of a clear statement may be confusing in a clinical context where the report is used for tracking or comparison.",
+      "evidence": "Impression: No active disease."
+    }
+  ]
+}

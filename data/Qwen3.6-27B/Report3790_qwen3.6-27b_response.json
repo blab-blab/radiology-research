@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings present in the Findings section. Specifically, it fails to mention bilateral pleural effusions (blunting of costophrenic angles), elevation of the right hemidiaphragm, and low lung volumes. While 'airspace disease' covers the opacities, ignoring the effusions and diaphragmatic abnormality renders the summary incomplete for clinical management.",
+      "evidence": "Findings: 'Blunting of the bilateral costophrenic... Elevation of the right hemidiaphragm.' Impression: 'Right lower lobe airspace disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in specificity and laterality. The Findings describe 'Patchy opacities right base' and 'Blunting of the bilateral costophrenic'. The Impression narrows this to 'Right lower lobe airspace disease' but completely drops the bilateral nature of the pleural findings, creating an inconsistent picture of the patient's status.",
+      "evidence": "Findings: 'Patchy opacities right base... Blunting of the bilateral costophrenic.' Impression: 'Right lower lobe airspace disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'airspace disease' (likely pneumonia or atelectasis) and pleural effusions but provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies. For an abnormal finding like airspace disease, a suggestion to correlate clinically or follow up is standard practice.",
+      "evidence": "Impression: 'Right lower lobe airspace disease.' (No further text)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression states 'airspace disease' with high certainty, whereas the Findings describe 'Patchy opacities... again noted'. The term 'again noted' implies chronicity or stability which might suggest atelectasis rather than acute infectious airspace disease. The Impression does not hedge to reflect this ambiguity between infection and atelectasis/chronic change.",
+      "evidence": "Findings: 'Patchy opacities right base again noted.' Impression: 'Right lower lobe airspace disease.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of thoracic spondylosis mentioned in the Findings. While it is an incidental and non-acute finding, standard radiology reporting practice typically carries positive findings into the impression.",
+      "evidence": "Findings: 'Thoracic spondylosis.' | Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's summary statement does not explicitly account for the positive finding of thoracic spondylosis, making the alignment between Findings and Impression slightly incomplete.",
+      "evidence": "Findings mention 'Thoracic spondylosis' but Impression only states 'No acute process.'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the absence of acute disease but omits mention of the incidental findings (calcified granulomas and degenerative changes). While these are likely benign/chronic, a score of 4 requires that clinically significant or notable findings be reflected. Omitting them entirely makes the report slightly less complete than ideal, though not critically deficient since they do not require acute intervention.",
+      "evidence": "Findings: 'There are numerous calcified granuloma... multilevel degenerative changes'; Impression: 'No acute cardiopulmonary finding.'"
+    }
+  ]
+}

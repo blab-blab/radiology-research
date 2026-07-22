@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the right pleural effusion, which is a clinically significant finding documented in the Findings.",
+      "evidence": "Findings: \"right pleural effusion blunting posterior costophrenic.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor grammatical error/typo in the Findings section.",
+      "evidence": "Findings: \"There is a of subsegmental atelectasis\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an acute/active finding (alveolar airspace disease) but provides no specific follow-up recommendations or suggestion for clinical correlation.",
+      "evidence": "Impression: \"2. right medial basilar airspace disease.\""
+    }
+  ]
+}

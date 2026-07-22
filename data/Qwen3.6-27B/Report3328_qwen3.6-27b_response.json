@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary descriptive detail in the Findings section to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Prominent pulmonary' is grammatically incomplete and clinically ambiguous. It is unclear whether this refers to prominent pulmonary vasculature, markings, or another structure, rendering the report confusing.",
+      "evidence": "Prominent pulmonary."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There are no Findings provided to compare against the Impression. The Impression contains specific diagnoses (cardiomegaly, effusions, edema) that have no supporting text in the Findings section, creating a disconnect.",
+      "evidence": "Findings: nan ... Impression: Minimal cardiomegaly..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies uncertain and potentially significant findings ('Probable very small pleural effusions', 'questionable interstitial edema') but provides no recommendation for clinical correlation, comparison with prior studies, or follow-up imaging.",
+      "evidence": "Probable very small pleural effusions and minimal questionable interstitial edema. No pneumonia"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'questionable' for interstitial edema is vague, but more critically, the lack of Findings means there is no basis to calibrate the certainty of the Impression statements. The term 'Probable' is used without supporting evidence in the text.",
+      "evidence": "Probable very small pleural effusions and minimal questionable interstitial edema"
+    }
+  ]
+}

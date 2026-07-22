@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of 'flattened posterior diaphragm' and does not clearly address the distinction between 'air trapping versus inspiratory' which may be a subtle but important finding.",
+      "evidence": "Findings: 'Mildly hyperinflated lungs with flattened posterior diaphragm.' Impression: 'Mildly hyperinflated lungs, air trapping versus inspiratory.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a finding that may represent a clinically relevant condition such as obstructive lung disease or airway obstruction.",
+      "evidence": "Impression: 'Mildly hyperinflated lungs, air trapping versus inspiratory.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'air trapping versus inspiratory' is vague and may be confusing to the reader, as it does not clearly convey the clinical significance or the need for further evaluation.",
+      "evidence": "Impression: 'Mildly hyperinflated lungs, air trapping versus inspiratory.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'versus inspiratory' introduces uncertainty without clear justification, which may lead to misinterpretation or over- or under-treatment.",
+      "evidence": "Impression: 'Mildly hyperinflated lungs, air trapping versus inspiratory.'"
+    }
+  ]
+}

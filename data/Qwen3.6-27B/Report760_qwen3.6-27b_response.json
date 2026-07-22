@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of left subsegmental atelectasis. While minor, this is a distinct positive finding separate from the general 'chronic lung disease' summary and should be acknowledged or explicitly excluded in the impression to ensure completeness.",
+      "evidence": "Findings: 'opacity in the left subsegmental atelectasis.' Impression: 'Changes of chronic lung disease without acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'opacity in the left subsegmental atelectasis' is grammatically awkward and non-standard. It likely means 'opacity consistent with left subsegmental atelectasis' or simply 'left subsegmental atelectasis'. The current phrasing is slightly confusing.",
+      "evidence": "Findings: 'opacity in the left subsegmental atelectasis.'"
+    }
+  ]
+}

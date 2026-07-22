@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'multilevel degenerative disease of the spine'. While often incidental, it is a distinct positive finding mentioned in the Findings section. A score of 4 requires every clinically significant or actionable finding to be reflected; omitting it entirely drops the score slightly as it is not subsumed under a general negative statement.",
+      "evidence": "Findings: 'Multilevel degenerative disease of the spine.' Impression: [Does not mention spine]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the opacity as 'mild increased airspace opacity... which may represent atelectasis or infiltrate', implying uncertainty and a differential. The Impression states 'airspace disease' definitively. While 'airspace disease' is a broad term, it loses the nuance of the differential (atelectasis vs infiltrate) provided in the findings, creating a minor inconsistency in precision.",
+      "evidence": "Findings: 'may represent atelectasis or infiltrate'; Impression: 'airspace disease'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up is conditional on treatment ('following treatment'), but the Findings explicitly state the finding 'may represent atelectasis'. Atelectasis due to low lung volumes often resolves with deep breathing or positioning and does not necessarily require antibiotic treatment or radiographic follow-up if the clinical picture supports simple atelectasis. Recommending follow-up for a finding that is likely benign/physiologic (atelectasis) without distinguishing it from infection is an overreach/generic recommendation where specificity was achievable.",
+      "evidence": "Findings: 'may represent atelectasis'; Impression: 'Followup radiographs following treatment is recommended'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge with 'may represent', acknowledging the ambiguity between atelectasis and infiltrate. The Impression removes this hedge by stating 'airspace disease' as a fact. This creates false certainty about the nature of the opacity (implying pathology/infection rather than potential physiologic crowding/atelectasis), which could lead to unnecessary treatment.",
+      "evidence": "Findings: 'may represent atelectasis or infiltrate'; Impression: 'airspace disease within the right lung base'"
+    }
+  ]
+}

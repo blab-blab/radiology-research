@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains conclusions without any supporting descriptive evidence or observation. The report fails to distinguish between observations and conclusions because there are no observations provided.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression makes specific clinical claims (stable heart size, no edema, etc.) that are completely unsupported by the Findings section, which is blank. There is a total disconnect between the lack of data in Findings and the definitive statements in Impression.",
+      "evidence": "Findings: nan ... Impression: Stable heart size..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Because the Findings are missing, it is impossible to determine if appropriate next steps were recommended for any potential abnormalities. The report provides no basis for clinical decision-making.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('No overt edema', 'No focal consolidation') despite having no recorded findings to support this certainty. This represents false certainty derived from a lack of documented observation.",
+      "evidence": "Impression: ... No overt edema. No focal consolidation..."
+    }
+  ]
+}

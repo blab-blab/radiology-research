@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely. The Findings section is blank, but the Impression does not reflect any findings that may have been present.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise, though it remains understandable.",
+      "evidence": "Comparison,. Well-expanded and clear lungs. Mediastinal contour within normal limits. No acute cardiopulmonary abnormality identified."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No actionable language is needed for a normal or routine finding, and the absence of recommendation language is appropriate.",
+      "evidence": "No acute cardiopulmonary abnormality identified."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "No uncertainty is expressed in findings that are clearly normal, and the language is appropriately confident.",
+      "evidence": "No acute cardiopulmonary abnormality identified."
+    }
+  ]
+}

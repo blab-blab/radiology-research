@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence 'The heart and lungs have in the interval' is grammatically incomplete and semantically meaningless. It appears to be a typo for 'have not changed in the interval' or similar, but as written, it renders the report confusing and ambiguous.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the specific finding of a 'calcified aorticopulmonary node' (which implies a chronic, stable abnormality) and the impression 'No active disease'. While 'no active disease' is a standard summary for stability, it technically omits the presence of the known benign abnormality mentioned in the findings. However, this is a common shorthand and does not fundamentally contradict the clinical takeaway of stability.",
+      "evidence": "Findings: 'No change calcified aorticopular node.' Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('clear', 'normal') for the lungs and heart, which is appropriate if the images are clear. However, the garbled sentence regarding interval change creates uncertainty about whether a comparison was actually made or if the statement is just erroneous text. The lack of clarity on the interval change prevents proper calibration of confidence regarding stability.",
+      "evidence": "The heart and lungs have in the interval."
+    }
+  ]
+}

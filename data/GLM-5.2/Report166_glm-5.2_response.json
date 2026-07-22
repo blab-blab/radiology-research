@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, but clinically relevant, positive findings mentioned in the Findings. While 'No evidence of active disease' appropriately covers the routine negatives, it fails to reflect the calcified lymph node/granuloma and the mild degenerative changes in the spine.",
+      "evidence": "Calcified lymph and granuloma are noted. Mild degenerative changes are present in the spine."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression's statement of 'No evidence of active disease' is a slightly less precise summary of the Findings. While not a direct contradiction, it implies a completely negative study rather than one with incidental benign findings (calcified granuloma, degenerative changes).",
+      "evidence": "Findings: Calcified lymph and granuloma are noted. Mild degenerative changes are present in the spine. Impression: 1. No evidence of active disease."
+    }
+  ]
+}

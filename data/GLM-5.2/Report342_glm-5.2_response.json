@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the stable left upper lobe calcified granuloma and the mild tortuosity of the descending thoracic aorta. While these are benign/chronic findings, they are specific positive observations that should be reflected in the summary to ensure the Findings and Impression fully align.",
+      "evidence": "Findings: 'Stable left upper lobe calcified granuloma... Mild tortuosity of the descending thoracic aorta.' Impression: '1. No acute pulmonary findings. 2. Mild cardiomegaly.'"
+    }
+  ]
+}

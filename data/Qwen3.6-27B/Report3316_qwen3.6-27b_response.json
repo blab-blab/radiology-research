@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits clinically significant chronic findings (emphysema and pleural scarring) identified in the Findings. While routine negatives can be condensed, specific pathological diagnoses like emphysema are not 'routine negatives' and must be reflected in the summary to ensure clinical continuity.",
+      "evidence": "Findings: 'Emphysema. Bibasilar pleural scarring.' Impression: 'No acute cardiopulmonary finding.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings explicitly state the presence of emphysema and pleural scarring, yet the Impression states there are 'No acute cardiopulmonary finding,' which implies a normal or unremarkable study when significant chronic pathology was actually detected.",
+      "evidence": "Findings: 'Emphysema. Bibasilar pleural scarring.' vs Impression: 'No acute cardiopulmonary finding.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any context or recommendation for the identified emphysema. While no immediate intervention may be needed for stable emphysema, the Impression should at least acknowledge the presence of chronic lung disease rather than implying a completely normal study, which could lead to missed clinical correlation.",
+      "evidence": "Impression: 'No acute cardiopulmonary finding.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language in the Impression creates false certainty that the lungs are clear of disease. By stating 'No acute cardiopulmonary finding' without qualifying it (e.g., 'No acute cardiopulmonary process; however, emphysema is noted'), it misrepresents the diagnostic certainty regarding the overall health of the lungs.",
+      "evidence": "Impression: 'No acute cardiopulmonary finding.'"
+    }
+  ]
+}

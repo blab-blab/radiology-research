@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding mentioned in the Findings. The calcified aortic abnormality is not carried forward into the conclusion.",
+      "evidence": "Findings: \"Calcified aortic.\" Impression: \"No acute or pulmonary abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase describing the aortic finding is grammatically incomplete and ambiguous. Additionally, the phrase describing the osseous structures is missing a preposition, and the Impression contains a minor phrasing error.",
+      "evidence": "\"Calcified aortic.\" / \"unremarkable appearance.\" / \"No acute or pulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no pulmonary abnormality, which is consistent with the Findings, but it ignores the positive vascular finding, making the overall conclusion feel slightly disconnected from the Findings.",
+      "evidence": "Findings mention \"Calcified aortic\" while Impression states \"No acute or pulmonary abnormality.\""
+    }
+  ]
+}

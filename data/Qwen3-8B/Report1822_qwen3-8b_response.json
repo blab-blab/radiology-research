@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'prominent hilar' which could be clinically relevant, especially if it suggests hilar lymphadenopathy or other pathology.",
+      "evidence": "Findings: 'Prominent hilar. No large pleural effusion or pneumothorax. The are intact.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The are intact' is grammatically incorrect and unclear, which reduces clarity and concision.",
+      "evidence": "Findings: 'The are intact.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for a finding that could be of clinical significance, such as 'prominent hilar' which may require further evaluation.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

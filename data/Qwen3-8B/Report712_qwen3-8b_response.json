@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (mild hyperexpansion), which could be associated with underlying pulmonary pathology.",
+      "evidence": "Findings: 'The lungs are mildly hyperexpanded.' Impression: 'No acute abnormality demonstrated.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend further evaluation for a mildly hyperexpanded lung, which may be a sign of an underlying condition such as COPD or interstitial lung disease.",
+      "evidence": "Impression: 'No acute abnormality demonstrated.'"
+    }
+  ]
+}

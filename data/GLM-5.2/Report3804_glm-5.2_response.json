@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, but clinically relevant, chronic/stable findings mentioned in the Findings. While 'No acute cardiopulmonary abnormality' is accurate, it fails to reflect the stable left proximal humeral enchondroma versus remote bony infarct, the thoracic spine degenerative disc disease, and the aortic atherosclerosis.",
+      "evidence": "Impression: No acute cardiopulmonary abnormality."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The final sentence of the Findings is abruptly truncated, leaving a dangling preposition that makes the phrasing slightly non-standard.",
+      "evidence": "Calcified granuloma seen anteriorly on lateral view is stable since."
+    }
+  ]
+}

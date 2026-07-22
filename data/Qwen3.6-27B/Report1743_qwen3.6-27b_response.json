@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute findings') omits the clinically significant positive finding of cardiomegaly. While 'stable' implies chronicity, cardiomegaly is a distinct anatomical abnormality that should be explicitly stated in the impression to ensure the clinician is aware of the cardiac silhouette status, rather than burying it under a generic negative summary.",
+      "evidence": "Findings: 'stable cardiomegaly'; Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly identify 'cardiomegaly' (an abnormality), while the Impression states 'No acute findings'. While cardiomegaly may not be 'acute', describing a report with a known structural abnormality as having 'no findings' can be misleading or confusing to a reader scanning for any deviations from normal anatomy. A more consistent phrasing would be 'Stable cardiomegaly without acute pulmonary disease.'",
+      "evidence": "Findings: 'stable cardiomegaly'; Impression: 'No acute findings'"
+    }
+  ]
+}

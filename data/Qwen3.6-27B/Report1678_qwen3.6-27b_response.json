@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of the right chest tip and the drainage catheter mentioned in the Findings. While these are stable/chronic devices, their redemonstration is part of the complete clinical picture, especially given the context of effusion and potential infection/nodules. Omitting them makes the summary slightly less comprehensive than ideal.",
+      "evidence": "Findings: 'Right chest tip is again seen... Drainage catheter seen overlying the right upper quadrant.' Impression does not mention these devices."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the characterization of the right lower lung findings. The Findings describe 'elevation of right hemidiaphragm with right-sided pleural effusion' (implying fluid and diaphragmatic position). The Impression describes this as 'elevated right hemidiaphragm with associated basilar airspace disease and effusion.' While 'airspace disease' (consolidation/atelectasis) often accompanies effusion, the Findings did not explicitly describe airspace disease in the base, only the effusion and diaphragm elevation. This adds a finding to the Impression that was not explicitly stated in the Findings section, creating a minor inconsistency.",
+      "evidence": "Findings: 'elevation of right hemidiaphragm with right-sided pleural effusion.' Impression: 'elevated right hemidiaphragm with associated basilar airspace disease and effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for the indeterminate RUL opacities is vague. It states 'Further imaging of the chest may be indicated' without specifying the modality (e.g., CT chest) or timing. Given the differential includes pulmonary nodules vs rib lesions, a specific recommendation for a dedicated CT would be more actionable and precise.",
+      "evidence": "Impression: 'Further imaging of the chest may be indicated.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses the phrase 'developing pulmonary nodules' which implies progression or active change. The Findings state these opacities are 'from prior study' and 'vague', suggesting stability or chronicity rather than development. Using 'developing' introduces a sense of acute change that is not supported by the 'again seen'/'from prior study' language in the Findings.",
+      "evidence": "Findings: 'Vague opacities are noted... from prior study.' Impression: 'versus developing pulmonary nodules.'"
+    }
+  ]
+}

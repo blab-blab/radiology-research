@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute findings') omits the specific identification of chronic/incidental findings mentioned in the Findings (calcified nodules/granulomas). While these are not acute, a high-quality report typically distinguishes between 'no acute cardiopulmonary process' and incidental chronic changes to ensure the clinician is aware of the full picture, rather than implying a completely normal study. It meaningfully understates the presence of documented pathology.",
+      "evidence": "Findings: 'There are small calcified nodules... old granulomatous infection.' Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase '-A- terminating at the caval atrial junction' is non-standard and ambiguous. It likely refers to a central venous catheter or line, but the abbreviation '-A-' is unclear without context (possibly a typo for 'line' or specific device code). This requires the reader to infer the object type.",
+      "evidence": "There is a -A- terminating at the caval atrial junction"
+    }
+  ]
+}

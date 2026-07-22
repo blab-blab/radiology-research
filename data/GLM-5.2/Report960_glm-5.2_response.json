@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of dextroscoliosis mentioned in the Findings. While it may be a chronic/secondary finding, it is clinically relevant and should be reflected in the summary.",
+      "evidence": "Findings: \"Dextroscoliosis noted.\" Impression: \"No acute findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state there is no 'definite' pleural effusion, implying a possible equivocal or uncertain effusion, but the Impression simply concludes 'No acute findings' without addressing this uncertainty.",
+      "evidence": "Findings: \"...or definite pleural effusion.\" Impression: \"No acute findings.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for additional imaging is overly generic and uses a vague hedge-action. If the radiologist suspects a possible effusion or occult fracture, a more specific recommendation (e.g., ultrasound for effusion, or dedicated rib views/CT) would be more helpful.",
+      "evidence": "Impression: \"...consider additional imaging as clinically warranted.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'definite pleural effusion' introduces uncertainty that is not properly calibrated or resolved. It leaves the clinician wondering if an indefinite or possible effusion was seen, without further describing it.",
+      "evidence": "Findings: \"...or definite pleural effusion.\""
+    }
+  ]
+}

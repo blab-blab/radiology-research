@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary positive finding of mild degenerative spine changes mentioned in the Findings.",
+      "evidence": "Findings: \"Mild degenerative changes of the spine.\" Impression: \"No evidence of active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no active disease, which slightly contradicts the presence of degenerative changes (a chronic, non-active disease process) noted in the Findings.",
+      "evidence": "Findings: \"Mild degenerative changes of the spine.\" Impression: \"No evidence of active disease.\""
+    }
+  ]
+}

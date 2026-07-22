@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (atherosclerotic calcification of the aorta and stable scattered calcified granulomas) that could have clinical implications, especially in the context of chronic disease or infection.",
+      "evidence": "Findings: 'Atherosclerotic calcification of the aorta. Stable scattered calcified granulomas are noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for findings that may have long-term significance, such as aortic calcification or granulomas, which could be relevant in assessing cardiovascular or infectious disease risk.",
+      "evidence": "Impression: 'No acute abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the finding of mild nodular prominence of the right hilum. This is a clinically significant finding that must be addressed in the summary.",
+      "evidence": "Findings: \"Mild nodular prominence of the right hilum, without significant change.\" Impression: \"1. Low lung volumes with mild crowding.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Because the clinically significant right hilar finding is omitted from the Impression, there is no mention of comparison or follow-up for the nodular prominence, which warrants at least clinical correlation or continued surveillance given its nodular character.",
+      "evidence": "Impression: \"1. Low lung volumes with mild crowding.\""
+    }
+  ]
+}

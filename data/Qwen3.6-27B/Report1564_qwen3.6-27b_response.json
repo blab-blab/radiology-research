@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is overly vague ('Chronic changes as described') and fails to explicitly highlight clinically significant chronic findings that may require monitoring or specific clinical context, such as the stable vertebral fractures (T9, T12) and evidence of prior CABG. While 'no acute findings' covers the negatives, omitting the specific nature of the chronic pathology in the summary reduces the report's utility for quick clinical review.",
+      "evidence": "Findings: 'stable appearance of T9 and T12 fractures', 'clips suggest CABG'. Impression: 'Chronic changes as described, no acute findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings describe specific abnormalities (fractures, scarring, stent artifact), while the Impression dismisses them broadly as 'Chronic changes'. While not a direct contradiction, the Impression fails to mirror the specificity of the positive findings identified in the body, creating a disconnect between the detailed observation and the summary.",
+      "evidence": "Findings: 'stable appearance of T9 and T12 fractures'. Impression: 'Chronic changes as described'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies stable vertebral fractures (T9, T12). While labeled 'stable', vertebral compression fractures often warrant clinical correlation regarding pain management, osteoporosis workup, or comparison with prior imaging to confirm stability if not already done. The Impression provides no guidance on whether these are old/known or new/stable, nor does it suggest any follow-up for the chronic pulmonary changes (scarring/nodular irregularities) which might need baseline characterization if this is a new patient. The complete absence of recommendation language for significant chronic structural findings is a deficiency.",
+      "evidence": "Findings: 'stable appearance of T9 and T12 fractures'. Impression: 'Chronic changes as described, no acute findings'"
+    }
+  ]
+}

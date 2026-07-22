@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (the central venous catheter tip in the right atrium) and fails to address the presence of patchy nodular densities and bronchial wall thickening, which are important for clinical correlation.",
+      "evidence": "Findings: Central venous catheter tip in the right atrium. ... There are patchy nodular densities in both lower lung more marked on the right than the left. There is scattered areas of bronchial wall thickening, well-seen in the left upper lobe."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise, though it remains understandable.",
+      "evidence": "Impression: Findings consistent with widespread changes from cystic fibrosis. It is difficult to differentiate acute from chronic change."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a finding that may be clinically significant (e.g., patchy nodular densities, bronchial wall thickening), which could be related to an underlying condition like cystic fibrosis.",
+      "evidence": "Impression: Findings consistent with widespread changes from cystic fibrosis. It is difficult to differentiate acute from chronic change."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'difficult to differentiate acute from chronic change' is appropriately hedged, but the report does not clearly state whether the findings are acute, chronic, or indeterminate, which could affect management.",
+      "evidence": "Impression: Findings consistent with widespread changes from cystic fibrosis. It is difficult to differentiate acute from chronic change."
+    }
+  ]
+}

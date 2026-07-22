@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of mild cardiomegaly and the calcified lymph node, which are explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Mild cardiomegaly... calcified lymph node in the right hilum.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report uses vague and imprecise language, such as 'small area of oval-shaped density' and 'further evaluate,' which lacks specificity and clarity.",
+      "evidence": "Findings: 'small area of oval-shaped density measuring 2.2 x 1.6 cm without correction for magnification.' Impression: 'Lingular nodule measuring 2.2 x 1.6 cm. Recommend to further evaluate.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression refers to a 'lingular nodule' but the Findings describe a 'small area of oval-shaped density' without specifying location or etiology, creating a disconnect.",
+      "evidence": "Findings: 'small area of oval-shaped density... without correction for magnification.' Impression: 'Lingular nodule measuring 2.2 x 1.6 cm.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'Recommend to further evaluate' is too vague and lacks specificity, which is suboptimal for actionable follow-up.",
+      "evidence": "Impression: 'Lingular nodule measuring 2.2 x 1.6 cm. Recommend to further evaluate.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'small area of oval-shaped density' without hedging, which may imply certainty about a finding that may be uncertain or incidental.",
+      "evidence": "Findings: 'small area of oval-shaped density measuring 2.2 x 1.6 cm without correction for magnification.'"
+    }
+  ]
+}

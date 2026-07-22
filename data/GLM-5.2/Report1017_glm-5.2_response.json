@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary positive finding of lingular atelectasis, burying it under a general statement of 'No active disease'.",
+      "evidence": "Impression: \"No active disease.\" Findings: \"Basilar focal atelectasis is present in the lingula.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error/missing noun in the Findings section makes the sentence slightly awkward, though the clinical meaning (calcified lymph nodes) is still recoverable.",
+      "evidence": "\"Calcified right hilar are present\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No active disease', which is slightly inconsistent with the Findings that explicitly identify focal atelectasis, an abnormal (though often non-acute) finding.",
+      "evidence": "Findings: \"Basilar focal atelectasis is present\" vs Impression: \"No active disease.\""
+    }
+  ]
+}

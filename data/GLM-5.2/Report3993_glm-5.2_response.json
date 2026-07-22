@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the elevated left hemidiaphragm, which is a clinically relevant secondary finding mentioned in the Findings.",
+      "evidence": "Findings: 'Left hemidiaphragm is elevated.' vs Impression: 'Borderline cardiomegaly without acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency regarding the severity of the cardiomegaly; Findings states 'mildly enlarged' while the Impression states 'Borderline'.",
+      "evidence": "Findings: 'The heart is mildly enlarged.' vs Impression: 'Borderline cardiomegaly'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "Hedge calibration is slightly off; 'mildly' implies a definite but slight enlargement, whereas 'borderline' implies uncertainty about whether enlargement is present at all.",
+      "evidence": "Findings: 'mildly enlarged' vs Impression: 'Borderline cardiomegaly'"
+    }
+  ]
+}

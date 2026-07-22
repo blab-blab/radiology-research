@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of biapical pleural thickening, which is unchanged from prior, and mildly hyperexpanded lungs, which may have clinical significance.",
+      "evidence": "Findings: 'There is biapical pleural thickening, unchanged from prior. Mildly hyperexpanded lungs.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for findings that may have clinical relevance, such as biapical pleural thickening and mildly hyperexpanded lungs, which could indicate chronic or progressive disease.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

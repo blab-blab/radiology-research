@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mild wedge deformity of T12, which is a clinically significant finding that typically warrants at least clinical correlation or further evaluation.",
+      "evidence": "Findings: \"Mild wedge deformity of T12.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing regarding the right lung base airspace disease is slightly awkward and non-standard, which briefly slows interpretation.",
+      "evidence": "Findings: \"Right lung base airspace disease on frontal.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies airspace disease but lacks any recommendation for clinical correlation or follow-up imaging to ensure resolution, which is typically warranted for acute pulmonary findings.",
+      "evidence": "Impression: \"Right lung base airspace disease and left base atelectasis.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings mention the airspace disease is seen 'on frontal' view, implying it may not be confidently confirmed on the lateral view, but the Impression states it definitively without acknowledging this slight diagnostic uncertainty.",
+      "evidence": "Findings: \"Right lung base airspace disease on frontal.\" vs Impression: \"Right lung base airspace disease...\""
+    }
+  ]
+}

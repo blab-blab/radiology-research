@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'nodular densities consistent with chronic granulomatous disease'. While routine negatives are correctly condensed, this is a distinct positive finding (even if chronic) that should be acknowledged in the summary to ensure the clinician is aware of the lung parenchyma status, rather than just assuming 'negative for acute disease' covers all non-acute findings implicitly.",
+      "evidence": "Findings: 'Nodular densities consistent with chronic granulomatous disease.' Impression: 'Negative for acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly identify positive abnormalities (nodular densities), whereas the Impression states the study is 'Negative' for disease. While 'negative for acute disease' is technically true, stating the overall impression is 'Negative' when positive chronic findings exist can be misleading or confusing without qualification.",
+      "evidence": "Findings: 'Nodular densities...' vs Impression: 'Negative for acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a specific finding ('nodular densities') but provides no guidance on whether this represents a known baseline, requires comparison with prior studies, or needs further characterization. For any identified pulmonary nodule/density, standard practice dictates recommending comparison with prior imaging to assess stability. The complete absence of such a recommendation for an identified abnormality is a significant oversight.",
+      "evidence": "Findings: 'Nodular densities consistent with chronic granulomatous disease.' Impression: [No mention of comparison or follow-up]"
+    }
+  ]
+}

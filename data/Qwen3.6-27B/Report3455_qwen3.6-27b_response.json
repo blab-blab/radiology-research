@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of cardiomegaly ('Heart size large'), which is a clinically significant contributor to the diagnosis of pulmonary edema and should be included in the summary.",
+      "evidence": "Findings: 'Heart size large.' Impression: 'pulmonary edema and left basilar atelectasis/airspace disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains contradictory and nonsensical phrasing ('unremarkable' appearing after a positive finding), making the report confusing and unprofessional.",
+      "evidence": "Findings: 'Heart size large. unremarkable.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology; Findings describe 'airspace opacities' while Impression interprets this as 'atelectasis/airspace disease'. While clinically related, the shift from descriptive to interpretive without clear linkage is slightly disjointed, though not contradictory.",
+      "evidence": "Findings: 'Left basilar airspace opacities.' Impression: 'left basilar atelectasis/airspace disease.'"
+    }
+  ]
+}

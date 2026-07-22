@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of the tracheostomy tube, which is a clinically relevant finding in the context of a chest radiograph, especially in a patient with a known tracheostomy.",
+      "evidence": "Findings: 'Tracheostomy tube.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation for the 'stable mild cardiomegaly,' which could be a borderline or uncertain finding requiring further evaluation.",
+      "evidence": "Impression: 'Stable mild cardiomegaly.'"
+    }
+  ]
+}

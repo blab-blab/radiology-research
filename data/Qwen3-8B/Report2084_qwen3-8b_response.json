@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of sclerosis throughout the thoracic and lumbar spine, which is a clinically relevant detail that may indicate underlying pathology such as degenerative disease or metastatic involvement.",
+      "evidence": "fracture seen at T5 and L2 with areas of sclerosis throughout the thoracic and lumbar spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is slightly wordy and could be more concise without losing clarity, particularly with the use of 'seen at T5 and L2' which could be simplified to 'at T5 and L2'.",
+      "evidence": "fracture seen at T5 and L2 with areas of sclerosis throughout the thoracic and lumbar spine."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, despite the presence of fractures and sclerosis, which may suggest underlying conditions requiring further investigation.",
+      "evidence": "Impression: 1. Pathologic fractures seen at T5 and L2. 2. Left venous catheter in SVC."
+    }
+  ]
+}

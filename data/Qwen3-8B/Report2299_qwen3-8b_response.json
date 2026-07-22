@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the peripheral right basilar calcified granuloma) and fails to address the apparent nodular opacity on lateral projection, which may be a significant finding.",
+      "evidence": "Findings: 'Peripheral right basilar calcified granuloma. No focal consolidation, pneumothorax or large pleural effusion. Apparent nodular opacity on lateral projection, immediately retrocardiac, is to represent confluence of overlapping silhouettes.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'is to represent confluence of overlapping silhouettes' is unnecessarily wordy and could be more concise without losing clarity.",
+      "evidence": "'Apparent nodular opacity on lateral projection, immediately retrocardiac, is to represent confluence of overlapping silhouettes.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a calcified granuloma, which is a known marker for prior TB and may require clinical correlation, especially in a patient with risk factors.",
+      "evidence": "Impression: 'Negative for acute abnormality.'"
+    }
+  ]
+}

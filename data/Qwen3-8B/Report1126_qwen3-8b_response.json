@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of surgical clips and stable thoracic aorta findings, which are clinically relevant, especially in a post-surgical context.",
+      "evidence": "Findings: 'sternotomy and mediastinal surgical clips remain in. The cardiomediastinal silhouette is stable in appearance. The thoracic aorta is tortuous and calcified with stable appearance since exam.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Mild loss of of a mid thoracic vertebral body' contains a typo and is unnecessarily wordy, which could confuse readers.",
+      "evidence": "Findings: 'Mild loss of of a mid thoracic vertebral body.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the subsegmental atelectasis, which may be a secondary finding but could warrant follow-up.",
+      "evidence": "Impression: 'Minimal right basilar subsegmental atelectasis. Otherwise, no acute cardiopulmonary abnormality demonstrated.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Scattered right basilar subsegmental atelectasis' is somewhat vague and could be more precisely described for clarity.",
+      "evidence": "Findings: 'Scattered right basilar subsegmental atelectasis.'"
+    }
+  ]
+}

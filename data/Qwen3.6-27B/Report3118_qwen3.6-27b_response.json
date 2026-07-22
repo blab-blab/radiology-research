@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific positive finding (nodular densities consistent with chronic granulomatous disease) by subsuming it under the general negative statement 'Negative for acute cardiopulmonary disease'. While this is not an acute emergency, it is a clinically significant abnormality that distinguishes this study from a completely normal one and may require comparison or clinical correlation depending on patient history. Omitting it entirely in the summary reduces the report's utility.",
+      "evidence": "Findings: 'Nodular densities consistent with chronic granulomatous disease.' Impression: 'Negative for acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly identify an abnormality ('Nodular densities'), whereas the Impression states the study is 'Negative' for disease. While 'negative for acute disease' is technically true, stating the overall impression is 'Negative' without qualifying it (e.g., 'No acute cardiopulmonary process; stable chronic granulomatous changes') creates a slight disconnect between the presence of findings and the summary conclusion.",
+      "evidence": "Findings: 'Nodular densities...' vs Impression: 'Negative for...'"
+    }
+  ]
+}

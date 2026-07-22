@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is wordier than necessary. The statement 'No definite pulmonary nodules are seen' is redundant given the subsequent recommendation to use CT to identify a small nodule, and the overall phrasing could be more streamlined.",
+      "evidence": "No definite pulmonary nodules are seen. If clinically indicated, further evaluation with CT of the thorax can be performed to identify a small nodule."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a CT thorax to find a small nodule is generic and slightly cautious ('if clinically indicated'). While correlation with prior radiographs is appropriately specific, the CT recommendation could be more direct given the clinical history of a prior nodule.",
+      "evidence": "If clinically indicated, further evaluation with CT of the thorax can be performed to identify a small nodule."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'No definite' is slightly mis-calibrated. In the Findings, the phrasing is a standard 'No pulmonary nodules are identified.' Adding 'definite' in the Impression introduces a subtle hedge that isn't strongly justified by the Findings text, though it is understandable given the mention of a prior nodule.",
+      "evidence": "No definite pulmonary nodules are seen."
+    }
+  ]
+}

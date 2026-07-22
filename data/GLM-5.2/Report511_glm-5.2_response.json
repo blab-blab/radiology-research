@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the documented finding of hyperaeration with flattened hemidiaphragms, which is a clinically significant finding typically indicating COPD or asthma.",
+      "evidence": "Findings: \"Hyperaerated lungs with flattened hemidiaphragms... Increased retrosternal airspace.\" vs Impression: \"No acute findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'no acute findings' is technically consistent with the lack of acute processes (infiltrate, pneumothorax, effusion), it fails to acknowledge the positive non-acute findings detailed in the report.",
+      "evidence": "Impression: \"No acute findings.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While routine negatives are correctly subsumed under 'No acute abnormality', the calcified lingular pulmonary granuloma is a specific positive finding that should be reflected in the summary.",
+      "evidence": "Findings: Calcified lingular pulmonary granuloma. | Impression: No acute abnormality."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Impression states 'No acute abnormality', which is supported by the Findings, but it fails to acknowledge the presence of the calcified granuloma, making the summary slightly incomplete relative to the documented findings.",
+      "evidence": "Findings: Calcified lingular pulmonary granuloma. | Impression: No acute abnormality."
+    }
+  ]
+}

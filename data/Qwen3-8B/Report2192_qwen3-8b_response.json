@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the previously described deformity in the midthoracic spine and the presence of subcutaneous shunt catheter tubing.",
+      "evidence": "Findings: 'The previously described deformity in the midthoracic spine is again seen. There is subcutaneous shunt catheter tubing along the anterior chest wall.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the subcutaneous shunt catheter tubing or the previously described spinal deformity, which may require clinical correlation or follow-up.",
+      "evidence": "Impression: 'No acute cardiopulmonary process.'"
+    }
+  ]
+}

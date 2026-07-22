@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The closure device noted in the Findings is not mentioned in the Impression. While it is not an acute cardiopulmonary finding, it is an important observation that confirms a prior procedure and should be carried forward.",
+      "evidence": "Findings: \"closure device demonstrated projecting over the right heart.\" Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor capitalization and grammatical error in the Findings section.",
+      "evidence": "\"closure device demonstrated projecting over the right heart.\""
+    }
+  ]
+}

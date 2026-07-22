@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the hiatal hernia, which is a clinically significant finding documented in the Findings.",
+      "evidence": "Findings: \"A hiatal hernia is present.\" | Impression: \"Hypoinflation with bibasilar focal atelectasis.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain fragmented and grammatically incorrect sentences that impair readability.",
+      "evidence": "\"Lung volumes are.\" and \"Heart and pulmonary are normal.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression interprets the basilar opacities as focal atelectasis secondary to hypoinflation. While a reasonable clinical deduction, it represents a slight shift from the descriptive language in the Findings.",
+      "evidence": "Findings: \"opacities are present in both lung bases\" vs Impression: \"bibasilar focal atelectasis\""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The impression omits the key finding of right upper lobe airspace disease, which is explicitly stated in the findings section.",
+      "evidence": "Findings: 'There is right upper lobe airspace disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'which may represent further sequela infectious process versus other pathology including metastatic disease in a patient with thyroid cancer' is unnecessarily wordy and lacks clarity.",
+      "evidence": "Impression: 'Rounded nodular opacity in the peripheral left upper lung which may represent further sequela infectious process versus other pathology including metastatic disease in a patient with thyroid cancer.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'follow up to resolution' is vague and lacks specificity, especially given the presence of a 7mm nodule which may require more targeted follow-up.",
+      "evidence": "Impression: 'Follow up to resolution recommended.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent further sequela infectious process versus other pathology' is appropriately hedged, but the phrase 'including metastatic disease in a patient with thyroid cancer' introduces unnecessary speculation without clear clinical justification.",
+      "evidence": "Impression: 'Rounded nodular opacity in the peripheral left upper lung which may represent further sequela infectious process versus other pathology including metastatic disease in a patient with thyroid cancer.'"
+    }
+  ]
+}

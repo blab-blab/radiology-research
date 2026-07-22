@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely. The report includes 'Elevated right diaphragm, unchanged' in the Findings, but this is not reflected in the Impression, which only states 'Heart size is normal. Lungs are clear.'",
+      "evidence": "Findings: nan\nImpression: Heart size is normal. Lungs are clear. Elevated right diaphragm, unchanged"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the 'elevated right diaphragm' finding, which may be clinically relevant, especially if it represents a new or changing finding. No recommendation is made for further evaluation or follow-up.",
+      "evidence": "Impression: Heart size is normal. Lungs are clear. Elevated right diaphragm, unchanged"
+    }
+  ]
+}

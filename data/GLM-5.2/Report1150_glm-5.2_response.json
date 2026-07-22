@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains a critical grammatical omission that drops a key verb, making it impossible to know if a finding was intended to be stated (e.g., 'enlarged', 'changed'). The Impression cannot adequately reflect this missing information.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "A verb is entirely missing from the first sentence of the Findings, creating a confusing and ungrammatical sentence that risks clinical misinterpretation.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No active disease', which is a slightly broader and less precise summary than the Findings, which specifically mention the heart, lungs, and mediastinum. While not a direct contradiction, it is less precise than ideal.",
+      "evidence": "Findings: 'Heart and mediastinum normal.' vs Impression: 'No active disease.'"
+    }
+  ]
+}

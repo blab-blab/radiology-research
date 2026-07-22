@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding documented in the Findings.",
+      "evidence": "Findings: 'Sequelae of old granulomatous disease.' vs Impression: 'Clear lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression ('Clear lungs') oversimplifies the Findings and ignores the documented parenchymal sequelae, making the overall summary slightly imprecise.",
+      "evidence": "Findings: 'Sequelae of old granulomatous disease.' vs Impression: 'Clear lungs.'"
+    }
+  ]
+}

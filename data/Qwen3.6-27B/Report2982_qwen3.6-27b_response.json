@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific chronic finding (lingular scarring) identified in the Findings. While 'No acute disease' correctly summarizes the negative findings, it fails to acknowledge the presence of the scar, which is a distinct radiological observation that should be reflected in the summary for completeness, even if no action is required.",
+      "evidence": "Findings: 'scarring is noted in the lingula.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly state a positive finding (scarring), while the Impression states 'No acute disease'. While scarring is not acute, the Impression phrasing could be misinterpreted as implying the lungs are entirely normal/unremarkable, whereas they contain chronic changes. A more consistent impression would be 'Chronic lingular scarring without acute cardiopulmonary disease.'",
+      "evidence": "Findings: 'scarring is noted in the lingula.' Impression: 'No acute disease.'"
+    }
+  ]
+}

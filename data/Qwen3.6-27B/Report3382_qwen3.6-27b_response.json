@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings present in the Findings section. Specifically, it fails to mention 'prominent interstitial markings' (suggestive of pulmonary edema or fibrosis), the presence of 'catheter tubing' (which requires verification of position/complications), and 'degenerative joint disease'. While routine negatives can be condensed, positive findings like interstitial changes and medical devices must be addressed in the Impression.",
+      "evidence": "Findings: 'Prominent interstitial markings... Catheter tubing present...' vs Impression: 'Small bilateral pleural effusions.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a noticeable inconsistency between the detail provided in the Findings and the summary in the Impression. The Findings describe a complex picture including interstitial disease, effusions, and hardware, but the Impression reduces this to only the effusions. This creates a disconnect where the clinical takeaway (likely volume overload or heart failure given the combination of interstitial markings and effusions) is obscured by the omission of the interstitial component in the summary.",
+      "evidence": "Findings describe 'Prominent interstitial markings' and 'small bilateral pleural effusions', but Impression only lists 'Small bilateral pleural effusions'."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'catheter tubing present in the upper midabdomen' but provides no assessment of its position (e.g., tip location) or recommendation for clinical correlation to ensure proper placement and rule out complications like perforation or malposition. Additionally, the combination of interstitial markings and effusions often warrants a comment on likely etiology (e.g., pulmonary edema) or comparison with prior studies, which is absent.",
+      "evidence": "Findings: 'Catheter tubing present in the upper midabdomen.' Impression: [No mention of catheter or follow-up]."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language is generally clear, but by omitting the interstitial markings from the impression, the report fails to characterize the uncertainty or significance of that finding. 'Prominent interstitial markings' is a non-specific finding that could represent edema, fibrosis, or infection; ignoring it in the impression leaves the clinician without guidance on how to interpret this ambiguity.",
+      "evidence": "Findings: 'Prominent interstitial markings.' Impression: [Omitted]."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of lung hyperexpansion (suggestive of COPD/air trapping) and spinal degenerative changes. While routine negatives are condensed appropriately, 'hyperexpanded lungs' is a clinically significant descriptor often paired with emphysema to characterize the extent of obstructive disease, and its omission makes the summary less complete than ideal.",
+      "evidence": "Findings: 'The lungs are hyperexpanded.' Impression: 'Emphysema. Large right upper lobe. Biapical scarring.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Large right upper lobe' in the Impression is grammatically incomplete and clinically ambiguous. It fails to specify what is large (the lobe itself? a bulla? a cavity?). In the Findings, it refers to a 'large rounded lucency... large emphysematous', implying a bulla or severe localized emphysema. The Impression phrasing risks misinterpretation as anatomical hypertrophy rather than parenchymal destruction.",
+      "evidence": "Impression: 'Large right upper lobe.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a disconnect in specificity between Findings and Impression. The Findings describe a specific pathology ('large rounded lucency... large emphysematous'), while the Impression uses the vague fragment 'Large right upper lobe'. While not a direct contradiction, the Impression fails to accurately reflect the nature of the finding described in the body.",
+      "evidence": "Findings: 'large rounded lucency... large emphysematous' vs Impression: 'Large right upper lobe.'"
+    }
+  ]
+}

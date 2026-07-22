@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of interval CABG and sternotomy status. While routine negatives are condensed appropriately, the presence of recent surgical hardware and post-operative changes is a key clinical context that should be reflected in the summary to confirm stability or identify complications.",
+      "evidence": "Findings: 'There has been interval CABG. Sternotomy and cerclage appear intact.' Impression: '1. Clear lungs. No acute chest findings. 2. Peripheral vascular disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'Peripheral vascular disease' which contradicts or is unsupported by the Findings. The Findings describe 'Atherosclerotic calcifications of the thoracic aorta'. Thoracic aortic atherosclerosis is distinct from peripheral vascular disease (which typically refers to arteries in the limbs). This is a diagnostic error/contradiction where the impression labels a central vessel finding as a peripheral one.",
+      "evidence": "Findings: 'Atherosclerotic calcifications of the thoracic aorta.' Impression: '2. Peripheral vascular disease.'"
+    }
+  ]
+}

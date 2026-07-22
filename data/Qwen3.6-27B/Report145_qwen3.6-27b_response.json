@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error and awkward phrasing ('The pulmonary are normal') which is unclear (likely meant 'pulmonary vasculature' or 'lungs otherwise'). Additionally, the description of the effusion as merely 'blunted' in findings vs 'Large' in impression creates a disconnect in descriptive precision.",
+      "evidence": "\"The pulmonary are normal.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Significant discrepancy in severity characterization. The Findings describe the right costophrenic angle as 'blunted' (which often implies a small or trace effusion), while the Impression characterizes it as a 'Large right pleural effusion'. This is a notable inconsistency that could mislead clinical management.",
+      "evidence": "Findings: \"Right costophrenic is blunted.\" vs Impression: \"Large right pleural effusion\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant acute pathology (large pleural effusion and airspace disease/pneumonia) but provides no recommendation for clinical correlation, further imaging (e.g., ultrasound/CT if etiology unclear), or follow-up. For such significant findings, a statement regarding clinical correlation or next steps is expected.",
+      "evidence": "Impression: \"Large right pleural effusion and patchy left lower lobe airspace disease.\" [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('Large') for a finding described only as 'blunted' in the Findings. If the effusion is truly large, the findings should reflect that; if it is only blunted, calling it 'large' is false certainty/overstatement.",
+      "evidence": "Findings: \"Right costophrenic is blunted.\" Impression: \"Large right pleural effusion\""
+    }
+  ]
+}

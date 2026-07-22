@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains no actual findings ('nan'), making it impossible to verify if the Impression accurately reflects the examined anatomy or if any secondary findings were omitted.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains grammatical errors and awkward phrasing, specifically the use of 'No of' instead of 'No', and an isolated, lowercase 'normal' at the end of the impression.",
+      "evidence": "No of pleural effusions. No of acute cardiopulmonary disease. normal"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is blank ('nan'), the Impression is entirely unsupported by the preceding text.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

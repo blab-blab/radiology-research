@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the conclusions in the Impression. A radiology report must distinguish between detailed observations (Findings) and the summary conclusion (Impression). Without Findings, the Impression cannot be verified or clinically contextualized.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is fragmented and telegraphic rather than using standard professional radiology syntax. Phrases like 'Aortic is normal size' are grammatically poor and less precise than 'Normal aortic caliber'. The list-like structure lacks flow.",
+      "evidence": "Slightly enlarged heart. No effusions. No edema. No nodules or masses. Aortic calcification. Aortic is normal size. Lungs are clear."
+    }
+  ]
+}

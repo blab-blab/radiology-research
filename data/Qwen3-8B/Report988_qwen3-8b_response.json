@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the normal cardiomediastinal silhouette, which is a routine negative but may be important in certain clinical contexts (e.g., assessing for cardiac enlargement or mediastinal masses).",
+      "evidence": "Findings: 'Normal cardiomediastinal silhouette.' Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation or follow-up language for a normal finding, which is appropriate, but the phrase 'No active disease' is overly vague and does not provide actionable guidance for the referring clinician.",
+      "evidence": "Impression: 'No active disease.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of hyperexpansion of the lungs and mild degenerative changes in the spine, which are mentioned in the Findings section.",
+      "evidence": "Findings: 'There is hyperexpansion of the lungs. Mild degenerative changes are present in the spine.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by stating 'No evidence of metastatic disease' while the Findings include hyperexpansion of the lungs and spinal degenerative changes, which could be associated with metastatic disease.",
+      "evidence": "Findings: 'There is hyperexpansion of the lungs. Mild degenerative changes are present in the spine.' Impression: 'No evidence of metastatic disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to provide any actionable next steps or clinical correlation for the findings of hyperexpansion and spinal degenerative changes, which may have clinical significance.",
+      "evidence": "Impression: 'No evidence of metastatic disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not address the hyperexpansion of the lungs or spinal degenerative changes, which are clinically relevant and should be reflected in the summary.",
+      "evidence": "Findings: 'There is hyperexpansion of the lungs. Mild degenerative changes are present in the spine.' Impression: 'No evidence of metastatic disease.'"
+    }
+  ]
+}

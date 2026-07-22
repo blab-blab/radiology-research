@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of right middle lobe collapse, which is noted in the Findings as being less distinct than on prior study. This could represent a significant change or progression that requires follow-up.",
+      "evidence": "right middle lobe collapse appears less distinct than on prior study."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a potentially significant finding of right middle lobe collapse, which may indicate a change from prior imaging and could have clinical implications.",
+      "evidence": "No acute cardiopulmonary disease."
+    }
+  ]
+}

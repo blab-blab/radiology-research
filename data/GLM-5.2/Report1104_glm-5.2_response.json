@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no detailed radiographic observation to support the Impression. The report lacks the fundamental Findings/Impression structure.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of 'prominent hilar contours' is abnormal/uncertain and warrants a recommendation for clinical correlation or comparison with prior imaging to exclude adenopathy or pulmonary hypertension, but none is provided.",
+      "evidence": "Prominent hilar contours."
+    }
+  ]
+}

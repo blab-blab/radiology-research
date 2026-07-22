@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error in the Findings section leaves a sentence fragment missing its subject.",
+      "evidence": "The are intact."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A finding concerning for pneumonia lacks any recommendation for clinical correlation or follow-up imaging to ensure resolution.",
+      "evidence": "There is a left basilar airspace opacity, which is concerning for pneumonia."
+    }
+  ]
+}

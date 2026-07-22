@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the abnormal finding of multiple punctate densities over the abdomen, failing to carry forward a clinically significant observation from the Findings.",
+      "evidence": "Findings: \"Multiple punctate round over the abdomen on the lateral view.\" vs Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence describing the abdominal densities is grammatically incomplete and missing a noun (e.g., 'opacities' or 'densities'), making it slightly awkward to read.",
+      "evidence": "Multiple punctate round over the abdomen on the lateral view."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiopulmonary disease', which implies a completely negative exam. This contradicts the Findings, which describe an uncertain but abnormal observation (punctate densities).",
+      "evidence": "Findings: \"Multiple punctate round over the abdomen...\" vs Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An uncertain finding (foreign bodies or artifacts) is identified but receives no recommendation for clinical correlation or further evaluation to determine its nature.",
+      "evidence": "These may reside within, or outside of the patient."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedging is appropriate for the uncertain nature of the densities, though the phrasing is slightly informal.",
+      "evidence": "These may reside within, or outside of the patient."
+    }
+  ]
+}

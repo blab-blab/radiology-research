@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant findings. While 'No acute abnormality' covers the routine negatives, the mild tortuosity of the thoracic aorta and the old left clavicle fracture are specific documented findings that should be reflected in the summary.",
+      "evidence": "Impression: No acute abnormality identified."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute abnormality, which is consistent with the Findings; however, by completely omitting the chronic/secondary findings, it does not fully align with the specific positive observations noted in the Findings section.",
+      "evidence": "Findings: 'mild tortuosity of the thoracic aorta... Old left clavicle fracture noted.' vs Impression: 'No acute abnormality identified.'"
+    }
+  ]
+}

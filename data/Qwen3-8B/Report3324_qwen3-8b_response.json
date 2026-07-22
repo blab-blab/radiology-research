@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the atherosclerotic calcifications of the aorta, which is a clinically relevant finding.",
+      "evidence": "Findings: 'Atherosclerotic calcifications of the aorta.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Redemonstration of right chest wall mass compatible with patient's known breast carcinoma' is vague and could be more precise.",
+      "evidence": "Impression: 'Redemonstration of right chest wall mass compatible with patient's known breast carcinoma.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, despite the presence of a known breast mass and the need for clinical correlation.",
+      "evidence": "Impression: 'Redemonstration of right chest wall mass compatible with patient's known breast carcinoma.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The lateral projection is suboptimal as patient could not raise' is unnecessarily wordy and could be more concise.",
+      "evidence": "Findings: 'The lateral projection is suboptimal as patient could not raise.'"
+    }
+  ]
+}

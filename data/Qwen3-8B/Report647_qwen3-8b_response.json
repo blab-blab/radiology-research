@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild blunting of the costophrenic angle, which is a clinically relevant finding that could suggest pleural effusion or other pleural pathology.",
+      "evidence": "Findings: 'There is mild blunting of the costophrenic.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not mention the presence of calcified hilar lymph nodes, which is a notable finding that may have clinical significance.",
+      "evidence": "Findings: 'Calcified hilar lymph.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'right basilar infiltrate or atelectasis' is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Right basilar infiltrate or atelectasis'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'bilateral pleural effusions' but the Findings only state 'no pneumothorax' and do not mention pleural effusion at all, creating a discrepancy.",
+      "evidence": "Findings: 'There is no pneumothorax. The cardiac mediastinal silhouettes are normal. Pulmonary are slightly prominent. Calcified hilar lymph. No acute bony abnormalities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression does not provide any actionable next steps for the right basilar infiltrate or atelectasis, which is a clinically significant finding that may require further imaging or clinical correlation.",
+      "evidence": "Impression: 'Right basilar infiltrate or atelectasis, and bilateral pleural effusions.'"
+    }
+  ]
+}

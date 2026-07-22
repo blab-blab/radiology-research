@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the stable calcified granuloma, which is a clinically relevant finding that may require follow-up or documentation.",
+      "evidence": "Findings: 'There is a stable calcified granuloma in the posterior left midlung.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for the stable calcified granuloma, which is a non-urgent but potentially significant finding that may warrant clinical correlation.",
+      "evidence": "Impression: 'Mildly low lung volumes with atelectasis or scarring in the lung bases.'"
+    }
+  ]
+}

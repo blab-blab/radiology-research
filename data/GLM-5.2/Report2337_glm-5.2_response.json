@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant positive findings mentioned in the Findings, specifically the hyperexpanded lungs and the stable paratracheal soft tissue density.",
+      "evidence": "Impression: 1. No acute pulmonary abnormality. (Omits: 'Stable paratracheal soft tissue density...', 'Lungs are hyperexpanded.')"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence describing the paratracheal density is grammatically incomplete and awkward, missing a specific year or timeframe after the word 'in'.",
+      "evidence": "Stable paratracheal soft tissue density dating back to exams in, confluence of vascular shadows."
+    }
+  ]
+}

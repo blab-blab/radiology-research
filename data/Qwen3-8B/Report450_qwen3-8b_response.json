@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'cardio mediastinal silhouette is unremarkable' which is not reflected in the Impression.",
+      "evidence": "Findings: 'Cardio mediastinal silhouette is unremarkable.' Impression: '1. No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical implications for a finding that is described as 'no acute cardiopulmonary findings,' which is a normal finding but may require no further action. However, the absence of any recommendation language is not penalized, but the report lacks any meaningful clinical context or follow-up for a potentially incidental finding.",
+      "evidence": "Impression: '1. No acute cardiopulmonary findings.'"
+    }
+  ]
+}

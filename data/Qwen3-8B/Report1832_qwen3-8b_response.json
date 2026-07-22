@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'interval removal of cardiac generator' and does not clearly address the significance of the 'left base streaky opacities again noted' in relation to prior findings.",
+      "evidence": "Findings: 'Interval removal of cardiac generator. Cardiomegaly. Left base streaky opacities again noted. No large focal areas of consolidation. No pleural effusions. Osseous structures intact. No pneumothorax.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is unnecessarily verbose and includes redundant phrasing such as 'at electasis versus infiltrate' which is not standard radiology language.",
+      "evidence": "Impression: '1. Streaky left basilar opacities, atelectasis versus infiltrate. 2. Cardiomegaly, stable.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the streaky left basilar opacities, which may represent a clinically significant finding requiring follow-up.",
+      "evidence": "Impression: '1. Streaky left basilar opacities, atelectasis versus infiltrate. 2. Cardiomegaly, stable.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'at electasis versus infiltrate' is vague and lacks appropriate hedging for an uncertain finding, which could lead to misinterpretation.",
+      "evidence": "Impression: '1. Streaky left basilar opacities, atelectasis versus infiltrate.'"
+    }
+  ]
+}

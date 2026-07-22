@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of mild emphysematous changes, which is a secondary but important finding that may have clinical implications.",
+      "evidence": "Findings: 'Mild emphysematous changes are noted. The lungs are otherwise clear.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the mild emphysematous changes, which may require further evaluation, especially if the patient has a history of smoking or chronic obstructive pulmonary disease.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

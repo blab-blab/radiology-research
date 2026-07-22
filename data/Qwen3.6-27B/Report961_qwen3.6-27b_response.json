@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression focuses exclusively on the pulmonary opacity and omits other clinically relevant findings mentioned in the Findings section, specifically 'Heart size top normal' (borderline cardiomegaly) and 'Degenerative changes thoracic spine'. While routine negatives are condensed appropriately, positive or borderline findings like heart size should generally be reflected in the summary to ensure complete clinical awareness.",
+      "evidence": "Findings: 'Heart size top normal. Degenerative changes thoracic spine.' Impression: 'opacity projecting over the left midlung...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language in the Impression is grammatically awkward and verbose. The phrase 'If no comparison examinations exist, would be helpful for further evaluation' is a sentence fragment lacking a subject and is unclear about what specific action constitutes 'further evaluation' (e.g., CT scan, repeat X-ray). It fails to provide precise, standard radiology phrasing.",
+      "evidence": "'Comparison examinations would be useful. If no comparison examinations exist, would be helpful for further evaluation.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague and non-specific. 'Would be helpful for further evaluation' does not specify the modality (e.g., CT chest) or the timeline. For an indeterminate opacity, a specific next step such as 'CT chest recommended to characterize opacity' is standard and actionable. The current phrasing leaves the clinician guessing what test to order.",
+      "evidence": "'would be helpful for further evaluation.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report identifies an 'opacity' but does not use appropriate hedging language (e.g., 'likely atelectasis vs. pneumonia', 'indeterminate') to characterize the nature of the finding in the Impression. It simply restates the location without qualifying the uncertainty or differential, which is slightly under-calibrated for an indeterminate finding.",
+      "evidence": "'opacity projecting over the left midlung.'"
+    }
+  ]
+}

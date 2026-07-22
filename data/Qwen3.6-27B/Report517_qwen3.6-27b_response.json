@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'A few calcified right hilar lymph' is grammatically incomplete and non-standard. It should read 'lymph nodes' or 'hilar lymphadenopathy'. While the meaning is clear to a radiologist, it lacks professional polish.",
+      "evidence": "A few calcified right hilar lymph."
+    }
+  ]
+}

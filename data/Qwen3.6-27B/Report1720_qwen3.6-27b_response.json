@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings present in the Findings section. Specifically, it fails to mention the elevation of the left hemidiaphragm, the air-filled loops of mildly dilated colon (suggesting possible ileus or obstruction), and the skeletal abnormalities (scoliosis/kyphosis). It also ignores the limitation regarding incomplete abdominal imaging.",
+      "evidence": "Findings: 'There is elevation of the left hemidiaphragm. There are -filled loops of mildly dilated colon... The bowel pattern is not well evaluated...' vs Impression: 'Very low lung volumes without definite acute cardiopulmonary finding.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a notable inconsistency between the Findings and the Impression. The Findings describe specific abnormalities (elevated hemidiaphragm, dilated colon) that are not 'acute cardiopulmonary findings' but are still significant pathological observations. By stating there are 'no definite acute cardiopulmonary finding[s]' in the Impression while ignoring the abdominal/diaphragmatic issues entirely, the report creates a disconnect where the reader might assume the abdomen is normal or unremarkable, which contradicts the explicit mention of dilated colon in the Findings.",
+      "evidence": "Findings: 'There are -filled loops of mildly dilated colon...' vs Impression: 'without definite acute cardiopulmonary finding.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies potentially significant findings (dilated colon, elevated hemidiaphragm) and explicitly states that the bowel pattern is not well evaluated due to incomplete imaging. Despite this uncertainty and potential pathology, no recommendation for further evaluation (e.g., abdominal X-ray or CT) is provided. This is a failure to provide actionable next steps for uncertain/abnormal findings.",
+      "evidence": "Findings: 'The bowel pattern is not well evaluated secondary to incomplete imaging of the abdomen.' Impression: [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "While the hedging for the lung bases ('may represent atelectasis') is appropriate, the report fails to adequately convey the uncertainty regarding the abdominal findings. By omitting them from the Impression entirely, it removes the context of 'incomplete evaluation' which requires clinical correlation or further imaging.",
+      "evidence": "Findings: 'The bowel pattern is not well evaluated...' vs Impression: [Omission]"
+    }
+  ]
+}

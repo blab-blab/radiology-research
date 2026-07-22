@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section ends with the orphaned word 'unremarkable.' which is grammatically disconnected from the preceding sentence and creates a slightly messy, non-standard phrasing. While the meaning is recoverable (likely referring to bones or soft tissues not explicitly listed), it detracts from professional polish.",
+      "evidence": "No visualized pneumothorax or focal consolidation. unremarkable."
+    }
+  ]
+}

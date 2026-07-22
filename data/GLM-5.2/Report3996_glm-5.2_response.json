@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the spinal finding mentioned in the Findings. While 'no acute cardiopulmonary abnormality' accurately summarizes the negative chest findings, the positive finding of endplate changes is clinically significant and should be reflected in the Impression.",
+      "evidence": "Findings: 'There are endplate changes in the spine.' | Impression: 'Clear lungs. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression restricts its conclusion to the cardiopulmonary system, which implicitly excludes the spine. This creates a slight inconsistency with the Findings, which evaluated and noted an abnormality in the spine.",
+      "evidence": "Findings: 'There are endplate changes in the spine.' vs Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

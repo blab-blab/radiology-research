@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific positive findings (tortuous aorta, degenerative spine changes) and relies on the vague phrase 'No evidence of active disease' to summarize the entire study. While routine negatives are correctly condensed, distinct anatomical observations like aortic tortuosity and spinal degeneration are clinically relevant incidental findings that should be explicitly mentioned in the Impression or at least acknowledged as present, rather than being subsumed under a generic negative conclusion which implies a completely normal exam.",
+      "evidence": "Findings: 'Descending thoracic aorta is tortuous... Degenerative changes are present in the spine.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency between the Findings and the Impression. The Findings explicitly identify structural abnormalities (tortuosity, degeneration), whereas the Impression states 'No evidence of active disease.' While these findings are not 'active' in the acute sense, the Impression phrasing creates a slight disconnect by implying total normalcy or ignoring the documented chronic changes, rather than stating 'No acute cardiopulmonary process; incidental note of aortic tortuosity and spinal degeneration.'",
+      "evidence": "Findings: 'Descending thoracic aorta is tortuous... Degenerative changes are present in the spine.' Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

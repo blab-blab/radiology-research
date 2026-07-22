@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The atherosclerotic calcifications noted in the Findings are not reflected in the summary.",
+      "evidence": "Findings: \"Atherosclerotic calcifications of the thoracic aorta.\" Impression: \"No acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression does not strictly contradict the Findings, stating \"No acute cardiopulmonary abnormalities\" ignores the presence of the chronic atherosclerotic calcifications, making the summary slightly less inclusive than the Findings warrant.",
+      "evidence": "Findings mention \"Atherosclerotic calcifications\" but Impression states \"No acute cardiopulmonary abnormalities.\""
+    }
+  ]
+}

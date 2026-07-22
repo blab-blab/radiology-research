@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the mention of 'lung volumes remain low' which is not reflected in the Impression.",
+      "evidence": "Findings: 'Lung volumes remain low. No infiltrates. Heart and pulmonary remain normal.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'change. Hypoinflation' is vague and lacks clarity, making it difficult to determine the clinical significance of the 'change' referenced.",
+      "evidence": "Impression: 'change. Hypoinflation with no visible active cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks a specific recommendation for the finding of hypoinflation, which may require further evaluation or follow-up.",
+      "evidence": "Impression: 'change. Hypoinflation with no visible active cardiopulmonary disease.'"
+    }
+  ]
+}

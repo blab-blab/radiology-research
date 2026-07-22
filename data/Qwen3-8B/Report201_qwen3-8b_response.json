@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, such as the minimal airspace opacity in the right middle lobe, atelectasis, and mild thoracic aortic tortuosity with atherosclerosis.",
+      "evidence": "Findings: 'There is minimal airspace opacity in the right middle lobe, atelectasis. The lungs are otherwise clear of focal airspace disease. There is no pneumothorax or pleural effusion. There is mild tortuosity of the thoracic aorta with atherosclerotic calcification of the aortic. There are moderate degenerative endplate changes in the thoracic spine. There are no acute bony findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend follow-up for findings such as the minimal airspace opacity, atelectasis, and thoracic aortic changes, which may require clinical correlation or further imaging.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

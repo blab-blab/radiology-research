@@ -1,0 +1,21 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 5,
+    "internal_consistency": 5,
+    "actionability_language": 5,
+    "uncertainty_handling": 5
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely. The Findings section is empty ('nan'), but the Impression does not reflect any findings that would be present if they existed.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report lacks any Findings section, making it impossible to assess whether the Impression is complete or not. This is a structural issue that prevents proper evaluation of the report's completeness.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

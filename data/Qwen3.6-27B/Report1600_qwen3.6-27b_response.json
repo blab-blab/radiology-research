@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, it fails to mention the heart size at the upper limits of normal and the mildly ectatic thoracic aorta. While 'Clear lungs' summarizes the negative pulmonary findings, omitting cardiovascular observations (even if stable/borderline) reduces the report's completeness as these are distinct from lung parenchyma status.",
+      "evidence": "Findings: 'Heart size is at the upper limits of normal. Thoracic aorta is mildly ectatic...' Impression: 'Clear lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope between Findings and Impression. The Findings describe multiple anatomical regions (lungs, heart, aorta, bone), but the Impression only addresses the lungs. While not a direct contradiction of fact, it creates an incomplete picture where the reader might assume no other findings were noted if they only read the Impression.",
+      "evidence": "Findings include cardiac and aortic details; Impression is limited to 'Clear lungs'."
+    }
+  ]
+}

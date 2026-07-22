@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely in the report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (bilateral calcified granulomas) lacks any recommendation or follow-up language, which is required for abnormal or uncertain findings.",
+      "evidence": "Impression: ... bilateral calcified granulomas and degenerative change in the spine. The lungs appear clear."
+    }
+  ]
+}

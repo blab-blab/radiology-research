@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report lacks the necessary structural component (Findings) to support the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic conclusions (cardiomegaly, aortic ectasia) that are not supported by any text in the Findings section. There is a complete disconnect between the empty Findings and the detailed Impression.",
+      "evidence": "Findings: nan ... Impression: Cardiomegaly, aortic ectasia/tortuosity..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant findings (cardiomegaly, aortic ectasia) but provides no guidance on next steps, comparison with prior studies (despite mentioning 'similar to prior' without providing the actual comparison data in Findings), or clinical correlation. Without Findings, the basis for these conclusions is missing.",
+      "evidence": "Impression: Cardiomegaly, aortic ectasia/tortuosity... [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report asserts definitive findings ('Cardiomegaly', 'aortic ectasia') without any descriptive evidence in the Findings section to justify this certainty. It is impossible to assess if the language is appropriately calibrated because the supporting observations are absent.",
+      "evidence": "Findings: nan ... Impression: Cardiomegaly..."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Heart and pulmonary are normal' is grammatically awkward and non-standard. It likely intends to say 'pulmonary vasculature' or 'pulmonary arteries', but as written, it is imprecise.",
+      "evidence": "Heart and pulmonary are normal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'prominent interstitial markings,' while the Impression diagnoses 'Chronic interstitial lung disease and scars.' While clinically correlated, the Impression introduces specific pathology ('scars', 'ILD') not explicitly stated in the Findings text, which only noted unchanged markings. This is a minor inconsistency in descriptive precision.",
+      "evidence": "Findings: Prominent interstitial markings... Impression: Chronic interstitial lung disease and scars"
+    }
+  ]
+}

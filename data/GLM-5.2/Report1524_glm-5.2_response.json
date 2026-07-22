@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the degenerative spine change mentioned in Findings. While often a routine secondary finding, it is clinically relevant to include or subsume appropriately.",
+      "evidence": "Findings: 'Degenerative change of the spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error/missing word in the Findings section that slightly impedes reading flow.",
+      "evidence": "Findings: 'There residual to prior granulomatous infection.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An uncertain finding that cannot be excluded (ascending aortic aneurysm) lacks any specific follow-up recommendation, such as correlation with prior imaging or suggesting a CT chest/echocardiogram for further evaluation.",
+      "evidence": "Impression: 'Tortuous aorta, cannot exclude ascending aortic aneurysm.'"
+    }
+  ]
+}

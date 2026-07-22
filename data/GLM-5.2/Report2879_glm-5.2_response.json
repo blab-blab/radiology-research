@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant positive findings documented in the Findings, specifically the tortuous calcified aorta and borderline heart size. While 'No acute process' accounts for the pulmonary finding, it buries the cardiovascular findings entirely.",
+      "evidence": "Findings: 'Borderline heart size. Tortuous calcified aorta.' vs Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression does not clearly follow from the Findings. The Findings describe chronic but clinically significant abnormalities (calcified aorta, borderline heart size) that are not acute, but summarizing the entire exam simply as 'No acute process' fails to reflect the actual documented observations.",
+      "evidence": "Findings: 'Tortuous calcified aorta.' vs Impression: 'No acute process.'"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (moderate cardiomegaly) and misrepresents the pleural effusion as 'question pleural effusions' instead of clearly stating the finding.",
+      "evidence": "Findings: 'There is moderate cardiomegaly. The pulmonary vasculature is within normal limits.' Impression: '1. Unchanged cardiomegaly. 2. Question pleural effusions.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'Question pleural effusions' is vague and imprecise, failing to clearly state the presence of small effusions.",
+      "evidence": "Impression: 'Question pleural effusions.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression uses 'Question pleural effusions' which is inconsistent with the Findings that state 'mild blunting of the posterior costophrenic represent small effusions'.",
+      "evidence": "Findings: 'Mild blunting of the posterior costophrenic represent small effusions.' Impression: 'Question pleural effusions.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a moderate cardiomegaly or small pleural effusions, which are both potentially actionable findings.",
+      "evidence": "Impression: '1. Unchanged cardiomegaly. 2. Question pleural effusions.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'Question pleural effusions' is unnecessarily hedging for a finding that is already described as 'small effusions' in the Findings, which implies a degree of certainty.",
+      "evidence": "Impression: 'Question pleural effusions.'"
+    }
+  ]
+}

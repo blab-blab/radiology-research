@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of the external cardiac monitor leads overlying the chest views, which may be important for clinical context.",
+      "evidence": "Findings: 'Frontal and lateral views of the chest with overlying external cardiac monitor leads show normal size and configuration of the cardiac silhouette.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal finding, which is appropriate, but the absence of any language for a borderline or uncertain finding (if present) could be an issue. However, since the report is normal, no follow-up is needed, and the absence of recommendation is correct.",
+      "evidence": "Impression: 'No acute or active cardiac, pulmonary or pleural disease.'"
+    }
+  ]
+}

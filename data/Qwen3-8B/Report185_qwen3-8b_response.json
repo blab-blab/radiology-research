@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mild hypoinflation, which may have clinical implications, especially in patients with known respiratory conditions.",
+      "evidence": "Findings: 'Lungs are mildly hypoinflated.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend any follow-up or clinical correlation for a finding that may be clinically significant, especially if the hypoinflation is related to an underlying condition.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

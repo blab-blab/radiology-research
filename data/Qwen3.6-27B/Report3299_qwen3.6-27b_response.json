@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression sentence is grammatically run-on and lacks proper punctuation or conjunctions to separate the positive finding from the negative conclusion, making it slightly harder to parse quickly.",
+      "evidence": "Low lung volumes with bronchovascular crowding otherwise lungs are clear."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding explicitly stated in the Findings. The report identifies that 'The heart is slightly large' (cardiomegaly), but the Impression states there are 'No acute cardiopulmonary abnormalities,' effectively erasing this positive finding from the summary.",
+      "evidence": "Findings: 'The heart is slightly large.' Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings describe an abnormality (enlarged heart), while the Impression claims there are no abnormalities. This creates confusion regarding whether cardiomegaly is present or not.",
+      "evidence": "Findings: 'The heart is slightly large.' vs Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Because the Impression falsely claims no abnormalities exist, it fails to provide any context or recommendation for the identified cardiomegaly. While mild cardiomegaly may not always require immediate intervention, labeling it as 'no abnormality' prevents appropriate clinical correlation (e.g., comparing with prior studies to assess stability).",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty by categorizing a positive finding (cardiomegaly) as negative/normal in the summary. It presents a definitive conclusion of 'no abnormalities' despite evidence to the contrary in the body text.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

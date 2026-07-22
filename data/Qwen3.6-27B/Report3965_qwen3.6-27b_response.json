@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence 'The heart and lungs have in the interval' is grammatically incomplete and semantically meaningless. It appears to be a typo or truncated phrase (likely intended to say 'have not changed in the interval' or similar), rendering that part of the report ambiguous and confusing.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings explicitly state 'Both lungs are clear' and 'Heart and mediastinum normal,' which are specific negative findings. The Impression summarizes this as 'No active disease.' While clinically consistent in outcome, the Impression fails to reflect the specific stability mentioned (implied by 'in the interval') or the specific anatomical normalcy described, relying on a broad summary that ignores the likely intent of the garbled first sentence regarding interval change.",
+      "evidence": "Findings: 'Both lungs are clear... Heart and mediastinum normal.' Impression: 'No active disease.'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of atherosclerotic changes of the aorta. While this is often an incidental/chronic finding, it is explicitly stated in the Findings section. A score of 4 requires every clinically significant or actionable finding to be reflected; while 'atherosclerosis' may not always require specific action in a general summary, its complete absence from the Impression when other negatives are summarized suggests a slight lack of precision/completeness compared to an ideal report that might group it under 'chronic vascular changes' or similar. However, given the calibration note that routine negatives don't need restatement, and atherosclerosis is often considered background noise in acute settings, this is borderline between 3 and 4. I will score it 3 because the prompt asks to identify specific issues, and omitting a positive finding (even if chronic) from the summary is technically an omission of a 'finding' present in the text, whereas 'no acute pulmonary disease' covers the negatives. It is not a 2 because it's not a *clinically significant* acute issue that was understated.",
+      "evidence": "Findings: 'There are atherosclerotic changes of the aorta.' Impression: Does not mention aorta or vascular status."
+    }
+  ]
+}

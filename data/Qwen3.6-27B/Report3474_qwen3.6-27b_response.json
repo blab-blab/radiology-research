@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' but omits several findings from the Findings section that are clinically relevant or require characterization, specifically the indeterminate soft tissue density (ectatic aorta vs hiatal hernia) and the crowded bronchovascular markings. While degenerative spine changes are incidental, the mediastinal/hilar finding is not clearly resolved as benign in the impression.",
+      "evidence": "Findings: 'The soft tissues seen in the left cardiophrenic, could represent an ectatic descending aorta or hiatal hernia.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction between the Findings and the Impression. The Findings describe specific abnormalities (crowded markings, indeterminate soft tissue mass/hernia), yet the Impression declares no abnormality. This creates confusion about whether the findings were deemed insignificant or simply ignored.",
+      "evidence": "Findings: 'Crowded bronchovascular markings... soft tissues... could represent an ectatic descending aorta or hiatal hernia.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('could represent an ectatic descending aorta or hiatal hernia') but provides no recommendation for further evaluation (e.g., comparison with prior studies, CT chest, or clinical correlation). This is a significant omission for an equivocal mediastinal/hilar finding.",
+      "evidence": "Findings: 'The soft tissues seen in the left cardiophrenic, could represent an ectatic descending aorta or hiatal hernia.' Impression: [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses uncertain language ('could represent') for a specific finding but then resolves the entire case with absolute certainty ('No acute... abnormality'). This under-hedges the uncertainty of the mediastinal finding by effectively dismissing it without explanation.",
+      "evidence": "Findings: 'could represent an ectatic descending aorta or hiatal hernia.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is awkward and non-standard, particularly 'No small heart size' (likely meant to say 'No cardiomegaly' or 'Heart size is normal') and 'Visualized of the chest are within normal limits' (grammatically incomplete).",
+      "evidence": "Findings: 'No small heart size. Visualized of the chest are within normal limits.'"
+    }
+  ]
+}

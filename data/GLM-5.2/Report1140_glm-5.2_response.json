@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no formal documentation of the observations that led to the Impression. While the Impression itself captures the key points, the lack of a Findings section violates standard radiology reporting structure.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical omission in the description of the vertebral body; the word 'of' is missing between 'aspect' and 'one'.",
+      "evidence": "posterior inferior aspect one of the mid thoracic vertebral bodies"
+    }
+  ]
+}

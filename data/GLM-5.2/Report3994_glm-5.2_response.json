@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical errors and awkward phrasing in both Findings and Impression make the report unnecessarily difficult to read.",
+      "evidence": "Of the pulmonary vascularity is prominent."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a grammatical error that disrupts the flow of the sentence.",
+      "evidence": "with of early failure."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe prominent pulmonary vascularity, but the Impression labels it as 'early failure'. While clinically related, the terminology is a slight mismatch in severity/descriptor.",
+      "evidence": "Findings: 'prominent' vs Impression: 'early failure'"
+    }
+  ]
+}

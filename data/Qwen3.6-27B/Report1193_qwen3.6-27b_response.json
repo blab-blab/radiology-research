@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of cardiomegaly ('Stable enlarged cardiac silhouette'). While 'No significant change' covers the stability, it fails to explicitly state the presence of the enlarged heart, which is a clinically relevant chronic condition that should be acknowledged in the summary for completeness.",
+      "evidence": "Findings: 'Stable enlarged cardiac silhouette.' Impression: 'No significant change compared to prior. Bibasilar airspace disease...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies bibasilar airspace disease as potentially representing infection or edema but provides no recommendation for clinical correlation, comparison with specific labs (e.g., BNP), or follow-up imaging. Given the differential includes active pathology (infection/edema), a suggestion to correlate clinically is appropriate and missing.",
+      "evidence": "Impression: 'Bibasilar airspace disease may represent infection or mild edema.'"
+    }
+  ]
+}

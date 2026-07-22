@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not fully reflect the clinically significant finding of multiple vertebral fractures and prior vertebroplasty, which are important for clinical management and follow-up.",
+      "evidence": "There are multiple fractures identified involving upper thoracic vertebral bodies and a single upper lumbar vertebral body. The patient is status post vertebroplasty at multiple levels."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and repetitive, particularly in the description of the right-sided chest finding, which is unclear and could be misinterpreted.",
+      "evidence": "There is right-sided chest, the distal tip in the upper right atrium."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for follow-up or clinical correlation for the significant findings of vertebral fractures and prior vertebroplasty, which are relevant for management.",
+      "evidence": "The Impression only states 'Changes of acute kyphotic deformity and of the thorax as described above' without suggesting further imaging, clinical correlation, or specialist input."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'the distal tip in the upper right atrium' is ambiguous and does not clearly describe the finding, potentially leading to confusion.",
+      "evidence": "There is right-sided chest, the distal tip in the upper right atrium."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression repeats the phrase 'with moderate layering right pleural effusion with air fluid level' which is slightly wordy and awkward, though it accurately reflects the Findings.",
+      "evidence": "airspace disease within the superior segment of the right lower lobe with moderate layering right pleural effusion with air fluid level."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Recommending cross-sectional imaging to 'rule out malignancy' for an airspace opacity and effusion (which could represent a parapneumonic effusion with bronchopleural fistula given the air-fluid level) is a somewhat aggressive and specific recommendation for an initial finding without mentioning infection as a more likely differential or emphasizing clinical correlation.",
+      "evidence": "Follow up to resolution or cross sectional imaging of the chest recommended to rule out malignancy."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The presence of an air-fluid level in a pleural effusion without a history of recent thoracic surgery or trauma strongly suggests a bronchopleural fistula or empyema. The report does not hedge or mention this specific diagnostic uncertainty, treating the finding somewhat routinely.",
+      "evidence": "moderate layering right pleural effusion with air fluid level"
+    }
+  ]
+}

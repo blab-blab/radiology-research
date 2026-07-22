@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the presence of a non-urgent but potentially significant finding (e.g., a non-specific finding that may require follow-up).",
+      "evidence": "Findings: 'The visualized osseous structures and upper abdomen are unremarkable.' Impression: 'No evidence of acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, despite the presence of non-urgent findings that may warrant further evaluation.",
+      "evidence": "Impression: 'No evidence of acute cardiopulmonary process.'"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the mention of 'degenerative changes in the thoracic spine' which is not addressed in the Impression.",
+      "evidence": "Findings: 'Degenerative changes in the thoracic spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase '7 nodular density' is vague and lacks specificity, making it unclear whether this refers to a single nodule or multiple nodules.",
+      "evidence": "Findings: 'There is a 7 nodular density at the left lung base.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression refers to the 'left costophrenic' but the Findings mention the 'left lung base', which is a more precise anatomical location. This slight inconsistency could lead to confusion.",
+      "evidence": "Findings: 'There is a 7 nodular density at the left lung base.' Impression: '7 nodular density at the left costophrenic.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'CT scan for further evaluation' is vague and lacks specificity about the type of CT or timing, which is suboptimal for actionable follow-up.",
+      "evidence": "Impression: 'Recommend CT scan for further evaluation.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses '7 nodular density' without hedging, which may imply certainty about a finding that is not clearly defined or confirmed.",
+      "evidence": "Findings: 'There is a 7 nodular density at the left lung base.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of old right rib deformities and mild dextroscoliosis, which are mentioned in the Findings section.",
+      "evidence": "There is redemonstration of right rib deformities from old. of mild dextroscoliosis of the thoracic spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'redemonstration of right rib deformities from old' is awkwardly phrased and could be more concise and clear.",
+      "evidence": "There is redemonstration of right rib deformities from old. of mild dextroscoliosis of the thoracic spine."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for findings that may be of clinical relevance, such as old rib deformities and dextroscoliosis.",
+      "evidence": "No acute radiographic cardiopulmonary process."
+    }
+  ]
+}

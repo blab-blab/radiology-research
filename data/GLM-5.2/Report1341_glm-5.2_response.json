@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "cclarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to mention the central venous catheter, which is a clinically significant and actionable finding noted in the Findings.",
+      "evidence": "The distal tip of a right IJ dual-lumen central venous catheter is at the which junction. / Impression: No evidence of active disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a typographical and grammatical error in the Findings that makes the location of the catheter tip ambiguous.",
+      "evidence": "is at the which junction."
+    }
+  ]
+}

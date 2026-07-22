@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No specific next steps or clinical recommendations are provided for a finding that may require further evaluation.",
+      "evidence": "Impression: Borderline cardiac enlargement. Vascular congestion without overt pulmonary edema. Basilar atelectasis with posterior recess pleural effusions. Overall, findings of mild volume overload."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: Borderline cardiac enlargement. Vascular congestion without overt pulmonary edema. Basilar atelectasis with posterior recess pleural effusions. Overall, findings of mild volume overload."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'borderline cardiac enlargement' is appropriately hedged, but the phrase 'mild volume overload' may be overconfident for a finding that may not be definitively established.",
+      "evidence": "Impression: Borderline cardiac enlargement... Overall, findings of mild volume overload."
+    }
+  ]
+}

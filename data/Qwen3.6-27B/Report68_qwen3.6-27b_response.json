@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report lacks standard structural formatting (e.g., distinct Findings and Impression sections or clear delimiters), presenting all information as a single block of text. While the content is concise, the lack of separation between the rib series findings and the chest/spine findings makes it slightly less readable than a structured report.",
+      "evidence": "Findings: nan\nImpression: Rib films. No fractures or dislocations. Chest. Heart size normal..."
+    }
+  ]
+}

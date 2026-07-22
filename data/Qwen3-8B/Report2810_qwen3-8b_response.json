@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a mildly tortuous aorta, which is a clinically relevant detail that could have implications for vascular assessment or differential diagnosis.",
+      "evidence": "Findings: 'Aorta is mildly tortuous.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or further evaluation for the mildly tortuous aorta, which may require clinical correlation or imaging follow-up depending on the clinical context.",
+      "evidence": "Impression: 'Negative for acute cardiopulmonary findings.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, including the enlarged cardiac silhouette, atherosclerotic calcifications, and degenerative changes in the thoracic spine.",
+      "evidence": "Findings: 'The cardiac silhouette is enlarged. There are atherosclerotic calcifications of the aortic. There are degenerative changes throughout the thoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a potentially significant finding (patchy opacities with infectious vs. chronic etiology), which is a critical omission.",
+      "evidence": "Impression: 'Patchy alveolar and interstitial opacities within the lung bases bilaterally representing an infectious etiology versus chronic lung disease.'"
+    }
+  ]
+}

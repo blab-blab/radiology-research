@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up radiographs to ensure resolution is appropriate for pneumonia, but lacks a specific time interval (e.g., 4-6 weeks), making it less actionable than it should be.",
+      "evidence": "Recommend followup radiographs to ensure resolution."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses false certainty for a finding that is technically equivocal. While patchy airspace disease in the right lower lobe is highly suspicious for pneumonia, on a single radiograph without clinical correlation it cannot be definitively stated as such (it could represent atelectasis, aspiration, or other processes). Stating 'This represents pneumonia' without any hedge or call for clinical correlation is an overstatement of diagnostic certainty.",
+      "evidence": "This represents pneumonia."
+    }
+  ]
+}

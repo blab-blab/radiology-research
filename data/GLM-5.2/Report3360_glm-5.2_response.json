@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding (left basilar subsegmental atelectasis versus scar) that was explicitly raised in the Findings.",
+      "evidence": "Findings: \"Left basilar subsegmental atelectasis versus scar noted.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a new, highly specific negative finding (active tuberculous process) that is completely unsupported by and incongruent with the Findings.",
+      "evidence": "Impression: \"Specifically, no evidence of active tuberculous process.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The addition of the phrase regarding tuberculosis is non-standard and confusing in the context of the provided Findings, which could slow or misdirect clinical interpretation.",
+      "evidence": "Impression: \"Specifically, no evidence of active tuberculous process.\""
+    }
+  ]
+}

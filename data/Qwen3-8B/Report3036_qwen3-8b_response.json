@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (bilateral pleural effusions) and fails to address the technical limitations and enteric suction catheter, which may be relevant in the clinical context.",
+      "evidence": "Findings: 'Two bilateral pleural effusions.' Impression: '1. Technically limited exam. 2. Low lung volumes with bilateral pleural effusions.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise, particularly with the use of 'Technically limited exam' which is not a standard radiology phrase.",
+      "evidence": "Impression: '1. Technically limited exam.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the bilateral pleural effusions, which may require further evaluation or clinical correlation.",
+      "evidence": "Impression: '2. Low lung volumes with bilateral pleural effusions.'"
+    }
+  ]
+}

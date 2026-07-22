@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute disease') omits the specific finding of 'Bilateral rib deformities'. While these are likely chronic, they are a distinct structural abnormality noted in the Findings. A score of 4 requires every clinically significant finding to be reflected; omitting visible skeletal abnormalities entirely from the summary is a meaningful understatement of the report's content, even if they are not 'acute' in the infectious/traumatic sense.",
+      "evidence": "Findings: 'Bilateral rib deformities are noted...'; Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad Impression. The Findings explicitly identify structural abnormalities (rib deformities), whereas the Impression states 'No acute disease' without acknowledging these chronic findings. While not a direct contradiction (chronic != acute), it creates a disconnect where the reader must look back at the findings to know what was actually seen, rather than having a complete summary.",
+      "evidence": "Findings mention 'rib deformities'; Impression says 'No acute disease' without mentioning the ribs."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Bilateral rib deformities... possibly old fractures'. For uncertain or potentially traumatic findings, even if deemed old, standard practice often suggests clinical correlation (e.g., history of trauma) or comparison with prior imaging to confirm stability/chronicity. The Impression provides no guidance on this finding, leaving the clinician unsure if further workup for occult fracture or pathology is needed.",
+      "evidence": "Findings: 'possibly old fractures'; Impression: 'No acute disease' (no recommendation for correlation or comparison)."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('possibly old fractures'), but the Impression resolves this uncertainty by simply stating 'No acute disease'. This effectively dismisses the uncertainty without addressing it. It is slightly under-hedged in the sense that it presents a definitive negative conclusion for a study that contained an indeterminate skeletal finding.",
+      "evidence": "Findings: 'possibly old fractures'; Impression: 'No acute disease'."
+    }
+  ]
+}

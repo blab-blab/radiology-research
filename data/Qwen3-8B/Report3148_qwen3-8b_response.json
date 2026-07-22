@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the 'mildly low lung volumes' finding, which may be clinically relevant depending on the clinical context (e.g., chronic obstructive pulmonary disease, neuromuscular disease).",
+      "evidence": "Findings: 'Mildly low lung volumes.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for the small left pleural effusion or stable mild cardiomegaly, which may require clinical correlation or follow-up, especially if the effusion is new or the cardiomegaly is progressive.",
+      "evidence": "Impression: '1. Small left pleural effusion. 2. Stable mild cardiomegaly.'"
+    }
+  ]
+}

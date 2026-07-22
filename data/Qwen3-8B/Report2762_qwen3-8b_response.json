@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding of granulomatous disease mentioned in the Findings.",
+      "evidence": "Findings: 'There is evidence of granulomatous disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'are grossly unremarkable' is unnecessarily wordy and redundant, as 'unremarkable' already implies the same meaning.",
+      "evidence": "Findings: '...are grossly unremarkable.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression fails to mention the granulomatous disease, which is a clinically significant finding in the Findings, creating a disconnect between the two sections.",
+      "evidence": "Findings: 'There is evidence of granulomatous disease.' Impression: '1. Clear lungs.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides no recommendation or next steps for the granulomatous disease, which is a significant finding that may require further investigation or clinical correlation.",
+      "evidence": "Findings: 'There is evidence of granulomatous disease.' Impression: '1. Clear lungs.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Clear lungs' is overly simplistic and fails to address the granulomatous disease, which is a key finding.",
+      "evidence": "Impression: '1. Clear lungs.'"
+    }
+  ]
+}

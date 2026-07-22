@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of a tortuous and ectatic aorta with atherosclerotic calcifications, which is a clinically significant finding that should be addressed.",
+      "evidence": "Findings: 'The aorta is tortuous and ectatic with atherosclerotic calcifications.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Consider of the neck and nasopharynx with intravenous contrast if there is no known potential' is vague, wordy, and lacks clarity.",
+      "evidence": "'Consider of the neck and nasopharynx with intravenous contrast if there is no known potential.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'suspected left hemidiaphragm paralysis' without directly linking it to the finding of 'chronic left hemidiaphragm elevation', which is a more accurate description.",
+      "evidence": "Findings: 'There is chronic left hemidiaphragm elevation.' Impression: 'Suspected left hemidiaphragm paralysis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'Consider of the neck and nasopharynx with intravenous contrast if there is no known potential' is overly vague and lacks specificity, making it difficult to determine the appropriate next steps.",
+      "evidence": "'Consider of the neck and nasopharynx with intravenous contrast if there is no known potential.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'suspected' for a chronic finding (left hemidiaphragm elevation) is inappropriate, as the finding is not uncertain but rather a known chronic condition.",
+      "evidence": "Impression: 'Suspected left hemidiaphragm paralysis.'"
+    }
+  ]
+}

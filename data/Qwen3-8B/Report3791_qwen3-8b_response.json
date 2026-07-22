@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits key routine negative findings that should be included to provide a complete clinical picture.",
+      "evidence": "The Findings section is empty (nan), but the Impression does not mention routine negatives such as no pneumothorax, no effusion, or normal mediastinal contours."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more precise.",
+      "evidence": "The phrase 'The appearance is concerning for metastatic disease' is vague and could be more specific."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No specific next steps or recommendations are provided for a significant finding, which is inappropriate.",
+      "evidence": "The Impression states the finding is 'concerning for metastatic disease' but does not recommend further imaging, biopsy, or clinical correlation."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'concerning' is slightly over-hedged for a finding that may be significant but not definitively diagnostic.",
+      "evidence": "'The appearance is concerning for metastatic disease' implies uncertainty, but the term 'concerning' may be more cautious than necessary without additional context."
+    }
+  ]
+}

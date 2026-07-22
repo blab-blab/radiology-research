@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (right-A-tip overlying mid SVC) and fails to address the bronchiectatic changes and diffuse patchy airspace opacities, which are significant and may be related to the proposed diagnosis of cystic fibrosis.",
+      "evidence": "Findings: Right -A- tip overlies the mid SVC. Similar bronchiectatic changes with diffuse patchy airspace opacities. No pneumothorax or pleural effusion."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat vague and could be more precise, particularly in the phrase 'Similar exam with changes of cystic fibrosis,' which is ambiguous and lacks specificity.",
+      "evidence": "Impression: Similar exam with changes of cystic fibrosis. No focal abnormality."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'changes of cystic fibrosis' without directly linking it to the specific findings (e.g., bronchiectasis, airspace opacities, SVC compression), creating a disconnect between the Findings and the Impression.",
+      "evidence": "Findings: Similar bronchiectatic changes with diffuse patchy airspace opacities. Impression: Similar exam with changes of cystic fibrosis."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the abnormal findings, such as further imaging, clinical correlation, or specialist referral, which is required for abnormal or uncertain findings.",
+      "evidence": "Impression: No focal abnormality."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses confident language ('changes of cystic fibrosis') for findings that may not definitively support that diagnosis, potentially leading to false certainty.",
+      "evidence": "Impression: Similar exam with changes of cystic fibrosis."
+    }
+  ]
+}

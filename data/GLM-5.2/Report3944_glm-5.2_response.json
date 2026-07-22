@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the documented mediport catheter, which is a clinically relevant hardware finding that should be acknowledged in the summary even if it is a known device.",
+      "evidence": "Findings: 'Mediport catheter seen on the right with the tip in the mid SVC.' vs Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No active disease', which slightly contradicts the presence of an indwelling catheter and its associated clinical implications (e.g., patient is likely undergoing treatment). While 'disease' refers to cardiopulmonary pathology, the phrasing is slightly imprecise given the documented hardware.",
+      "evidence": "Findings: 'Mediport catheter seen...' vs Impression: 'No active disease.'"
+    }
+  ]
+}

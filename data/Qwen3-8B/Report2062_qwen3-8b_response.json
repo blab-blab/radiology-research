@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of left lower lobe airspace disease and atelectasis, which are explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'Left lower lobe airspace disease, atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Right subclavian catheter, distal tip in the region of the subclavian vein at the level of clavicular head.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for the left lower lobe atelectasis, which is a clinically relevant finding that may require further evaluation or follow-up.",
+      "evidence": "Impression: 'Right subclavian catheter... Low lung volumes, with left lower lung atelectasis.'"
+    }
+  ]
+}

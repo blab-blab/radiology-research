@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (fracture-dislocation of the right shoulder) but also omits other important findings such as bone demineralization, scoliosis, and aortic vascular calcifications, which are relevant to the patient's overall condition and may require further evaluation.",
+      "evidence": "Findings: 'Fracture-dislocation of the right shoulder. Bone demineralization. Scoliosis which is possibly positional.' Impression: 'Clear lungs. Fracture-dislocation of the proximal right shoulder.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or next steps for the fracture-dislocation of the right shoulder, which is a significant finding that likely requires clinical correlation or imaging follow-up.",
+      "evidence": "Impression: 'Clear lungs. Fracture-dislocation of the proximal right shoulder.'"
+    }
+  ]
+}

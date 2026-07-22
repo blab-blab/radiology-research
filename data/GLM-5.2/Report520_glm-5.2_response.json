@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary findings of healed rib fractures and a stable hiatal hernia. While these are routine, non-acute findings, explicitly mentioning them in the Impression (or summarizing them as 'with chronic findings') would be slightly more precise.",
+      "evidence": "Old rib fractures, healed. Stable increased density overlying the lower mediastinum... due to hiatal hernia"
+    }
+  ]
+}

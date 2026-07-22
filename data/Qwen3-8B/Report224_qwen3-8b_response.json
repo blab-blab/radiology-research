@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of old right rib fractures, which is a clinically relevant detail that may require follow-up or documentation.",
+      "evidence": "Findings: ... Old right rib fractures. Impression: No acute cardiopulmonary abnormality."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to address the old rib fractures, which, while not acute, may still warrant documentation or follow-up, especially if the patient is at risk for complications.",
+      "evidence": "Findings: ... Old right rib fractures. Impression: No acute cardiopulmonary abnormality."
+    }
+  ]
+}

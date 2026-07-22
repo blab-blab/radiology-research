@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to explicitly mention the presence of a central venous catheter (chest tube/line) described in the Findings. While 'No evidence of acute cardiopulmonary disease' covers the lungs/heart, the presence of an indwelling device is a clinically significant finding that should be acknowledged or confirmed as appropriately positioned in the summary, especially given the phrasing 'right-sided chest' which is incomplete.",
+      "evidence": "Findings: 'There is right-sided chest, the distal tip in the upper right atrium.' Impression: '1. No evidence of acute cardiopulmonary disease 2. Changes of acute kyphotic deformity...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and incomplete sentences that render the report confusing and unprofessional. Specifically, 'The heart and pulmonary appear normal' is missing a noun (likely 'vasculature'), and 'There is right-sided chest' is a fragment missing the object (likely 'chest tube' or 'line').",
+      "evidence": "Findings: 'The heart and pulmonary appear normal.' ... 'There is right-sided chest, the distal tip in the upper right atrium.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression uses vague and non-standard phrasing. 'Changes of acute kyphotic deformity and of the thorax as described above' is wordy, redundant ('of the thorax'), and lacks precision compared to simply stating 'Severe kyphosis with multiple vertebral fractures.'",
+      "evidence": "Impression: '2. Changes of acute kyphotic deformity and of the thorax as described above'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'prior fractures' and status post vertebroplasty, implying chronic changes, but the Impression describes them as 'acute kyphotic deformity'. While new fractures are mentioned ('multiple fractures identified'), the conflation of old and new findings into a single 'acute' descriptor in the impression is slightly inconsistent with the detailed history provided in the findings.",
+      "evidence": "Findings: 'prior fractures... status post vertebroplasty' vs Impression: 'Changes of acute kyphotic deformity'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies multiple vertebral fractures (some potentially acute given the context of 'acute kyphotic deformity' in the impression, though findings say 'prior' for some and just 'identified' for others). There is no recommendation for clinical correlation regarding pain management, orthopedic/spine consultation, or further imaging (MRI) to assess for cord compression or acute vs chronic nature of the unspecified fractures.",
+      "evidence": "Findings: 'multiple fractures identified involving upper thoracic vertebral bodies and a single upper lumbar vertebral body.' Impression: [No recommendation provided]"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report structure is fundamentally broken.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains a direct logical contradiction regarding pulmonary nodules. It first states there are 'Multiple scattered small nodules' and then immediately states 'No nodules or masses.' These two statements cannot both be true.",
+      "evidence": "Multiple scattered small nodules throughout the lungs... No nodules or masses."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression references a prior study ('Review of -CT') which is not mentioned in the Findings section, creating an unsupported addition and breaking the link between findings and impression.",
+      "evidence": "Review of -CT demonstrates calcified granulomas scattered throughout the lungs."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Dilated tortuous calcified aortic' is grammatically incorrect (adjective used as noun) and ambiguous. It should read 'aorta'. Additionally, the contradictory statements regarding nodules make the report confusing.",
+      "evidence": "Dilated tortuous calcified aortic."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the internal contradiction ('Multiple scattered small nodules' vs 'No nodules'), it is unclear if follow-up is needed. If nodules are present, characterization or comparison is required; if they are absent, no action is needed. The report fails to provide a clear path forward because of this error.",
+      "evidence": "Multiple scattered small nodules throughout the lungs... No nodules or masses."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('No nodules') while simultaneously describing findings that suggest their presence ('Multiple scattered small nodules'). This represents false certainty in one direction and confusion in the other, failing to properly characterize the uncertainty of the lung findings.",
+      "evidence": "Multiple scattered small nodules throughout the lungs most represents calcified granulomas. No nodules or masses."
+    }
+  ]
+}

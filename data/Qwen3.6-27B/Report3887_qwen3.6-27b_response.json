@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'right versus dextrocardia' is non-standard and confusing. Dextrocardia refers to the position of the heart, while a right-sided aortic arch is a vascular anomaly; they are distinct entities that can coexist but are not mutually exclusive alternatives in this context. The phrase suggests a confusion between anatomical variants or poor editing.",
+      "evidence": "Cardio mediastinal suggests possible right versus dextrocardia."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'possible right versus dextrocardia' (ambiguous phrasing), while the Impression states 'Abnormal configuration... suggestive of right aortic versus dextrocardia'. The introduction of 'right aortic' in the impression, which was not explicitly named in the findings text (only implied by the confusing 'right vs'), creates a slight disconnect. Furthermore, stating 'No acute cardiopulmonary abnormality' while simultaneously identifying an 'Abnormal configuration' is technically contradictory unless 'acute' is strictly defined as excluding congenital/chronic anatomical variants, which requires clearer distinction.",
+      "evidence": "Findings: 'possible right versus dextrocardia' vs Impression: 'suggestive of right aortic versus dextrocardia'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The impression captures the main finding but fails to clarify the specific nature of the abnormality due to the confusing phrasing in both sections. It does not clearly distinguish whether this is a positional anomaly (dextrocardia) or a vascular anomaly (right aortic arch), which are clinically distinct for surgical planning.",
+      "evidence": "Impression: 'Abnormal configuration of the heart and mediastinum suggestive of right aortic versus dextrocardia.'"
+    }
+  ]
+}

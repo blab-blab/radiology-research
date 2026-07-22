@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, it fails to mention 'decreased biapical vascular markings' and 'atherosclerotic calcifications of the aorta'. While routine negatives are condensed appropriately, positive findings like COPD changes (vascular markings) and vascular disease (calcifications) should be reflected in the summary or impression to ensure complete clinical communication.",
+      "evidence": "Findings: 'Decreased biapical vascular markings... Atherosclerotic calcifications of the aorta.' Impression: Only lists hyperinflation and dilated pulmonary arteries."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology. The Findings describe 'moderate hyperexpansion', while the Impression describes 'Moderate hyperinflation'. While clinically synonymous, strict consistency is preferred. More importantly, the Impression introduces a diagnostic interpretation ('pulmonary hypertension') for the dilated arteries without explicitly linking it back to the specific finding of dilation in a way that confirms the severity matches the finding's description.",
+      "evidence": "Findings: 'moderate hyperexpansion'; Impression: 'Moderate hyperinflation'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Dilated pulmonary arteries' and suggests this 'may reflect pulmonary hypertension'. This is a significant, potentially life-altering finding that requires specific next steps (e.g., echocardiogram for confirmation). The Impression provides no recommendation for further evaluation or clinical correlation. Per the scoring guidelines, a significant/uncertain finding with no recommendation scores 1.",
+      "evidence": "Impression: '2. Dilated pulmonary arteries. This may reflect pulmonary hypertension.' [No follow-up recommended]"
+    }
+  ]
+}

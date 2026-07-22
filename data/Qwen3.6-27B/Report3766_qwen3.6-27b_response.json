@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant incidental findings present in the Findings section. While 'No acute pulmonary disease' covers the lung parenchyma, it fails to mention the 'severe arthritic changes' of the spine or 'atherosclerotic changes' of the aorta. Although these are chronic/incidental, omitting them entirely from the summary when they are explicitly detailed in the findings creates an incomplete picture for the clinician.",
+      "evidence": "Findings: 'There are severe arthritic changes... There are atherosclerotic changes of the aorta.' Impression: 'No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a severe grammatical error and incoherent phrasing that renders part of the report confusing. The phrase 'severe arthritic changes of the with mild arthritic changes' is syntactically broken, likely due to a typo or copy-paste error, making it unclear which body part has severe vs mild changes.",
+      "evidence": "'There are severe arthritic changes of the with mild arthritic changes of the thoracic spine.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, there is a disconnect between the detail provided in Findings and the summary in Impression. The Findings explicitly note 'severe' pathology, yet the Impression implies a completely normal study by only stating 'No acute pulmonary disease'. This creates a minor inconsistency in clinical emphasis.",
+      "evidence": "Findings describe 'severe arthritic changes'; Impression states only 'No acute pulmonary disease'."
+    }
+  ]
+}

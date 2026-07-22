@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a significant incidental finding described in the Findings. While 'Moderate congestive cardiac failure' summarizes the acute pathology, it fails to mention the 'large calcified right mediastinal adenopathy'. Although noted as chronic/fungal, a large mass is clinically relevant for baseline documentation and potential future comparison, and its omission from the summary leaves the reader unaware of this structural abnormality.",
+      "evidence": "Findings: 'A large calcified right mediastinal adenopathy...'; Impression: 'Moderate congestive cardiac failure.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency in terminology. The Findings describe 'interstitial edema' and 'cardiac failure', while the Impression uses the term 'congestive cardiac failure'. While clinically synonymous in this context, the Impression does not explicitly reflect the specific finding of 'edema' or 'effusion' that supports the diagnosis, relying on a broader label. This is a minor issue as the clinical meaning is preserved.",
+      "evidence": "Findings: 'Moderate bilateral interstitial edema...'; Impression: 'Moderate congestive cardiac failure.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The calcified granulomas are mentioned in the Findings but are not reflected in the Impression.",
+      "evidence": "Findings: \"Middle lobe calcified granulomas.\" Impression: \"Negative for acute abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The single word \"Normal.\" at the end of the Findings section is redundant and slightly non-standard, as the preceding sentences already establish normality.",
+      "evidence": "Findings: \"...Middle lobe calcified granulomas. Normal.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically true that calcified granulomas are not acute, the Impression's blanket statement of a negative study slightly understates the presence of the documented granulomas.",
+      "evidence": "Findings: \"Middle lobe calcified granulomas.\" Impression: \"Negative for acute abnormality.\""
+    }
+  ]
+}

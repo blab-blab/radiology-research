@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of atherosclerotic calcifications of the aorta, which may be significant for cardiovascular risk assessment.",
+      "evidence": "Findings: 'Cardiomediastinal silhouette demonstrates mild tortuosity of the thoracic aorta and atherosclerotic calcifications of the aortic.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend follow-up or clinical correlation for atherosclerotic calcifications, which may be relevant for cardiovascular risk stratification.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

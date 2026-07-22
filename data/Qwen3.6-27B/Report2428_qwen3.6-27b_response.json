@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Left hilar calcifications and dense left lower lobe nodules suggest a previous granulomatous process.' While this is likely chronic/benign, it is a distinct positive finding described in the Findings that is not reflected in the summary. A score of 2 is assigned because while the main acute issues (hyperinflation, heart size) are covered, a secondary descriptive finding is entirely missing from the conclusion.",
+      "evidence": "Findings: 'Left hilar calcifications and dense left lower lobe nodules suggest a previous granulomatous process.' Impression: [Does not mention granulomatous disease or nodules]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor shift in certainty regarding the cardiac findings. The Findings state 'prominent right atrial convexity' (a descriptive observation) and note heart size is 'within normal limits'. The Impression converts this to 'Question mild right atrial enlargement'. While not a direct contradiction, it introduces uncertainty ('Question') about a specific chamber enlargement that was described as a prominence within an overall normal heart size in the findings. This is a minor wording inconsistency.",
+      "evidence": "Findings: 'Overall heart size within normal limits with prominent right atrial convexity' vs Impression: 'Question mild right atrial enlargement'"
+    }
+  ]
+}

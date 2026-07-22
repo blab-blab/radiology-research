@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'worsening patchy peripheral opacification in the right midlung' and fails to clearly link it to the suggested follow-up, which weakens the clinical connection.",
+      "evidence": "Worsening patchy peripheral opacification in the right midlung, somewhat pleural based. A pneumonia superimposed on changes of emphysema and parenchymal scarring would be a consideration."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and vague, particularly with phrases like 'may be warranted' and 'could be considered,' which lack precision.",
+      "evidence": "A followup study and 4 to 6 weeks could be considered to evaluate for resolution. If this area does not resolve, further characterization with may be warranted."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'A pneumonia superimposed on changes of emphysema and parenchymal scarring would be a consideration' is somewhat inconsistent with the vague suggestion of follow-up, which could be interpreted as either a definitive or uncertain finding.",
+      "evidence": "A pneumonia superimposed on changes of emphysema and parenchymal scarring would be a consideration."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is overly vague and lacks specificity. The phrase 'may be warranted' is not actionable and does not align with standard follow-up protocols for such findings.",
+      "evidence": "If this area does not resolve, further characterization with may be warranted."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'would be a consideration' and 'may be warranted' introduces unnecessary hedging for findings that may be more significant than the language suggests.",
+      "evidence": "A pneumonia superimposed on changes of emphysema and parenchymal scarring would be a consideration."
+    }
+  ]
+}

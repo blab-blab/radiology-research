@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of left hilar calcifications and dense left lower lobe nodules, which suggest a previous granulomatous process, despite being clinically significant.",
+      "evidence": "Left hilar calcifications and dense left lower lobe nodules suggest a previous granulomatous process."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'air trapping versus inspiratory' is unnecessarily vague and could be more precise.",
+      "evidence": "Lungs mildly hyperinflated with flattened posterior diaphragm and increased retrosternal airspace."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the granulomatous process or the hyperinflation, which may require further evaluation or follow-up.",
+      "evidence": "Left hilar calcifications and dense left lower lobe nodules suggest a previous granulomatous process."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'Question mild right atrial enlargement' is hedged appropriately, but the report could have been more explicit about the uncertainty in the finding.",
+      "evidence": "Question mild right atrial enlargement, no findings to suggest pulmonary edema."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of hypoinflated lungs. While 'small bilateral pleural effusions' is the primary abnormality, hypoinflation (often indicating poor inspiratory effort or underlying restrictive disease) is a clinically relevant descriptor that affects the interpretation of lung volumes and potential atelectasis. Its absence in the summary makes the impression slightly less precise than ideal, though it does not omit a major acute pathology like pneumonia.",
+      "evidence": "Findings: 'The lungs are hypoinflated.' Impression: 'Small bilateral pleural effusions.'"
+    }
+  ]
+}

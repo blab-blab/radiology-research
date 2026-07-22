@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant secondary findings. Specifically, the basilar subsegmental atelectasis and the stable prominence of the right cardiac silhouette are not mentioned or implied in the summary.",
+      "evidence": "Findings: \"...basilar subsegmental atelectasis. There is stable prominence of the right cardiac silhouette.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, summarizing a report that contains positive findings (atelectasis, cardiac prominence) as having 'No acute cardiopulmonary abnormality' is a slight mismatch in tone, as the Impression ignores the documented positive findings rather than explicitly subsuming them.",
+      "evidence": "Findings mention \"basilar subsegmental atelectasis\" and \"stable prominence of the right cardiac silhouette\"; Impression states \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

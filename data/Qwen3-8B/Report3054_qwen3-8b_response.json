@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, including the presence of degenerative changes in the spine and ureteral stents, which may be relevant to the patient's clinical context.",
+      "evidence": "Findings: 'Degenerative changes are present in the spine. Ureteral stents are noted on the right.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to provide any actionable next steps or clinical correlation for the noted ureteral stents or spinal degenerative changes, which may be relevant to the patient's post-CABG status.",
+      "evidence": "Impression: '1. No evidence of active disease.'"
+    }
+  ]
+}

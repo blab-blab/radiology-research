@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 1,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding regarding the sternotomy. While 'stable appearance of previous sternotomy' is often considered routine/incidental in post-op patients, it is a distinct positive finding listed in the Findings section. A score of 4 requires every clinically significant finding to be reflected; omitting it drops the score slightly as it is not subsumed under a general negative statement but rather ignored.",
+      "evidence": "Findings: 'Stable appearance of previous sternotomy.' Impression: [Does not mention sternotomy]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a shift in certainty between the Findings and the Impression. The Findings state the opacities 'may represent' edema (uncertain), while the Impression states they 'represent' edema (definitive). This creates an inconsistency where the summary asserts a diagnosis that the detailed findings only suggested as a possibility.",
+      "evidence": "Findings: '...opacities in which may represent mild pulmonary edema.' Impression: '...opacities which represent mild pulmonary edema.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty. The Findings appropriately hedge the interpretation of interstitial opacities ('may represent'), acknowledging differential diagnoses (e.g., fibrosis, infection). The Impression removes this hedge entirely ('represent'), presenting a speculative interpretation as a confirmed fact without additional evidence provided in the text.",
+      "evidence": "Findings: 'may represent mild pulmonary edema' vs Impression: 'represent mild pulmonary edema'"
+    }
+  ]
+}

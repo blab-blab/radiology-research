@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (mild degenerative changes of the thoracic spine) that was explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Mild degenerative changes of the thoracic spine.' Impression: 'No acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A non-urgent, incidental finding (mild degenerative changes) is not addressed in the Impression, and no follow-up is recommended despite its potential relevance in certain clinical contexts.",
+      "evidence": "Findings: 'Mild degenerative changes of the thoracic spine.' Impression: 'No acute cardiopulmonary process.'"
+    }
+  ]
+}

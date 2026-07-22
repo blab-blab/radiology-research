@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a tortuous and atherosclerotic aorta, which is a clinically relevant finding that should be addressed.",
+      "evidence": "Findings: 'The aorta is tortuous and atherosclerotic.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for follow-up or management for the atherosclerosis and tortuous aorta, which are significant findings that may require further evaluation.",
+      "evidence": "Impression: '1. No acute cardiopulmonary finding. 2. Emphysema and atherosclerosis.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The finding of hyperexpanded lungs with flattening of hemidiaphragms and increased retrosternal airspace is not reflected in the Impression, which is a clinically significant finding.",
+      "evidence": "Findings: 'The lungs are hyperexpanded with flattening of hemidiaphragms and increased retrosternal airspace.'"
+    }
+  ]
+}

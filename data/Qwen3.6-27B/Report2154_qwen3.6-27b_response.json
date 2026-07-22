@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the conclusions in the Impression. A complete radiology report must distinguish between detailed observations (Findings) and the summary conclusion (Impression).",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality identified' but simultaneously identifies 'Apical oligemia suggestive of some emphysema.' Emphysema is a chronic structural abnormality. While not 'acute,' labeling the study as having 'no... abnormality' while listing a specific pathological finding creates a logical contradiction in terminology.",
+      "evidence": "Impression: ... Apical oligemia suggestive of some emphysema. ... No acute cardiopulmonary abnormality identified."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'suggestive of some emphysema' is vague and non-standard. Radiology reports should use precise terminology (e.g., 'consistent with emphysematous changes' or 'findings suggestive of emphysema'). The word 'some' adds unnecessary ambiguity.",
+      "evidence": "Apical oligemia suggestive of some emphysema."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'suggestive of' is appropriate for an uncertain finding, but the lack of Findings makes it impossible to verify if the uncertainty was calibrated correctly based on image evidence. However, given the brevity, the hedging itself is not egregious, just unsupported.",
+      "evidence": "Apical oligemia suggestive of some emphysema."
+    }
+  ]
+}

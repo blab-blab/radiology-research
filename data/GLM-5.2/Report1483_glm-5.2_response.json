@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings documented in the Findings. Both the right hemidiaphragm eventration and the tortuous descending thoracic aorta are ignored entirely in the summary.",
+      "evidence": "There is eventration of the right hemidiaphragm. The descending thoracic aorta is tortuous."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No evidence of active disease', which acts as a general negative summary. While this does not strictly contradict the positive anatomical findings in the Findings, it fails to acknowledge them, creating a disconnect between the detailed report and the final conclusion.",
+      "evidence": "Impression: 1. No evidence of active disease."
+    }
+  ]
+}

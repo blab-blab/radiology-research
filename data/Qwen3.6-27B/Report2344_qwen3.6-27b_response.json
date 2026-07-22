@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Postsurgical/biopsy changes overlying the right breast'. While this may be an incidental or known chronic finding, it is a distinct positive observation in the Findings that is not captured by the summary 'without acute disease' nor mentioned at all. A score of 2 is assigned because the main pulmonary/cardiac findings are present, but a secondary descriptive detail is missing from the summary.",
+      "evidence": "Findings: 'Postsurgical/biopsy changes overlying the right breast.' Impression: 'Mild hypoinflation without acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in severity descriptors. The Findings state 'The lungs are hypoinflated' (neutral descriptor), while the Impression characterizes this as 'Mild hypoinflation'. While clinically likely consistent, the Impression adds a degree of severity ('Mild') not explicitly present in the Findings text.",
+      "evidence": "Findings: 'The lungs are hypoinflated.' Impression: 'Mild hypoinflation...'"
+    }
+  ]
+}

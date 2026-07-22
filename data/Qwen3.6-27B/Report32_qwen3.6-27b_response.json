@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific abnormal finding (mild blunting of the right costophrenic angle) by summarizing everything as 'No acute disease'. While minor, this is a positive finding that should be acknowledged or explicitly excluded in the summary to ensure completeness.",
+      "evidence": "Findings: 'Mild blunting of right costophrenic.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings note an abnormality (blunting), while the Impression states there is no acute disease without qualifying that statement or mentioning the blunting. This creates a slight disconnect where the reader must look back at findings to see what was actually present.",
+      "evidence": "Findings: 'Mild blunting of right costophrenic.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate/abnormal finding (blunting of the costophrenic angle, which can represent a small effusion or pleural thickening) but provides no guidance. For a new or uncharacterized finding like this, clinical correlation or comparison with prior studies is standard appropriate next-step language. The complete absence of recommendation for an abnormality constitutes a failure in actionability.",
+      "evidence": "Findings: 'Mild blunting of right costophrenic.' Impression: 'No acute disease.'"
+    }
+  ]
+}

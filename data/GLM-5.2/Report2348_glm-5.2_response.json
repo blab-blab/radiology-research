@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a severely fragmented and grammatically confusing sentence that impedes clinical interpretation.",
+      "evidence": "Severe slightly smaller than is compared to."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Incomplete phrasing makes the anatomical structure ambiguous.",
+      "evidence": "There is a right chest wall venous which appears accessed."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency regarding the severity of the right pleural effusion. Findings calls it 'moderate sized' while the Impression calls it 'Moderate sized' (capitalization/typographical inconsistency in severity descriptor).",
+      "evidence": "Findings: 'moderate sized right pleural effusion' vs Impression: 'Moderate sized right pleural effusion'"
+    }
+  ]
+}

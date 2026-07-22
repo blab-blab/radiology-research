@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely in the report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity.",
+      "evidence": "Stable chronic blunting of the lateral left costophrenic"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (scattered right hilar granulomas and calcified 8mm right apical granuloma) lacks any recommendation or follow-up language, which is inappropriate for a potentially clinically relevant finding.",
+      "evidence": "Scattered right hilar granulomas and calcified 8mm right apical granuloma"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Incomplete sentence structure in the impression regarding next steps.",
+      "evidence": "CT may be of further."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a '2 cm diameter nodule' that has 'developed in the interval' (implying new growth). The Impression lists 'round pneumonia' as part of the differential. While round pneumonia is a differential for a solitary pulmonary nodule, describing a *newly developed* 2cm mass primarily as potential pneumonia without mentioning malignancy or other etiologies more consistent with rapid interval development creates a slight disconnect in clinical urgency and diagnostic logic, though not a direct contradiction.",
+      "evidence": "Findings: 'nodule has developed...'; Impression: 'differential diagnosis includes round pneumonia'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for next steps is grammatically incomplete ('CT may be of further'), making it unclear if a CT is being recommended or merely suggested as potentially useful. For a new 2cm nodule, a specific recommendation (e.g., 'Recommend dedicated chest CT with contrast' or 'Biopsy consideration') is standard; the vague and broken phrasing fails to provide clear clinical direction.",
+      "evidence": "CT may be of further."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The differential diagnosis in the impression ('round pneumonia and parenchymal mass') is somewhat limited for a new 2cm nodule, potentially under-hedging by not explicitly mentioning malignancy or other infectious/inflammatory causes, although 'parenchymal mass' covers neoplasm. The phrasing is acceptable but could be more precise given the interval development.",
+      "evidence": "The differential diagnosis includes round pneumonia and parenchymal mass."
+    }
+  ]
+}

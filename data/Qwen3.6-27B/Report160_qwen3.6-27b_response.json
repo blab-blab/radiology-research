@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'patchy infiltrate within normal right lower lobe' is slightly awkward and non-standard. It conflates the parenchymal finding with a statement about lobar volume/size, which could be clearer as 'patchy infiltrate in the right lower lobe'.",
+      "evidence": "There is patchy infiltrate within normal right lower lobe."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'mild opacities' in the retrocardiac region (left base), while the Impression characterizes this as 'probable... infiltrate versus atelectasis'. While not a direct contradiction, the shift from describing simple opacities to speculating on specific etiologies (infiltrate vs atelectasis) without new evidence is a minor inconsistency in descriptive precision.",
+      "evidence": "Findings: Mild opacities in the retrocardiac region. Impression: probable left basilar infiltrate versus atelectasis."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'patchy right lower lobe infiltrate' and 'probable left basilar infiltrate', which are clinically significant findings suggestive of pneumonia or other pathology. However, the Impression provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies to determine acuity or progression.",
+      "evidence": "Impression: Patchy right lower lobe infiltrate as well as probable left basilar infiltrate versus atelectasis."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'versus' in the Impression ('infiltrate versus atelectasis') is appropriate for uncertainty, but the Findings only noted 'mild opacities'. The jump to specific differential diagnosis in the impression without further qualification in the findings section makes the hedging feel slightly disconnected from the initial description.",
+      "evidence": "Findings: Mild opacities... Impression: ...infiltrate versus atelectasis."
+    }
+  ]
+}

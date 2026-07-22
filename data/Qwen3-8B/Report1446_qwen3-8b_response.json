@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The report includes 'No evidence of recurrence' in the Impression, but the Findings section is empty, making it impossible to determine what was assessed.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that may have clinical significance, such as 'Further fibrosis and collapse of the left upper lobe with left apical pleural thickening.' No guidance is provided on whether this finding requires further imaging, specialist consultation, or monitoring.",
+      "evidence": "Impression: Further fibrosis and collapse of the left upper lobe with left apical pleural thickening. No evidence of recurrence. Heart size normal. No effusion."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'cardio mediastinal suggests possible right versus dextrocardia' is unnecessarily wordy and could be more concise. The term 'cardio mediastinal' is non-standard and may confuse readers.",
+      "evidence": "cardio mediastinal suggests possible right versus dextrocardia"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The impression lacks a specific recommendation for further evaluation of the suspected dextrocardia, which is a clinically significant finding that may require additional imaging or consultation.",
+      "evidence": "Abnormal configuration of the heart and mediastinum suggestive of right aortic versus dextrocardia"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is completely missing, making it impossible to determine whether clinically significant findings from the Findings section are addressed.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section is unclear and lacks standard radiology phrasing, making it difficult to interpret the exact nature of the abnormalities.",
+      "evidence": "Findings: 1. Cardiomegaly and/or pericardial effusion. 2. Right base opacity combination of pleural effusion and atelectasis/airspace disease. Cannot exclude elevation right hemidiaphragm."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings section contains ambiguous and inconsistent phrasing, such as 'combination of pleural effusion and atelectasis/airspace disease,' which is not standard and may lead to misinterpretation.",
+      "evidence": "Findings: 2. Right base opacity combination of pleural effusion and atelectasis/airspace disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No actionable language is provided for any of the abnormal findings, which is critical for clinical management.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report fails to provide any hedging or clarification for uncertain findings, such as 'Cannot exclude elevation right hemidiaphragm,' which requires appropriate language to reflect uncertainty.",
+      "evidence": "Findings: 2. Right base opacity combination of pleural effusion and atelectasis/airspace disease. Cannot exclude elevation right hemidiaphragm."
+    }
+  ]
+}

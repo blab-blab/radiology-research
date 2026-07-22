@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section. Specifically, it fails to mention 'central pulmonary vascular prominence' (which may indicate pulmonary hypertension or volume overload) and 'relative elevation of the left hemidiaphragm'. While routine negatives are correctly condensed, these positive/abnormal findings are secondary but clinically significant enough to warrant inclusion in the summary.",
+      "evidence": "Findings: 'Stable cardiomegaly and central pulmonary vascular prominence... Relative elevation of the left hemidiaphragm noted.' Impression: 'Cardiomegaly with surgical changes of CABG...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant abnormality ('sternotomy fragment... within the left posterior pleural space') which suggests sternal dehiscence or hardware migration. This is a potentially serious post-surgical complication requiring clinical correlation or further evaluation (e.g., CT chest, surgical consult). The Impression states the finding but provides no recommendation for next steps, leaving the clinician without guidance on how to manage this potential complication.",
+      "evidence": "Impression: '...a sternotomy fragment noted in the posterior left pleural space.' [No follow-up or clinical correlation recommended]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'All of the sternotomy are broken' is non-standard and slightly awkward. Standard radiological terminology would typically use 'sternal wire disruption', 'sternal dehiscence', or 'broken sternal wires'. Additionally, 'appears to within' in the findings is a grammatical error (missing verb like 'lie' or 'be'), though this is in the Findings section, it affects overall report quality.",
+      "evidence": "Findings: 'All of the sternotomy are broken... appears to within the left posterior pleural space.'"
+    }
+  ]
+}

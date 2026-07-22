@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor capitalization error in the first sentence of the Findings section ('right' instead of 'Right'), which is a stylistic flaw but does not impede clinical understanding.",
+      "evidence": "right lower lung opacity represents combination of soft tissue overlay and minimal atelectasis."
+    }
+  ]
+}

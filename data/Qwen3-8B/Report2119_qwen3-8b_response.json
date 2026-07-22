@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the calcified right hilar lymph node and right granuloma, which are clinically relevant findings from the Findings section.",
+      "evidence": "Findings: 'There is a calcified right hilar lymph node and right granuloma.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'imaging correlation with abdomen study' is vague and lacks specificity, especially since the nodule is only seen on the lateral view and not on the frontal view.",
+      "evidence": "Impression: 'Consider imaging correlation with abdomen study, if available.'"
+    }
+  ]
+}

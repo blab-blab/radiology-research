@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of left base atelectatic change, which is a clinically relevant detail that should be addressed.",
+      "evidence": "Findings: ... bilateral small pleural effusions and left base atelectatic change, with interval improvement."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Visualized of the chest are within normal limits' is awkwardly phrased and could be more concise.",
+      "evidence": "Findings: ... Visualized of the chest are within normal limits."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for the small pleural effusions or the left base atelectatic change, which are potentially significant findings.",
+      "evidence": "Impression: Interval improvement in aeration of lung bases and pleural effusions. Residual small left effusion and questionable small right pleural effusion."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'questionable small right pleural effusion' introduces unnecessary hedging for a finding that is not clearly uncertain, potentially downplaying its clinical significance.",
+      "evidence": "Impression: ... questionable small right pleural effusion."
+    }
+  ]
+}

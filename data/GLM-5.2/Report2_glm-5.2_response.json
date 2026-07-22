@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings raised in the Findings, including the midline sternotomy, enlarged pulmonary arteries, and borderline cardiomegaly.",
+      "evidence": "Findings: \"Borderline cardiomegaly. Midline sternotomy. Enlarged pulmonary arteries.\" vs Impression: \"No acute pulmonary findings.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The word 'Inferior' in the Findings is a fragment and lacks context, making it ambiguous and confusing.",
+      "evidence": "Findings: \"...Clear lungs. Inferior.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not adequately reflect the Findings. While 'no acute pulmonary findings' accounts for the clear lungs, it ignores the abnormal cardiopulmonary findings, making the overall takeaway inconsistent with the documented observations.",
+      "evidence": "Findings mention \"Enlarged pulmonary arteries\" but Impression only states \"No acute pulmonary findings.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The presence of enlarged pulmonary arteries and a midline sternotomy suggests a significant clinical history (e.g., pulmonary hypertension, prior cardiac surgery). While no acute follow-up may be needed, the lack of any recommendation for clinical correlation or comparison to prior exams for the enlarged pulmonary arteries is a minor missed opportunity.",
+      "evidence": "Findings: \"Enlarged pulmonary arteries.\""
+    }
+  ]
+}

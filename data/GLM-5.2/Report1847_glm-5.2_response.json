@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific positive finding mentioned in the Findings. The large calcified granulomas are not mentioned, being subsumed under a general statement that does not clearly outline them.",
+      "evidence": "Findings: \"There are large calcified mediastinal and right hilar granulomas.\" Impression: \"No evidence of acute cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states the chest is 'stable', but the Findings do not mention any prior comparisons to support this claim.",
+      "evidence": "Impression: \"Stable appearance of the chest.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding raised in the Findings. The stable elevation of the left hemidiaphragm is an abnormal finding that should be reflected in the summary, even if it is chronic.",
+      "evidence": "Findings: \"There is stable elevation of the left hemidiaphragm.\" Impression: \"No acute abnormalities are seen.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While stating 'No acute abnormalities' technically allows for chronic abnormalities, the Impression's broad negative phrasing somewhat buries the positive finding of the elevated hemidiaphragm, creating a minor disconnect between the detailed Findings and the summary.",
+      "evidence": "Findings: \"There is stable elevation of the left hemidiaphragm.\" Impression: \"No acute abnormalities are seen.\""
+    }
+  ]
+}

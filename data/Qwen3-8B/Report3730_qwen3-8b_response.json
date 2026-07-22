@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (e.g., 'interstitial infiltrate in the left lung') and fails to clearly distinguish between findings and impression.",
+      "evidence": "Findings: nan; Impression: 'Heart size is normal. No effusions. interstitial infiltrate in the left lung. Less on the right lung.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, particularly in the description of the infiltrate and its implications.",
+      "evidence": "'interstitial infiltrate in the left lung. Less on the right lung. This may represent lymphangitic spread of carcinoma.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a potential diagnosis ('lymphangitic spread of carcinoma') without sufficient support from the Findings, which are not provided.",
+      "evidence": "'This may represent lymphangitic spread of carcinoma. Other etiologies may include mycoplasma pneumonia or viral pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for further evaluation is somewhat vague and lacks specificity, such as the exact timing or type of imaging needed.",
+      "evidence": "'Further evaluation may require CT with IV contrast and high-resolution scans.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' and 'other etiologies may include' introduces uncertainty that is not fully justified given the lack of detailed findings.",
+      "evidence": "'This may represent lymphangitic spread of carcinoma. Other etiologies may include mycoplasma pneumonia or viral pneumonia.'"
+    }
+  ]
+}

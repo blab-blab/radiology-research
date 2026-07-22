@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression captures the primary diagnosis (emphysema) but omits the finding of mild hyperinflation. While 'without acute pulmonary disease' is an acceptable summary for the negative findings, omitting the positive finding of hyperinflation—which supports the diagnosis and may be clinically relevant for severity assessment—makes the impression slightly less precise than ideal. It implies the emphysema is the only abnormality, whereas hyperinflation is also present.",
+      "evidence": "Findings: 'The lungs are mildly hyperinflated...'; Impression: 'Emphysema.'"
+    }
+  ]
+}

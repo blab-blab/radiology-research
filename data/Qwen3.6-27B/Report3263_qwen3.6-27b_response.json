@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a significant typographical error and incomplete sentence at the end of the Findings section ('There is a.'), which renders that portion ambiguous and unprofessional. Additionally, the phrasing in the Impression uses 'however' unnecessarily, creating slight wordiness.",
+      "evidence": "Findings: ... There is a. / Impression: ... Minimal degenerative changes, however no acute bony abnormality."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in the characterization of the knee findings. The Findings describe 'degenerative changes with medial compartment osteophytes' (specific structural detail), while the Impression generalizes this to 'Minimal degenerative changes'. While not a contradiction, the specific localization (medial) and feature (osteophytes) are lost in the summary, making the Impression slightly less precise than the Findings.",
+      "evidence": "Findings: 'degenerative changes with medial compartment osteophytes' vs Impression: 'Minimal degenerative changes'"
+    }
+  ]
+}

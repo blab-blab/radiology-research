@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Missing anatomical noun after 'costophrenic' in both Findings and Impression, making the phrasing slightly non-standard.",
+      "evidence": "...blunting of the costophrenic seen on lateral view."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency in the recommended laterality for the decubitus view. Findings specifies a 'right lateral decubitus' view to evaluate the left hemidiaphragm, while the Impression refers to 'right lateral decubitus films' (plural).",
+      "evidence": "Findings: 'further evaluation with right lateral decubitus views' vs Impression: 'further evaluation with right lateral decubitus films'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for decubitus views is generic regarding the timeframe and sequence. While a specific next step is given (decubitus films), it lacks the specificity of a timeframe or prioritization (e.g., 'today' or 'for correlation') for an indeterminate finding.",
+      "evidence": "further evaluation with right lateral decubitus films would better evaluate."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of prior lung surgery, which is a clinically significant historical detail noted in the Findings.",
+      "evidence": "Surgical clips and suture material are noted in the right hilar region suggesting prior lung surgery."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain a minor typographical omission, likely missing the word 'vasculature' after 'pulmonary'.",
+      "evidence": "The heart and pulmonary are normal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no evidence of disease recurrence, but the Findings do not mention any comparison to prior oncologic imaging or explicitly evaluate for disease recurrence.",
+      "evidence": "No evidence of disease recurrence."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language to exclude disease recurrence without any corresponding evidence or discussion of diagnostic confidence in the Findings.",
+      "evidence": "No evidence of disease recurrence."
+    }
+  ]
+}

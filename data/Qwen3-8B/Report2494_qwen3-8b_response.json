@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the left midlung calcified granuloma) and does not address the extensive vascular calcifications or mild degenerative changes of the spine, which may have clinical implications.",
+      "evidence": "Findings: 'There is a left midlung calcified granuloma. There are extensive vascular calcifications. There are mild degenerative changes of the spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the calcified granuloma, which may be a sign of prior infection or tuberculosis, and for the extensive vascular calcifications, which may indicate atherosclerosis or other systemic conditions.",
+      "evidence": "Impression: 'Cardiomegaly without acute disease.'"
+    }
+  ]
+}

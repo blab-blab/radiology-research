@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the interval resolution of the left pleural effusion and the postsurgical changes from CABG, both of which are clinically relevant details noted in the Findings.",
+      "evidence": "Findings: 'Interval resolution of the left pleural effusion... Postsurgical changes from CABG are noted.' vs Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings explicitly note postsurgical changes, which represents a chronic/underlying abnormality, making the blanket statement of 'No acute cardiopulmonary abnormality' slightly imprecise (though 'acute' does serve to exclude acute disease).",
+      "evidence": "Findings: 'Postsurgical changes from CABG are noted.' vs Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

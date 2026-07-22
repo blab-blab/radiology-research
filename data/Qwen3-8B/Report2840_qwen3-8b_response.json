@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of the limited study due to body habitus, which may affect diagnostic confidence.",
+      "evidence": "Findings: 'This study is limited by the patient body habitus.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up or further imaging despite the limitation of the study due to body habitus, which could impact diagnostic accuracy.",
+      "evidence": "Impression: 'Limited study but no evidence for acute pulmonary disease.'"
+    }
+  ]
+}

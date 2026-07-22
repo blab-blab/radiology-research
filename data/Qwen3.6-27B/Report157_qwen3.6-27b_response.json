@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state that the abnormalities have 'resolved' and the heart size is 'now normal', implying a return to baseline or near-normal status. However, the Impression describes the condition as 'Resolving', which implies an ongoing active process rather than completion. This creates a contradiction between the definitive resolution stated in the findings and the ongoing nature implied in the impression.",
+      "evidence": "Findings: '...have resolved. Heart size is now normal.' vs Impression: 'Resolving pulmonary interstitial edema...'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language in the Impression ('Resolving') under-hedges the certainty of the current state. Since the Findings explicitly state resolution and normal heart size, describing it as 'resolving' introduces ambiguity about whether pathology remains. It should confidently state that the edema has resolved or is no longer present, rather than suggesting it is still in the process of resolving.",
+      "evidence": "Impression: 'Resolving pulmonary interstitial edema...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression begins with the single word 'Chest.', which is redundant and non-standard phrasing that adds no clinical value, slightly detracting from concision.",
+      "evidence": "Impression: 'Chest. Resolving...'"
+    }
+  ]
+}

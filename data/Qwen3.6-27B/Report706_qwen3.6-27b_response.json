@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute findings') omits specific chronic or stable abnormalities noted in the Findings, such as aortic ectasia/tortuosity and distal clavicle shortening. While these are not 'acute', a high-quality report should distinguish between 'no acute cardiopulmonary process' and 'completely normal'. By stating 'No acute findings' without qualifying that chronic changes are present, it risks implying a completely normal study to a hurried reader, failing to reflect the full clinical picture raised in the Findings.",
+      "evidence": "Findings: 'aortic ectasia/tortuosity', 'Distal clavicle shortening... possibly posttraumatic or postsurgical.' Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an uncertain finding ('possibly posttraumatic or postsurgical' regarding the clavicle) but provides no recommendation for clinical correlation or comparison with prior records to confirm etiology. For a finding with differential diagnoses (trauma vs surgery), suggesting clinical correlation is standard practice to ensure appropriate patient history review.",
+      "evidence": "Findings: 'Distal clavicle shortening... possibly posttraumatic or postsurgical.' Impression: 'No acute findings' (no recommendation provided)"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in tone. The Findings explicitly describe specific structural abnormalities (aortic ectasia, clavicle changes), while the Impression uses a blanket negative statement ('No acute findings'). While technically true that these are not acute, the Impression does not align with the descriptive detail of the Findings by failing to acknowledge the presence of non-acute pathology.",
+      "evidence": "Findings: 'aortic ectasia/tortuosity', 'Distal clavicle shortening'. Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('possibly posttraumatic or postsurgical') for the clavicle finding. However, the Impression resolves this uncertainty by simply ignoring it under 'No acute findings'. This creates a disconnect where the uncertainty in the body is not addressed or managed in the summary, leaving the clinician without guidance on whether to investigate the etiology.",
+      "evidence": "Findings: 'possibly posttraumatic or postsurgical'. Impression: 'No acute findings'"
+    }
+  ]
+}

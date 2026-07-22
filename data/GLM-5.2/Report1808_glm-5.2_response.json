@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding documented in the Findings. The anterior thoracic spine osteophytes and potential DISH are not mentioned in the summary.",
+      "evidence": "Findings: \"Multilevel flowing anterior thoracic spine osteophytes, which could represent changes of diffuse idiopathic skeletal hyperostosis (DISH).\" vs Impression: \"There is no evidence of acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error/typo in the Findings section.",
+      "evidence": "There are no of a pleural effusion."
+    }
+  ]
+}

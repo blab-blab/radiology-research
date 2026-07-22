@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Missing grammatical connector between clauses in the Findings section creates a run-on sentence.",
+      "evidence": "The lungs are hyperexpanded the hemidiaphragms are flattened."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical/grammatical error in the Impression leaves a sentence fragment that is missing a noun.",
+      "evidence": "No suspicious nodules or are identified."
+    }
+  ]
+}

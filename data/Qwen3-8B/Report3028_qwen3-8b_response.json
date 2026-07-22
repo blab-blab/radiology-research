@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of aortic atherosclerotic calcifications, which is a clinically relevant finding, even though it is not an acute process.",
+      "evidence": "Findings: 'Atherosclerotic calcifications of the aortic are again seen.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up, despite the presence of aortic atherosclerotic calcifications, which may be a marker for cardiovascular risk and could warrant further evaluation.",
+      "evidence": "Impression: 'No evidence of acute cardiopulmonary process.'"
+    }
+  ]
+}

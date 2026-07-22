@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings. The report mentions 'Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact.' However, the Impression is only 'Negative preoperative chest x-'. This fails to address the full scope of findings, especially since the report is likely intended for a preoperative setting where a complete summary is needed.",
+      "evidence": "Findings: Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is incomplete and lacks clarity due to truncation. The phrase 'Negative preoperative chest x-' is cut off and does not provide a complete or clear summary of the findings.",
+      "evidence": "Impression: Negative preoperative chest x-"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any actionable language or recommendation, even though it is a preoperative chest x-ray. There is no mention of whether further imaging or clinical correlation is needed, which is important in a preoperative setting.",
+      "evidence": "Impression: Negative preoperative chest x-"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects all documented findings or if findings and impression are properly separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Without a Findings section, the Impression is completely unsupported. There is no way to confirm that the listed findings (pneumothorax, effusion, tube placement, bullet, etc.) were actually observed and documented in the imaging data.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An 8mm pneumothorax and pleural effusion are actionable findings, but there is no recommendation for clinical correlation, follow-up imaging, or intervention. Additionally, a bullet overlying L3 warrants a recommendation for further evaluation (e.g., CT) to assess for spinal injury or retained foreign body.",
+      "evidence": "Persistent 8mm pneumothorax with small amount of pleural effusion. ... Bullet overlies L3."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor punctuation and formatting error that disrupts sentence flow, splitting a description of the abdominal clips into a fragmented sentence.",
+      "evidence": "Midline abdominal clips. in the right upper quadrant."
+    }
+  ]
+}

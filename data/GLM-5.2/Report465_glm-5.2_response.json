@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state a 'small right pneumothorax', but the Impression specifies a 'small right apical pneumothorax', adding unmentioned laterality/location. Additionally, the Impression introduces 'residual atelectasis' and 'near-complete resolution' of the effusion, neither of which are supported by the Findings (which simply state a 'small right pleural effusion').",
+      "evidence": "Findings: \"Small right pneumothorax... Small right pleural effusion.\" vs Impression: \"Small right apical pneumothorax... residual atelectasis. 3. Near-complete resolution of right-sided pleural effusion with residual.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A small pneumothorax and pleural effusion are actionable findings that typically require some form of explicit clinical correlation or follow-up recommendation, but none is provided.",
+      "evidence": "Impression: \"1. Small right apical pneumothorax... 3. Near-complete resolution of right-sided pleural effusion with residual.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression introduces equivocal language ('residual atelectasis', 'near-complete resolution') to explain findings without establishing any diagnostic certainty or basis for these claims in the Findings section.",
+      "evidence": "Impression: \"...residual atelectasis. 3. Near-complete resolution of right-sided pleural effusion with residual.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Near-complete resolution... with residual' is slightly wordy and awkward; simply stating 'small residual right pleural effusion' would be more concise.",
+      "evidence": "Impression: \"Near-complete resolution of right-sided pleural effusion with residual.\""
+    }
+  ]
+}

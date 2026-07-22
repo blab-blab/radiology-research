@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (surgical clips in the abdomen) and does not address the low lung volumes, which may be clinically significant depending on the clinical context.",
+      "evidence": "Findings: 'Low lung volumes are present. The heart size and pulmonary vascularity appear within normal limits. Lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen. Surgical clips are present in the abdomen.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the low lung volumes, which may be a significant finding requiring further evaluation, especially if this is a follow-up study.",
+      "evidence": "Findings: 'Low lung volumes are present.' Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

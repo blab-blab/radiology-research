@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific next steps for a finding that may require clinical follow-up, such as monitoring or further evaluation of severe emphysematous disease.",
+      "evidence": "Impression: 'Stable findings consistent with severe emphysema. No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

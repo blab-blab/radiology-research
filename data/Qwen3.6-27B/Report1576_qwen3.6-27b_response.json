@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits multiple clinically significant findings present in the Findings section, including a large hiatal hernia, an age-indeterminate vertebral fracture, and scoliosis. It fails to summarize any positive findings.",
+      "evidence": "Findings: 'A large hiatal hernia is present. An age-indeterminate fracture is present... Scoliosis is present...' Impression: 'No visible active cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by stating there is no active disease while ignoring significant structural abnormalities (fracture, hernia) explicitly described in the Findings. The report claims normalcy where pathology exists.",
+      "evidence": "Findings describe 'large hiatal hernia' and 'fracture'; Impression states 'No visible active cardiopulmonary disease' without acknowledging these findings."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation for the age-indeterminate fracture, which requires clinical correlation to determine acuity (trauma vs. osteoporotic) and potential need for further imaging or pain management. The large hiatal hernia also warrants mention.",
+      "evidence": "Findings: 'An age-indeterminate fracture is present...' Impression: [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses false certainty ('No visible active cardiopulmonary disease') to dismiss the entire study, ignoring the uncertainty and significance of the 'age-indeterminate fracture' and other findings.",
+      "evidence": "Impression: 'No visible active cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and unclear phrasing ('Lumbar and are low'), making it difficult to interpret the intended meaning regarding lung volumes or other structures.",
+      "evidence": "Findings: 'Lumbar and are low.'"
+    }
+  ]
+}

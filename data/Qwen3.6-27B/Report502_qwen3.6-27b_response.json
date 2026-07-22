@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a small hiatal hernia. While often incidental, it is a specific positive anatomical finding mentioned in the Findings that is not captured by the general statement 'No acute intra-abdominal process'. Additionally, the mention of mild degenerative changes in the spine is omitted, though this is less critical than the hernia.",
+      "evidence": "Findings: 'Small hiatal hernia is not as well demonstrated on this exam.' Impression: '1. No acute intra-abdominal process.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical fragment with a missing subject, making the sentence structure awkward and slightly unclear.",
+      "evidence": "Findings: 'No pathologic calcifications over the abdomen or pelvis. are without fracture or destructive lesion...'"
+    }
+  ]
+}

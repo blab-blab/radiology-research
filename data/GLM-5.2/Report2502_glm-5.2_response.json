@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the small bilateral pleural effusions, which were described in the Findings and represent a clinically significant abnormal finding.",
+      "evidence": "Findings: \"...there are small bilateral pleural effusions.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A new, unexplained focal lung opacity warrants a specific recommendation for further evaluation (e.g., chest CT) or clinical correlation, but none is provided.",
+      "evidence": "Impression: \"1. Focal opacity in the right midlung zone worrisome for pneumonitis.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'worrisome for' is slightly less precise than standard radiology terminology (e.g., 'likely representing' or 'suggestive of'), though it does not significantly alter clinical interpretation.",
+      "evidence": "Impression: \"...worrisome for pneumonitis.\""
+    }
+  ]
+}

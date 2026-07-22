@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Calcified lymph in both' (likely referring to bilateral calcified hilar/mediastinal lymph nodes). While often incidental, this is a distinct positive finding mentioned in the Findings that is not captured or summarized in the Impression. The Impression only addresses the atelectasis.",
+      "evidence": "Findings: 'Calcified lymph in both.' Impression: '1. Focal atelectasis to the left lung...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Calcified lymph in both' is non-standard and slightly ambiguous (likely meaning bilateral calcified lymph nodes). Additionally, 'amount of focal atelectasis' is awkward phrasing; 'focal atelectasis' or 'small amount of...' would be clearer.",
+      "evidence": "'Calcified lymph in both. amount of focal atelectasis...'"
+    }
+  ]
+}

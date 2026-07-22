@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific findings mentioned in the Findings section. While 'No evidence of active disease' covers the negative lung/heart findings, it fails to acknowledge the presence of 'bandlike opacities... representing small areas of scarring', 'surgical clips', and 'degenerative changes'. Although these are likely incidental, a complete impression should briefly note them or explicitly state they are incidental/unremarkable to confirm they were reviewed, rather than implying a completely normal study.",
+      "evidence": "Findings: 'A few bandlike opacities... Surgical clips... Degenerative changes...' vs Impression: '1. No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad Impression. The Findings explicitly identify scarring, surgical clips, and degenerative changes. The Impression 'No evidence of active disease' is technically true regarding acute pathology but creates a slight disconnect by not acknowledging the chronic/incidental findings present in the body text, potentially leading a reader to believe the study was entirely normal.",
+      "evidence": "Findings list specific abnormalities (scarring, clips, degeneration) while Impression only states absence of active disease."
+    }
+  ]
+}

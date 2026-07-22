@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits multiple clinically significant findings from the Findings section, including a possible foreign body in the left shoulder, degenerative spinal disease, a prosthetic right shoulder, and left glenohumeral osteoarthritis.",
+      "evidence": "Impression: No acute pulmonary findings."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a typographical error in the Findings section that makes the phrase slightly ambiguous, though it is likely intended to mean 'disc disease'.",
+      "evidence": "Degenerative this disease within the spine."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression fails to reflect the totality of the examination. By only mentioning the lungs, it does not align with or summarize the musculoskeletal and shoulder findings detailed in the report.",
+      "evidence": "Findings: ...Possible body in the axillary recess of the left shoulder... Impression: No acute pulmonary findings."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An uncertain, potentially actionable finding (possible body in the left shoulder) is identified but receives no recommendation for clinical correlation or further imaging (e.g., dedicated shoulder radiographs) to characterize it.",
+      "evidence": "Possible body in the axillary recess of the left shoulder."
+    }
+  ]
+}

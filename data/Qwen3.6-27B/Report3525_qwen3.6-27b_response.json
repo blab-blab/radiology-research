@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of scattered calcified granulomas. While often benign, this is a distinct positive finding mentioned in the Findings that is not captured in the summary statement 'No acute cardiopulmonary abnormality', which implies a completely normal study aside from the negatives listed.",
+      "evidence": "Findings: 'Scattered calcified granulomas.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency regarding the external artifact. The Findings explicitly note an external radiodensity and recommend clinical correlation, implying it is an indeterminate finding requiring attention. The Impression ignores this entirely, stating only 'No acute cardiopulmonary abnormality' without addressing the noted artifact or the recommendation made in the findings.",
+      "evidence": "Findings: 'radiodensity overlying the right shoulder which is external to the patient however clinical correlation recommended.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Findings section explicitly states 'clinical correlation recommended' for the external radiodensity. The Impression fails to carry forward this recommendation or address the finding, leaving the clinician without guidance on whether to repeat the exam or ignore the artifact. This is a significant omission of actionable language present in the body of the report.",
+      "evidence": "Findings: 'clinical correlation recommended.' Impression: [No mention of the external density or recommendation]"
+    }
+  ]
+}

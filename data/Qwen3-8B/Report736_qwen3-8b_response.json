@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely in the report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks standard radiology phrasing, making interpretation ambiguous.",
+      "evidence": "Prominent hiatal hernia. Left basilar opacity compatible pleural effusion and atelectasis. right pleural effusion."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The term 'compatible pleural effusion and atelectasis' is imprecise and may imply a causal relationship that is not clearly supported by the findings.",
+      "evidence": "Left basilar opacity compatible pleural effusion and atelectasis."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No specific next steps or recommendations are provided for a potentially significant finding such as pleural effusion or atelectasis.",
+      "evidence": "No pulmonary edema / overt CHF identified. Stable senescent mediastinal contour."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'compatible' introduces uncertainty that may not be warranted if the findings are clear, but the lack of hedging for a potentially significant finding like pleural effusion is concerning.",
+      "evidence": "Left basilar opacity compatible pleural effusion and atelectasis."
+    }
+  ]
+}

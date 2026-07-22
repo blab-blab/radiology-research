@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning no detailed observations are recorded. The Impression attempts to summarize findings that were never documented, failing to address the structural requirement of having distinct Findings and Impression sections.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression claims the lungs appear clear and cardiac silhouette is normal, but there are no corresponding findings in the text to support this conclusion. The report contradicts itself by providing a conclusion without evidence.",
+      "evidence": "Findings: nan ... Impression: ... lungs appear clear"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'Allowing for underpenetration' introduces significant uncertainty regarding the quality of the study, yet the report proceeds to make definitive negative statements ('lungs appear clear') without acknowledging that the poor technique limits diagnostic confidence. This is false certainty given the stated technical limitation.",
+      "evidence": "Allowing for underpenetration, the lungs appear clear"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Given the explicit mention of 'underpenetration' (a technical quality issue), the report fails to recommend a repeat study or further imaging if clinical suspicion remains. It provides no guidance on how to handle the limited diagnostic value of the current image.",
+      "evidence": "Allowing for underpenetration... [no recommendation provided]"
+    }
+  ]
+}

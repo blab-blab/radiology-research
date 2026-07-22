@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not clearly reflect the clinically significant finding of 'low lung volumes' in a way that aligns with the Findings section, which is missing. The Impression includes routine negatives but fails to highlight the 'low lung volumes' as a clinically relevant finding.",
+      "evidence": "Findings: nan; Impression: 1. Low lung volumes"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily verbose and repetitive, with redundant phrasing such as 'appear clear,' 'appear normal,' and 'no evidence of pneumonia,' which could slow clinical interpretation.",
+      "evidence": "Impression: 3. Lungs appear grossly clear. No evidence of pneumonia. 4. Heart and pulmonary appear normal 5. Pleural spaces are clear 6. Mediastinal contours appear normal"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No actionable language is provided for the 'low lung volumes' finding, which may be clinically relevant depending on context (e.g., in a patient with obstructive lung disease or respiratory insufficiency).",
+      "evidence": "Impression: 1. Low lung volumes"
+    }
+  ]
+}

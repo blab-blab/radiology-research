@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report contains no findings or impression, rendering it completely empty and clinically useless.",
+      "evidence": "Findings: nan Impression: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The text 'nan' (Not a Number) is a data processing artifact, not standard radiology phrasing or any form of clinical communication.",
+      "evidence": "nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is no clinical content to align between findings and impression.",
+      "evidence": "Findings: nan Impression: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No clinical information is provided, making it impossible to recommend any next steps or clinical correlations.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "No findings are presented, so uncertainty cannot be assessed or appropriately hedged.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

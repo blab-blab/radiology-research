@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits clinically significant findings present in the Findings section, specifically borderline cardiomegaly and a right upper lobe calcified granuloma. It fails to summarize the overall clinical picture beyond lung volumes.",
+      "evidence": "Findings: 'Borderline cardiomegaly... Right upper lobe calcified granuloma.' Impression: 'Low lung volumes, otherwise clear.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states the lungs are 'otherwise clear,' which contradicts the Findings that explicitly identify a 'Right upper lobe calcified granuloma.' Additionally, the Impression ignores the noted cardiomegaly.",
+      "evidence": "Findings: 'Right upper lobe calcified granuloma.' Impression: '...otherwise clear.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any guidance or characterization for the identified findings (cardiomegaly, granuloma). While a calcified granuloma is often benign, omitting it from the impression entirely prevents the clinician from knowing it was seen and deemed stable/benign. The lack of mention of cardiomegaly removes the opportunity to suggest clinical correlation if needed.",
+      "evidence": "Impression: 'Low lung volumes, otherwise clear.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('otherwise clear') that falsely certifies the absence of pathology, ignoring the specific positive finding (granuloma) documented in the Findings. This creates false certainty about the lung parenchyma.",
+      "evidence": "Impression: '...otherwise clear.'"
+    }
+  ]
+}

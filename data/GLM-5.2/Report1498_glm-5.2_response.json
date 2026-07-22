@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings noted in the Findings section, specifically the mild aortic ectasia/tortuosity and the chronic contour irregularity of the distal left clavicle.",
+      "evidence": "Impression: \"No acute cardiopulmonary findings\" omits \"mild aortic ectasia/tortuosity\" and \"Chronic appearing contour irregularity of the distal left clavicle\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There are minor typographical and grammatical errors in the Findings section.",
+      "evidence": "\"verterbroplasty noted at the thoracolumbar junction\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression does not strictly contradict the Findings, it fails to reflect the positive abnormal findings (aortic ectasia, clavicular irregularity, vertebral body augmentation), making the summary incomplete rather than a direct, aligned conclusion.",
+      "evidence": "Findings mention chronic abnormalities, but Impression only states \"No acute cardiopulmonary findings\""
+    }
+  ]
+}

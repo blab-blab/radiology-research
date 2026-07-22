@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to capture the specific characterization of the right-sided finding (a 2.5 cm nodular density) and instead generalizes it as an 'airspace density'. This is clinically significant because a nodule requires different management (e.g., CT for characterization/staging) than a simple airspace opacity (e.g., pneumonia). The omission of the size and nodular nature reduces the clinical utility of the summary.",
+      "evidence": "Findings: '2.5 cm vague nodular density'; Impression: 'Right midlung... airspace densities'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report ends with a grammatically incomplete sentence, rendering the final recommendation unintelligible. This is a critical failure in clarity.",
+      "evidence": "Impression: 'Recommend further evaluation with.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in terminology between Findings and Impression. The Findings describe a 'nodular density' (suggesting a mass/nodule) while the Impression describes 'airspace densities' (suggesting consolidation/infection). While not a direct contradiction of presence, it contradicts the nature of the pathology.",
+      "evidence": "Findings: 'nodular density'; Impression: 'airspace densities'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant findings (2.5 cm nodule, retrocardiac density) but fails to provide any actionable next steps because the recommendation sentence is cut off. A 2.5 cm lung nodule requires specific follow-up (typically CT chest), and the absence of this guidance due to the incomplete text is a major deficiency.",
+      "evidence": "Impression: 'Recommend further evaluation with.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('probably within the middle lobe', 'subtle... density'), but the Impression presents these uncertain findings as definitive 'airspace densities' without retaining the uncertainty or specifying the need for clarification. Furthermore, the incomplete sentence prevents any proper handling of uncertainty regarding next steps.",
+      "evidence": "Findings: 'probably within the middle lobe'; Impression: 'Right midlung... airspace densities'"
+    }
+  ]
+}

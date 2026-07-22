@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific positive finding (gallstone) identified in the Findings. While 'No acute cardiopulmonary abnormalities' correctly summarizes the chest findings, it fails to acknowledge the incidental abdominal finding, which is clinically relevant information that should be reflected in the summary.",
+      "evidence": "Findings: 'Calcification in the right upper quadrant of the abdomen consistent with gallstone.' Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the scope of the Findings and the Impression. The Findings describe an abdominal finding (gallstone), but the Impression limits its conclusion strictly to 'cardiopulmonary' issues, creating a disconnect where the report acknowledges a finding in one section but ignores it in the summary.",
+      "evidence": "Findings mention 'gallstone'; Impression states only 'No acute cardiopulmonary abnormalities' without addressing the abdominal content."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a specific finding (gallstone) but provides no recommendation or comment on its clinical significance. Even if incidental, standard practice often involves noting it as an incidental finding or suggesting clinical correlation if symptomatic, rather than silently omitting it from the impression entirely.",
+      "evidence": "Findings: 'Calcification... consistent with gallstone.' Impression: [Silence regarding this finding]"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary but clinically relevant findings mentioned in the Findings, specifically the calcified granuloma, calcified hilar lymph nodes, and thoracic spine degenerative changes. While these are benign/chronic findings, they represent positive observations that should be acknowledged in the summary rather than entirely subsumed under a general negative statement.",
+      "evidence": "Findings: \"A calcified granuloma is identified in the peripheral aspect of the left lower lobe. Calcified lymph are identified in left hilar region.\" vs Impression: \"1. No acute intrathoracic abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no intrathoracic abnormality, which slightly contradicts the Findings that describe calcified granulomas and lymph nodes. While these are chronic/benign findings, they are technically abnormalities.",
+      "evidence": "Findings: \"A calcified granuloma is identified...\" vs Impression: \"No acute intrathoracic abnormality.\""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings mentioned in the Findings, specifically the aortic valve replacement, the chronically increased interstitial lung markings, and the degenerative changes of the spine.",
+      "evidence": "Findings: \"previous aortic valve replacement... chronically increased interstitial lung markings... degenerative changes of the spine.\" Impression: \"Cardiomegaly without superimposed acute disease noted.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor grammatical error in the Findings section regarding the sternotomy wires.",
+      "evidence": "sternotomy are grossly intact."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'without superimposed acute disease', but the Findings explicitly note 'chronically increased interstitial lung markings'. While not acute, these chronic markings are omitted from the Impression, making the summary slightly less precise regarding the underlying chronic pulmonary condition.",
+      "evidence": "Findings: \"chronically increased interstitial lung markings\" vs Impression: \"without superimposed acute disease noted.\""
+    }
+  ]
+}

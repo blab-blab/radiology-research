@@ -1,0 +1,21 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 5,
+    "internal_consistency": 5,
+    "actionability_language": 3,
+    "uncertainty_handling": 5
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings from the Findings, such as the presence of scattered calcified granulomas and degenerative changes of the spine, which may be relevant for clinical management or follow-up.",
+      "evidence": "Findings: 'There are scattered calcified granulomas. No focal infiltrate. No pleural effusion or pneumothorax. Heart size and mediastinal contour are within normal limits. There are degenerative changes of the spine.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the calcified granulomas and degenerative changes, which may require further evaluation or follow-up, especially if these findings are new or suspicious.",
+      "evidence": "Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

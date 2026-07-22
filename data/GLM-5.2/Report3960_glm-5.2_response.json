@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding mentioned in the Findings. While spondylosis with large anterior osteophyte formations is a chronic degenerative change, it is an abnormal finding that should be reflected in the summary to fully address everything raised in the Findings.",
+      "evidence": "Findings: \"Spondylosis of the midthoracic spine with large anterior osteophyte formations.\" | Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

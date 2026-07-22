@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically significant findings. The report lacks the necessary descriptive detail in the Findings section to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'CT scan is more sensitive...', implying a CT was performed or considered, but the Findings are missing. Furthermore, stating 'No nodular masses' in an impression without corresponding detailed findings describing lung parenchyma evaluation creates a disconnect between evidence and conclusion.",
+      "evidence": "Impression: ... No nodular masses. CT scan is more sensitive..."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The statement 'CT scan is more sensitive in detecting small nodules' is a general educational disclaimer rather than a specific finding or conclusion. It adds wordiness without clinical utility for this specific patient's report, especially when the modality of the current exam (likely CXR given the comparison) isn't explicitly defined in the findings.",
+      "evidence": "CT scan is more sensitive in detecting small nodules."
+    }
+  ]
+}

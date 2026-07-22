@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant positive findings mentioned in the Findings, specifically the intact sternotomy wires and the mild degenerative changes in the thoracic spine.",
+      "evidence": "Findings: \"sternotomy are in and intact... Mild degenerative changes throughout the thoracic spine.\" vs Impression: \"1. No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and missing words, leading to awkward and non-standard phrasing that slows clinical interpretation.",
+      "evidence": "\"sternotomy are in and intact\", \"The bilateral costophrenic are excluded\", \"are intact without acute osseous abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary process, but the Findings explicitly note that the costophrenic angles are excluded from the image, meaning a pleural effusion cannot be fully excluded.",
+      "evidence": "Findings: \"The bilateral costophrenic are excluded from the image on the PA view.\" vs Impression: \"No acute radiographic cardiopulmonary process.\""
+    }
+  ]
+}

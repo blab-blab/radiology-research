@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the 'intact' and 'mortise radiographically stable' findings from the Ankle section, which are clinically relevant for assessing ankle stability and integrity.",
+      "evidence": "Ankle. Soft tissue is present around the malleoli. intact. Mortise radiographically stable."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily verbose and repetitive, with redundant phrasing such as 'Chest. Both lungs clear and expanded.' and 'Left ankle. Soft tissue edema with no visible bony injury.'",
+      "evidence": "Chest. Both lungs clear and expanded. Heart and mediastinum normal. Ankle. Soft tissue is present around the malleoli. intact. Mortise radiographically stable."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the soft tissue edema in the left ankle, which could be clinically relevant and may require further evaluation.",
+      "evidence": "Left ankle. Soft tissue edema with no visible bony injury."
+    }
+  ]
+}

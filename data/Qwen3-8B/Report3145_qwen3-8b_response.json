@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The report includes 'No of active cardiopulmonary disease' in the Findings, but this is not reflected in the Impression.",
+      "evidence": "Findings: 'No of active cardiopulmonary disease.' Impression: 'Normal heart size... No of active cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No of pleural effusions' is grammatically incorrect and unclear, which could lead to misinterpretation.",
+      "evidence": "'No of pleural effusions'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No of active cardiopulmonary disease' is similarly grammatically incorrect and lacks clarity, making it ambiguous whether the finding is negative or not.",
+      "evidence": "'No of active cardiopulmonary disease'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal or routine finding, which is appropriate, but the report is incomplete and lacks meaningful clinical context.",
+      "evidence": "Impression: 'Normal heart size... No of active cardiopulmonary disease.'"
+    }
+  ]
+}

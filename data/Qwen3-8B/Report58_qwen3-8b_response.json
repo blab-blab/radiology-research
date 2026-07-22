@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (mild scoliosis and degenerative changes of the thoracic spine) that was explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Mild scoliosis and degenerative changes of the thoracic spine noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (mild scoliosis and degenerative changes) is not addressed with any recommendation or follow-up, which is inappropriate for a finding that may have clinical relevance.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

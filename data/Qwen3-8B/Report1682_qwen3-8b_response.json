@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for further imaging is overly specific and aggressive for a finding that is not clearly abnormal or uncertain. The report suggests 'chest CT' without specifying the need for contrast or follow-up timing, which may be more than what is clinically necessary for a non-specific finding.",
+      "evidence": "This may represent a vascular structure or enlarged lymph node and could be evaluated further with chest CT."
+    }
+  ]
+}

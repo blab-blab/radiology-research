@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the nodule as 'discrete' without specifying calcification, while the Impression explicitly labels it as part of 'calcified granulomas disease'. This creates a contradiction regarding the nature of the 1.4 cm nodule (indeterminate vs. benign/calcified). If it is truly calcified/benign, the recommendation for cross-sectional imaging to rule out malignancy is contradictory; if it is indeterminate, the Findings failed to describe its characteristics adequately.",
+      "evidence": "Findings: 'discrete 1.4 cm nodule...'; Impression: '1.4 cm right lower lobe nodule, calcified granulomas disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'calcified granulomas disease' in the Impression is grammatically awkward and non-standard radiological phrasing. It conflates a specific finding (the nodule) with a general background condition (granulomatous disease) in a confusing manner.",
+      "evidence": "'1.4 cm right lower lobe nodule, calcified granulomas disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to 'consider cross-sectional imaging' is conditional ('If patient high for pulmonary malignancy'). While not entirely wrong, it places the burden of risk stratification on the referring clinician rather than providing a standard guideline-based recommendation (e.g., Fleischner Society guidelines) for a 1.4 cm solid nodule, which typically warrants CT characterization regardless of immediate clinical suspicion to distinguish benign from malignant features.",
+      "evidence": "'If patient high for pulmonary malignancy, consider cross-sectional imaging to verify.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression asserts the nodule is 'calcified granulomas disease' (implying benignity) while simultaneously suggesting it might be malignant ('consider... to verify'). This mixed messaging creates uncertainty about whether the radiologist believes the finding is benign or indeterminate.",
+      "evidence": "'1.4 cm right lower lobe nodule, calcified granulomas disease. If patient high for pulmonary malignancy...'"
+    }
+  ]
+}

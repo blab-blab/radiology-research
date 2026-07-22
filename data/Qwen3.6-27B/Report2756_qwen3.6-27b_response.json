@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of the newly placed left chest tube and its tip location. While routine negatives (pneumothorax, effusion) can be condensed, device placement and positioning are actionable findings that should be reflected in the summary to confirm proper placement.",
+      "evidence": "Findings: 'There has been interval placement of a left chest, with its distal tip in the Left sided SVC' vs Impression: '1. Right lower lobe infiltrate...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'placement of a left chest' is grammatically incomplete and ambiguous; it likely refers to a 'chest tube' or 'central line', but the specific device type is missing, requiring inference.",
+      "evidence": "'interval placement of a left chest'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an infiltrate suggestive of pneumonia but provides no recommendation for clinical correlation or follow-up imaging to assess resolution. Additionally, the presence of a new line/tube with tip in the SVC warrants confirmation of position, which is not addressed.",
+      "evidence": "Impression: '1. Right lower lobe infiltrate, suggestive of pneumonia' (no next steps provided)"
+    }
+  ]
+}

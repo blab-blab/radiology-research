@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding regarding the catheter tip position in the SVC, which is a clinically relevant detail that should be acknowledged.",
+      "evidence": "Findings: \"Right -A- tip overlies the mid SVC.\" Impression: \"Similar exam with changes of cystic fibrosis. No focal abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No focal abnormality', which contradicts the Findings that describe diffuse patchy airspace opacities and bronchiectatic changes. While these may be chronic baseline findings for a cystic fibrosis patient, labeling the film as having 'no focal abnormality' is misleading and could be misread as a completely clear study.",
+      "evidence": "Findings: \"diffuse patchy airspace opacities\" Impression: \"No focal abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The notation \"Right -A-\" is non-standard and slightly ambiguous, likely referring to a right central venous catheter or PICC line tip, but the phrasing is unconventional.",
+      "evidence": "Findings: \"Right -A- tip overlies the mid SVC.\""
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The Findings section is blank, but the Impression includes 'No acute cardiopulmonary abnormality identified,' which implies a negative finding, but the absence of Findings makes it impossible to assess whether all clinically significant findings are included.",
+      "evidence": "Findings: nan; Impression: No comparison chest x-. Clear lungs. No effusions. Unremarkable mediastinal contour. No acute cardiopulmonary abnormality identified."
+    }
+  ]
+}

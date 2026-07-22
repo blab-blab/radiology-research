@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a potentially clinically relevant finding from the Findings section, which is the absence of any specific abnormality. While the report is brief and appropriate for a normal study, the lack of explicit mention of the absence of any abnormality may be considered slightly less precise than ideal.",
+      "evidence": "Findings: 'Heart size and pulmonary vascularity within normal limits. No focal infiltrate, pneumothorax or pleural effusion identified.' Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

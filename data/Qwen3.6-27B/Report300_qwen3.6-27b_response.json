@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific clinically relevant findings present in the Findings section. Specifically, 'mild hyperinflation' and 'stable left mid lung calcified granuloma' are not mentioned. While 'chronic lung disease' loosely covers hyperinflation, it fails to capture the stability of the known granuloma, which is a key piece of information for clinical tracking. The pectus excavatum is also omitted, though less critical.",
+      "evidence": "Findings: 'Mild hyperinflation... Stable left mid lung calcified granuloma.' Impression: 'Changes of chronic lung disease with no acute cardiopulmonary finding.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings describe 'mild hyperinflation' (a specific, mild structural change), while the Impression generalizes this to 'Changes of chronic lung disease'. While not a direct contradiction, 'chronic lung disease' implies a broader or more established pathology than 'mild hyperinflation' alone, creating a slight mismatch in severity/specificity between the two sections.",
+      "evidence": "Findings: 'Mild hyperinflation of the lungs.' Impression: 'Changes of chronic lung disease...'"
+    }
+  ]
+}

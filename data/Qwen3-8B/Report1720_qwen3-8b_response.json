@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings from the Findings section, including the elevated left hemidiaphragm, mildly dilated colon, incomplete imaging of the abdomen, and streaky opacities in the lung bases that may represent atelectasis.",
+      "evidence": "Findings: 'There is elevation of the left hemidiaphragm. There are -filled loops of mildly dilated colon in the left upper quadrant. The bowel pattern is not well evaluated secondary to incomplete imaging of the abdomen. There is no pneumothorax or definite pleural effusion. The streaky opacities in the lung bases may represent atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'There are -filled loops of mildly dilated colon' is unclear and potentially confusing, with the hyphen and missing word making the description ambiguous.",
+      "evidence": "Findings: 'There are -filled loops of mildly dilated colon in the left upper quadrant.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression does not provide any actionable next steps for findings such as the elevated hemidiaphragm, incomplete imaging, or possible atelectasis, which could have clinical implications.",
+      "evidence": "Impression: '1. Very low lung volumes without definite acute cardiopulmonary finding.'"
+    }
+  ]
+}

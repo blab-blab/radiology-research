@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute abnormality identified' but omits the specific finding of densely calcified mediastinal and right hilar lymph nodes. While these are likely chronic/benign (suggesting prior histoplasmosis), they are a distinct positive finding mentioned in the Findings that is not reflected in the summary, which implies a completely normal study rather than a study with incidental chronic changes.",
+      "evidence": "Findings: 'densely calcified mediastinal and right hilar lymph...'; Impression: 'No acute abnormality identified.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings, which identify specific chronic abnormalities (calcified nodes), and the Impression, which broadly states no abnormality was identified. While 'acute' qualifies the statement, standard practice usually acknowledges incidental findings in the impression to avoid confusion if the reader only scans the summary.",
+      "evidence": "Findings describe 'densely calcified... lymph'; Impression says 'No acute abnormality identified' without acknowledging the chronic finding."
+    }
+  ]
+}

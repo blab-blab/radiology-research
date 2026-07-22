@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely. The report lacks any Findings section, making it impossible to determine if any abnormalities were identified.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat vague and could be more precise. The phrase 'midlung and lower lobe edema' is not standard radiology phrasing and may be interpreted differently by different clinicians.",
+      "evidence": "Cardiomegaly with midlung and lower lobe edema. Shunt catheter overlies the right anterior chest."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or next step provided for the identified findings, which is inappropriate for a report containing potentially significant findings such as cardiomegaly and edema.",
+      "evidence": "Cardiomegaly with midlung and lower lobe edema. Shunt catheter overlies the right anterior chest."
+    }
+  ]
+}

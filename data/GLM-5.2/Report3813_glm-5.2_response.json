@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the important differential diagnosis provided in the Findings, failing to carry forward the clinical uncertainty regarding whether the opacity represents atelectasis or an early infiltrate.",
+      "evidence": "Findings: \"may represent atelectasis or early infiltrate\" vs Impression: \"opacity left lung base.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An equivocal finding with a differential diagnosis that includes early infection lacks any recommendation for clinical correlation or follow-up imaging to ensure resolution.",
+      "evidence": "Impression: \"opacity left lung base.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression strips away the diagnostic context from the Findings, reducing a nuanced, uncertain finding to a bare observation.",
+      "evidence": "Findings: \"opacity left lung base may represent atelectasis or early infiltrate\" vs Impression: \"opacity left lung base.\""
+    }
+  ]
+}

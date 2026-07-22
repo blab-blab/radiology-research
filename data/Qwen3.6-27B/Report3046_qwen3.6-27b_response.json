@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'if desired one may consider' is unnecessarily wordy and passive. Standard radiology reporting prefers direct recommendations (e.g., 'Consider CT...') rather than hedging the recommendation itself with conditional permission.",
+      "evidence": "if desired one may consider CT for further characterization"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to consider a dedicated rib series is slightly overreaching for a negative fracture study on a limited exam. While not unreasonable, standard practice for 'no evidence of displaced fracture' on a limited view usually stops at stating the limitation; suggesting further imaging only if clinical concern persists is appropriate, but the phrasing implies a higher yield than typically exists for non-displaced fractures missed on initial screening.",
+      "evidence": "If clinical concern persists, consider dedicated rib series."
+    }
+  ]
+}

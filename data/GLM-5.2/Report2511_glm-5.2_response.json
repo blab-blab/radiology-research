@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits relevant secondary findings mentioned in the Findings, specifically the history of sternotomy and the presence of calcified granulomas. While these are chronic/incidental, they are clinically relevant context that should be briefly acknowledged in the summary.",
+      "evidence": "Findings: \"Sternotomy noted... Calcified granulomas noted.\" Impression: \"No acute abnormality.\""
+    }
+  ]
+}

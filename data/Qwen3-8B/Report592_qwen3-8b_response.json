@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is the blunting of the posterior right sulcus possibly indicating a right pleural effusion.",
+      "evidence": "blunting of the posterior right sulcus may reflect a right pleural effusion"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A potentially significant finding (possible pleural effusion) lacks any recommendation for further imaging or clinical correlation.",
+      "evidence": "blunting of the posterior right sulcus may reflect a right pleural effusion"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'blunting of the posterior right sulcus may reflect a right pleural effusion' is somewhat wordy and could be more concise without losing clarity.",
+      "evidence": "blunting of the posterior right sulcus may reflect a right pleural effusion"
+    }
+  ]
+}

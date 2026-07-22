@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (scattered calcified granulomas) and fails to address the right humeral internal fixation, which may be relevant in the context of the patient's history or follow-up.",
+      "evidence": "Findings: There are scattered calcified granulomas. The lungs are otherwise clear. No focal airspace consolidation. No pleural effusion or pneumothorax. Normal heart size and mediastinal contour. Right humeral internal fixation is noted."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the calcified granulomas, which may be incidental or relevant depending on the clinical context (e.g., TB, sarcoidosis, or occupational exposure).",
+      "evidence": "Impression: No evidence of active disease."
+    }
+  ]
+}

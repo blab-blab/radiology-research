@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of stable post-surgical changes (sternotomy/valvuloplasty) and the unchanged ICD. While these are chronic/stable findings, their explicit exclusion from the summary means the Impression does not fully reflect all 'clinically significant' context provided in the Findings, although it correctly captures the acute/subacute issues (cardiomegaly, effusions). This is a minor omission of stable hardware/surgical history rather than a critical diagnostic miss.",
+      "evidence": "Findings: 'Changes of sternotomy and valvuloplasty are noted. Left subclavian ICD is unchanged in position.' Impression: Does not mention these."
+    }
+  ]
+}

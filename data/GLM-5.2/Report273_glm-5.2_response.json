@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of mild right hemidiaphragm elevation, which was specifically noted in the Findings.",
+      "evidence": "Mild right hemidiaphragm elevation with mild bronchovascular crowding..."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the second impression point is wordy and lacks standard punctuation, making it slightly less concise than ideal.",
+      "evidence": "Indistinct vascular margination which may be secondary to bronchovascular crowding however differential diagnosis includes mild pulmonary edema, atypical infection, inflammation"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Given the broad differential diagnosis provided for an uncertain finding (including pulmonary edema and infection), there is no recommendation for clinical correlation or follow-up imaging to resolve the ambiguity.",
+      "evidence": "differential diagnosis includes mild pulmonary edema, atypical infection, inflammation"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'may be' is slightly less calibrated than ideal; 'likely' would better reflect the radiologist's primary suspicion before listing alternative differentials.",
+      "evidence": "which may be secondary to bronchovascular crowding"
+    }
+  ]
+}

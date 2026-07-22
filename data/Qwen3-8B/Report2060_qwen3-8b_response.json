@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the routine negative findings (cardiac silhouette within normal limits, no pneumothorax or large pleural effusion, no acute bone abnormality) that are explicitly stated in the Findings, which could be important for clinical context.",
+      "evidence": "Findings: 'Cardiac silhouette is within normal limits of size and contour. No pneumothorax or large pleural effusion. No acute bone abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'Chest CT with contrast' is overly specific and may not be necessary for a non-urgent, non-specific finding. The report lacks a more general follow-up recommendation that is appropriate for an indeterminate hilum prominence.",
+      "evidence": "Impression: 'Chest CT with contrast may be helpful for further clarification.'"
+    }
+  ]
+}

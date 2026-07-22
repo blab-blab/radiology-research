@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of mild degenerative change of the thoracic spine. While minor, it is a positive finding that should be briefly acknowledged in the summary.",
+      "evidence": "Findings: \"Mild degenerative change of the thoracic spine.\" Impression: \"Persistent stable right basilar atelectasis.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states the right basilar atelectasis is 'stable', but the Findings section does not mention a prior comparison or use the word 'stable'.",
+      "evidence": "Findings: \"Persistent right basilar opacity, atelectasis.\" Impression: \"Persistent stable right basilar atelectasis.\""
+    }
+  ]
+}

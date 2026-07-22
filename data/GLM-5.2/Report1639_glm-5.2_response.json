@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant detail mentioned in the Findings. The unfolding of the aorta is a positive finding that should be reflected in the summary, even if routine negatives are condensed.",
+      "evidence": "Findings: \"Slightly unfolded ascending and descending aorta.\" Impression: \"No significant finding.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'with sulci' is non-standard and awkward, making the description of the lung bases slightly ambiguous.",
+      "evidence": "The lungs are relatively clear with sulci."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. While 'no significant finding' may be intended to convey that there is no acute disease, it technically contradicts the presence of the unfolded aorta mentioned in the Findings.",
+      "evidence": "Findings mention \"unfolded... aorta\" but Impression states \"No significant finding.\""
+    }
+  ]
+}

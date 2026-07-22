@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'minimal degenerative changes of the thoracic spine' and the negative findings for pneumoperitoneum/effusion/pneumothorax. While routine negatives can be condensed, the omission of the spinal finding (which is explicitly stated in Findings) without a general statement like 'no acute cardiopulmonary process' makes the summary slightly incomplete regarding the full scope of the exam.",
+      "evidence": "Findings: 'Minimal degenerative changes of the thoracic spine.' Impression: Does not mention spine or general negative pulmonary findings."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains significant administrative boilerplate and placeholders that reduce concision and professionalism. Specifically, 'Dr. was notified... at hours on' is incomplete text (missing doctor name, time, date) which adds noise without clinical value.",
+      "evidence": "Dr. was notified of the indeterminate rounded opacity at hours on and acknowledged receipt of the study finding."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'may be located in or on the patient' is vague and non-standard radiological language for describing an artifact vs. pathology. It is wordy and imprecise.",
+      "evidence": "Indeterminate 1.4 cm opacity seen only on lateral view is of unknown clinical significance, and may be located in or on the patient."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'possible followup chest x- recommended if clinically appropriate' is vague and non-specific. For an indeterminate opacity that might be an artifact (seen only on lateral view), a more concrete suggestion such as 'repeat PA/lateral views to exclude artifact' or 'clinical correlation' would be more actionable than the generic 'if clinically appropriate'.",
+      "evidence": "Clinical correlation, with possible followup chest x- recommended if clinically appropriate."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language is appropriately hedged ('indeterminate', 'unknown clinical significance'), but the phrasing 'may be located in or on the patient' introduces ambiguity about whether this is a true finding or an artifact, which could confuse the clinician regarding the level of concern required.",
+      "evidence": "Indeterminate 1.4 cm opacity... may be located in or on the patient."
+    }
+  ]
+}

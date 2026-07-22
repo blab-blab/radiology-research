@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of the interval placement of a chest tube (or similar device), which is an actionable procedural finding distinct from chronic disease. While 'no acute cardiopulmonary disease' covers the lack of pneumonia/effusion, it fails to acknowledge the presence of the foreign body/device noted in the findings.",
+      "evidence": "Findings: 'Interval placement of the chest with the tip in the superior.' Impression: 'Chronic changes with no acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Interval placement of the chest' is grammatically incorrect and clinically ambiguous. It likely means 'chest tube' or 'central line', but as written, it suggests the entire chest was placed, which is nonsensical. This creates significant confusion regarding what device is present.",
+      "evidence": "Findings: 'Interval placement of the chest with the tip in the superior.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency where the Findings explicitly note a device ('placement... with the tip'), but the Impression describes only 'Chronic changes' and 'no acute disease', effectively ignoring the presence of the device mentioned in the findings. While not a direct contradiction of pathology, it fails to align the summary with all stated observations.",
+      "evidence": "Findings: 'Interval placement of the chest...' vs Impression: 'Chronic changes...'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'minimal right base subsegmental atelectasis', which is not explicitly mentioned in the Impression.",
+      "evidence": "Findings: 'Minimal right base subsegmental atelectasis. No lobar consolidation. No pneumothorax.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the minimal right base subsegmental atelectasis, which could be a clinically relevant finding requiring follow-up.",
+      "evidence": "Impression: 'The heart size and cardiomediastinal silhouette are within normal limits. Pulmonary vasculature appears normal. Minimal blunting of the lateral sulci bilaterally reflects pleural thickening or scarring, no dependent pleural fluid posteriorly. Minimal right base subsegmental atelectasis. No lobar consolidation. No pneumothorax.'"
+    }
+  ]
+}

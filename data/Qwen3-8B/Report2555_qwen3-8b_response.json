@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mild lung hyperexpansion, which is mentioned in the Findings section.",
+      "evidence": "Findings: 'Mild lung hyperexpansion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation for the mild lung hyperexpansion, which may require further evaluation or follow-up.",
+      "evidence": "Impression: 'No acute abnormality.'"
+    }
+  ]
+}

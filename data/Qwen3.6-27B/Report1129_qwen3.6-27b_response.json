@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'mild opacities bilaterally' described in the Findings. While the radiologist favors scar/atelectasis, this is a positive finding that should be acknowledged or explicitly ruled out as acute in the summary to ensure completeness.",
+      "evidence": "Findings: 'There are mild opacities bilaterally, favoring scar or atelectasis.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiopulmonary findings,' which directly contradicts the Findings section that identifies 'mild opacities bilaterally.' Even if favored as chronic (scar/atelectasis), their presence means there are pulmonary findings. Furthermore, stating 'no acute... findings' while listing 'Mild cardiomegaly' (a chronic finding) is technically accurate regarding acuity, but the blanket statement ignores the parenchymal opacities mentioned in the text.",
+      "evidence": "Findings: 'There are mild opacities bilaterally...' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('favoring scar or atelectasis') for the opacities. However, the Impression's declaration of 'No acute cardiopulmonary findings' creates a false sense of certainty by ignoring the existence of the opacities entirely rather than characterizing them as likely chronic/non-acute.",
+      "evidence": "Findings: 'favoring scar or atelectasis' vs Impression: 'No acute cardiopulmonary findings'"
+    }
+  ]
+}

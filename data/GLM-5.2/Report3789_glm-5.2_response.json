@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two clinically significant findings mentioned in the Findings: mild cardiomegaly and right upper quadrant surgical clips.",
+      "evidence": "Findings: \"Mild cardiomegaly is unchanged... Right upper quadrant surgical clips.\" vs Impression: \"Stable appearance of the chest. No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence structure in the Findings is disjointed and lacks proper grammar, making it slightly awkward to read.",
+      "evidence": "Stable superior mediastinal contour appear normal pulmonary vascularity."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the clinically significant findings of a healing rib fracture and vertebral body deformity. These are not routine negatives; they are positive, actionable findings that must be summarized in the impression.",
+      "evidence": "Findings: 'There is a healing fracture involving the left posterolateral 7th rib. There is deformity of the 8th vertebral body.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiopulmonary disease' which contradicts the Findings that explicitly identify a healing fracture and vertebral deformity. While these may not be 'cardiopulmonary' in the strict sense of lung/heart parenchyma, omitting them creates a report where the summary implies normalcy while the body describes significant pathology.",
+      "evidence": "Findings describe bony lesions; Impression claims no acute disease without acknowledging the bony abnormalities."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies findings potentially secondary to multiple myeloma (fracture, deformity) but provides no recommendation for clinical correlation, comparison with prior imaging, or further evaluation of the skeletal involvement. This is a significant omission for a patient with known malignancy.",
+      "evidence": "Findings: 'These bony lesions may be secondary to the patient's known multiple myeloma.' Impression: [No mention of these findings or next steps]."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('may be secondary') for the etiology of the bony lesions. However, by omitting these findings from the Impression entirely, the report fails to convey this uncertainty or clinical context to the reader, effectively presenting a false certainty of normalcy.",
+      "evidence": "Findings: 'These bony lesions may be secondary...' vs Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

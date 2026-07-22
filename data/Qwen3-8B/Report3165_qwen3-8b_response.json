@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of right-sided rib fractures, which is clinically significant and should be addressed.",
+      "evidence": "Right-sided rib fractures again noted."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a potentially significant finding (right-sided rib fractures), which may require imaging or clinical correlation.",
+      "evidence": "Right-sided rib fractures again noted."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'may represent atelectasis, infiltrate and/or pleural effusions' is vague and lacks specificity, which could delay clinical decision-making.",
+      "evidence": "Mildly improved opacities, which may represent atelectasis, infiltrate and/or pleural effusions."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' is appropriately hedged for uncertain findings, but the lack of specificity could lead to misinterpretation.",
+      "evidence": "Mildly improved opacities, which may represent atelectasis, infiltrate and/or pleural effusions."
+    }
+  ]
+}

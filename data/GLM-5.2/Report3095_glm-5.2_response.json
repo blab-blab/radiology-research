@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild cardiomegaly, which is clinically relevant especially in the context of suspected interstitial edema (cardiogenic).",
+      "evidence": "Findings: \"Heart size is mildly enlarged.\" | Impression: \"Findings concerning for interstitial edema or infection.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a finding concerning for infection or edema, there is no recommendation for clinical correlation or follow-up imaging to resolve the etiology.",
+      "evidence": "Impression: \"Findings concerning for interstitial edema or infection.\""
+    }
+  ]
+}

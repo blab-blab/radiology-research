@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the study as having 'No acute cardiopulmonary abnormalities' but omits mention of the stable calcified granuloma. While this finding is benign and likely does not require immediate action, it is a specific positive finding identified in the Findings section. A score of 4 requires every clinically significant finding to be reflected; omitting a known chronic finding entirely from the summary reduces completeness slightly, though it is acceptable given the 'no acute' conclusion.",
+      "evidence": "Findings: 'Stable calcified granuloma left upper lobe.' Impression: '1. No acute cardiopulmonary abnormalities'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad Impression. The Findings explicitly identify a specific abnormality (calcified granuloma), whereas the Impression states there are 'No acute cardiopulmonary abnormalities'. While technically true that a stable granuloma is not an *acute* abnormality, the phrasing creates a slight disconnect where the Impression implies a completely normal study rather than a study with known chronic changes. This is a minor wording inconsistency that doesn't change clinical meaning but lacks precision.",
+      "evidence": "Findings: 'Stable calcified granuloma left upper lobe.' Impression: 'No acute cardiopulmonary abnormalities'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mild opacification over both lungs, which is secondary to soft tissue attenuation. This finding is not reflected in the Impression, despite being a significant abnormality that may suggest an underlying pathology.",
+      "evidence": "Findings: 'There is mild opacification over both, secondary to soft tissue attenuation.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the mild opacification, which may represent an abnormal finding requiring further investigation or clinical correlation.",
+      "evidence": "Impression: 'No acute pulmonary disease.'"
+    }
+  ]
+}

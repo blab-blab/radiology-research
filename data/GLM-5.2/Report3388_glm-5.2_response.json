@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of the stable left upper lobe granuloma, instead replacing it with a new, unmentioned negative finding regarding metastatic disease.",
+      "evidence": "Findings: \"Stable calcification in the left upper lobe, representing a granuloma.\" vs Impression: \"No radiographic evidence of metastatic disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces the absence of metastatic disease, which was not evaluated or mentioned in the Findings.",
+      "evidence": "Impression: \"No radiographic evidence of metastatic disease.\""
+    }
+  ]
+}

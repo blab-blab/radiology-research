@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The word 'Normal' at the end of the Findings is redundant and slightly confusing given the presence of abnormal findings (perihilar opacities, peribronchial cuffing).",
+      "evidence": "Peribronchial cuffing also noted. No focal consolidation, pneumothorax or large pleural effusion. Normal."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The impression suggests an infectious or reactive process but lacks any recommendation for clinical correlation or follow-up imaging, which would be appropriate for suspected infectious/reactive small airways disease.",
+      "evidence": "Findings most suggestive of infectious or reactive small airways disease. No focal pneumonia."
+    }
+  ]
+}

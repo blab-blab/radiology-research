@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of degenerative changes in the spine, which may have implications for the patient's overall condition or follow-up.",
+      "evidence": "Findings: 'Degenerative changes are seen in the spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the degenerative changes in the spine, which may require further evaluation or management.",
+      "evidence": "Impression: 'No acute cardiopulmonary process.'"
+    }
+  ]
+}

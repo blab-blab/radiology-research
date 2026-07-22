@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'diffuse bilateral coarse interstitial markings' which is a clinically significant finding that should be reflected in the summary.",
+      "evidence": "Findings: 'Diffuse bilateral coarse interstitial markings are unchanged.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the 'diffuse bilateral coarse interstitial markings', which may represent a chronic or stable condition, but could also be a sign of an underlying process requiring further evaluation.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of stable mild cardiomegaly and postoperative changes. While these are chronic/stable, 'cardiomegaly' is a key component of the clinical picture for CHF and its absence in the summary makes the impression slightly less complete than ideal, though the main acute findings (congestion/effusions) are captured.",
+      "evidence": "Findings: 'Cardiac size remains mildly enlarged... stable postoperative changes'. Impression: 'Mild pulmonary vascular congestion, with bilateral effusions.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a significant grammatical error and sentence fragment ('which are.'), which disrupts readability and professionalism. Additionally, the Impression contains a grammatical error ('Constellation findings is').",
+      "evidence": "Findings: 'Small bilateral pleural effusions are present, which are.' Impression: 'Constellation findings is most compatible...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies signs of congestive heart failure (vascular congestion, effusions) but provides no recommendation for clinical correlation or comparison with prior studies to assess acuity/change. While the diagnosis is stated, a brief note such as 'Clinical correlation recommended' or 'Compare with prior exams' would be standard best practice for actionable findings.",
+      "evidence": "Impression: 'Constellation findings is most compatible with congestive heart failure.' (No follow-up instruction provided)"
+    }
+  ]
+}

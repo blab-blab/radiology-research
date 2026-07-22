@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is merely a verbatim copy of the Findings. There is no summary or synthesis, meaning the Findings and Impression cannot be meaningfully separated.",
+      "evidence": "Impression: Stable, nonenlarged cardiomediastinal silhouette. Left upper lobe calcified granuloma noted. Epigastric and right upper quadrant postsurgical changes. Interval increased bilateral interstitial opacities, with probable left lower lobe infiltrate."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report notes interval worsening of bilateral interstitial opacities and a probable new infiltrate, which are clinically significant findings that warrant some form of follow-up or clinical correlation, yet none is provided.",
+      "evidence": "Interval increased bilateral interstitial opacities, with probable left lower lobe infiltrate."
+    }
+  ]
+}

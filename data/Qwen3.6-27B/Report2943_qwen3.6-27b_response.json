@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary structural component of detailed observations.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is grammatically incoherent and ambiguous. Phrases like 'Mild left costophrenic blunting basilar pleural effusion' are run-on and lack proper punctuation or syntactic structure, making the clinical meaning difficult to parse.",
+      "evidence": "Mild left costophrenic blunting basilar pleural effusion, increased left suprahilar opacity..."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is no Findings section to compare against the Impression, creating a fundamental structural inconsistency. Additionally, the Impression itself contains contradictory or confusing phrasing regarding the right side ('right costophrenic, right lung free of focal consolidation' lacks a verb or clear descriptor for the costophrenic angle).",
+      "evidence": "Findings: nan ... right costophrenic, right lung free of focal consolidation."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lists serious differential diagnoses (tumor progression) but provides no recommendation for next steps (e.g., comparison with prior studies, CT chest, biopsy). Given the potential severity, the absence of actionable guidance is a critical failure.",
+      "evidence": "differential diagnosis includes increased volume loss, apical pleural fluid, tumor progression."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents 'tumor progression' as part of a differential without clarifying the level of suspicion or recommending specific imaging to resolve this uncertainty. The lack of context (due to missing findings) makes it impossible to calibrate the certainty, but the presentation is abrupt and unhelpful.",
+      "evidence": "differential diagnosis includes ... tumor progression."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings mentioned in the Findings, including the posterior right 3rd rib fracture, the widened coracoclavicular joint, and the presence of cutaneous air (surgical emphysema).",
+      "evidence": "Fracture is present in the posterior portion of the right 3rd rib. The acromioclavicular joint and coracoclavicular joints are widened. Cutaneous air is present."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The description of the scapular fracture is grammatically awkward and anatomically confusing, making it difficult to understand the exact fracture pattern.",
+      "evidence": "Fractures present in the right scapula the base of the glenoid process. It is attached to the coracoid process and a portion of the spine."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Despite a complex shoulder girdle injury with fractures and joint separations, there is no recommendation for dedicated orthopedic imaging (e.g., CT of the shoulder) or orthopedic consultation to further characterize the injuries.",
+      "evidence": "Scapular fracture. 3. Clavicle. Acromioclavicular separation."
+    }
+  ]
+}

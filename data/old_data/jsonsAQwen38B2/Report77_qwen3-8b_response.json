@@ -1,0 +1,21 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, specifically the 'unchanged pleural thickening at the visualized lung apices'.",
+      "evidence": "Findings: ... Unchanged pleural thickening at the visualized lung apices. ... Impression: ... No focal consolidation. No large pleural effusion."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the 'unchanged pleural thickening' or 'mild osteopenia', which may require clinical correlation or follow-up.",
+      "evidence": "Impression: ... Mild osteopenia, degenerative changes. No fractures."
+    }
+  ]
+}

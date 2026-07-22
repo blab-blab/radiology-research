@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a persistent left lower lobe calcified nodule (granuloma). While this is likely benign, it is a distinct anatomical finding mentioned in the Findings that is not captured in the summary. Additionally, the routine negatives (normal heart size, clear lungs otherwise) are condensed, which is acceptable, but omitting a specific positive finding like the granuloma reduces completeness.",
+      "evidence": "Findings: 'persistence of a left lower lobe calcified nodule representing a granuloma.' Impression: Does not mention the nodule."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in severity descriptors. The Findings describe the lungs as 'hyperinflated' (a general descriptor), whereas the Impression characterizes this as 'Severe hyperinflation.' While not a direct contradiction, the escalation to 'severe' without specific metrics or comparative language in the findings section represents a minor inconsistency in precision.",
+      "evidence": "Findings: 'The lungs are hyperinflated...' vs Impression: '1. Severe hyperinflation.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of the word 'Severe' in the impression is slightly over-calibrated compared to the neutral 'hyperinflated' in the findings. Without explicit evidence of severity (e.g., flattened diaphragms, increased AP diameter measurements) in the text, labeling it 'severe' introduces a level of certainty/severity not explicitly supported by the provided finding text.",
+      "evidence": "Findings: 'hyperinflated' vs Impression: 'Severe hyperinflation'"
+    }
+  ]
+}

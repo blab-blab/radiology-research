@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing due to 'nan' (not a number). The catheter tip position and orientation are important for clinical management but are not reflected in the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, particularly with the phrase 'The appears to be a normal orientation on the lateral film' which is grammatically incorrect and unclear.",
+      "evidence": "'The appears to be a normal orientation on the lateral film'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions the catheter tip position and orientation, but these details are not clearly supported by the Findings section, which is missing or incomplete.",
+      "evidence": "Impression: 'Right catheter tip upper SVC. The appears to be a normal orientation on the lateral film.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the catheter tip position or the presence of cardiomegaly, which could have clinical implications.",
+      "evidence": "Impression: 'Cardiomegaly. No infiltrates or effusions. Right catheter tip upper SVC. The appears to be a normal orientation on the lateral film. There's been no change in position of the catheter since the prior exam.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'appears to be' which introduces unnecessary hedging for a finding that may be definitive based on imaging, potentially misleading the reader.",
+      "evidence": "'The appears to be a normal orientation on the lateral film'"
+    }
+  ]
+}

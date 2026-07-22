@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'change COPD' is non-standard and slightly ambiguous. It likely intends to convey 'findings consistent with COPD' or 'chronic changes of COPD', but the word 'change' as a noun modifier for the disease entity is awkward and could be misread as an acute change in status rather than a chronic structural finding.",
+      "evidence": "Impression: change COPD with no acute findings."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding entirely, and the Findings section is missing entirely, making it impossible to distinguish between findings and impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks standard radiology phrasing, making it less concise and clear.",
+      "evidence": "Impression: Chest. Heart size normal lungs are clear. Right knee. Severe osteoarthritis all 3 compartments"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings, which are missing entirely, and the report lacks coherence between findings and impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or follow-up language for a significant finding (severe osteoarthritis), which is clinically actionable.",
+      "evidence": "Impression: Chest. Heart size normal lungs are clear. Right knee. Severe osteoarthritis all 3 compartments"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "There is no indication of uncertainty in the report, and all findings are stated with certainty, which is appropriate given the clear nature of the findings.",
+      "evidence": "Impression: Chest. Heart size normal lungs are clear. Right knee. Severe osteoarthritis all 3 compartments"
+    }
+  ]
+}

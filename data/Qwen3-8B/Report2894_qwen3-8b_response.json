@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, such as the placement of the tracheostomy tube, subclavian catheter, and PICC line, which are important for patient management and follow-up.",
+      "evidence": "Findings: 'The tracheostomy tube is in stable position. Right subclavian catheter tip is in the lower SVC. The left upper extremity PICC tip is in the mid SVC.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend any follow-up or clinical correlation for the catheter placements, which are important for monitoring and potential complications.",
+      "evidence": "Impression: '1. No acute cardiopulmonary findings.'"
+    }
+  ]
+}

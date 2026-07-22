@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Heart size upper limits of normal'. While not an acute emergency, it is a distinct positive finding in the Findings section that is not captured in the summary. The Impression focuses solely on the lung pathology and the negative TB workup.",
+      "evidence": "Findings: 'Heart size upper limits of normal.' Impression: 'Left basilar atelectasis and/or infiltrate, with no radiographic evidence of tuberculosis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('atelectasis and/or infiltrate') which typically warrants clinical correlation or follow-up imaging to distinguish between collapse and pneumonia. The Impression provides no recommendation for next steps (e.g., 'clinical correlation recommended' or 'follow-up radiograph suggested'), leaving the clinician without guidance on how to manage this uncertainty.",
+      "evidence": "Impression: 'Left basilar atelectasis and/or infiltrate...'"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to summarize the specific clinically significant findings identified in the Findings section. It vaguely refers to an 'abnormal appearance of the mediastinum' without specifying that this corresponds to lymphadenopathy and pulmonary arterial enlargement, which are critical details for clinical management.",
+      "evidence": "Findings: 'right paratracheal thickening and bilateral hilar enlargement corresponding to lymphadenopathy and pulmonary arterial enlargement'; Impression: 'Abnormal appearance of the mediastinum as discussed below.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a sentence fragment that renders the text incoherent and difficult to interpret.",
+      "evidence": "'...visualized on chest in. Radiographically, the findings are grossly stable.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'as discussed below,' but there is no text following the Impression section. This creates a structural contradiction where the report promises information that does not exist.",
+      "evidence": "Impression: '2. Abnormal appearance of the mediastinum as discussed below.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant findings (lymphadenopathy, pulmonary arterial enlargement) but provides no recommendation for follow-up, comparison with prior studies (beyond a vague 'stable' comment in the body), or clinical correlation. Given the potential seriousness of these findings, a lack of guidance is a critical omission.",
+      "evidence": "Impression: '1. No acute pulmonary abnormality. 2. Abnormal appearance of the mediastinum as discussed below.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings state the findings are 'grossly stable,' implying a comparison was made, but the Impression offers no context on stability or change, leaving the clinical significance of the 'abnormal appearance' ambiguous. The hedge 'grossly stable' in the body is not carried forward to clarify the current status in the summary.",
+      "evidence": "Findings: 'Radiographically, the findings are grossly stable.'; Impression: 'Abnormal appearance of the mediastinum...'"
+    }
+  ]
+}

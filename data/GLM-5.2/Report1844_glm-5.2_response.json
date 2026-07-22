@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant abnormal finding (hyperexpansion with diaphragmatic flattening) that was explicitly documented in the Findings.",
+      "evidence": "Findings: \"Hyperexpansion of the lungs with flattening of the diaphragm.\" vs Impression: \"No cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression directly contradicts the Findings by stating there is no cardiopulmonary abnormality, despite the Findings describing hyperexpansion and diaphragmatic flattening (consistent with COPD/asthma).",
+      "evidence": "Findings: \"Hyperexpansion of the lungs with flattening of the diaphragm.\" vs Impression: \"No cardiopulmonary abnormality.\""
+    }
+  ]
+}

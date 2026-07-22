@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of probable DISH of the thoracic spine mentioned in the Findings. While routine negatives are correctly summarized, clinically significant positive findings should still be reflected in the Impression.",
+      "evidence": "Findings: \"Probable DISH of the thoracic spine.\" Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary disease, which is supported by the Findings, but it ignores the positive skeletal finding, making the overall summary slightly incomplete relative to the Findings text.",
+      "evidence": "Findings mention \"Probable DISH\" but Impression only states \"No acute cardiopulmonary disease.\""
+    }
+  ]
+}

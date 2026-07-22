@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects all documented observations or to distinguish between the two sections.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Dilated tortuous calcified aortic' is missing a noun (e.g., 'aorta' or 'knuckle'), resulting in a grammatically incomplete and slightly ambiguous sentence.",
+      "evidence": "Dilated tortuous calcified aortic."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'most represents' is non-standard and awkward; 'most likely represent' would be the standard phrasing.",
+      "evidence": "most represents calcified granulomas"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The report states there are 'Multiple scattered small nodules' but then immediately follows with 'No nodules or masses', which is a direct contradiction. The context implies the nodules are benign, but the absolute statement 'No nodules' is confusing.",
+      "evidence": "Multiple scattered small nodules throughout the lungs... No nodules or masses."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'most represents' is slightly miscalibrated in tense/form compared to standard radiology phrasing, though it correctly conveys uncertainty regarding the etiology of the nodules.",
+      "evidence": "most represents calcified granulomas"
+    }
+  ]
+}

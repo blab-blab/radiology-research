@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant secondary findings mentioned in the Findings, specifically the calcified granulomas/hilar calcifications, questionable large pulmonary arteries, aortic calcifications, and degenerative changes.",
+      "evidence": "Findings: 'Calcified granulomas. Calcified hilar... Question large pulmonary arteries... Aortic calcifications. Degenerative changes thoracic spine.' vs Impression: 'Hyperexpanded lung compatible with COPD. No evidence of acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatically incomplete and non-standard phrases that slightly reduce clarity.",
+      "evidence": "'Calcified hilar.' and 'Lung are hyperexpanded.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression drops the hedge used in the Findings regarding the pulmonary arteries, leaving the finding's uncertainty unresolved and unaddressed in the summary.",
+      "evidence": "Findings: 'Question large pulmonary arteries.' vs Impression: omits this finding entirely."
+    }
+  ]
+}

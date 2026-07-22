@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'the extreme posterior right sulcus is excluded on the lateral image' is unnecessarily wordy and could be more concise.",
+      "evidence": "'the extreme posterior right sulcus is excluded on the lateral image'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (the excluded sulcus) lacks any recommendation or clinical correlation, which is inappropriate for a potentially clinically relevant observation.",
+      "evidence": "'No significant pleural effusion, though the extreme posterior right sulcus is excluded on the lateral image.'"
+    }
+  ]
+}

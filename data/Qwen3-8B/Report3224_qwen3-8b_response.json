@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'negative for acute bone abnormality' which is not reflected in the Impression.",
+      "evidence": "Findings: 'Negative for acute bone abnormality.' Impression: 'Negative for acute abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a finding that is explicitly mentioned in the Findings (acute bone abnormality), which is a significant omission.",
+      "evidence": "Findings: 'Negative for acute bone abnormality.' Impression: 'Negative for acute abnormality.'"
+    }
+  ]
+}

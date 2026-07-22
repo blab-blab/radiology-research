@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (right diaphragm elevation) and fails to clearly distinguish between findings and impression, making it difficult to assess the full clinical context.",
+      "evidence": "The right diaphragm is elevated, there are small right and left pleural effusions."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and imprecise, particularly in the description of the pulmonary arteries and the concern for pulmonary artery hypertension.",
+      "evidence": "Prominence of the pulmonary outflow and most indicates enlarged pulmonary arteries and raise concern for pulmonary artery hypertension."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'most indicates enlarged pulmonary arteries' is grammatically incorrect and introduces ambiguity, which undermines the consistency between findings and impression.",
+      "evidence": "Prominence of the pulmonary outflow and most indicates enlarged pulmonary arteries and raise concern for pulmonary artery hypertension."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the findings, including the pleural effusions, cardiomegaly, and possible pulmonary hypertension, which are clinically significant.",
+      "evidence": "There is no overt edema. The right diaphragm is elevated, there are small right and left pleural effusions. No pneumothorax."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'raise concern for pulmonary artery hypertension' is overly definitive without sufficient evidence or hedging, which could lead to misinterpretation.",
+      "evidence": "Prominence of the pulmonary outflow and most indicates enlarged pulmonary arteries and raise concern for pulmonary artery hypertension."
+    }
+  ]
+}

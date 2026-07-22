@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (nodular densities consistent with chronic granulomatous disease).",
+      "evidence": "Findings: 'Nodular densities consistent with chronic granulomatous disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for a potentially significant finding (chronic granulomatous disease), which may require clinical correlation or further investigation.",
+      "evidence": "Findings: 'Nodular densities consistent with chronic granulomatous disease.' Impression: 'Negative for acute cardiopulmonary disease. No pulmonary nodules identified.'"
+    }
+  ]
+}

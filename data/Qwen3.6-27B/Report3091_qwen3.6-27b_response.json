@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary disease' but omits the explicitly stated finding of mild cardiomegaly ('heart size is mildly enlarged'). While not an emergency, cardiomegaly is a clinically significant positive finding that should be reflected in the summary to distinguish it from a completely normal heart size.",
+      "evidence": "Findings: 'The heart size is mildly enlarged.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy between the Findings and the Impression regarding the cardiac silhouette. The Findings identify mild enlargement, while the Impression implies normalcy by stating no acute disease without acknowledging the chronic/structural abnormality present.",
+      "evidence": "Findings: 'The heart size is mildly enlarged.' vs Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical errors and non-standard phrasing reduce clarity. 'Sternotomy are intact' should be 'sternotomy wires are intact' or 'sternal wires'. 'There mild degenerative changes' is missing a verb ('are').",
+      "evidence": "'The sternotomy are intact.' ... 'There mild degenerative changes of the spine.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'no acute cardiopulmonary abnormality' but omits the finding of 'mild congestion'. While mild congestion may not always require urgent intervention, it is a positive finding distinct from 'clear lungs' and 'stable silhouette'. Omitting it entirely in favor of a blanket negative statement understates the clinical picture.",
+      "evidence": "Findings: 'Mild congestion without edema.' Impression: 'Stable chest with no acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings explicitly note 'mild congestion', which is an abnormality, whereas the Impression claims 'no acute cardiopulmonary abnormality'. While one could argue mild congestion is not 'acute' in the sense of pulmonary edema or pneumonia, labeling it as 'no abnormality' contradicts the presence of a noted positive finding.",
+      "evidence": "Findings: 'Mild congestion without edema.' Impression: '...no acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'mild congestion', which is a clinically significant finding often related to heart failure or fluid overload. The Impression provides no guidance on clinical correlation (e.g., correlating with symptoms of heart failure) or follow-up, despite this being an actionable/uncertain finding that warrants attention. A score of 1 is assigned because a significant finding has no recommendation at all.",
+      "evidence": "Findings: 'Mild congestion without edema.' Impression: 'Stable chest with no acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

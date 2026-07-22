@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two clinically significant findings mentioned in the Findings: the removal of the right-sided tunneled dialysis catheter and the stable 1.0 cm nodular opacity in the left midlung.",
+      "evidence": "removal of right-sided tunneled dialysis catheter... 1.0 cm nodular opacity in the left midlung is stable"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor punctuation and capitalization error in the Impression, with a period incorrectly placed before 'bilateral'.",
+      "evidence": "without edema, consolidation. bilateral pleural effusions."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'without... consolidation', which is phrased as a negative finding, whereas the Findings explicitly list 'No... focal consolidation'. While clinically equivalent, the phrasing is slightly imprecise.",
+      "evidence": "Findings: No nodules, focal consolidation... Impression: without edema, consolidation."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report notes a stable 1.0 cm nodular opacity but provides no recommendation for continued routine surveillance or follow-up imaging, which is typically warranted for pulmonary nodules.",
+      "evidence": "1.0 cm nodular opacity in the left midlung is stable compared to prior examination from."
+    }
+  ]
+}

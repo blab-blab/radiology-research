@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple documented findings. While 'No acute findings' implies the absence of acute disease, it fails to reflect the secondary findings of prior granulomatous disease, thoracic spondylosis, and bilateral breast prostheses with calcification, which should be carried forward in the summary.",
+      "evidence": "Findings: \"Prior granulomatous disease. The lungs are otherwise clear. Thoracic spondylosis. Bilateral breast prostheses with calcification.\" Impression: \"No acute findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression does not explicitly acknowledge the positive (though non-acute) findings detailed in the Findings section, making the alignment between the two sections imperfect.",
+      "evidence": "Findings mention \"Prior granulomatous disease\" and \"Thoracic spondylosis\", but Impression only states \"No acute findings.\""
+    }
+  ]
+}

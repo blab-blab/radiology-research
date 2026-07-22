@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific resolution of a previously noted abnormality. While 'No acute cardiopulmonary disease' covers the current negative findings, it fails to explicitly confirm that the 'soft tissue previously noted along the right lateral chest wall has resolved,' which is a clinically significant change from prior imaging that warrants explicit mention in the summary.",
+      "evidence": "Findings: 'Soft tissue previously noted along the right lateral chest wall has resolved.' Impression: 'No acute cardiopulmonary disease'"
+    }
+  ]
+}

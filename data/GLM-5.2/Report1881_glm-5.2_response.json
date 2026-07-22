@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of aortic atherosclerosis mentioned in the Findings.",
+      "evidence": "Findings: \"Aortic atherosclerosis.\" Impression: \"Negative.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'Negative', which directly contradicts the positive finding of aortic atherosclerosis in the Findings.",
+      "evidence": "Findings: \"Aortic atherosclerosis.\" Impression: \"Negative.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains an incomplete sentence, cutting off abruptly.",
+      "evidence": "Impression: \"No significant change from.\""
+    }
+  ]
+}

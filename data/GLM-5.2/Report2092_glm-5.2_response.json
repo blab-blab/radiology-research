@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and sentence fragments that render parts of it unreadable and confusing.",
+      "evidence": "which is to be in the posterobasal segment. There is of uncertain etiology... A is recommended."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression ends abruptly with an incomplete phrase, leaving the recommended action entirely unknown.",
+      "evidence": "would benefit from a."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The specific follow-up recommendation is completely omitted due to a typographical error, leaving a significant finding with no actionable next step.",
+      "evidence": "A is recommended."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a 'rounded opacity' of 'uncertain etiology', while the Impression states a 'noncalcified nodule' without establishing how the noncalcified nature was determined.",
+      "evidence": "Findings: rounded opacity... uncertain etiology / Impression: 2 cm noncalcified nodule"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to convey the clinical concern for neoplasm that was explicitly raised in the Findings.",
+      "evidence": "Findings: some concern for neoplasm / Impression: [no mention of neoplasm]"
+    }
+  ]
+}

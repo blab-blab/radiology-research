@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the degenerative spine changes mentioned in the Findings. While often a routine secondary finding, it is clinically relevant to the patient's presentation (e.g., chest/back pain) and ideally should be briefly acknowledged or explicitly dismissed.",
+      "evidence": "Findings: \"There are diffuse degenerative changes of the spine.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor grammatical error in the first impression sentence, making the phrasing slightly non-standard.",
+      "evidence": "Impression: \"1. Scattered of subsegmental atelectasis...\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression introduces a new differential diagnosis (pericardial effusion) based on the mildly enlarged cardiac silhouette, but provides no recommendation for follow-up imaging (e.g., echocardiogram) or clinical correlation to work up this uncertain finding.",
+      "evidence": "Impression: \"2. Mildly enlarged cardiac silhouette; cardiomegaly versus pericardial effusion.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of moderate cardiomegaly, which is a clinically significant abnormality explicitly stated in the Findings. While routine negatives can be condensed, distinct positive findings like cardiomegaly should generally be included in the summary.",
+      "evidence": "Findings: 'Moderate cardiomegaly is identified.' Impression: [Does not mention cardiomegaly]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error or typo ('calcification of the transverse') which makes the sentence fragmentary and slightly confusing, though the likely intent (aortic calcification) is inferable from context.",
+      "evidence": "Findings: 'There is mild calcification of the transverse. airspace opacities are identified...'"
+    }
+  ]
+}

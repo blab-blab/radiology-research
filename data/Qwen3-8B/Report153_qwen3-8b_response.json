@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of the right IJ central venous catheter with tip overlying the inferior SVC, which is mentioned in the Findings.",
+      "evidence": "Findings: 'There is a right IJ central venous catheter with tip overlying the inferior SVC.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression does not provide any recommendation or follow-up for the small right pleural effusion, which may require clinical correlation or further imaging depending on the clinical context.",
+      "evidence": "Impression: 'right pleural effusion.'"
+    }
+  ]
+}

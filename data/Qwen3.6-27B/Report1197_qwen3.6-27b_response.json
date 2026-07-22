@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'Bilateral prominent lung vascularity medially'. While described as 'unchanged' (implying chronicity/stability), this is a distinct positive finding separate from 'no acute pulmonary disease'. A score of 4 requires every clinically significant finding to be reflected; omitting a noted abnormality, even if stable, reduces precision. However, it is not a critical omission (score 1 or 2) because the stability implies no acute action is needed, so the clinical takeaway is largely preserved.",
+      "evidence": "Findings: 'Bilateral prominent lung vascularity medially, unchanged.' Impression: '1. No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and awkward phrasing that hinder professional readability. Specifically, 'Aortic appear unremarkable' is missing a noun (likely 'arch') or subject-verb agreement correction, and the opening sentence fragment 'and lateral chest examination was obtained' lacks a clear subject.",
+      "evidence": "Findings: 'and lateral chest examination was obtained... Aortic appear unremarkable.'"
+    }
+  ]
+}

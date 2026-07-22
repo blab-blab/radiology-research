@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Missing punctuation between the two rib fracture descriptions in the Impression makes the sentence run together, slightly reducing readability.",
+      "evidence": "Minimally displaced right lateral 8th rib fracture probable nondisplaced right lateral 7th rib fracture."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A moderate pneumothorax (3.3 cm) and traumatic rib fractures are significant, actionable findings that typically warrant explicit next-step recommendations (e.g., surgical consultation, comparison with prior imaging, or clinical correlation regarding trauma mechanism), but none are provided.",
+      "evidence": "1. Moderate right-sided pneumothorax measuring approximately 3.3 cm in the right apex. 2. Minimally displaced right lateral 8th rib fracture probable nondisplaced right lateral 7th rib fracture."
+    }
+  ]
+}

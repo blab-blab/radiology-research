@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces 'No evidence for active TB' which is not explicitly mentioned in the Findings. While this is a standard assessment for pre-employment/immigration chest X-rays, it is technically an unsupported addition if strictly comparing Findings to Impression.",
+      "evidence": "Impression: ... No evidence for active TB."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No evidence for active TB' is slightly wordy; standard radiology phrasing typically uses 'No evidence of active TB' or 'No active tuberculosis'.",
+      "evidence": "No evidence for active TB."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings note 'Low lung volumes with redemonstrated bronchovascular crowding', but the Impression states 'otherwise no acute cardiopulmonary abnormality'. While low lung volumes are often chronic/non-acute, explicitly dismissing them in the Impression without acknowledging them creates a minor inconsistency.",
+      "evidence": "Findings: Low lung volumes... Impression: ...otherwise no acute cardiopulmonary abnormality."
+    }
+  ]
+}

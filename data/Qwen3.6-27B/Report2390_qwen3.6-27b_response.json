@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings section. Specifically, it fails to mention the 'borderline' heart size (cardiomegaly), the presence of bypass grafts/sternotomy changes (relevant for surgical history/complications), and aortic atherosclerosis. While 'No acute interval change' covers stability, omitting the specific chronic abnormalities like cardiomegaly and vascular disease reduces the report's utility for clinical correlation.",
+      "evidence": "Findings: 'The heart is borderline in size... mediastinum is stable with changes of sternotomy and bypass graft. Aorta is atherosclerotic.' Impression: 'Stable left thoracotomy changes with left-sided volume loss. No acute interval change.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the level of detail between Findings and Impression. The Findings explicitly note 'borderline' heart size and specific vascular/surgical hardware details, while the Impression summarizes everything as 'No acute interval change' without acknowledging these stable but notable chronic conditions. This creates a slight disconnect where the reader must look back at findings to know the patient has cardiomegaly or bypass grafts.",
+      "evidence": "Findings describe specific chronic pathology (borderline heart, bypass grafts, atherosclerosis) which are not reflected in the Impression's summary."
+    }
+  ]
+}

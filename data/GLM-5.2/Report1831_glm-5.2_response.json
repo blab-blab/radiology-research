@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'no definite pleural effusion seen' introduces a mild hedge that leaves the presence of a small effusion slightly ambiguous, whereas the Impression confidently concludes 'No acute cardiopulmonary findings'. While a tiny effusion might not be considered acute, the hedge in the findings is slightly misaligned with the absolute negative in the impression.",
+      "evidence": "no definite pleural effusion seen"
+    }
+  ]
+}

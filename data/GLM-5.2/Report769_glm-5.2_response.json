@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary positive findings of mild thoracic spine degenerative changes and a prominent right epicardial fat pad, failing to reflect all clinically significant observations from the Findings.",
+      "evidence": "Mild degenerative changes of the thoracic spine... Prominent right epicardial fat"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression accurately summarizes the acute cardiopulmonary findings as negative, it does not address the non-acute findings mentioned in the Findings, making the summary slightly incomplete rather than perfectly aligned.",
+      "evidence": "No acute cardiopulmonary findings."
+    }
+  ]
+}

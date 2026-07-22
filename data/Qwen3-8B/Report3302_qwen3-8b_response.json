@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of slightly hypoinflated lungs, which may have clinical implications, especially in patients with underlying respiratory conditions.",
+      "evidence": "Findings: 'The lungs are slightly hypoinflated but clear.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation or follow-up language for the finding of slightly hypoinflated lungs, which may require further evaluation, especially if this is a new or changing finding.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

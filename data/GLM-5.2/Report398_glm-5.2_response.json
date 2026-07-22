@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The right paratracheal calcifications suggesting a previous granulomatous process are mentioned in the Findings but are not reflected in the Impression.",
+      "evidence": "Findings: \"Right paratracheal calcifications suggest a previous granulomatous process.\" vs Impression: \"No acute findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state there is no effusion, but the Impression broadly states 'No acute findings', which is slightly inconsistent with the specific finding of calcifications suggesting a prior granulomatous process (which is abnormal, though not acute).",
+      "evidence": "Findings: \"Right paratracheal calcifications suggest a previous granulomatous process.\" vs Impression: \"No acute findings.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for additional imaging is generic and non-specific. While the caveat about occult fractures is appropriate for trauma, the phrasing 'as clinically warranted' lacks specificity.",
+      "evidence": "Impression: \"...consider additional imaging as clinically warranted.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use the phrase 'no definite pleural effusion', which introduces uncertainty about a potential effusion, but the Impression simply states 'No acute findings', which does not reflect this uncertainty.",
+      "evidence": "Findings: \"...or definite pleural effusion.\" vs Impression: \"No acute findings.\""
+    }
+  ]
+}

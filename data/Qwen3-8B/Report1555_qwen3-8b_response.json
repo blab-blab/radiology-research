@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of right upper lobectomy, which is important for clinical context and follow-up.",
+      "evidence": "Findings: 'evidence of right upper lobectomy'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a known lobectomy, which may be relevant for assessing lung function or post-operative status.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report is unnecessarily wordy and lacks precision in phrasing, such as 'and lateral chest examination was obtained' which is redundant and adds no clinical value.",
+      "evidence": "Findings: 'and lateral chest examination was obtained.'"
+    }
+  ]
+}

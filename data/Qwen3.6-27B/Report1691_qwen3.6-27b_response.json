@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Left-sided rib fractures' mentioned in the Findings. While described as 'better appreciated on comparison,' they are a clinically significant traumatic injury that should be acknowledged in the summary, especially alongside pneumothorax.",
+      "evidence": "Findings: 'Left-sided rib fractures are better appreciated on the chest comparison.' Impression: [Does not mention rib fractures]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'stable streaky left lower lobe airspace disease' as a definitive observation. The Impression hedges this by adding 'possibly atelectasis.' While clinically reasonable, it introduces uncertainty not present in the descriptive findings section, creating a minor inconsistency in tone.",
+      "evidence": "Findings: 'There is stable streaky left lower lobe airspace disease.' Impression: 'Stable streaky left basilar airspace disease, possibly atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'Probable residual left pneumothorax' and 'rib fractures' but provides no recommendation for clinical correlation, follow-up imaging, or management. A probable pneumothorax is an actionable finding that typically requires confirmation (e.g., expiratory views, CT) or clinical monitoring instructions.",
+      "evidence": "Impression: '1. Probable residual left pneumothorax.' [No subsequent recommendation provided]"
+    }
+  ]
+}

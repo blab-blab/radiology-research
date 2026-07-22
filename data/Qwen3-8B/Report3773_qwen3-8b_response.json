@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'heart size upper limits of normal, predominantly left ventricular contour (visualized on lateral projection), pulmonary vascularity within normal limits'.",
+      "evidence": "Findings: 'Heart size upper limits of normal, predominantly left ventricular contour (visualized on lateral projection), pulmonary vascularity within normal limits.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical implications for a finding that may require follow-up, despite the presence of a potentially significant cardiac finding.",
+      "evidence": "Impression: '1. No acute pulmonary abnormality.'"
+    }
+  ]
+}

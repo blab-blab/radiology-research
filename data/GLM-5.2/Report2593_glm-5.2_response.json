@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lists a broad differential diagnosis for the interstitial prominence (edema, atypical infection, chronic changes) but fails to provide any specific recommendation for clinical correlation or follow-up imaging to help narrow the differential, which is warranted for an uncertain and potentially acute finding.",
+      "evidence": "could represent mild interstitial edema, atypical infection, or chronic interstitial changes."
+    }
+  ]
+}

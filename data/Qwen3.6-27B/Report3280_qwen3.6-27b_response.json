@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a clinically significant finding (RML opacity) and offers differential diagnoses but fails to provide any recommendation for next steps. For an indeterminate opacity that could represent pneumonia or atelectasis, standard practice requires suggesting clinical correlation, comparison with prior imaging, or follow-up imaging to ensure resolution. The absence of such guidance leaves the clinician without direction on how to manage the uncertainty.",
+      "evidence": "Impression: Right middle lobe opacity which may represent a focal area of consolidation or atelectasis."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' is appropriate for an indeterminate finding, but the report lacks any qualifier regarding the likelihood of infection vs. other etiologies or the need to exclude malignancy if risk factors are present. While not a severe error, it borders on under-hedging by presenting two benign possibilities without acknowledging the broader differential or the necessity of verification, which slightly impacts clinical interpretation urgency.",
+      "evidence": "Right middle lobe opacity which may represent a focal area of consolidation or atelectasis."
+    }
+  ]
+}

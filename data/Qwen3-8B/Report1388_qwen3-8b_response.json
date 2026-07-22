@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (i.e., the cholecystectomy note).",
+      "evidence": "Findings: 'Normal. cholecystectomy.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Low lung volumes' is vague and lacks specificity, which could lead to misinterpretation.",
+      "evidence": "Impression: 'Low lung volumes, otherwise clear.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The term 'Low lung volumes' is not directly supported by the Findings, which state the cardiomediastinal silhouette is normal and there is no focal consolidation, pneumothorax, or pleural effusion.",
+      "evidence": "Findings: 'The cardiomediastinal silhouette is normal in size and contour. No focal consolidation, pneumothorax or large pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation or follow-up for a normal finding, which is appropriate, but the phrase 'otherwise clear' is vague and could be interpreted as implying a need for further action.",
+      "evidence": "Impression: 'Low lung volumes, otherwise clear.'"
+    }
+  ]
+}

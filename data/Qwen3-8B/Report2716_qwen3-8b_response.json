@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of bibasilar subsegmental atelectasis and incorrectly states 'bilateral pleural effusions' instead of 'blunting of the bilateral costophrenic angles' which is a sign of pleural effusion, but not a definitive diagnosis.",
+      "evidence": "Findings: ... blunting of the bilateral costophrenic. ... Bibasilar subsegmental atelectasis. No acute osseous abnormality. Impression: Right lower lobe airspace disease with bilateral pleural effusions."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'bilateral pleural effusions' is imprecise and may mislead, as the report only mentions blunting of the costophrenic angles, which is a sign of effusion but not a definitive finding.",
+      "evidence": "Impression: Right lower lobe airspace disease with bilateral pleural effusions."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression incorrectly attributes 'bilateral pleural effusions' to the findings, which only mention blunting of the costophrenic angles, not actual effusion. This creates a discrepancy between the Findings and the Impression.",
+      "evidence": "Findings: ... blunting of the bilateral costophrenic. ... No acute osseous abnormality. Impression: ... bilateral pleural effusions."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or further evaluation for the airspace disease and atelectasis, which are potentially significant findings that may require clinical correlation or imaging follow-up.",
+      "evidence": "Impression: Right lower lobe airspace disease with bilateral pleural effusions."
+    }
+  ]
+}

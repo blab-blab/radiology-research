@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a small left pleural effusion. While routine negatives can be condensed, a positive finding like an effusion is clinically significant and should be included in the summary or explicitly stated as absent if not present (here it is present but ignored).",
+      "evidence": "Findings: 'There is a small left pleural effusion.' Impression: [Does not mention effusion]"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a potentially critical finding ('free intraperitoneal air') which can indicate bowel perforation or post-surgical complication. Despite the radiologist's assumption that it is post-procedural, no recommendation for clinical correlation (e.g., 'Correlate with surgical history' or 'Clinical evaluation recommended') is provided. Given the potential severity of pneumoperitoneum, simply stating an assumption without advising the clinician to verify the context is a significant safety gap.",
+      "evidence": "Impression: '1. Question small amount of free intraperitoneal air on the right. This is to be postprocedural due to the recent abdominal surgery.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'This is to be postprocedural' is non-standard and slightly awkward phrasing. It reads more like a note to self than a professional radiological conclusion. A clearer phrasing would be 'Likely post-procedural given recent surgery.'",
+      "evidence": "Impression: 'This is to be postprocedural due to the recent abdominal surgery.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The radiologist uses definitive language ('This is to be...') to explain away a finding that was previously described with uncertainty ('may be present'). While the hedge 'Question' is used at the start, the explanation removes ambiguity inappropriately without confirming the clinical history within the report text itself. It assumes facts not in evidence (that the surgery explains it) rather than suggesting correlation.",
+      "evidence": "Findings: '...small amount of free intraperitoneal air may be present.' Impression: 'This is to be postprocedural...'"
+    }
+  ]
+}

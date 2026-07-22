@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the hiatal hernia, which is a clinically significant finding explicitly documented in the Findings.",
+      "evidence": "Findings: \"Radiodensity overlying the middle cardiac silhouette, representing a hiatal hernia.\" Impression: \"1. No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary abnormality, which broadly aligns with the lack of acute findings, but it fails to reflect the positive finding of the hiatal hernia, creating a slight disconnect between the sections.",
+      "evidence": "Findings: \"...representing a hiatal hernia.\" Impression: \"1. No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

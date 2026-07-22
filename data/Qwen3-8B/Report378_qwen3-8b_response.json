@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing due to 'nan' (not a number) in the Findings field. This prevents proper evaluation of whether all clinically significant findings are reflected.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the minimal atelectasis, which is a potentially actionable finding. No guidance is provided for clinical management or further evaluation.",
+      "evidence": "Impression: Minimal atelectasis right base. No evidence of tuberculosis. Heart size is normal."
+    }
+  ]
+}

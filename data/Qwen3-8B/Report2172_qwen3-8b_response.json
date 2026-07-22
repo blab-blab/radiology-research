@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of biapical fibronodular thickening/scarring, which is mentioned in the Findings section.",
+      "evidence": "Findings: 'Biapical fibronodular thickening/scarring.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (biapical fibronodular thickening/scarring) is not addressed with any recommendation or follow-up, which is required for uncertain or actionable findings.",
+      "evidence": "Impression: 'Hyperexpanded lungs. Negative for acute abnormality.'"
+    }
+  ]
+}

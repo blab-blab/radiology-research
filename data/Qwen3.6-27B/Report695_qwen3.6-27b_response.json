@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address the primary clinical question raised in the Findings regarding 'subtle patchy opacities' which could represent pneumonia or other acute pathology. Instead, it introduces a diagnosis (COPD) not mentioned in the findings and ignores the specific description of the lung parenchyma.",
+      "evidence": "Findings: 'suggestion of subtle patchy opacities... similar to scan.' Impression: 'COPD and chronic opacities...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a diagnosis of COPD which is completely absent from the Findings section. Additionally, the Findings describe 'subtle patchy opacities' that are 'similar to scan' (implying stability/chronicity), but the Impression labels them as 'more pronounced,' creating a contradiction regarding the severity and nature of the findings.",
+      "evidence": "Findings do not mention COPD. Findings state opacities are 'similar to scan'; Impression states they are 'more pronounced'."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge with 'suggestion of subtle patchy opacities,' indicating uncertainty. The Impression removes this uncertainty entirely by labeling them definitively as 'chronic opacities' and diagnosing COPD without supporting evidence in the text, representing false certainty.",
+      "evidence": "Findings: 'suggestion of subtle patchy opacities.' Impression: 'COPD and chronic opacities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'subtle patchy opacities' which are clinically significant (potential infection vs. chronic change). The Impression provides no guidance on whether these require clinical correlation, comparison with older studies beyond the vague 'similar to scan' comment in findings, or further workup. It simply asserts a diagnosis without actionable next steps for the ambiguous finding.",
+      "evidence": "Impression: 'COPD and chronic opacities more pronounced in the lower lung.' (No recommendation provided for the indeterminate opacities)."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'This is to be similar to scan' in the Findings is grammatically awkward and unclear. It is ambiguous whether this refers to a previous CT, X-ray, or just general stability, hindering clear interpretation.",
+      "evidence": "Findings: 'This is to be similar to scan.'"
+    }
+  ]
+}

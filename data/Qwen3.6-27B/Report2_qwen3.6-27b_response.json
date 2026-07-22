@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits three clinically significant findings present in the Findings: borderline cardiomegaly, midline sternotomy (indicating prior cardiac surgery), and enlarged pulmonary arteries. The Impression only addresses the negative lung findings.",
+      "evidence": "Findings: 'Borderline cardiomegaly. Midline sternotomy. Enlarged pulmonary arteries.' vs Impression: 'No acute pulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a noticeable inconsistency between the detailed positive findings in the body and the summary in the impression. The impression implies a normal study regarding cardiac/vascular status by omitting these abnormalities, whereas the findings explicitly state cardiomegaly and pulmonary artery enlargement.",
+      "evidence": "Findings list 'Enlarged pulmonary arteries' and 'Borderline cardiomegaly', but Impression states only 'No acute pulmonary findings' without acknowledging these structural changes."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or clinical correlation for significant findings such as enlarged pulmonary arteries (which may suggest pulmonary hypertension) and cardiomegaly. While 'borderline' cardiomegaly might not always need specific follow-up, enlarged pulmonary arteries in the context of prior sternotomy warrants at least a mention of comparison with prior studies or clinical correlation.",
+      "evidence": "Findings: 'Enlarged pulmonary arteries.' Impression: 'No acute pulmonary findings.' (No recommendation provided for this potentially significant finding)."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language is slightly under-hedged in the impression by presenting a definitive negative conclusion ('No acute pulmonary findings') while ignoring positive structural findings that create clinical uncertainty regarding the patient's cardiopulmonary status.",
+      "evidence": "Impression: 'No acute pulmonary findings.' (This phrasing creates false certainty about the overall study normalcy despite positive cardiac/vascular findings)."
+    }
+  ]
+}

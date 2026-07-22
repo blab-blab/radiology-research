@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (calcified lymph nodes), which is not addressed in the Impression.",
+      "evidence": "Findings: 'Calcified lymph are present.' Impression: '1. No evidence of active disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Calcified lymph are present' is grammatically incorrect and could be more concise and precise.",
+      "evidence": "Findings: 'Calcified lymph are present.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides no actionable recommendation for the presence of calcified lymph nodes, which may be clinically relevant depending on context.",
+      "evidence": "Impression: '1. No evidence of active disease.'"
+    }
+  ]
+}

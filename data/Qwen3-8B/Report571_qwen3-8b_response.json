@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'no suspicious pulmonary nodules or masses' in the Findings, which is not reflected in the Impression.",
+      "evidence": "Findings: 'Lungs are clear. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour.' Impression: 'Clear lungs with no suspicious pulmonary nodules or masses.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for a finding that may require follow-up, such as the absence of suspicious pulmonary nodules or masses, which could be clinically relevant in certain contexts.",
+      "evidence": "Impression: 'Clear lungs with no suspicious pulmonary nodules or masses.'"
+    }
+  ]
+}

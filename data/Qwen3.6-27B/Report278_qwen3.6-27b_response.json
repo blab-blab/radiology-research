@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'nodular opacities consistent with chronic granulomatous disease'. While these are described as chronic/stable, they are a distinct positive finding that differentiates this study from a completely normal one. Omitting them entirely in favor of a generic 'negative for acute disease' statement loses clinically relevant context regarding the patient's underlying pulmonary status.",
+      "evidence": "Findings: 'Nodular opacities consistent with chronic granulomatous disease.' Impression: 'Negative for acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly identify positive pathology ('nodular opacities'), whereas the Impression states the study is 'Negative for acute cardiopulmonary disease'. While technically true that there is no *acute* disease, labeling the overall impression as 'Negative' when positive chronic findings exist can be misleading or confusing to a clinician scanning for any abnormalities. It implies a completely normal study rather than a stable abnormal one.",
+      "evidence": "Findings: 'Nodular opacities...' vs Impression: 'Negative for acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies specific nodular opacities. Even if deemed chronic, standard practice usually involves a brief comment on stability compared to prior imaging or confirmation that no further workup is needed for these specific findings. The Impression provides no guidance on these nodules, leaving the clinician unsure if they are new, stable, or require separate attention, despite the Findings calling them 'consistent with chronic granulomatous disease'.",
+      "evidence": "Findings: 'Nodular opacities consistent with chronic granulomatous disease.' Impression: [No mention of nodules or follow-up]."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of interval development of ill-defined focal opacities, which is explicitly stated in the Findings. The Impression only mentions 'ill-defined focal opacities' without addressing the 'interval development' or the potential clinical significance.",
+      "evidence": "Findings: 'interval development of several ill-defined focal opacities in the left and right mid lung zones.' Impression: 'ill-defined focal opacities.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and vague, particularly with the phrase 'These may represent small areas of pneumonia,' which is imprecise and lacks specificity.",
+      "evidence": "Impression: 'These may represent small areas of pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the ill-defined focal opacities, which could be pneumonia or other pathologies. No follow-up or further imaging is suggested, which is insufficient for an uncertain finding.",
+      "evidence": "Impression: 'These may represent small areas of pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' is appropriate for uncertain findings, but the phrase is vague and could be more precise. The report does not clearly state whether the opacities are new or evolving, which is important for clinical follow-up.",
+      "evidence": "Impression: 'These may represent small areas of pneumonia.'"
+    }
+  ]
+}

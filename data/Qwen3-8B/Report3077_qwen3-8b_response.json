@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the normal findings of heart size, pulmonary vascularity, and lungs, which are clinically important to confirm absence of acute disease.",
+      "evidence": "Findings: 'Heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (adenopathy) is present without any recommendation for further evaluation or follow-up, which is inappropriate for a potentially clinically relevant lesion.",
+      "evidence": "Impression: '1. Left paraspinal/retrocrural adenopathy.'"
+    }
+  ]
+}

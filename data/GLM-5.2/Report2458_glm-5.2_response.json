@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding mentioned in the Findings.",
+      "evidence": "Findings state 'Mild degenerative changes thoracic spine', but the Impression only says 'No acute abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'No acute abnormality' correctly summarizes the acute cardiopulmonary negatives, it does not account for the chronic skeletal finding, making the Impression slightly less inclusive than the Findings.",
+      "evidence": "'Mild degenerative changes thoracic spine' vs 'No acute abnormality.'"
+    }
+  ]
+}

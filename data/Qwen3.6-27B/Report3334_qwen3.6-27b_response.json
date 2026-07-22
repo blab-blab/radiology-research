@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains all diagnostic information without supporting descriptive evidence. This violates the structural requirement that Findings and Impression be distinguishable, with Findings providing the basis for the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'basilar infiltrates atelectasis' is grammatically ambiguous and non-standard. It is unclear if this refers to 'infiltrates AND atelectasis', 'infiltrates DUE TO atelectasis', or a mixed process. Standard phrasing would separate these entities or clarify the relationship (e.g., 'atelectasis with superimposed infiltrates').",
+      "evidence": "Persistent but decreasing basilar infiltrates atelectasis."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Possible small effusions' and 'decreasing basilar infiltrates'. For uncertain findings ('possible') and evolving pathology, no recommendation for clinical correlation or follow-up imaging is provided. Given the uncertainty, a suggestion to correlate clinically or repeat imaging if symptoms persist would be appropriate.",
+      "evidence": "Possible small effusions."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'Possible' is used for effusions, which is appropriate hedging. However, the lack of clarity on whether the 'infiltrates' are infectious or atelectatic (due to the poor phrasing in clarity) makes the uncertainty handling difficult to evaluate fully, though the hedge itself is not egregious.",
+      "evidence": "Possible small effusions."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the increased opacity is in the left upper lobe, but the Impression incorrectly states it is in the right upper lobe. This is a significant laterality contradiction that could lead to clinical error.",
+      "evidence": "Findings: \"increased opacity in the left upper lobe\" vs Impression: \"increased right upper lobe opacities\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of pulmonary hyperexpansion, which is a clinically relevant finding that should be carried forward from the Findings.",
+      "evidence": "Findings: \"There is pulmonary hyperexpansion.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a finding that could represent TB reactivation or acute infection, there is no specific recommendation for clinical correlation, sputum testing, or further imaging (e.g., CT).",
+      "evidence": "Impression: \"This could represent reactivation of tuberculosis or other infection.\""
+    }
+  ]
+}

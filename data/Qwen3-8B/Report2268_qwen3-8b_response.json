@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'Suspicion for bilateral pleural effusions' which is not explicitly addressed in the Impression.",
+      "evidence": "Findings: 'Suspicion for at bilateral pleural effusions.' Impression: 'No acute airspace disease. No pulmonary edema.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Suspicion for at bilateral pleural effusions' is awkwardly phrased and could be more concise and precise.",
+      "evidence": "Findings: 'Suspicion for at bilateral pleural effusions.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the 'Suspicion for bilateral pleural effusions' which is a potentially actionable finding.",
+      "evidence": "Impression: 'No acute airspace disease. No pulmonary edema.'"
+    }
+  ]
+}

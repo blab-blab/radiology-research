@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is incomplete and cut off mid-sentence. It fails to provide a coherent summary of the findings, rendering it clinically useless as a standalone conclusion.",
+      "evidence": "Impression: Normal chest x-"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report is ambiguous and confusing because the Impression is truncated. A reader cannot determine if the study was normal or if there were omitted findings due to the incomplete text.",
+      "evidence": "Impression: Normal chest x-"
+    }
+  ]
+}

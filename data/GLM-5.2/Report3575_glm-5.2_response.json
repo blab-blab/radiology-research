@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding. A calcified granuloma with calcified hilar adenopathy is a notable finding that should be reflected in the summary, even if it is a chronic/benign entity.",
+      "evidence": "Findings: \"Central left midlung granuloma with calcified left hilar adenopathy.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While stating 'No acute cardiopulmonary abnormality' is technically true if the granuloma is chronic, the Impression does not acknowledge the specific positive finding mentioned in the Findings, creating a disconnect between the detailed observation and the final summary.",
+      "evidence": "Findings: \"Central left midlung granuloma...\" Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

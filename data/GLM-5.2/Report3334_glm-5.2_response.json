@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no detailed radiographic evidence provided to support the Impression. Findings and Impression cannot be meaningfully separated or evaluated against one another.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies abnormal findings (decreasing infiltrates/atelectasis, possible small effusions, central venous catheter) but provides no recommendations for clinical correlation, follow-up imaging to ensure resolution, or verification of catheter tip placement.",
+      "evidence": "Possible small effusions. Sternotomy. Heart size normal. Left IJ catheter tip mid SVC"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'basilar infiltrates atelectasis' is slightly awkward and lacks a conjunction or comma, making it ambiguous whether these are two separate findings or a single entity (e.g., 'infiltrates and/or atelectasis').",
+      "evidence": "Persistent but decreasing basilar infiltrates atelectasis."
+    }
+  ]
+}

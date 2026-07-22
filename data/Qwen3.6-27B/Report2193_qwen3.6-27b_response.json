@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'improved' heart size compared to prior study. While not an acute abnormality, noting improvement in cardiomegaly is clinically relevant context that was explicitly stated in the Findings but lost in the summary.",
+      "evidence": "Findings: 'Heart size appears normal, improved from prior study.' Impression: [Does not mention heart size or improvement]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and awkward phrasing that reduce clarity. Specifically, 'Again noted and is blunting' is syntactically broken, and 'a effusion' uses the wrong article.",
+      "evidence": "Findings: 'Again noted and is blunting of the right pleural space, a effusion or scarring.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings present a differential ('effusion or scarring') for the pleural blunting but then immediately assert 'scarring' as the explanation for the opacity without resolving the uncertainty of the effusion component. The Impression resolves this by stating 'pleural thickening', which is reasonable, but the transition in the Findings from uncertain to certain is abrupt and poorly calibrated.",
+      "evidence": "Findings: 'blunting... a effusion or scarring. Opacity... also appears unchanged, scarring.'"
+    }
+  ]
+}

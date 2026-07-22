@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of multilevel degenerative disc disease with mild dextrocurvature, which may have clinical implications for the patient's musculoskeletal status.",
+      "evidence": "Findings: 'Multilevel degenerative disc disease with mild dextrocurvature near the thoracolumbar junction.' Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the degenerative disc disease finding, which may require further evaluation or management.",
+      "evidence": "Impression: 'No acute process.'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression repeats the descriptive phrase 'obliquely oriented lucency' from the Findings. While not ambiguous, this is slightly redundant; a concise impression would simply state 'Acute fracture of the right 12th posterior rib' or similar, as the morphology was already established in the findings.",
+      "evidence": "Findings: 'obliquely oriented lucency...'; Impression: 'Acute obliquely oriented lucency...'"
+    }
+  ]
+}

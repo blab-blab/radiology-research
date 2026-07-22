@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the indwelling catheter, which is a clinically significant and actionable finding mentioned in the Findings.",
+      "evidence": "An indwelling catheter from the left has its tip at the superior."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The description of the catheter is truncated and ambiguous, making it unclear what structure is being referenced.",
+      "evidence": "An indwelling catheter from the left has its tip at the superior."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase describing the heart and lungs is grammatically incomplete and non-standard.",
+      "evidence": "Heart and pulmonary normal."
+    }
+  ]
+}

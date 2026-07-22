@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely. The Findings section is empty, but the Impression includes 'old healed left lateral rib fractures' which may be a finding, but the report lacks any other findings or context.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for the 'old healed left lateral rib fractures' finding, which may require clinical correlation or follow-up, especially if the fractures are recent or if there is concern for underlying pathology.",
+      "evidence": "Impression: Heart size normal and lungs are clear. Old healed left lateral rib fractures."
+    }
+  ]
+}

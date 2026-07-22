@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section, including atherosclerotic changes of the aorta and arthritic changes. While 'No acute pulmonary disease' covers the lung parenchyma status, it fails to acknowledge the chronic vascular and skeletal findings which are part of the overall clinical picture.",
+      "evidence": "Findings: 'There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.' Impression: 'COPD. No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language in the Findings is grammatically broken and confusing, making it difficult to parse the anatomy and pathology. The phrase 'hyperinflation lungs due to small calcification' is syntactically incorrect and logically unclear (calcifications do not cause hyperinflation).",
+      "evidence": "Findings: 'There is hyperinflation lungs due to small calcification is seen posteriorly in the right which may be pleural.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression diagnoses 'COPD' based on 'hyperinflation,' but the Findings describe hyperinflation as being 'due to small calcification.' This creates a logical disconnect where the cause of the finding in the text contradicts the diagnosis in the impression. Additionally, the pleural calcification mentioned in findings is not addressed in the impression.",
+      "evidence": "Findings: 'hyperinflation lungs due to small calcification...'; Impression: 'COPD.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('COPD') for a diagnosis that is typically clinical and supported by imaging signs like hyperinflation, but the Findings text itself is garbled regarding the cause of hyperinflation. Furthermore, the pleural calcification is described with appropriate uncertainty ('may be pleural'), but this uncertainty is lost entirely in the Impression which ignores it.",
+      "evidence": "Findings: '...which may be pleural.'; Impression: 'COPD.'"
+    }
+  ]
+}

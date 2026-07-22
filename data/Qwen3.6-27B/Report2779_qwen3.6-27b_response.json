@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically significant findings. The report lacks the necessary descriptive detail to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The word 'change' in the Impression is ambiguous and non-standard radiological phrasing. It is unclear what 'change' refers to (e.g., interval change from prior study? degenerative change?). Without context or findings, this is confusing.",
+      "evidence": "Impression: change."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There are no Findings provided to align with the Impression. The Impression claims 'No active cardiopulmonary disease' and notes 'Thoracolumbar scoliosis', but there is no textual evidence in the Findings section to support these statements.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the lack of specific findings and ambiguous language ('change'), it is impossible to determine if appropriate next steps are recommended. The report fails to provide actionable clinical information.",
+      "evidence": "Impression: change. No active cardiopulmonary disease."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents definitive conclusions ('No active cardiopulmonary disease') without any supporting descriptive findings, creating false certainty based on missing data.",
+      "evidence": "Impression: No active cardiopulmonary disease."
+    }
+  ]
+}

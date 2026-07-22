@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the left pleural effusion and atherosclerotic changes of the aorta, which are clinically significant findings in the Findings section.",
+      "evidence": "Findings: 'There is a small left pleural effusion. The heart is not significantly enlarged. There are atherosclerotic changes of the aorta.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Question small amount of free intraperitoneal air on the right. This is to be postprocedural due to the recent abdominal surgery.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the left basilar airspace opacity, which is concerning for atelectasis versus pneumonitis.",
+      "evidence": "Impression: 'Left basilar airspace opacity atelectasis versus pneumonitis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'Question' for the free intraperitoneal air is appropriate, but the report could have used more precise language for the uncertain diagnosis of atelectasis versus pneumonitis.",
+      "evidence": "Impression: 'Left basilar airspace opacity atelectasis versus pneumonitis.'"
+    }
+  ]
+}

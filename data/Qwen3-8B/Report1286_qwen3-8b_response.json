@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely in the report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity.",
+      "evidence": "Stable slight cardiomegaly. Sternotomy. Lungs clear. No destructive lesions of the ribs. No masses or nodules. Stable resection of distal left clavicle. No fractures of the thoracic spine. Aortic calcification."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next steps for abnormal or uncertain findings, which is inappropriate for a report with potential clinically relevant findings.",
+      "evidence": "Stable slight cardiomegaly. Sternotomy. Lungs clear. No destructive lesions of the ribs. No masses or nodules. Stable resection of distal left clavicle. No fractures of the thoracic spine. Aortic calcification."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the interval removal of the tracheostomy tube and right subclavian central venous catheter, which is a clinically relevant change documented in the Findings.",
+      "evidence": "Findings: 'There is interval removal of the tracheostomy tube and right subclavian central venous catheter.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the 'Right perihilar opacities' mentioned in the Findings.",
+      "evidence": "Findings: 'Right perihilar opacities.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression introduces the finding of 'atelectasis' which was not explicitly mentioned in the Findings, and uses a highly layered, wordy structure for the pleural/opacity findings.",
+      "evidence": "Impression: 'Mild bibasilar atelectasis and/or infiltrates with probable small bilateral pleural effusions, on the right greater than left, and pleural thickening versus loculated pleural fluid...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a new diagnostic consideration—a small pericardial effusion—that is not supported by any mention in the Findings.",
+      "evidence": "Impression: '...versus a small pericardial effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report describes complex, uncertain findings (opacities, loculated fluid versus thickening, possible effusion) but provides no specific recommendations for clinical correlation or further imaging (e.g., bedside ultrasound or CT) to resolve the uncertainty.",
+      "evidence": "Impression: '...pleural thickening versus loculated pleural fluid along the peripheral aspect of the right upper lobe.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'possibly consistent with' is slightly awkward and under-confident for describing a mildly enlarged cardiac silhouette, which is a straightforward radiographic observation.",
+      "evidence": "Impression: 'Enlarged cardiac silhouette, possibly consistent with mild cardiomegaly...'"
+    }
+  ]
+}

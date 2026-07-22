@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of slightly increased opacity of the right base, which is described as possibly minimal right basilar airspace disease, and fails to mention the comparison to the left lung.",
+      "evidence": "Findings: 'There is slightly increased opacity of the right base compared to the left which may minimal right basilar airspace disease, in the right middle lobe.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Minimal right basilar airspace disease, right middle lobe.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or next steps for a potentially significant finding of minimal airspace disease, which could require follow-up.",
+      "evidence": "Impression: 'Minimal right basilar airspace disease, right middle lobe.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may' in the Findings is appropriately hedged, but the Impression presents the finding as definitive without acknowledging the uncertainty.",
+      "evidence": "Findings: 'There is slightly increased opacity of the right base compared to the left which may minimal right basilar airspace disease, in the right middle lobe.'"
+    }
+  ]
+}

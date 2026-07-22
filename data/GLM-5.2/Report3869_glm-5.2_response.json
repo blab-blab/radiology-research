@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings documented in the Findings, specifically the history of CABG/sternotomy and the presence of mild cardiomegaly.",
+      "evidence": "Findings: \"changes of prior midline sternotomy with surgical clips consistent with CABG, and stable mild cardiomegaly\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary abnormality, but the Findings explicitly describe mild cardiomegaly. While 'stable' implies it is not an acute change, summarizing a report with a positive finding as entirely negative creates a minor inconsistency.",
+      "evidence": "Findings: \"stable mild cardiomegaly\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

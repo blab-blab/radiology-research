@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains all diagnostic information without supporting descriptive evidence. The report fails to distinguish between detailed observations and summary conclusions, violating the structural requirement that Findings support the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression asserts specific clinical conclusions (normal heart size, stable mediastinum) but there are no corresponding findings in the text to support these statements. The conclusion is unsupported by the provided data.",
+      "evidence": "Impression: Heart size normal... Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the missing Findings section, it is impossible to verify if appropriate next steps were considered or if any subtle abnormalities were overlooked. The report provides no basis for clinical decision-making beyond a generic normal summary.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents definitive conclusions ('normal', 'stable') without any underlying descriptive text to justify the level of certainty. It is unclear if these are confident readings or placeholders, making the uncertainty calibration impossible to evaluate and likely misleading.",
+      "evidence": "Impression: Heart size normal... Findings: nan"
+    }
+  ]
+}

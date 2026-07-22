@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'Low lung volumes', but this finding is not mentioned anywhere in the Findings section. Conversely, the incidental finding of 'cholecystectomy' is noted in the Findings but omitted from the Impression.",
+      "evidence": "Findings: \"Normal. cholecystectomy.\" vs Impression: \"Low lung volumes, otherwise clear.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces a new finding not supported by the Findings, and fails to reflect the surgical clip finding mentioned in the Findings.",
+      "evidence": "Impression: \"Low lung volumes\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is fragmented and awkward. The word 'Normal.' is abruptly followed by a lowercase 'cholecystectomy.', making the sentence structure disjointed.",
+      "evidence": "Findings: \"Normal. cholecystectomy.\""
+    }
+  ]
+}

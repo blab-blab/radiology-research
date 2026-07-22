@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section uses repetitive and slightly non-standard phrasing ('Negative for...') instead of standard radiological terminology (e.g., 'No evidence of...', 'Absence of...'). While understandable, this style is less concise than ideal professional reporting.",
+      "evidence": "\"Negative for cardiac enlargement. Negative for vascular congestion. Negative for focal confluent airspace disease.\""
+    }
+  ]
+}

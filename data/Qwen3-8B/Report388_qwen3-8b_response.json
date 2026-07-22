@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of the stable superior mediastinal contour and tortuous calcified aorta, which are clinically relevant findings that should be reflected in the summary.",
+      "evidence": "Findings: 'Stable superior mediastinal contour with tortuous calcified aorta.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up despite the presence of a stable but notable finding (tortuous calcified aorta), which may require clinical correlation, especially in the context of prior right mastectomy.",
+      "evidence": "Impression: 'Stable appearance of the chest. No acute cardiopulmonary findings.'"
+    }
+  ]
+}

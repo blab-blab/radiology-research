@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank, making it impossible to verify if the Impression addresses all clinically significant findings. The report lacks the necessary supporting documentation for the conclusions reached.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is blank, the Impression is entirely unsupported. It is impossible to confirm that the Impression follows directly from the documented findings.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

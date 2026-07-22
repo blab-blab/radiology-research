@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (mild thoracic aortic tortuosity) and fails to address the old clavicle fracture, which may have clinical implications.",
+      "evidence": "Findings: 'There is mild tortuosity of the thoracic aorta. Old left clavicle fracture noted.' Impression: 'No acute abnormality identified.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (old clavicle fracture) is not addressed with any recommendation or clinical correlation, which is inappropriate for a potentially relevant historical finding.",
+      "evidence": "Findings: 'Old left clavicle fracture noted.' Impression: 'No acute abnormality identified.'"
+    }
+  ]
+}

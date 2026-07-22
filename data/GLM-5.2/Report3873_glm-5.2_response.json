@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains no usable descriptive text, making it impossible to verify if the Impression accurately reflects all documented observations.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up of a 1 cm non-calcified nodule is appropriate but lacks specificity regarding the modality (e.g., dedicated chest CT) and the timeframe for follow-up.",
+      "evidence": "consider followup of the chest for characterization."
+    }
+  ]
+}

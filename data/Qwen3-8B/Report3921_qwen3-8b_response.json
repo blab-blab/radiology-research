@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific follow-up recommendations for the PICC line placement, which is a clinically relevant finding that may require monitoring or further evaluation.",
+      "evidence": "Impression: 1. No acute cardiopulmonary abnormality. 2. Interval placement of left-sided PICC line with tip in the innominate vein."
+    }
+  ]
+}

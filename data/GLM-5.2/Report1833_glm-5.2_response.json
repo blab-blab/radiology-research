@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (calcified granulomas in the right lower lobe) that was explicitly described in the Findings.",
+      "evidence": "Findings: \"Calcified granulomas seen in the posterior right lower lobe.\" | Impression: \"Minimal small area scarring of the left base.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is slightly awkward and wordy.",
+      "evidence": "Impression: \"Minimal small area scarring of the left base.\""
+    }
+  ]
+}

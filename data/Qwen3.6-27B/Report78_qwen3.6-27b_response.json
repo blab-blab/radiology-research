@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains information not derived from or supported by a visible findings narrative. The report structure is fundamentally broken as there are no findings to summarize.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression asserts specific clinical conclusions (normal heart, clear right lung, left atelectasis) but the Findings section is null. There is no textual basis in the Findings to support these statements, creating a complete disconnect between the two sections.",
+      "evidence": "Findings: nan ... Impression: Heart size normal..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the missing Findings section, it is impossible to determine if appropriate next steps were considered or omitted. The report fails to provide a complete clinical picture necessary for actionability assessment.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('normal', 'clear') without any supporting descriptive evidence in the Findings section. This represents false certainty because the basis for these confident statements is absent from the report text.",
+      "evidence": "Impression: Heart size normal. Right lung clear."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the cardiac silhouette, which is mentioned in the Findings but not reflected in the Impression.",
+      "evidence": "Findings: 'The cardiomediastinal silhouette is within normal limits.' Impression: 'No acute abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that is not clearly normal, despite being a routine finding that may warrant no further action. However, the absence of a recommendation for a normal finding is acceptable, but the lack of any language to clarify that the findings are normal is suboptimal.",
+      "evidence": "Impression: 'No acute abnormality.'"
+    }
+  ]
+}

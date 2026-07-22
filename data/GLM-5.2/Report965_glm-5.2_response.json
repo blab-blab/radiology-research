@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of contrast within colonic diverticula, failing to reflect all clinically significant observations from the Findings.",
+      "evidence": "Findings: \"There appears to the contrast within small colonic diverticula in the splenic flexure region.\" vs Impression: \"1. No acute cardiopulmonary disease\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical and grammatical errors in the Findings section make the sentence slightly awkward, though the clinical meaning remains recoverable.",
+      "evidence": "\"Heart and pulmonary appear normal.\" and \"There appears to the contrast within...\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'appears to' for an observable finding like extravasated contrast in a diverticulum is slightly over-hedged, as this is typically a definitive visual observation rather than an inference.",
+      "evidence": "\"There appears to the contrast within small colonic diverticula\""
+    }
+  ]
+}

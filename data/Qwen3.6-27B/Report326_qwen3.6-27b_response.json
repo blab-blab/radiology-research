@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression section is empty ('nan'), failing to summarize the findings or provide a clinical conclusion. A complete report must include an impression that synthesizes the findings, even if they are normal.",
+      "evidence": "Impression: nan"
+    }
+  ]
+}

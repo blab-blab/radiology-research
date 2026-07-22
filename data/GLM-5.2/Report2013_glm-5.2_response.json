@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary but clinically relevant findings mentioned in the Findings, specifically the left upper lobe atelectasis/scarring, tortuous aorta, and hiatal hernia.",
+      "evidence": "Findings: \"Mild left upper lobe atelectasis or scarring... Tortuous aorta. Hiatal hernia.\" Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute cardiopulmonary findings, which is acceptable for the atelectasis/scarring, but it effectively ignores the tortuous aorta and hiatal hernia rather than summarizing them, making the summary slightly incomplete relative to the Findings.",
+      "evidence": "Findings: \"Tortuous aorta. Hiatal hernia.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

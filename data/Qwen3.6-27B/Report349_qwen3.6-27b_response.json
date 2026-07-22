@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a tortuous aorta. While cardiomegaly is the primary abnormality, aortic tortuosity is a distinct anatomical finding often noted in the impression for completeness, especially when explicitly described in the findings. Omitting it means the summary does not fully reflect all non-routine observations.",
+      "evidence": "Findings: 'The aorta is tortuous.' Impression: '1. Cardiomegaly'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in terminology between the Findings and Impression. The Findings state 'heart size is enlarged' while the Impression uses 'Cardiomegaly'. While clinically synonymous, strict consistency would prefer matching descriptors or ensuring the summary captures the full scope of abnormalities mentioned.",
+      "evidence": "Findings: 'The heart size is enlarged.' Impression: '1. Cardiomegaly'"
+    }
+  ]
+}

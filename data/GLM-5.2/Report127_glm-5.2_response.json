@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The calcified granuloma is mentioned in the Findings but is not reflected in the Impression. While 'no acute cardiopulmonary abnormality' covers the acute negatives, the positive finding of a calcified granuloma is lost.",
+      "evidence": "Findings: \"Calcified granuloma in the left lung base.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary abnormality, which is technically consistent with a calcified granuloma being a non-acute finding. However, by omitting the granuloma entirely, the Impression does not fully align with the Findings, which documented a specific abnormality.",
+      "evidence": "Findings: \"Calcified granuloma in the left lung base.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

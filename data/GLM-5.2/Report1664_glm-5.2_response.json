@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no documentation of the specific observations that led to the conclusions in the Impression. The Impression cannot be evaluated for completeness against the Findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is blank, the conclusions in the Impression (such as borderline cardiomegaly or mild aortic ectasia) are unsupported by any documented observations in the report.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

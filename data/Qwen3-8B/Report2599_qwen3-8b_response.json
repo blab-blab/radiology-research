@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for CT chest is appropriate, but the report could be more specific about the type of CT (e.g., non-contrast vs. contrast) or the timing of follow-up, which could be more aligned with standard guidelines for small lung nodules.",
+      "evidence": "Recommend CT chest for further evaluation."
+    }
+  ]
+}

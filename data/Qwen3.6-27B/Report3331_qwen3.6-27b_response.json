@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the incidental finding of a calcified granuloma and degenerative spinal changes. While these are often benign/incidental, omitting them entirely from the summary when they are explicitly listed in the findings creates a gap between the detailed observation and the final conclusion. A score of 2 is assigned because the main acute pathology (or lack thereof) is captured, but secondary details present in the text are dropped without being subsumed into a general 'incidental' statement.",
+      "evidence": "Findings: 'Calcified right lower lobe granuloma... Degenerative changes of the spine.' Impression: '1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a sentence fragment ('Calcified right lower lobe granuloma') that lacks a verb or connecting structure, making it grammatically disjointed from the surrounding sentences. While understandable, it is not concise or standard phrasing.",
+      "evidence": "Findings: '...contour. Calcified right lower lobe granuloma The lungs are normally inflated...'"
+    }
+  ]
+}

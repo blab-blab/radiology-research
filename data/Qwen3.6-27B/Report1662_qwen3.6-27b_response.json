@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary findings,' which effectively omits the specific finding of 'prominent interstitial markings.' While these are noted as stable ('similar from prior'), they represent a chronic abnormality (likely fibrosis or chronic interstitial lung disease) rather than a normal state. A high-quality report should distinguish between 'no acute process' and 'normal lungs,' or explicitly mention the stable chronic changes to avoid implying the lungs are entirely clear.",
+      "evidence": "Findings: 'prominent interstitial markings... similar from prior examination.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings describe specific abnormalities ('prominent interstitial markings'), while the Impression uses a blanket negative statement ('No acute... findings'). While 'acute' technically excludes chronic stable changes, the phrasing creates a slight disconnect where the reader must infer that the 'no acute findings' conclusion relies on the stability of the interstitial markings mentioned in the Findings. It is not a direct contradiction, but the Impression does not fully reflect the descriptive content of the Findings.",
+      "evidence": "Findings: 'prominent interstitial markings'; Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

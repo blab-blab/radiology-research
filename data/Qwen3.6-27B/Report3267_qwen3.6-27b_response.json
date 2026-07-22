@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a grammatical error and incomplete sentence structure ('No evidence of acute thoracic'), which renders it ambiguous and unprofessional. It is unclear if the radiologist meant 'acute thoracic disease', 'acute cardiopulmonary process', or something else, violating the requirement for precise, standard phrasing.",
+      "evidence": "Impression: No evidence of acute thoracic."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Findings state that all structures are 'normal', the Impression uses the phrase 'No evidence of acute thoracic'. Although clinically they likely intend the same negative conclusion, the Impression is syntactically broken and does not clearly mirror the comprehensive normality described in the Findings. The lack of a noun after 'thoracic' creates a disconnect between the detailed normal findings and the truncated summary.",
+      "evidence": "Findings: ...are normal. Impression: No evidence of acute thoracic."
+    }
+  ]
+}

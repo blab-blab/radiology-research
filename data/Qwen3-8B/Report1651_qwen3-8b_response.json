@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (heart size or great vessels) that is explicitly mentioned in the Findings section, and fails to address the main clinical concern of a calcified granuloma, which is a potentially important finding.",
+      "evidence": "Findings: nan\nImpression: Heart size or great lungs are clear. Calcified 5 mm granuloma in the right upper lobe underneath the second anterior rib end."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is unnecessarily wordy and awkward, with unclear syntax that could confuse the reader.",
+      "evidence": "Impression: Heart size or great lungs are clear. Calcified 5 mm granuloma in the right upper lobe underneath the second anterior rib end."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by stating 'Heart size or great lungs are clear' while the Findings section is empty, making it impossible to determine if this statement is accurate or not.",
+      "evidence": "Findings: nan\nImpression: Heart size or great lungs are clear."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or follow-up language for a calcified granuloma, which is a potentially significant finding that may require clinical correlation or further imaging.",
+      "evidence": "Impression: Heart size or great lungs are clear. Calcified 5 mm granuloma in the right upper lobe underneath the second anterior rib end."
+    }
+  ]
+}

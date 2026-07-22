@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding entirely, and the Findings/Impression cannot be meaningfully separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks specificity, making clinical interpretation difficult.",
+      "evidence": "Impression: Left knee. Moderately severe medial joint space narrowing and spurring. Chest. Heart size normal. Lungs clear."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts or is unsupported by Findings, as the Findings section is empty and provides no context for the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant or uncertain finding has no recommendation at all, which is inappropriate for a moderate severity finding.",
+      "evidence": "Impression: Left knee. Moderately severe medial joint space narrowing and spurring."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report lacks a proper Findings section, making it impossible to assess the full clinical context.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

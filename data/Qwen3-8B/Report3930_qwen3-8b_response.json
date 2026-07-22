@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of hyperexpanded lungs consistent with obstructive lung disease, which is a significant finding that should be reflected in the summary.",
+      "evidence": "Findings: 'Lungs are overall hyperexpanded consistent with obstructive lung disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or next steps for a finding that may represent a significant clinical issue (e.g., obstructive lung disease), which is required for actionable language.",
+      "evidence": "Impression: 'Hyperexpanded but clear lungs.'"
+    }
+  ]
+}

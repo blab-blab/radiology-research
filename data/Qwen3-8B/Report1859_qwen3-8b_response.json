@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, which are not provided. Without the Findings, it is impossible to assess whether all clinically significant findings are reflected in the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report contains no actionable language or recommendation for any abnormal or uncertain findings, despite the presence of findings that may require follow-up (e.g., hiatal hernia, lung scarring).",
+      "evidence": "Impression: Hiatal hernia as before. Scattered right upper lung scarring as before. Overall, Well-expanded and clear lungs. Mediastinal contour within normal limits. No acute cardiopulmonary abnormality identified."
+    }
+  ]
+}

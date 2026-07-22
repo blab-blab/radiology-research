@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning no detailed observations are provided to support the Impression. The report fails to distinguish between findings and impression, rendering the structure incomplete as there is no evidence of what was actually evaluated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Comparison Well-expanded' is grammatically incorrect and ambiguous. It likely intends to say 'Compared to prior, lungs are well-expanded,' but as written, it is confusing and non-standard.",
+      "evidence": "Comparison Well-expanded and clear lungs."
+    }
+  ]
+}

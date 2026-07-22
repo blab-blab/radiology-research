@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains all diagnostic information without supporting descriptive evidence. The report fails to distinguish between detailed findings and summary impression, violating the structural requirement that Findings/Impression be clearly distinguishable.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression lists specific negative findings (no consolidation, no effusion, etc.) but there are no corresponding Findings to support or align with these conclusions. The report is internally inconsistent because the conclusion exists in a vacuum without preceding data.",
+      "evidence": "Findings: nan ... Impression: No focal alveolar consolidation..."
+    }
+  ]
+}

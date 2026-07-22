@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), making it impossible to verify if the Impression addresses everything raised in the Findings. The report structure is fundamentally broken as there are no distinct findings to summarize.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'seen with certainty on PA view only' is contradictory and confusing. If it is seen with certainty, why restrict the description to one view? Furthermore, 'Uncertain if this represent something within the lung or external to the patient' is wordy and could be more concisely stated as 'indeterminate etiology: artifactual vs. intrapulmonary'.",
+      "evidence": "seen with certainty on PA view only... Uncertain if this represent something within the lung or external to the patient."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant indeterminate finding (13-14 mm ring-shaped opacity) but fails to provide a specific next step. It uses the vague hedge 'could be further evaluated if clinically indicated' instead of recommending a standard follow-up such as a lateral view, shallow oblique views, or CT chest to characterize the lesion.",
+      "evidence": "These findings could be further evaluated if clinically indicated."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language is slightly inconsistent. It states the opacity is 'seen with certainty' (high confidence in detection) but then immediately hedges heavily on its nature ('Uncertain if...'). While not a major error, the transition from 'certainty' to 'uncertainty' without clarifying that the certainty refers only to presence rather than etiology creates slight ambiguity.",
+      "evidence": "seen with certainty... Uncertain if this represent something within the lung or external"
+    }
+  ]
+}

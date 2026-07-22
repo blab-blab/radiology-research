@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding regarding the incompletely evaluated lumbar spine fusion. While the humeral prosthesis is addressed, the second incomplete evaluation mentioned in the Findings is entirely absent from the summary, which is a clinically relevant detail for patient care coordination.",
+      "evidence": "Findings: 'Incompletely evaluated the lumbar spine fusion.' Impression: [Does not mention lumbar spine]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and sentence fragments that render it confusing and unprofessional. The phrase 'Interval placement of right humeral orthopedic' is nonsensical (missing noun like 'prosthesis' or 'hardware'), and the recommendation ends abruptly with 'x-' instead of 'x-ray' or 'CT'.",
+      "evidence": "Impression: 'Interval placement of right humeral orthopedic, incompletely evaluated. If attention is desired to this area, consider dedicated shoulder x-.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor terminology inconsistency where the Findings refer to a 'right humeral prosthesis' but the Impression refers to 'right humeral orthopedic'. While the meaning is recoverable, the phrasing in the Impression is technically incorrect and inconsistent with standard radiological nomenclature.",
+      "evidence": "Findings: 'right humeral prosthesis' vs Impression: 'right humeral orthopedic'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for the shoulder is truncated and incomplete ('consider dedicated shoulder x-'), making it impossible to act upon. Additionally, no recommendation is provided for the incompletely evaluated lumbar spine fusion, which warrants at least a suggestion for dedicated imaging if clinical concern exists.",
+      "evidence": "Impression: 'consider dedicated shoulder x-.'"
+    }
+  ]
+}

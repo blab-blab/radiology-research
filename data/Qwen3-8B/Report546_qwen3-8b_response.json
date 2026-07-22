@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (bilateral small pleural effusions) and fails to address the 'Decubitus x- be informative' note, which may suggest a need for further imaging or clarification.",
+      "evidence": "Impression: 'no cardiomegaly with bilateral small pleural effusions. Decubitus x- be informative. No evidence of pneumonia, nodules, or masses.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Decubitus x- be informative' is vague and lacks clarity, making it difficult to determine the intended meaning or next steps.",
+      "evidence": "'Decubitus x- be informative.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'Decubitus x- be informative' is inconsistent with the rest of the report, which presents findings in a more definitive manner, creating a disconnect in tone and clarity.",
+      "evidence": "'Decubitus x- be informative.' vs. 'No evidence of pneumonia, nodules, or masses.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the bilateral small pleural effusions, which may require further evaluation or follow-up.",
+      "evidence": "Impression: 'no cardiomegaly with bilateral small pleural effusions. Decubitus x- be informative. No evidence of pneumonia, nodules, or masses.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'Decubitus x- be informative' introduces uncertainty without clear justification, and the report does not appropriately hedge or clarify the significance of the finding.",
+      "evidence": "'Decubitus x- be informative.'"
+    }
+  ]
+}

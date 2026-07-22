@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the goiter causing tracheal deviation) and fails to address the advanced degenerative change of the thoracic spine, which may have clinical implications.",
+      "evidence": "Findings: 'Mild rightward deviation of the trachea, unchanged from comparison, secondary to a goiter. Advanced degenerative change of the thoracic spine.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a goiter that is causing tracheal deviation, which may require further evaluation or management.",
+      "evidence": "Findings: 'Mild rightward deviation of the trachea, unchanged from comparison, secondary to a goiter.' Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

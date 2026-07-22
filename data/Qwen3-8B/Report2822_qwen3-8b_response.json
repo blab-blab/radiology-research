@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (calcified granuloma) and fails to address the postsurgical changes and mild vertebral body loss, which may have clinical implications.",
+      "evidence": "Findings: 'Calcified granuloma posteriorly in the medial right lower lobe. Postsurgical changes of anterior lower cervical spine fusion. Thoracic spine demonstrates mild degenerative changes with some mild loss of T4 and T7 vertebral bodies.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the calcified granuloma, postsurgical changes, or vertebral body loss, which may require further evaluation.",
+      "evidence": "Impression: 'Negative for acute cardiopulmonary abnormality'"
+    }
+  ]
+}

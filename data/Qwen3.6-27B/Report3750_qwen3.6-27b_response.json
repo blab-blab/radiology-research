@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'persistently enlarged' pulmonary vasculature. While this is often part of the constellation of heart failure/edema, it is a distinct radiological sign mentioned in the Findings that is not explicitly captured in the summary, which focuses only on cardiomegaly, edema, and effusion.",
+      "evidence": "Findings: 'Pulmonary vasculature is persistently enlarged.' Impression: 'Stable cardiomegaly and of interstitial edema...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a grammatical error ('and of interstitial edema') which makes the sentence awkward and slightly ambiguous. It is unclear if 'of' is a typo for 'with' or if it refers to something else, requiring the reader to infer the intended meaning.",
+      "evidence": "Impression: 'Stable cardiomegaly and of interstitial edema...'"
+    }
+  ]
+}

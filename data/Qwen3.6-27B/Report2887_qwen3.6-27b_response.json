@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the most clinically significant finding identified in the Findings: the displaced fracture of the right clavicle. This is a major acute injury that requires clinical attention and should be explicitly stated in the summary.",
+      "evidence": "Findings: 'Displaced fracture of the mid one-third of the right clavicle.' Impression: [Does not mention fracture]"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No recommendation or clinical correlation is provided for the displaced clavicle fracture, which is a significant abnormality. Additionally, the report mentions a 'previously identified small right pneumothorax' in the Impression without this being explicitly detailed as a comparison finding in the Findings section, creating a disconnect.",
+      "evidence": "Impression: '1. Previously identified small right pneumothorax is not visualized on today's exam.' [No mention of fracture management or follow-up]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces information ('Previously identified small right pneumothorax') that is not explicitly present in the Findings text provided. While the Findings state 'No definitive pneumothorax', they do not mention a prior study or previous pneumothorax, making the Impression's reference to it unsupported by the immediate text of the Findings.",
+      "evidence": "Findings: 'No definitive pneumothorax...' vs Impression: 'Previously identified small right pneumothorax...'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'airspace disease' is used in the Impression alongside atelectasis. Given the Findings only describe 'a few opacities', labeling this as potential airspace disease (which implies pneumonia or edema) without further qualification might be slightly over-interpreting non-specific findings, though 'atelectasis/airspace disease' is a common hedge for indeterminate basilar opacities.",
+      "evidence": "Impression: 'Minimal bibasilar atelectasis/airspace disease.'"
+    }
+  ]
+}

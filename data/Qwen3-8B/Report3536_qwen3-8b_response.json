@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the right pleural effusion and subsegmental atelectasis, which are clinically relevant findings.",
+      "evidence": "Findings: 'right pleural effusion blunting posterior costophrenic. There is a of subsegmental atelectasis of the left lung base.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains awkward phrasing and redundancy, such as 'There is a of subsegmental atelectasis of the left lung base.'",
+      "evidence": "Findings: 'There is a of subsegmental atelectasis of the left lung base.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for the subsegmental atelectasis or right pleural effusion, which are potentially actionable findings.",
+      "evidence": "Impression: '1. Cardiomegaly without pulmonary edema. 2. right medial basilar airspace disease. 3. Left lower lobe subsegmental atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Multilevel degenerative disease of the visualized portions of the thoracolumbar spine' is unnecessarily wordy and could be simplified.",
+      "evidence": "Findings: 'Multilevel degenerative disease of the visualized portions of the thoracolumbar spine.'"
+    }
+  ]
+}

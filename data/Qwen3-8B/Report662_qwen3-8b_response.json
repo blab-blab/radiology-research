@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which mentions 'Heart, mediastinum, bony structures and lung are unremarkable.' The Impression does not explicitly address the 'bony structures' component, which may be relevant in certain clinical contexts (e.g., trauma, metastasis, or osteomyelitis).",
+      "evidence": "Findings: 'Heart, mediastinum, bony structures and lung are unremarkable.' Impression: 'No radiographic evidence of acute cardiopulmonary disease.'"
+    }
+  ]
+}

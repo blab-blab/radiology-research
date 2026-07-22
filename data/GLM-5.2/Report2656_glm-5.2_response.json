@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings mentioned in the Findings, specifically the residuals of prior granulomatous infection and the degenerative changes in the thoracic spine.",
+      "evidence": "Findings: \"There are residuals of prior granulomatous infection... Degenerative changes in the thoracic spine.\" vs Impression: \"No acute cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's blanket negative statement does not accurately reflect the Findings, which detail chronic, non-acute abnormalities.",
+      "evidence": "Findings mention prior infection and spinal degeneration, but Impression simply states: \"No acute cardiopulmonary process.\""
+    }
+  ]
+}

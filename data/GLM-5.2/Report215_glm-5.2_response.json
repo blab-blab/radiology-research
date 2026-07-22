@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of old granulomatous disease and the intact sternotomy. While sternotomy wires are routine, the calcific granuloma is a notable finding that should be reflected in the summary.",
+      "evidence": "calcific density in the left mid to upper lung represents old granulomatous disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error in the Findings section ('sternotomy are intact' instead of 'sternotomy wires are intact' or 'sternotomy is intact').",
+      "evidence": "sternotomy are intact."
+    }
+  ]
+}

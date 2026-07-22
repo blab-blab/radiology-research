@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor terminology inconsistency between Findings and Impression. The Findings describe 'patchy... opacities' (a descriptive term for density), while the Impression describes 'nonconsolidating... disease'. While clinically compatible, 'opacities' is not synonymous with 'nonconsolidating'; opacities can represent consolidation. This creates a slight semantic disconnect where the impression adds a specific negative qualifier ('nonconsolidating') not explicitly present in the findings description.",
+      "evidence": "Findings: 'Patchy right lower lobe airspace opacities.' Impression: 'Mild, nonconsolidating right lower lobe airspace disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a finding suggestive of early pneumonia ('may represent an early pneumonia') but fails to provide any recommendation for clinical correlation or follow-up. For a potential infectious process, standard practice includes suggesting clinical correlation (e.g., with symptoms/labs) or short-interval follow-up imaging if the diagnosis is uncertain, rather than leaving the clinician without guidance on next steps.",
+      "evidence": "Impression: 'This may represent an early pneumonia.' [No subsequent recommendation for clinical correlation or follow-up]"
+    }
+  ]
+}

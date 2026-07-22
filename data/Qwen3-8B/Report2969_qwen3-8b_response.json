@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, such as atherosclerotic calcifications of the aorta and scattered granulomas, which are important for patient management and follow-up.",
+      "evidence": "Findings: 'Atherosclerotic calcifications of the aorta. Moderate severe hyperexpansion of the lungs and decreased peripheral vascular markings, consistent with emphysema. Stable biapical pleural-parenchymal scarring. Scattered granulomas.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or next steps for the identified findings, which include chronic conditions that may require monitoring or further evaluation.",
+      "evidence": "Impression: '1. Stable emphysematous changes. 2. Stable biapical pleural-parenchymal scarring.'"
+    }
+  ]
+}

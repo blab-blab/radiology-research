@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No evidence of active disease') is a broad summary that technically covers the negative findings but omits explicit mention of the incidental positive findings (vascular calcification, calcified granuloma). While these are benign and do not require acute intervention, standard high-quality reporting usually acknowledges them in the impression or ensures they are clearly distinguished from 'active disease' to prevent ambiguity about whether they were seen. A score of 3 is assigned because the clinically significant *acute* findings are captured (none), but the phrasing is slightly less precise than ideal by not acknowledging the chronic/incidental positives that were identified.",
+      "evidence": "Findings: 'Vascular calcification is identified. Calcified granuloma is present...' Impression: '1. No evidence of active disease.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two clinically significant findings mentioned in the Findings: the sequela of prior granulomatous disease and the stable severe L1 deformity.",
+      "evidence": "Findings: 'Sequela of prior granulomatous disease.' and 'Stable severe L1 deformity.' vs Impression: 'Low lung volumes with bronchovascular crowding, no acute cardiopulmonary finding.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'no acute cardiopulmonary finding', which aligns with the pulmonary findings, but it ignores the skeletal finding (severe L1 deformity) noted in the Findings, making the overall summary partially inconsistent with the full report content.",
+      "evidence": "Findings: 'Stable severe L1 deformity.' vs Impression: 'no acute cardiopulmonary finding.'"
+    }
+  ]
+}

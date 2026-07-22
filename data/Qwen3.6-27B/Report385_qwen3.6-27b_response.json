@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning no detailed observations are recorded. The Impression contains the only clinical content, making it impossible to distinguish between raw findings and the synthesized impression. This violates the requirement that Findings/Impression be clearly distinguishable.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression begins with the word 'Comparison,' which is a fragment and lacks context (comparison to what? when?). It is unclear if this is a header, a note about prior studies, or an error. This creates ambiguity in the opening statement.",
+      "evidence": "Impression: Comparison, Clear lungs."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of prominent epicardial fat, which may have implications for cardiovascular risk or metabolic syndrome.",
+      "evidence": "Findings: 'Prominent epicardial fat.' Impression: 'Unremarkable examination of the chest.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to mention the need for clinical correlation or follow-up for the finding of prominent epicardial fat, which may be associated with metabolic or cardiovascular conditions.",
+      "evidence": "Findings: 'Prominent epicardial fat.' Impression: 'Unremarkable examination of the chest.'"
+    }
+  ]
+}

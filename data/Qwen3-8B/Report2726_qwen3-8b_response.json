@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the note that 'the study is somewhat limited.' This may affect the interpretation of the overall findings and could be important for clinical decision-making.",
+      "evidence": "Findings: 'The study is somewhat limited.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to provide any actionable language or recommendation for a study that is described as 'somewhat limited.' This is particularly concerning given the potential impact of study limitations on diagnostic accuracy.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

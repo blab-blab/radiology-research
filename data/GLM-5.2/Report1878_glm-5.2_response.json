@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of a calcified granuloma mentioned in the Findings. While routine negatives are correctly subsumed under 'No acute pulmonary disease', clinically significant (even if benign/chronic) positive findings should be reflected in the summary.",
+      "evidence": "Findings: 'calcified granuloma seen.' vs Impression: '1. No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains minor grammatical errors and non-standard phrasing that slightly detract from clarity, though they do not risk clinical misinterpretation.",
+      "evidence": "and lateral chest examination was obtained. calcified granuloma seen. Aortic appear unremarkable."
+    }
+  ]
+}

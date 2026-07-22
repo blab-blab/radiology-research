@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant positive findings mentioned in the Findings, specifically the stable enlargement of the heart and the calcific aorta.",
+      "evidence": "Findings: \"There is stable enlargement of the heart. Calcific aorta.\" vs Impression: \"No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression's summary statement is technically supported by the Findings, it fails to reflect the chronic abnormalities explicitly described, creating a disconnect between the detailed Findings and the summary.",
+      "evidence": "Findings mention \"stable enlargement of the heart\" and \"calcific aorta\", but the Impression only states \"No acute radiographic cardiopulmonary process.\""
+    }
+  ]
+}

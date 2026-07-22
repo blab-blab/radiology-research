@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific positive findings mentioned in the Findings (calcified granuloma and calcified right hilar lymph node). While these are benign, they are clinically significant observations that should be reflected in the summary, even if just to state they are stable/benign.",
+      "evidence": "Findings: 'There is a calcified granuloma in the right lung base and calcified right hilar lymph.' vs Impression: 'No acute cardiopulmonary disease. No evidence of metastatic disease to the lungs.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Heart and pulmonary appear normal' is slightly non-standard and seems to be missing a word (likely 'vasculature' or 'arteries').",
+      "evidence": "Heart and pulmonary appear normal."
+    }
+  ]
+}

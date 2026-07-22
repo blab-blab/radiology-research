@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of a large calcified granuloma, which is a clinically significant finding that should be mentioned, even if it is a known or benign lesion.",
+      "evidence": "Findings: 'There is a large calcified granuloma in the right apex.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation for the mild patchy opacities, which may be of clinical significance and warrant further evaluation.",
+      "evidence": "Impression: 'Persistent and biapical opacities. No acute pulmonary disease identified.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of a slightly enlarged heart and a tortuous aorta, which are important for clinical correlation and follow-up.",
+      "evidence": "Findings: 'Heart is slightly large. Pulmonary are normal. Aorta remains tortuous.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a persistently abnormal finding (right middle lobe airspace disease), which is clinically significant and warrants further evaluation.",
+      "evidence": "Impression: 'Cleared left lower lobe airspace disease with persistent right middle lobe airspace disease.'"
+    }
+  ]
+}

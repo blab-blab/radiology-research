@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the advanced, severe degenerative changes of the glenohumeral joints described in the Findings. While often incidental to the primary clinical question for a chest X-ray, 'bone-on-bone articulation' and 'extensive subchondral cystic change' are significant actionable findings that should be reflected in the summary.",
+      "evidence": "Findings: \"advanced degenerative changes of the glenohumeral joints bilaterally with bone-on-bone articulation...\" vs Impression: (no mention)"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the air-fluid level is 'most secondary to' a large hiatal hernia, while the Impression lists a 'Probable large hiatal hernia.' This is a minor wording inconsistency; the Impression's hedge is acceptable but slightly shifts the phrasing of the primary observation.",
+      "evidence": "Findings: \"most secondary to a large hiatal hernia\" vs Impression: \"Probable large hiatal hernia\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings describe the hiatal hernia as the most likely explanation for the air-fluid level, implying it is the leading diagnosis but acknowledging uncertainty. The Impression uses 'Probable,' which is slightly less committal than 'most secondary to' but does not change the clinical interpretation.",
+      "evidence": "Findings: \"most secondary to\" vs Impression: \"Probable\""
+    }
+  ]
+}

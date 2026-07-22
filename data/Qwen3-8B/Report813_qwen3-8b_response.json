@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, including the 'diminished lung volumes with central bronchovascular crowding' and 'degenerative changes of the thoracic spine', which are important for clinical management.",
+      "evidence": "Findings: 'There are diminished lung volumes with central bronchovascular crowding. Minimal atelectasis versus scarring seen in the left lung base. Right lung is clear. No focal consolidation, pleural effusion, or pneumothorax identified. There are degenerative changes of the thoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the 'diminished lung volumes with central bronchovascular crowding' or 'degenerative changes of the thoracic spine', which may have clinical implications.",
+      "evidence": "Impression: 'Low lung volumes with minimal left basilar atelectasis versus scarring.'"
+    }
+  ]
+}

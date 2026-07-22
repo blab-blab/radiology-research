@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While acute cardiopulmonary processes are correctly ruled out, the degenerative spine changes noted in the Findings are not reflected in the Impression.",
+      "evidence": "Findings: \"Degenerative changes are seen in the spine.\" Impression: \"No acute cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is slightly incomplete relative to the Findings rather than directly contradictory, but it fails to acknowledge the positive finding mentioned, making the summary partially unsupported by omission.",
+      "evidence": "Findings mention \"Degenerative changes are seen in the spine\" which is absent from the Impression."
+    }
+  ]
+}

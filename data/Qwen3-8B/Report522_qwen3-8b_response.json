@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, specifically the atherosclerotic changes of the aorta and arthritic changes of the skeletal structures, which are important for a complete clinical picture.",
+      "evidence": "Findings: 'Atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical implications for the findings, which is required for abnormal or uncertain findings.",
+      "evidence": "Impression: 'COPD and small left basilar scar.'"
+    }
+  ]
+}

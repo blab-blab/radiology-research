@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While 'No acute findings' correctly summarizes the normal cardiopulmonary structures, it completely ignores the positive finding of cervical arthritis mentioned in the Findings.",
+      "evidence": "Findings: \"Multilevel cervical arthritis.\" Impression: \"No acute findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency between Findings and Impression. The Findings state a positive abnormal finding (cervical arthritis), but the Impression states 'No acute findings' without acknowledging the arthritis, which could be confusing if the clinician is looking for an explanation of neck pain.",
+      "evidence": "Findings: \"Multilevel cervical arthritis.\" vs Impression: \"No acute findings.\""
+    }
+  ]
+}

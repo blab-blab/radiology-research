@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant detail. The mild prominence of the left hilar contour is an abnormal finding that is not reflected in the Impression.",
+      "evidence": "Findings: \"Mild prominence left hilar contour.\" Impression: \"No acute preoperative findings.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An abnormal finding (left hilar prominence) lacks any clinical-correlation or follow-up language. While it may not be acute, it warrants at least a general recommendation for clinical correlation or comparison to prior imaging to ensure it is not overlooked.",
+      "evidence": "Findings: \"Mild prominence left hilar contour.\" Impression: \"No acute preoperative findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between Findings and Impression. The Findings note an abnormality (left hilar prominence), but the Impression states there are no acute findings without explicitly acknowledging the non-acute abnormality.",
+      "evidence": "Findings: \"Mild prominence left hilar contour.\" Impression: \"No acute preoperative findings.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge calibration is slightly off. Labeling the finding as not acute implies a level of certainty about its clinical significance that may not be fully justified without prior comparisons, though it does correctly stop short of calling it strictly normal.",
+      "evidence": "Impression: \"No acute preoperative findings.\""
+    }
+  ]
+}

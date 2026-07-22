@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the borderline positive finding of the heart size being on the upper limits of normal, which may be clinically relevant to track over time.",
+      "evidence": "Findings: \"The heart size is on the upper limits of normal.\" | Impression: \"No acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor typographical error in the Findings section resulting in an incomplete sentence.",
+      "evidence": "\"The are intact.\""
+    }
+  ]
+}

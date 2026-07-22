@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key clinical context of previous aortic valve replacement, which is important for interpreting the mild pulmonary vascular congestion.",
+      "evidence": "Findings: 'There has been previous aortic valve replacement. Heart is towards upper limits normal for size and may be mild pulmonary vascular congestion.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat vague and could be more precise, particularly with the phrase 'may be mild pulmonary vascular congestion.'",
+      "evidence": "Findings: 'may be mild pulmonary vascular congestion'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, which is needed for a finding that may have clinical significance, especially in a patient with a prosthetic aortic valve.",
+      "evidence": "Impression: 'Question mild pulmonary vascular congestion in a patient with prosthetic aortic valve.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'Question' is appropriate for an uncertain finding, but the phrase 'may be' in the Findings is slightly over-hedged for a finding that may be clinically relevant.",
+      "evidence": "Findings: 'may be mild pulmonary vascular congestion'"
+    }
+  ]
+}

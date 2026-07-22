@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the right upper lobe granuloma, stable) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Right upper lobe granuloma, stable'; Impression: 'Chronic changes without acute process'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Chronic changes without acute process'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the stable granuloma or chronic interstitial changes, which may require clinical correlation or follow-up.",
+      "evidence": "Impression: 'Chronic changes without acute process'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not address the 'chronic appearing interstitial marking' which is a clinically relevant finding.",
+      "evidence": "Findings: 'Chronic appearing interstitial marking'; Impression: 'Chronic changes without acute process'"
+    }
+  ]
+}

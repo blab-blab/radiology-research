@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Thoracic spondylosis'. While often incidental, it is a distinct positive finding mentioned in the Findings section. A score of 2 is assigned because the main clinical question (pneumonia) is addressed, but a secondary detail present in the findings is not reflected in the summary.",
+      "evidence": "Findings: 'Thoracic spondylosis.' Impression: 'No evidence of active pulmonary pneumonia...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency. The Findings state 'The lungs are clear,' which is a broad negative statement covering all parenchymal disease. The Impression narrows this specifically to 'No evidence of active pulmonary pneumonia.' While clinically consistent (clear lungs imply no pneumonia), the Impression does not fully capture the breadth of the negative findings described in the Findings, creating a slight disconnect in scope.",
+      "evidence": "Findings: 'The lungs are clear.' Impression: 'No evidence of active pulmonary pneumonia...'"
+    }
+  ]
+}

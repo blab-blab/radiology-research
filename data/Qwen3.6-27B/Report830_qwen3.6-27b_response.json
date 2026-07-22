@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains all descriptive data. While the Impression lists findings, it fails to distinguish between routine negatives and significant positives in a structured way, and critically, it omits any assessment of clinical significance or next steps for the major abnormality (air collection/effusion).",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant post-operative complication (air collection with air-fluid level in the pleural space, suggestive of hydropneumothorax or empyema) but provides no recommendation for clinical correlation, further imaging, or intervention. This is a critical omission for an acute/uncertain finding.",
+      "evidence": "Air collection with air-fluid level is seen... No acute airspace disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'mild right pleural thickening versus effusion' is ambiguous and non-standard. It presents two distinct pathologies as an either/or without clarifying which is more likely or if both are present, potentially confusing the clinician regarding the nature of the fluid/tissue.",
+      "evidence": "Some mild right pleural thickening versus effusion."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'versus' for pleural thickening vs effusion indicates uncertainty, but given the presence of an air-fluid level (which implies fluid), stating 'thickening versus effusion' is slightly under-hedged or poorly calibrated; it should likely specify if the fluid component is significant enough to be called an effusion or if it's just reactive thickening. However, this is a minor calibration issue compared to the lack of actionability.",
+      "evidence": "Some mild right pleural thickening versus effusion."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several findings present in the Findings section, specifically the spinal abnormalities (levocurvature and stabilization). While these may be chronic/incidental, they are explicitly listed in the findings but not addressed or dismissed in the impression, leading to an incomplete summary of the study's observations.",
+      "evidence": "Findings: 'Levocurvature of the thoracic spine. Lumbar vertebral body stabilization.' Impression: '1. No acute cardiopulmonary abnormality. 2. Cardiomegaly.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings explicitly state 'Cardiomegaly,' which is an abnormality. However, the first point of the Impression states 'No acute cardiopulmonary abnormality.' While cardiomegaly may not be 'acute,' stating there is 'no abnormality' while simultaneously listing 'Cardiomegaly' as a separate finding creates logical confusion and contradiction regarding the presence of pathology.",
+      "evidence": "Findings: 'Cardiomegaly.' Impression: '1. No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

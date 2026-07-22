@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of low lung volumes causing bibasilar atelectasis and bronchovascular crowding, which is a clinically significant detail that should be reflected in the summary.",
+      "evidence": "Findings: 'There are low lung volumes, causing bibasilar atelectasis and bronchovascular crowding.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is somewhat wordy and could be more concise without losing clarity, particularly with the use of 'versus' which may unnecessarily complicate the interpretation.",
+      "evidence": "Impression: 'Right lower lobe opacity may represent focal infiltrate versus atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the identified findings, which is critical for clinical management, especially given the potential for a focal infiltrate or atelectasis.",
+      "evidence": "Impression: 'Right lower lobe opacity may represent focal infiltrate versus atelectasis. 2. Low lung volumes.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' is appropriate for an uncertain finding, but the report could have been more precise in distinguishing between the two possibilities (infiltrate vs. atelectasis) without over-hedging.",
+      "evidence": "Impression: 'Right lower lobe opacity may represent focal infiltrate versus atelectasis.'"
+    }
+  ]
+}

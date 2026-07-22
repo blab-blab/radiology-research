@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no documentation of the splenic calcifications described in the Impression. The report lacks the necessary supporting documentation for its conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains bracketed text with HTML entities and angle brackets, likely an artifact of a copy-paste error or template malfunction, which obscures the text.",
+      "evidence": "[&lt;The heart size and cardiomediastinal silhouette are stable... pneumothorax.&gt;]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression describes 'Extensive left upper quadrant splenic calcification', but this finding is completely absent from the Findings section, making the Impression unsupported by the documented Findings.",
+      "evidence": "Findings: nan ... Impression: ...Extensive left upper quadrant splenic calcification may reflect old granulomatous disease"
+    }
+  ]
+}

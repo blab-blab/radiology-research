@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of diffuse degenerative changes of the spine, which is a clinically relevant finding, even though it is not actionable.",
+      "evidence": "Findings: 'There are diffuse degenerative changes of the spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Scattered of subsegmental atelectasis' is grammatically incorrect and unnecessarily wordy.",
+      "evidence": "Impression: 'Scattered of subsegmental atelectasis, most notably in the right middle lobe.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for the subsegmental atelectasis or the mildly enlarged cardiac silhouette, which are both potentially clinically relevant findings.",
+      "evidence": "Impression: '1. Scattered of subsegmental atelectasis, most notably in the right middle lobe. 2. Mildly enlarged cardiac silhouette; cardiomegaly versus pericardial effusion.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'cardiomegaly versus pericardial effusion' is unnecessarily complex and could confuse the reader, especially since the report does not mention pericardial effusion in the Findings.",
+      "evidence": "Impression: 'Mildly enlarged cardiac silhouette; cardiomegaly versus pericardial effusion.'"
+    }
+  ]
+}

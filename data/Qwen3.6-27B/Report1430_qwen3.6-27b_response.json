@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and typos that render parts of the text ambiguous or confusing. Specifically, 'The heart pulmonary appear normal' is syntactically broken (missing verb/noun agreement), and 'Is minimal blunting' lacks a subject and uses incorrect auxiliary verb usage.",
+      "evidence": "\"The heart pulmonary appear normal. Is minimal blunting of the pleural spaces, effusions.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the description of the pleural findings. The Findings describe 'minimal blunting' (suggesting trace/small volume), while the Impression states 'bilateral pleural effusions' without the qualifier 'minimal'. While not a direct contradiction, the omission of severity in the summary could lead to overestimation of the finding's clinical significance.",
+      "evidence": "Findings: \"Is minimal blunting...\" vs Impression: \"2. bilateral pleural effusions\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'evolving pneumonia' as a differential diagnosis but provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies to distinguish between atelectasis and infection. Given the potential clinical urgency of pneumonia, a suggestion for clinical correlation is warranted.",
+      "evidence": "Impression: \"1. Minimal patchy bibasilar opacities, evolving pneumonia or atelectasis\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrasing 'evolving pneumonia' in the impression is slightly more definitive than the findings ('atelectasis or evolving pneumonia'). While acceptable as a differential, the lack of hedging language (e.g., 'cannot exclude') regarding the infectious nature versus atelectasis makes the uncertainty less explicit than ideal for an equivocal finding.",
+      "evidence": "Findings: \"atelectasis or evolving pneumonia\" vs Impression: \"evolving pneumonia or atelectasis\""
+    }
+  ]
+}

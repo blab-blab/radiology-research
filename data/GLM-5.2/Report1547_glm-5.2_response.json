@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary positive finding of prominent left epicardial fat mentioned in the Findings. While it is a benign and non-acute finding, it is not explicitly subsumed by the phrase 'No acute cardiopulmonary abnormality' in the way routine negatives are.",
+      "evidence": "Findings: 'Prominent left epicardial fat.' vs Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

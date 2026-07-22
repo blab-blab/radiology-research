@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a mildly enlarged heart, which is a clinically significant detail that should be reflected in the summary.",
+      "evidence": "Findings: \"Heart size is mildly enlarged.\" Impression: \"Chronic changes without acute process\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression characterizes the findings as 'Chronic changes', which is an unsupported addition; while a tortuous aorta and degenerative spine changes are typically chronic, the Findings do not explicitly state this, nor does it account for the enlarged heart.",
+      "evidence": "Findings: \"Tortuous aorta. Mild degenerative changes of the spine.\" Impression: \"Chronic changes without acute process\""
+    }
+  ]
+}

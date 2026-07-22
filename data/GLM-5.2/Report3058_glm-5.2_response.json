@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "For a new, indeterminate lung opacity not visualized on a prior exam, 'recommend clinical correlation' is a generic, non-specific recommendation. A more concrete next step, such as recommending a follow-up chest CT or short-interval follow-up radiograph depending on clinical suspicion (e.g., infection vs. malignancy), would be more actionable.",
+      "evidence": "Recommend clinical correlation."
+    }
+  ]
+}

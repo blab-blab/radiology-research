@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'no definite pleural effusion seen' and 'no typical findings of pulmonary edema', which are not reflected in the Impression.",
+      "evidence": "Findings: 'No definite pleural effusion seen. No typical findings of pulmonary edema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for findings that may require follow-up, such as the absence of pleural effusion or pulmonary edema, which could be clinically relevant in certain contexts.",
+      "evidence": "Impression: 'No acute findings'"
+    }
+  ]
+}

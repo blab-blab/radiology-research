@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no formal documentation of the radiographic observations. The Impression is forced to serve as both the Findings and the Impression, making them impossible to distinguish.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The differential diagnosis for the calcific density is somewhat wordy and repetitive in its hedging, which slightly slows the read, though it remains clinically understandable.",
+      "evidence": "This may represent residua of a healed rib fracture, possibly an osteocartilaginous lesion, or conceivably a granuloma which is difficult to see on the lateral view."
+    }
+  ]
+}

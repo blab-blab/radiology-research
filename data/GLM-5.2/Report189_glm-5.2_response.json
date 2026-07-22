@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the routine negative findings and the degenerative spine changes mentioned in Findings. While condensing negatives is acceptable, the secondary positive finding of left basilar opacity/scarring is also omitted from the Impression.",
+      "evidence": "Findings: 'There is minimal left basilar opacity compatible with scarring or atelectasis. There are degenerative changes of the spine.' vs Impression: '1 cm of apical opacity, scarring versus nodule...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing '1 cm of apical opacity' is slightly non-standard; '1 cm apical opacity' would be more precise. Additionally, 'A noncontrast is indicated' is missing the noun 'CT' or 'chest CT'.",
+      "evidence": "1 cm of apical opacity, scarring versus nodule. A noncontrast is indicated for further characterization."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the right apical opacity as a 'focal opacity' and the left basilar opacity as potentially 'scarring'. The Impression merges these concepts ambiguously, stating 'apical opacity, scarring versus nodule', which could confuse the laterality or the specific etiology of the apical lesion.",
+      "evidence": "Findings: '1 cm focal opacity in the right lung apex' vs Impression: '1 cm of apical opacity, scarring versus nodule.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A follow-up CT is appropriately recommended for the indeterminate apical opacity, but the recommendation is slightly generic by omitting the modality (CT) and the recommended timeframe.",
+      "evidence": "A noncontrast is indicated for further characterization."
+    }
+  ]
+}

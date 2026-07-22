@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of stable right lung base scarring, which is a clinically relevant detail that could have implications for the patient's condition or follow-up.",
+      "evidence": "Findings: 'Stable right lung base scarring.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for the stable right lung base scarring, which could be a clinically relevant finding that may require further evaluation.",
+      "evidence": "Impression: 'Stable exam with no acute abnormality seen.'"
+    }
+  ]
+}

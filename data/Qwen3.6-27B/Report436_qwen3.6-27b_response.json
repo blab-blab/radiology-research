@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary descriptive evidence to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic conclusions (heart size, aorta, hernia) that are completely unsupported by the Findings section, which is blank. There is no logical link between the provided text and the conclusion.",
+      "evidence": "Findings: nan ... Impression: Borderline heart size..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'Probable large retrocardiac hiatal hernia' but provides no recommendation for clinical correlation or further evaluation, despite this being a significant finding that may require management.",
+      "evidence": "Probable large retrocardiac hiatal hernia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'Probable' for the hiatal hernia is appropriate hedging, but because there are no findings to justify this assessment, the uncertainty cannot be calibrated against evidence. The report asserts certainty about other findings (e.g., 'No active pulmonary edema') without any supporting data.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

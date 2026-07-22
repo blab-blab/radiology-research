@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is the 'density near the right costophrenic angle' that is 'most suggestive of subsegmental atelectasis'. This finding is not explicitly addressed in the Impression, which only mentions the 'right hemidiaphragm elevation' without linking it to the atelectasis suggestion.",
+      "evidence": "Findings: 'Right hemidiaphragm elevation with density near the right costophrenic most suggestive of subsegmental atelectasis. Otherwise, no focal alveolar consolidation. No definite pleural effusion seen, no typical findings of pulmonary edema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the subsegmental atelectasis, which is a potentially actionable finding. The absence of a follow-up suggestion could lead to delayed evaluation or management.",
+      "evidence": "Impression: 'Heart size within normal limits. Right hemidiaphragm elevation with density near the right costophrenic most suggestive of subsegmental atelectasis. Otherwise, no focal alveolar consolidation. No definite pleural effusion seen, no typical findings of pulmonary edema.'"
+    }
+  ]
+}

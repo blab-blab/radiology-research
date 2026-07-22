@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the positive finding of granulomatous disease mentioned in the Findings, instead only providing a generic statement that the lungs are clear.",
+      "evidence": "Findings: \"There is evidence of granulomatous disease.\" vs Impression: \"1. Clear lungs.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error in the Findings section where a sentence fragment abruptly follows a complete sentence, creating confusion about what is being described as 'grossly unremarkable'.",
+      "evidence": "No focal air space opacities, pleural effusion, or pneumothorax. are grossly unremarkable."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings. The Findings explicitly state there is evidence of granulomatous disease, which contradicts the summary statement that the lungs are entirely 'clear'.",
+      "evidence": "Findings: \"There is evidence of granulomatous disease.\" vs Impression: \"Clear lungs.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Because the clinically significant finding (granulomatous disease) is omitted from the Impression entirely, no clinical correlation or follow-up recommendations are provided for it.",
+      "evidence": "Impression: \"1. Clear lungs.\""
+    }
+  ]
+}

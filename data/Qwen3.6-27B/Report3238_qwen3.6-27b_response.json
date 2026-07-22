@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section, specifically the mild aortic tortuosity/atherosclerosis and the eventration of the left hemidiaphragm. While routine negatives are condensed appropriately, these specific anatomical observations were not carried forward or summarized.",
+      "evidence": "Findings: 'Aorta is mildly tortuous... Mild eventration of left hemidiaphragm is noted.' Impression: [Does not mention aorta or diaphragm]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a semantic disconnect between the Findings and the Impression regarding the lung parenchyma. The Findings describe 'increased peripheral lung markings' (which are linear/reticular) but explicitly state 'no acute infiltrate'. The Impression interprets these as 'scattered opacities' (which implies airspace disease or consolidation) and offers a differential including interstitial lung disease. This shifts the characterization from benign markings to potential pathology without clear justification in the text.",
+      "evidence": "Findings: 'increased peripheral lung markings... no acute infiltrate' vs Impression: 'Scattered opacities may be secondary to scarring... versus mild interstitial lung disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression presents a significant diagnostic uncertainty ('scarring/emphysema vs. mild interstitial lung disease') but provides no recommendation for clinical correlation, comparison with prior studies, or further imaging (such as HRCT) to resolve this ambiguity. Given the potential seriousness of ILD, a lack of guidance is a critical omission.",
+      "evidence": "Impression: 'Scattered opacities may be secondary to scarring and underlying emphysematous changes versus mild interstitial lung disease.' [No follow-up recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses vague hedging ('may be secondary to... versus') for a finding that requires more definitive characterization. By leaving the differential open between benign scarring and ILD without suggesting how to distinguish them, the uncertainty is not managed constructively.",
+      "evidence": "Impression: 'Scattered opacities may be secondary to scarring and underlying emphysematous changes versus mild interstitial lung disease.'"
+    }
+  ]
+}

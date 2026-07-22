@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of a stable increased density overlying the lower mediastinum due to hiatal hernia, which is explicitly mentioned in the Findings.",
+      "evidence": "Stable increased density overlying the lower mediastinum, unchanged, is due to hiatal hernia seen on examination."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a finding that, while not acute, may have clinical relevance (e.g., hiatal hernia with mediastinal density).",
+      "evidence": "No acute cardiopulmonary abnormality."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Stable increased density overlying the lower mediastinum, unchanged, is due to hiatal hernia seen on examination."
+    }
+  ]
+}

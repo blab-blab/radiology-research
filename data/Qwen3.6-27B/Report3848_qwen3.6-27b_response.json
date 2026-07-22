@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the removal of the right-sided PICC line. While this is a procedural status update rather than a pathological finding, it is a distinct change noted in the Findings that is not reflected in the summary. Additionally, the degenerative spine changes are omitted, which is acceptable as they are incidental, but the omission of the device removal makes the impression slightly less complete regarding the patient's current status compared to the findings.",
+      "evidence": "Findings: 'There has been removal of the right-sided PICC line.' Impression: [Does not mention PICC line]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction regarding the pleural effusion. The Findings state there is 'left costophrenic blunting' (which typically indicates an effusion) but note it is 'not evident on the lateral exam.' The Impression concludes 'without significant effusion.' While 'blunting not seen on lateral' might suggest a small or loculated effusion, stating 'without significant effusion' contradicts the explicit mention of blunting in the findings without clarifying that the blunting was deemed insignificant or artifactual. It creates ambiguity about whether an effusion is present or not.",
+      "evidence": "Findings: 'left costophrenic blunting which is not evident on the lateral exam.' Impression: 'without significant effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'moderate to severely enlarged' heart and 'probable pulmonary artery hypertension' along with a 'persistent left basilar airspace opacity.' These are clinically significant findings that warrant specific follow-up or clinical correlation (e.g., echocardiogram for cardiomegaly/PAH, clinical correlation or follow-up imaging for persistent opacity). The Impression provides no recommendations, next steps, or suggestions for clinical correlation, leaving the referring provider without guidance on how to manage these potentially serious findings.",
+      "evidence": "Impression: 'Moderate-to-severe cardiomegaly with probable pulmonary artery hypertension. Persistent left basilar opacity without significant effusion.' [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probable' for pulmonary artery hypertension is appropriate given the indirect sign (prominence of central pulmonary arteries). However, the description of the opacity as 'persistent... without significant effusion' in the impression creates uncertainty about the nature of the opacity (atelectasis vs. pneumonia vs. small effusion) without hedging or clarifying the diagnostic confidence level for the opacity itself.",
+      "evidence": "Impression: 'Persistent left basilar opacity without significant effusion.'"
+    }
+  ]
+}

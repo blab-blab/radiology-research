@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Missing grammatical structure makes the sentence fragment ambiguous; it is unclear if the appearance 'is' or 'is suggestive of' subsegmental atelectasis.",
+      "evidence": "The appearance subsegmental atelectasis."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a new historical detail ('recent laparoscopic surgery') that is not explicitly stated in the Findings, though it is reasonably inferred from the cholecystectomy clips and pneumoperitoneum.",
+      "evidence": "postoperative secondary to recent laparoscopic surgery"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Pneumoperitoneum is a critical finding that warrants explicit communication or a specific recommendation for clinical correlation to ensure it is not misinterpreted as a perforation, rather than just assuming it is postoperative.",
+      "evidence": "Pneumoperitoneum, postoperative secondary to recent laparoscopic surgery."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression states the opacities represent subsegmental atelectasis with high certainty, whereas the Findings only described them as 'opacities' without committing to a specific etiology.",
+      "evidence": "The appearance subsegmental atelectasis."
+    }
+  ]
+}

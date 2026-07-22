@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error and a stray word in the Findings section. The word 'unremarkable.' appears abruptly after 'Heart size large.' without a subject, making the sentence disjointed.",
+      "evidence": "Heart size large. unremarkable."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies pulmonary edema, which typically requires clinical correlation to distinguish from other causes of interstitial/alveolar opacities (such as pneumonia) and to determine if acute intervention is needed. No clinical correlation or follow-up recommendation is provided.",
+      "evidence": "Impression: pulmonary edema and left basilar atelectasis/airspace disease."
+    }
+  ]
+}

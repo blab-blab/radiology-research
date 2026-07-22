@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is the 'nodular opacity projecting over the posterior right 9th rib and reflects granuloma'. This finding is not clearly addressed in the Impression, despite being a specific and potentially actionable finding.",
+      "evidence": "Nodular opacity projecting over the posterior right 9th rib and reflects granuloma."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'nonspecific and could be related to patient positioning' is unnecessarily wordy and introduces ambiguity without adding meaningful clinical value.",
+      "evidence": "Mild right apex curvature of the upper thoracic spine is nonspecific and could be related to patient positioning."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the granuloma, which may require further evaluation or correlation with clinical history.",
+      "evidence": "Nodular opacity projecting over the posterior right 9th rib and reflects granuloma."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'reflects granuloma' is presented with false certainty, as the report does not provide sufficient evidence to definitively state that the opacity is a granuloma rather than another entity.",
+      "evidence": "Nodular opacity projecting over the posterior right 9th rib and reflects granuloma."
+    }
+  ]
+}

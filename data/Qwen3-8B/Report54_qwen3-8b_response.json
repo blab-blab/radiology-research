@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the minimal right basilar subsegmental atelectasis) and the scattered calcified granulomas, which may have clinical implications.",
+      "evidence": "Findings: 'Minimal right basilar subsegmental atelectasis noted. Scattered calcified granulomas are seen without evidence of active granulomatous/tuberculous process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend follow-up for the minimal atelectasis and calcified granulomas, which may require further evaluation, especially if the granulomas are suspicious for tuberculosis or other active processes.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

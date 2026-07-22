@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding (scoliosis) that was explicitly documented in the Findings.",
+      "evidence": "Findings: 'There is a scoliosis of the thoracic spine.' vs Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no active disease, which broadly dismisses the positive finding of thoracic scoliosis documented in the Findings. While scoliosis is a chronic rather than 'active' process, the summary fails to acknowledge the only abnormal finding.",
+      "evidence": "Findings: 'There is a scoliosis of the thoracic spine.' vs Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

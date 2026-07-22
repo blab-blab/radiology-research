@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'change COPD' is grammatically incomplete and non-standard. It likely intends to convey 'changes consistent with COPD' or 'stable COPD changes', but as written, it is ambiguous.",
+      "evidence": "Impression: change COPD."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the right middle lobe opacification as having 'No change' (implying stability of a known finding), whereas the Impression labels it definitively as 'Chronic... scar and atelectasis'. While likely true, the Impression adds a specific etiological diagnosis not explicitly confirmed in the Findings text, creating a slight disconnect between observation and conclusion.",
+      "evidence": "Findings: 'No change in the right middle lobe opacification.' vs Impression: 'Chronic right middle lobe scar and atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Pulmonary arterial hypertension' as a definitive diagnosis based on 'prominent' pulmonary arteries. This is a significant clinical finding that requires confirmation (e.g., echocardiogram) or correlation with prior studies to assess progression. The Impression provides no recommendation for further evaluation, comparison, or clinical correlation, which is inappropriate for a potentially serious new or unconfirmed diagnosis.",
+      "evidence": "Impression: 'Pulmonary arterial hypertension.' [No follow-up recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('Pulmonary arterial hypertension') for a finding that is radiographically suggestive but not diagnostic on a plain film (prominent pulmonary arteries can be seen in normal variants, hyperinflation, or other causes). It fails to hedge appropriately (e.g., 'suggestive of', 'cannot exclude') or recommend confirmatory testing, presenting an uncertain imaging sign as a confirmed clinical diagnosis.",
+      "evidence": "Findings: 'Pulmonary arteries are prominent centrally.' Impression: 'Pulmonary arterial hypertension.'"
+    }
+  ]
+}

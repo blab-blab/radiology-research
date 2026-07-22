@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of a wedge-shaped opacity in the right upper lobe, which is a key detail that could suggest a more specific diagnosis such as a tumor or embolism.",
+      "evidence": "Findings: 'A wedge-shaped opacity has developed in the right upper lobe.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up imaging is somewhat generic and lacks specificity about the type of imaging or timeframe, which could be more precise given the presence of bilateral opacities.",
+      "evidence": "Impression: 'Followup imaging to document resolution is recommended.'"
+    }
+  ]
+}

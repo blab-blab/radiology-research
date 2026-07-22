@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the one positive finding mentioned in the Findings. A stable morphological abnormality, even if chronic, should be carried forward into the Impression rather than being entirely subsumed under a general negative statement.",
+      "evidence": "Findings: \"There is stable mild tenting of the medial aspect of the right diaphragm.\" vs Impression: \"No acute cardiopulmonary abnormalities are seen.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain typographical errors and missing words that make the text slightly ambiguous and unprofessional, likely secondary to dictation/speech-recognition errors.",
+      "evidence": "\"and lateral views of the chest were obtained on 02/010/.\" (missing 'PA' or 'Frontal', malformed date); \"The mediastinum and pulmonary are normal.\" (missing 'vasculature' or 'vessels')."
+    }
+  ]
+}

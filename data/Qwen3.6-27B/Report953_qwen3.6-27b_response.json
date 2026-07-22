@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormalities' which effectively omits the explicitly stated positive findings of 'Stable cardiomegaly' and 'Calcified tortuous aorta'. While these are chronic/stable, they are clinically significant structural abnormalities that should be acknowledged in the summary rather than being subsumed under a blanket negative statement for acute disease. The phrase 'No acute...' implies normality or absence of pathology, whereas the findings describe specific existing pathologies.",
+      "evidence": "Findings: 'Stable cardiomegaly. Calcified tortuous aorta.' Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency between the Findings and Impression. The Findings explicitly identify structural abnormalities (cardiomegaly, aortic calcification), while the Impression concludes there are 'No acute cardiopulmonary abnormalities'. While clinically consistent in that these are not *acute* emergencies, the phrasing creates a slight disconnect where the presence of disease is masked by the absence of acuity. A more precise impression would be 'Stable cardiomegaly and aortic calcification without acute cardiopulmonary process.'",
+      "evidence": "Findings: 'Stable cardiomegaly... Calcified tortuous aorta.' Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

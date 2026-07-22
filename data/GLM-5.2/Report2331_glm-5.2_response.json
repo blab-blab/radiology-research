@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant secondary findings mentioned in the Findings, specifically the near top normal heart size with aortic tortuosity, and the degenerative changes/thoracic kyphosis.",
+      "evidence": "Findings: \"The heart is near top normal in size with tortuosity of the aorta.\" and \"There are degenerative changes in thoracic spine and thoracic kyphosis.\" vs Impression: \"Low lung volumes with opacities consistent with focal atelectasis.\""
+    }
+  ]
+}

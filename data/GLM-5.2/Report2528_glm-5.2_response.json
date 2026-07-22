@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of thoracic spondylosis mentioned in the Findings.",
+      "evidence": "Findings: \"Thoracic spondylosis.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces a comparison to a prior study that was not mentioned or referenced in the Findings.",
+      "evidence": "Impression: \"No significant interval change since the prior study and.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression ends abruptly with an incomplete sentence and a dangling conjunction, making it grammatically confusing.",
+      "evidence": "Impression: \"...since the prior study and.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the lungs are definitively clear, but the Impression hedges this to 'relatively clear', creating a minor inconsistency in the descriptor.",
+      "evidence": "Findings: \"The lungs are clear.\" vs Impression: \"Lungs appear relatively clear...\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'relatively' is unnecessary and slightly off-calibration given the definitive statement in the Findings.",
+      "evidence": "Impression: \"Lungs appear relatively clear on today's exam.\""
+    }
+  ]
+}

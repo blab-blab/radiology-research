@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the Impression. A complete radiology report must contain both sections; relying solely on an Impression without underlying findings fails to address the clinical need for documentation of what was seen.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains redundant information, stating 'Heart size is normal' twice. This violates concision standards.",
+      "evidence": "Heart size is normal... Heart size normal."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A 5 mm pulmonary nodule (described as a granuloma) is identified, but no follow-up recommendation or comparison to prior imaging is provided. Even if deemed benign, standard practice requires noting stability compared to prior studies or specifying that no further follow-up is needed based on established criteria. The absence of any guidance leaves the clinical team uncertain about management.",
+      "evidence": "5 mm left lower lobe granuloma."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'granuloma' implies a specific benign etiology (calcified/healed infection). Without description of calcification or comparison to prior imaging in the findings, labeling an indeterminate 5mm nodule definitively as a granuloma represents false certainty. It should be described as a 'nodule' with characterization (e.g., likely benign) rather than a definitive diagnosis.",
+      "evidence": "5 mm left lower lobe granuloma."
+    }
+  ]
+}

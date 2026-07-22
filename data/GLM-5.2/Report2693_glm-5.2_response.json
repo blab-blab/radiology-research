@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding mentioned in the Findings.",
+      "evidence": "Findings states 'There is tortuosity of the thoracic aorta,' but the Impression makes no mention of it."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'without acute cardiopulmonary disease', which slightly conflicts with the positive finding of aortic tortuosity in the Findings. While 'acute' may technically exclude chronic vascular changes, omitting the aortic finding entirely makes the overall conclusion feel slightly disconnected from the Findings.",
+      "evidence": "Findings: 'There is tortuosity of the thoracic aorta.' vs Impression: 'without acute cardiopulmonary disease.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary, but clinically relevant, finding mentioned in the Findings. While routine negatives are correctly summarized, the positive finding of T-spine osteophytes is lost entirely.",
+      "evidence": "Findings: \"T-spine osteophytes.\" Impression: \"Negative for acute abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states a completely negative exam, which slightly contradicts the Findings that explicitly document a degenerative skeletal finding.",
+      "evidence": "Findings: \"T-spine osteophytes.\" vs Impression: \"Negative for acute abnormality.\""
+    }
+  ]
+}

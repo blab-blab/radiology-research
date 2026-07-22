@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report lacks a distinct 'Findings' section (marked as 'nan') and fails to separate the detailed observations from the summary. The 'Impression' section contains raw descriptive data (e.g., 'Three total images', specific negative findings) rather than a synthesized conclusion, making it impossible to distinguish Findings from Impression.",
+      "evidence": "Findings: nan ... Impression: Three total images. Heart size is normal. Tortuous aorta including mildly ectatic appearing ascending aorta..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a potentially significant finding ('mildly ectatic appearing ascending aorta') and explicitly notes the lack of prior comparisons ('No comparisons are available'). However, it provides no recommendation for follow-up imaging or clinical correlation to establish stability or rule out pathology, which is standard care for an uncharacterized aortic abnormality.",
+      "evidence": "Tortuous aorta including mildly ectatic appearing ascending aorta. No comparisons are available to evaluate stability."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The inclusion of 'Three total images' in the impression is administrative metadata, not a clinical finding or conclusion. It adds no diagnostic value and clutters the summary.",
+      "evidence": "Three total images."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'appearing ascending aorta' introduces unnecessary hedging for a morphological description that is otherwise stated as a fact ('mildly ectatic'). While not dangerous, it is slightly less precise than stating the finding directly.",
+      "evidence": "mildly ectatic appearing ascending aorta"
+    }
+  ]
+}

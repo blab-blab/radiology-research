@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains grammatical errors and awkward phrasing that detract from professional clarity. Specifically, the first sentence is a fragment missing a subject/verb agreement ('and lateral chest examination was obtained' implies 'PA and lateral...'), and 'Aortic appear unremarkable' has a subject-verb agreement error.",
+      "evidence": "Findings: and lateral chest examination was obtained... Aortic appear unremarkable."
+    }
+  ]
+}

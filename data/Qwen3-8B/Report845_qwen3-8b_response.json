@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of minimal subsegmental atelectasis, which is clinically relevant and should be reflected in the summary.",
+      "evidence": "Findings: Minimal subsegmental atelectasis posteriorly. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is unnecessarily vague and fails to clearly state the absence of focal lung opacity, pleural effusion, and pneumothorax in a concise manner.",
+      "evidence": "Impression: No focal lung opacity, pleural effusion of pneumothorax."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a finding of minimal subsegmental atelectasis, which may require clinical correlation or further imaging depending on clinical context.",
+      "evidence": "Impression: No focal lung opacity, pleural effusion of pneumothorax."
+    }
+  ]
+}

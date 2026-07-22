@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the finding of a disrupted inferior sternotomy, which is a highly significant and actionable postoperative complication. It also omits the mild tortuosity of the descending thoracic aorta.",
+      "evidence": "Findings: \"Inferior sternotomy is disrupted.\" vs Impression: \"1. No acute pulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's singular focus on 'no acute pulmonary abnormality' fails to reflect the acute/surgical abnormality described in the Findings, making the overall clinical takeaway inconsistent with the report's body.",
+      "evidence": "Findings: \"...sternotomy noted. Inferior sternotomy is disrupted.\" vs Impression: \"1. No acute pulmonary abnormality.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A disrupted sternotomy is a significant finding that requires direct communication with the clinical team or surgical correlation, but no recommendation or alert is provided in the Impression.",
+      "evidence": "Findings: \"Inferior sternotomy is disrupted.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor capitalization error in the Findings section.",
+      "evidence": "Findings: \"...descending thoracic aorta. sternotomy noted.\""
+    }
+  ]
+}

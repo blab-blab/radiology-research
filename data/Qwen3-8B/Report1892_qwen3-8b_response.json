@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (spurring of the thoracic spine) and fails to address the stable calcified granuloma, which may have clinical implications depending on the patient's history.",
+      "evidence": "Findings: 'Stable right lower lobe calcified granuloma. No focal consolidation, pneumothorax or large pleural effusion. Spurring of the thoracic spine.' Impression: 'Negative for acute abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for the stable calcified granuloma or the thoracic spine spurring, which may require further evaluation depending on the clinical context.",
+      "evidence": "Impression: 'Negative for acute abnormality.'"
+    }
+  ]
+}

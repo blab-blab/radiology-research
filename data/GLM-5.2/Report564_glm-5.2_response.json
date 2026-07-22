@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces new clinical information (thyroid cancer) not mentioned anywhere in the Findings, making the assessment of metastatic disease unsupported by the provided text.",
+      "evidence": "...versus other pathology including metastatic disease in a patient with thyroid cancer."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression adds 'peripheral' to describe the left upper lung nodule, a detail not established in the Findings, and uses slightly awkward phrasing ('sequela infectious process').",
+      "evidence": "Rounded nodular opacity in the peripheral left upper lung which may represent further sequela infectious process..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to 'follow up to resolution' is generic and does not specify the modality or timeframe. Given the mention of metastatic disease, a more specific recommendation (e.g., follow-up chest CT) would be clinically appropriate.",
+      "evidence": "Follow up to resolution recommended."
+    }
+  ]
+}

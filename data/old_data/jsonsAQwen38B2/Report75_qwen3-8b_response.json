@@ -1,0 +1,31 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of aortic ectasia and atherosclerosis, which are clinically significant and should be addressed.",
+      "evidence": "Findings: 'The aorta is ectatic and atherosclerotic but stable.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Changes of emphysema and left lower lobe scarring, both stable.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation for the stable findings, which may be clinically relevant.",
+      "evidence": "Impression: 'Changes of emphysema and left lower lobe scarring, both stable.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not mention the stable calcified granulomas, which are a clinically relevant finding.",
+      "evidence": "Findings: 'The calcified granulomas are stable.'"
+    }
+  ]
+}

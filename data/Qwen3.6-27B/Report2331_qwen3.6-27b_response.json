@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings present in the Findings section. Specifically, it fails to mention the cardiac status ('near top normal' size) and aortic tortuosity, which are often significant for clinical context (e.g., hypertension, cardiovascular risk). While 'low lung volumes with atelectasis' is the primary acute finding, omitting the cardiomegaly/tortuosity entirely from the summary reduces the report's completeness regarding chronic cardiovascular status.",
+      "evidence": "Findings: 'The heart is near top normal in size with tortuosity of the aorta.' Impression: 'Low lung volumes with opacities consistent with focal atelectasis.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in detail level. The Findings describe specific anatomical observations (heart size, aorta, spine), but the Impression only reflects the pulmonary findings. While not a direct contradiction, the Impression does not fully align with the scope of the Findings by ignoring the cardiovascular and skeletal observations entirely.",
+      "evidence": "Findings include 'degenerative changes in thoracic spine' and 'tortuosity of the aorta', which are absent from the Impression."
+    }
+  ]
+}

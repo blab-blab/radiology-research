@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the surgical clips in the left breast and axilla) and fails to address the '-A-' terminating in the superior, which may be a typographical error or an incomplete finding.",
+      "evidence": "There are surgical clips in the left breast and axilla."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase '-A- terminating in the superior' is unclear and lacks proper context, making it difficult to interpret the finding.",
+      "evidence": "There is a -A- terminating in the superior."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not mention the surgical clips or the unclear '-A-' finding, which are included in the Findings, creating a disconnect between the two sections.",
+      "evidence": "There are surgical clips in the left breast and axilla."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides no recommendation for the surgical clips or the unclear '-A-' finding, despite their potential clinical relevance.",
+      "evidence": "No acute cardiopulmonary findings."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size' is unnecessarily wordy and could be more concise.",
+      "evidence": "The cardiomediastinal silhouette and pulmonary vasculature are within normal limits in size."
+    }
+  ]
+}

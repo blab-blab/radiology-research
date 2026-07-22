@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant positive finding (mild cardiomegaly) that was specifically noted in the Findings.",
+      "evidence": "Findings: \"Heart size is mildly enlarged but stable.\" vs Impression: \"1. No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically true that an enlarged heart is not an 'acute' process, stating 'No acute cardiopulmonary process' without mentioning the stable cardiomegaly creates a slight disconnect between the Findings and Impression.",
+      "evidence": "Impression: \"1. No acute radiographic cardiopulmonary process.\""
+    }
+  ]
+}

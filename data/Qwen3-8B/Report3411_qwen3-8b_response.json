@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of low lung volumes with bronchovascular crowding and aortic atherosclerotic vascular calcification, which are clinically relevant and should be addressed.",
+      "evidence": "Findings: There are low lung volumes with bronchovascular crowding. There is aortic atherosclerotic vascular calcification."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or next steps for the identified airspace disease and atelectasis, which are potentially actionable findings.",
+      "evidence": "Impression: 1. Patchy left lower lobe airspace disease, possibly atelectasis or pneumonia. 2. Right mid lung subsegmental atelectasis."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise without losing clarity, particularly in the phrasing of the first finding.",
+      "evidence": "Impression: 1. Patchy left lower lobe airspace disease, possibly atelectasis or pneumonia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'possibly atelectasis or pneumonia' introduces uncertainty that may be appropriate, but the phrasing could be more precise and calibrated to the clinical context.",
+      "evidence": "Impression: 1. Patchy left lower lobe airspace disease, possibly atelectasis or pneumonia."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (right middle lobe atelectasis) mentioned in the Findings, instead summarizing the study as having no acute findings.",
+      "evidence": "Findings: \"There is minimal airspace opacity in the right middle lobe, atelectasis.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor grammatical omission at the end of a sentence in the Findings, missing the noun 'aorta' or 'aortic knob'.",
+      "evidence": "atherosclerotic calcification of the aortic."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'no acute cardiopulmonary findings' can be technically consistent with chronic/minimal findings, the Impression does not clearly reflect the positive finding of atelectasis described in the Findings, creating a slight disconnect between the two sections.",
+      "evidence": "Findings mention \"minimal airspace opacity... atelectasis\" but Impression states \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

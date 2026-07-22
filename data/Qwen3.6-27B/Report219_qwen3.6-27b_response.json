@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The use of 'x- evidence' is non-standard and slightly ambiguous phrasing. While likely intended to mean 'no radiographic evidence,' standard terminology would be 'No evidence' or 'No radiographic evidence.' This minor deviation from standard phrasing prevents a perfect score.",
+      "evidence": "No x- evidence of pulmonary metastatic disease."
+    }
+  ]
+}

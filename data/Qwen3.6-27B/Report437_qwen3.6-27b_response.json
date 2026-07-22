@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the postoperative changes of sternotomy and minimal degenerative spinal changes mentioned in the Findings. While these are often incidental, the sternotomy is a significant historical finding relevant to the patient's surgical history, and its absence from the summary makes the report slightly less complete than ideal.",
+      "evidence": "Findings: 'There are postoperative changes of sternotomy.' Impression: [Does not mention sternotomy]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'There is cardiomegaly' (present tense, descriptive), while the Impression states 'Stable cardiomegaly'. The term 'stable' implies a comparison with prior imaging to determine no change. However, the Findings section does not explicitly mention a comparison with prior studies or describe the stability of the finding, only its presence. This creates a minor inconsistency where the Impression adds information (stability) not explicitly supported by the text of the Findings provided.",
+      "evidence": "Findings: 'There is cardiomegaly.' Impression: 'Stable cardiomegaly.'"
+    }
+  ]
+}

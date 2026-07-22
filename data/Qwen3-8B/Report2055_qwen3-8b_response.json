@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (the presence of pleural effusions and basilar atelectasis) and fails to clearly distinguish between findings and impression, making it difficult to assess the full clinical context.",
+      "evidence": "Small volume bilateral pleural effusions basilar atelectasis. Streaky perihilar opacification, a component of vascular congestion in central pulmonary edema persist."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks standard radiology phrasing, with unclear descriptors such as 'similar appearance to the prior study' which could confuse clinical interpretation.",
+      "evidence": "Similar appearance to the prior study."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression includes a vague statement about 'similar appearance to the prior study' without clear alignment with the Findings, which could lead to misinterpretation of the clinical significance.",
+      "evidence": "Similar appearance to the prior study."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the identified findings, such as pleural effusions, basilar atelectasis, or nodular opacities compatible with metastatic disease, which are clinically significant.",
+      "evidence": "Nodular opacities scattered throughout the lungs compatible with known pulmonary parenchymal metastatic disease."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses vague language such as 'similar appearance to the prior study' without appropriate hedging, which could be interpreted as false certainty about the clinical significance of the findings.",
+      "evidence": "Similar appearance to the prior study."
+    }
+  ]
+}

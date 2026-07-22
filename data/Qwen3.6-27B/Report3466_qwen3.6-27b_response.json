@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section ends with the word 'Normal.' immediately after listing specific abnormalities (streaky perihilar opacities, peribronchial cuffing). This is contradictory and confusing phrasing; it likely intends to summarize the absence of other acute pathology but creates ambiguity by juxtaposing a global negative statement with specific positive findings.",
+      "evidence": "Streaky perihilar opacities. Peribronchial cuffing also noted. No focal consolidation, pneumothorax or large pleural effusion. Normal."
+    }
+  ]
+}

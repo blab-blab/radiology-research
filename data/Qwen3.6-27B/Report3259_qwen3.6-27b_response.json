@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of a 'large calcified granuloma' and fails to mention the stability ('similar to prior studies') of the opacities. While routine negatives are condensed, omitting a distinct structural abnormality (granuloma) and the crucial context of chronicity/stability for the opacities understates the clinical picture. The Impression implies acute or indeterminate pathology by just saying 'Persistent... opacities' without clarifying they are stable/chronic.",
+      "evidence": "Findings: 'large calcified granuloma... similar to prior studies'. Impression: 'Persistent and biapical opacities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology. The Findings describe 'Mild patchy opacities' which are 'similar to prior studies' (implying chronicity/stability), but the Impression labels them 'Persistent and biapical opacities' without explicitly stating they are stable or unchanged, which could be misinterpreted as new or progressive persistence rather than established chronic findings. Additionally, the Findings note a 'large calcified granuloma' in the right apex, while the Impression generalizes to 'biapical opacities', losing the specificity of the dominant finding.",
+      "evidence": "Findings: 'Mild patchy opacities... similar to prior studies'. Impression: 'Persistent and biapical opacities.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a documented structural abnormality (dextro-convex scoliotic curvature of the thoracic spine). While not an acute cardiopulmonary process, it is a clinically significant finding noted in the Findings that should be reflected in the summary to ensure completeness, especially as it may impact future imaging interpretation or clinical management.",
+      "evidence": "Findings: 'Dextro-convex scoliotic curvature of the thoracic spine.' Impression: 'No acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad Impression. The Findings explicitly note spinal scoliosis, but the Impression focuses solely on the absence of acute cardiopulmonary disease without acknowledging the skeletal finding present in the text. This creates a slight disconnect where the reader might assume 'normal' if they only read the impression, missing the chronic structural note.",
+      "evidence": "Findings mention 'Dextro-convex scoliotic curvature', while Impression states 'No acute cardiopulmonary process' without mentioning the spine."
+    }
+  ]
+}

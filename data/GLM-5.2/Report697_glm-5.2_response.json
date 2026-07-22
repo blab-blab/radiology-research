@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error in the Impression uses 'chest x-' instead of 'chest x-ray' or 'chest radiograph'.",
+      "evidence": "Recommend follow up chest x- to document resolution"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the abnormality is 'suggesting' disease and not definitively identified on the lateral view, but the Impression states the finding as a definitive diagnosis without acknowledging the limitation.",
+      "evidence": "Findings: 'suggesting left retrocardiac airspace disease. This is not identified in the lateral view' vs Impression: 'Left basilar airspace disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation language is slightly contradictory; it asks to 'document resolution' (implying the disease is gone) while simultaneously asking for 'better characterization' (implying it is still present and needs further evaluation).",
+      "evidence": "Recommend follow up chest x- to document resolution for better characterization."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The finding is appropriately hedged in the Findings section, but the Impression drops the hedge and states the airspace disease as a confident fact despite the conflicting/limited lateral view.",
+      "evidence": "Findings: 'suggesting left retrocardiac airspace disease' vs Impression: 'Left basilar airspace disease.'"
+    }
+  ]
+}

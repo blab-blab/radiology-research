@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely missing (recorded as 'nan'), making it impossible to verify if all findings are reflected in the Impression. The Impression itself is acting as both Findings and Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant interval increase in heart size is noted, with a differential diagnosis of cardiomegaly versus pericardial fluid. This uncertain and potentially actionable finding lacks any recommendation for further evaluation (e.g., echocardiography or clinical correlation).",
+      "evidence": "This shows significant interval increase in size from the remote comparison. cardiomegaly or pericardial fluid could have this appearance."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor capitalization and punctuation errors are present, though they do not impede clinical interpretation.",
+      "evidence": "cardiomegaly or pericardial fluid could have this appearance."
+    }
+  ]
+}

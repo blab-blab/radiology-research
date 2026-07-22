@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant findings mentioned in the Findings, specifically the atherosclerotic changes of the aorta and the arthritic changes of the skeletal structures.",
+      "evidence": "There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatically awkward and unclear phrasing, making it difficult to parse the exact location and nature of the calcification.",
+      "evidence": "There is hyperinflation lungs due to small calcification is seen posteriorly in the right which may be pleural."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression assigns a specific clinical diagnosis of COPD based solely on the finding of hyperinflation. While clinically plausible, this represents a slight overstatement of the imaging finding without explicit clinical correlation.",
+      "evidence": "Findings: \"There is hyperinflation lungs...\" -> Impression: \"COPD.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An indeterminate calcification is noted with uncertainty regarding its pleural origin, but no recommendation for clinical correlation or comparison with prior imaging is provided to further characterize it.",
+      "evidence": "small calcification is seen posteriorly in the right which may be pleural."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'may be' is appropriately used for the uncertain pleural calcification, but the report jumps to a definitive diagnosis of COPD from the finding of hyperinflation without using any hedging language or requesting clinical correlation.",
+      "evidence": "hyperinflation lungs... may be pleural. -> Impression: COPD."
+    }
+  ]
+}

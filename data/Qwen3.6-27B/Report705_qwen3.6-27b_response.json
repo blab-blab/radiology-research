@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report lacks the standard structure where Findings detail observations and Impression summarizes them.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a fundamental structural inconsistency: the Impression contains specific diagnostic conclusions (heart size, atelectasis) that have no corresponding source text in the Findings section. The Impression cannot be verified against or derived from the provided Findings.",
+      "evidence": "Findings: nan ... Impression: Heart size within normal limits..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a finding ('density near the right costophrenic') and offers a differential ('most suggestive of subsegmental atelectasis'), but provides no recommendation for clinical correlation or follow-up to confirm this diagnosis or rule out other causes (e.g., small effusion, mass). Given the uncertainty implied by 'suggestive', a next step is warranted.",
+      "evidence": "Right hemidiaphragm elevation with density near the right costophrenic most suggestive of subsegmental atelectasis."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'most suggestive of' indicates diagnostic uncertainty, yet the report offers no guidance on how to resolve this uncertainty (e.g., comparison with prior films or clinical correlation). This leaves the clinician without a clear path to interpret the confidence level of the diagnosis.",
+      "evidence": "most suggestive of subsegmental atelectasis"
+    }
+  ]
+}

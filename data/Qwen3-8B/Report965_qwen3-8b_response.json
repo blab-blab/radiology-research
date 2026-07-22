@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding mentioned in the Findings (contrast within small colonic diverticula in the splenic flexure region).",
+      "evidence": "Findings: 'There appears to the contrast within small colonic diverticula in the splenic flexure region.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'There appears to the contrast within small colonic diverticula in the splenic flexure region' is awkwardly phrased and could be more concise and precise.",
+      "evidence": "Findings: 'There appears to the contrast within small colonic diverticula in the splenic flexure region.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a finding that may be clinically relevant (contrast within colonic diverticula).",
+      "evidence": "Impression: '1. No acute cardiopulmonary disease'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the interval removal of the right-sided central venous catheter, which is a clinically significant and actionable change in status documented in the Findings.",
+      "evidence": "Findings: \"There has been interval removal of right-sided central venous catheter.\" | Impression: \"1. Low lung volumes with subsequent bronchovascular crowding and bibasilar atelectasis.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence and location of the enteric tube, which is an actionable finding that typically requires confirmation of proper placement.",
+      "evidence": "Findings: \"Enteric tube is again noted, coursing below the diaphragm the tip of which is seen projecting over the expected location of the body of the stomach.\""
+    }
+  ]
+}

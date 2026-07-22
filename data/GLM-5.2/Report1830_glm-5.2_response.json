@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant chronic findings documented in the Findings, specifically the presence of a pacemaker/defibrillator and the degenerative spinal changes.",
+      "evidence": "Findings: 'Left anterior chest wall pacemaker/defibrillator... Exaggerated thoracic kyphosis. Spurring of thoracic spine.' vs Impression: 'Negative for acute abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically not a direct contradiction, summarizing a report with multiple positive chronic findings simply as 'Negative for acute abnormality' buries relevant documented information in the Impression, creating a slight disconnect between the detailed Findings and the summary.",
+      "evidence": "Impression: 'Negative for acute abnormality.'"
+    }
+  ]
+}

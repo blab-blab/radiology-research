@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the clinically significant finding of a paraspinal foreign body (possible bullet fragment) identified in the Findings. It incorrectly summarizes the study as entirely negative.",
+      "evidence": "Findings: 'Again seen is paraspinal foreign body which may represent a bullet fragment.' Impression: 'Negative chest.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings explicitly describe an abnormality (foreign body), while the Impression states the exam is negative.",
+      "evidence": "Findings: 'Again seen is paraspinal foreign body...' vs Impression: 'Negative chest.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or clinical correlation for the identified foreign body. Given the potential significance of a retained bullet fragment (e.g., lead toxicity, migration risk, or need for surgical evaluation depending on location), omitting this is a critical failure in actionability.",
+      "evidence": "Impression: 'Negative chest.' (No mention of the foreign body or next steps)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "While the Findings appropriately hedge ('may represent'), the Impression resolves this uncertainty by falsely declaring the study negative, effectively removing the finding from clinical consideration rather than managing the uncertainty.",
+      "evidence": "Findings: '...which may represent a bullet fragment.' Impression: 'Negative chest.'"
+    }
+  ]
+}

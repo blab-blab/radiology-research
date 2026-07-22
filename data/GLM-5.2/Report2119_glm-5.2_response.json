@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the calcified right hilar lymph node and right granuloma mentioned in the Findings. While these are likely benign/incidental, they are positive findings that should be reflected in the summary.",
+      "evidence": "Findings: \"There is a calcified right hilar lymph node and right granuloma.\" Impression: \"1 cm nodule within the lung base...\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a 1 cm indeterminate lung nodule, recommending correlation with an abdomen study is non-specific and likely inappropriate; a 1 cm nodule seen only on one view warrants dedicated chest CT imaging for further characterization.",
+      "evidence": "Consider imaging correlation with abdomen study, if available."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The 1 cm nodule is not explicitly described as indeterminate or uncertain in the Impression, though the recommendation for further imaging implies it. Stating it is indeterminate would better calibrate the uncertainty.",
+      "evidence": "1 cm nodule within the lung base, seen only on the lateral view."
+    }
+  ]
+}

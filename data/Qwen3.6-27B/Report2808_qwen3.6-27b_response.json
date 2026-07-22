@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Sequelae of old granulomatous disease'. While this is a chronic/incidental finding, it is explicitly stated in the Findings. A score of 4 requires every clinically significant finding to be reflected; omitting it entirely drops the score. However, since it is not an acute or actionable abnormality requiring specific management, it does not drop to a 1 (which implies omission of a significant/acute finding). It falls into the 2 range because the Impression ('Clear lungs') meaningfully understates the report by ignoring the first sentence of the Findings, which describes parenchymal changes, even if those changes are old.",
+      "evidence": "Findings: 'Sequelae of old granulomatous disease.' Impression: 'Clear lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency. The Findings note 'Sequelae of old granulomatous disease' (implying some scarring or nodularity), while the Impression states 'Clear lungs'. While 'clear' often colloquially means 'no acute pneumonia/effusion', strictly speaking, lungs with granulomatous sequelae are not radiologically 'clear' (which implies normal parenchyma). This is a minor inconsistency in descriptor precision rather than a clinical contradiction regarding acute disease.",
+      "evidence": "Findings: 'Sequelae of old granulomatous disease.' Impression: 'Clear lungs.'"
+    }
+  ]
+}

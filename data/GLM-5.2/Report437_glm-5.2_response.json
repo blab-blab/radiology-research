@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the postoperative changes of sternotomy mentioned in the Findings. While often a routine historical detail, it is a clinically significant observation that should ideally be acknowledged in the summary.",
+      "evidence": "Findings: \"There are postoperative changes of sternotomy.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression describes the cardiomegaly as \"Stable\", but the Findings do not mention stability or provide a comparison to prior imaging to support this claim.",
+      "evidence": "Findings: \"There is cardiomegaly.\" vs Impression: \"2. Stable cardiomegaly.\""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of an ill-defined density overlying the anterior left 5th rib. While routine negatives (normal heart, mediastinum) can be condensed, an indeterminate bony finding ('possibly healing deformity versus superimposition') is clinically significant and requires acknowledgment or recommendation in the impression to ensure it is not overlooked.",
+      "evidence": "Findings: 'There is ill-defined density overlying the anterior left 5th rib...'; Impression: 'Moderate hypoinflation with associated bibasilar atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an uncertain finding ('ill-defined density... possibly healing deformity versus superimposition') but provides no recommendation for further evaluation (e.g., comparison with prior imaging, dedicated rib series, or follow-up). Per the scoring guidelines, a significant or uncertain finding having no recommendation at all warrants a score of 1.",
+      "evidence": "Findings: 'possibly healing deformity versus superimposition of structures.' Impression: [No mention of this finding or next steps]."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the bibasilar opacities as 'adjacent atelectasis' (implying the opacities are likely atelectatic), whereas the Impression states 'associated bibasilar atelectasis'. While not a direct contradiction, the phrasing shift from describing the opacity's nature to stating the presence of atelectasis is slightly imprecise. However, the main inconsistency issue is the omission of the rib finding in the impression, which makes the impression an incomplete summary of the findings.",
+      "evidence": "Findings: 'bibasilar opacities adjacent atelectasis'; Impression: 'associated bibasilar atelectasis'"
+    }
+  ]
+}

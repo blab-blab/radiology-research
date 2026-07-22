@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific anatomical finding (mild eventration of the right hemidiaphragm) identified in the Findings. While 'No acute disease' covers the negative findings, it fails to reflect the positive, albeit likely incidental, observation of diaphragmatic eventration, which is clinically relevant for baseline documentation.",
+      "evidence": "Findings: 'There is mild eventration of right hemidiaphragm.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the summary Impression. The Findings explicitly note an anatomical variant (eventration), while the Impression states 'No acute disease' without acknowledging this finding. While eventration is not 'acute disease,' the Impression does not fully align with the complete content of the Findings by ignoring the positive observation.",
+      "evidence": "Findings: 'There is mild eventration of right hemidiaphragm.' Impression: 'No acute disease.'"
+    }
+  ]
+}

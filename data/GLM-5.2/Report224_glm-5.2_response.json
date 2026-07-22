@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While 'No acute cardiopulmonary abnormality' appropriately condenses the routine negatives, it entirely fails to reflect the positive finding of old right rib fractures mentioned in the Findings.",
+      "evidence": "Findings: \"Old right rib fractures.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is technically supported by the Findings (as rib fractures are not acute cardiopulmonary abnormalities), but it fails to acknowledge the positive finding, making the summary incomplete rather than directly contradictory.",
+      "evidence": "Findings: \"Old right rib fractures.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no underlying detail to support the Impression. The report lacks basic structural completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression cannot be verified against the Findings because the Findings section is missing. Additionally, the specific mention of 'tuberculosis' in the Impression is unusual without supporting text, as standard radiology reports typically summarize routine negatives under a general statement like 'no acute pulmonary disease'.",
+      "evidence": "Findings: nan... Impression: ... No evidence of tuberculosis."
+    }
+  ]
+}

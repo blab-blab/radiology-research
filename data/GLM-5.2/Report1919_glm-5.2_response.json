@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression adds the descriptor 'mild' to the bibasilar airspace disease/atelectasis, which was not specifically characterized by severity in the Findings.",
+      "evidence": "Findings: \"Bibasilar, right greater than left atelectasis/airspace disease noted.\" Impression: \"mild bibasilar, right greater than left airspace disease/atelectasis.\""
+    }
+  ]
+}

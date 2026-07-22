@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of any abnormality, which is already implied in the Findings but not explicitly stated in the Impression.",
+      "evidence": "Findings: 'The heart size and pulmonary vascularity appear within normal limits. The lungs are free of focal airspace disease. No pleural effusion or pneumothorax is seen.' Impression: '1. No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical implications for a finding that is essentially normal, which is unnecessary but also not harmful. However, the lack of any recommendation for a normal finding is not a penalty, but the report does not provide any guidance for the referring clinician, which is suboptimal.",
+      "evidence": "Impression: '1. No evidence of active disease.'"
+    }
+  ]
+}

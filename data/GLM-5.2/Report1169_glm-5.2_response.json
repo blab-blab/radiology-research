@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of the left-sided PICC line and the low lung volumes, both of which are clinically relevant findings noted in the Findings section.",
+      "evidence": "There is left-sided PICC line... Lung volumes are low."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error/typo ('pulmonary are normal') and an awkward phrasing ('These contours are normal') that slightly impedes immediate clarity.",
+      "evidence": "The heart and pulmonary are normal. These contours are normal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression adds the descriptor 'nodular' to the opacity, whereas the Findings only described it as 'vague opacity' (though it did mention 'nodular' is not in the original text, the impression adds it). Additionally, the Impression omits the 'artifact' consideration mentioned in Findings.",
+      "evidence": "Findings: 'vague opacity... may be artifact' vs Impression: 'Vague nodular opacity... may be calcification'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For an indeterminate vague opacity that could be a nodule versus an artifact/calcification, there is no recommendation for clinical correlation or comparison with prior imaging to help resolve the uncertainty.",
+      "evidence": "Vague nodular opacity near the anterior right first rib costicartilage junction. This may be calcification."
+    }
+  ]
+}

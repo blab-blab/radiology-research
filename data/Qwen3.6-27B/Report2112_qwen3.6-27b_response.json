@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'left perihilar and midlung densities' entirely. While it mentions 'midlung scarring', it fails to address the 'perihilar' component mentioned in the Findings, which is a distinct anatomical location that could represent pathology (e.g., edema, infection) rather than just scarring. This is a clinically significant omission.",
+      "evidence": "Findings: 'left perihilar and midlung densities.' Impression: 'Similar-appearing left midlung scarring.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction regarding the catheter tip location. The Findings state the tip may be in the 'proximal SVC or azygos vein', whereas the Impression definitively states it 'may be within the azygos vein' while dropping the SVC possibility. More critically, the Findings describe 'densities' (non-specific), but the Impression labels them as 'scarring' (specific benign etiology) without providing evidence in the findings to support this specific characterization over other possibilities like infection or edema.",
+      "evidence": "Findings: 'Catheter tip may be within the proximal SVC or azygos vein.' vs Impression: 'Distal catheter tip may be within the azygos vein.' Findings: 'left perihilar and midlung densities.' vs Impression: 'Similar-appearing left midlung scarring.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A fractured central venous catheter with a free-floating distal tip is a medical emergency requiring immediate intervention (retrieval) to prevent embolization. The report provides no recommendation for urgent retrieval or cardiology/interventional radiology consultation. Additionally, the characterization of lung densities as 'scarring' without comparison or further workup recommendations ignores the potential for acute pathology.",
+      "evidence": "Impression: '1. Left central venous catheter fracture... Distal catheter tip may be within the azygos vein.' (No recommendation for retrieval provided)."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty by labeling non-specific 'densities' as 'scarring' in the impression. Without prior imaging comparison explicitly cited or described in the findings to confirm stability, asserting a benign etiology for new or uncharacterized densities is under-hedged and potentially dangerous.",
+      "evidence": "Findings: 'left perihilar and midlung densities.' Impression: 'Similar-appearing left midlung scarring.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase '1.9 cm interruption' is slightly ambiguous; it likely refers to the length of the gap or the segment involved, but 'fracture' or 'discontinuity' would be clearer. However, this is a minor issue compared to the clinical errors.",
+      "evidence": "Findings: 'There is 1.9 cm interruption of the tunneled left central venous catheter'"
+    }
+  ]
+}

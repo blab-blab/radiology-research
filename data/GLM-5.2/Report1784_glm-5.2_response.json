@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no detailed radiological description to support the Impression. The report lacks the fundamental Findings/Impression structure.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is missing, the statements in the Impression are completely unsupported by the preceding text.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Calcified right paratracheal and right hilar lymph unchanged' is missing the word 'nodes' after 'lymph', making it slightly non-standard phrasing.",
+      "evidence": "Calcified right paratracheal and right hilar lymph unchanged."
+    }
+  ]
+}

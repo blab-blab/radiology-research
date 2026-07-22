@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings, including the mixed nodular interstitial opacities, the small left pleural effusion, and the large hiatal hernia.",
+      "evidence": "Findings: \"Mixed nodular interstitial opacities... small left sided... Large hiatal hernia.\" vs Impression: omits these findings."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression references airspace opacities in the right upper lobe and a prior chest study, neither of which are mentioned in the Findings. Additionally, the Findings describe 'nodular interstitial opacities' while the Impression refers to 'airspace opacities', which are radiologically distinct.",
+      "evidence": "Findings: \"Mixed nodular interstitial opacities...\" vs Impression: \"The airspace opacities in right upper lobe seen on chest are not visualized on this study...\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A displaced humeral neck fracture is a significant acute finding, but the report provides no recommendation for orthopedic consultation, surgical evaluation, or specific follow-up imaging.",
+      "evidence": "Impression: \"4. Left humerus fracture.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is an awkwardly placed line break in the middle of a sentence, creating a grammatical error that momentarily disrupts readability.",
+      "evidence": "Findings: \"No cavitary lesion to suggest. active tuberculosis.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression states 'No cavitary lung changes to suggest active tuberculosis' as a confident negative, whereas the Findings phrase it as an absence of a specific sign ('No cavitary lesion') rather than a definitive exclusion of the disease.",
+      "evidence": "Findings: \"No cavitary lesion to suggest. active tuberculosis.\" vs Impression: \"No cavitary lung changes to suggest active tuberculosis.\""
+    }
+  ]
+}

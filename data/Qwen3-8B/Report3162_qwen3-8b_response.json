@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely in the report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (right middle lobe scarring as before) is mentioned in the Impression, but no clinical correlation or follow-up is recommended, despite the presence of a prior finding that may require monitoring.",
+      "evidence": "Right middle lobe scarring as before. No acute cardiopulmonary abnormality identified."
+    }
+  ]
+}

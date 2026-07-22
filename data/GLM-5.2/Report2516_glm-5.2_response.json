@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant chronic finding (scarring) and a relevant chronic disease state (hyperinflation) that were specifically detailed in the Findings.",
+      "evidence": "Findings: 'Stable mild hyperinflation, right apical pleural-parenchymal irregularities compatible with scarring.' vs Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'No acute findings' technically aligns with the lack of acute disease in the Findings, it fails to reflect the positive chronic findings mentioned, making the Impression an incomplete summary rather than a direct, fully supported conclusion.",
+      "evidence": "Findings detail 'stable mild hyperinflation' and 'scarring', but the Impression simply states 'No acute findings'."
+    }
+  ]
+}

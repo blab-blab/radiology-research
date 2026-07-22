@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank, making it impossible to verify if the Impression accurately reflects the imaging observations.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Without any documented Findings, the Impression is completely unsupported by the text of the report itself.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The word 'Comparison' at the beginning of the Impression is a stray artifact or incomplete thought that disrupts the flow and clarity of the report.",
+      "evidence": "Impression: Comparison. No suspicious appearing lung nodules identified."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant chronic findings present in the Findings. While 'No acute pulmonary abnormality' covers the negative acute workup, it fails to mention 'hyperexpanded lungs' (suggestive of COPD/emphysema) and 'minimal scarring'. These are actionable for clinical context (e.g., smoking history, baseline lung health) even if not acute emergencies.",
+      "evidence": "Findings: 'Lungs are hyperexpanded. Minimal scarring in both lower lobes.' Impression: '1. No acute pulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings describe specific chronic changes (hyperexpansion, scarring), while the Impression provides a blanket negative statement ('No acute...') that implicitly dismisses these findings as irrelevant to the summary. While not a direct contradiction of fact, it creates a disconnect where the reader must look back at the findings to know the lungs are not 'normal' but rather show chronic changes.",
+      "evidence": "Findings: 'Lungs are hyperexpanded.' Impression: 'No acute pulmonary abnormality.'"
+    }
+  ]
+}

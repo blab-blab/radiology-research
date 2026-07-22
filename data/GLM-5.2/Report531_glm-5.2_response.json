@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits multiple significant findings documented in the Findings section, including the volume loss, mediastinal shift, compensatory hyperinflation, and the congenital absence of the right pulmonary artery.",
+      "evidence": "Findings: \"Right thorax volume loss with some degree of left-to-right mediastinal shift... absence of right pulmonary artery\" vs Impression: \"Negative for acute abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings. While the Findings state there is no acute process (consolidation, pneumothorax, effusion, fracture), summarizing the entire exam as 'Negative for acute abnormality' ignores the documented anatomical abnormalities and prior surgical/congenital changes, making the overall conclusion misleading.",
+      "evidence": "Findings: \"Right thorax volume loss... absence of right pulmonary artery\" vs Impression: \"Negative for acute abnormality.\""
+    }
+  ]
+}

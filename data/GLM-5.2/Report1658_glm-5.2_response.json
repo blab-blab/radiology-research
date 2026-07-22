@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding mentioned in the Findings.",
+      "evidence": "Findings: 'Mild degenerative changes of the thoracic spine.' vs Impression: '1. No acute intrathoracic abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute intrathoracic abnormality, but the Findings note a mild abnormality (degenerative changes of the thoracic spine). While the finding is not acute, stating 'no intrathoracic abnormality' is slightly broader than what the Findings support.",
+      "evidence": "Findings: 'Mild degenerative changes of the thoracic spine.' vs Impression: 'No acute intrathoracic abnormality.'"
+    }
+  ]
+}

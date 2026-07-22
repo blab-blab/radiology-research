@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'Right perihilar opacities' mentioned in the Findings. While bibasilar changes are noted, the distinct right perihilar opacity is not explicitly carried forward, which could be clinically significant (e.g., pneumonia vs. edema).",
+      "evidence": "Findings: 'Right perihilar opacities.' Impression: 'Mild bibasilar atelectasis and/or infiltrates...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the characterization of the cardiac silhouette. The Findings state it is 'mildly enlarged,' but the Impression hedges this significantly by suggesting it might be a 'small pericardial effusion' rather than just cardiomegaly, without evidence in the findings to support distinguishing between the two or favoring one over the other.",
+      "evidence": "Findings: 'The cardiac silhouette is mildly enlarged.' Impression: 'possibly consistent with mild cardiomegaly versus a small pericardial effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant and uncertain findings (right upper lobe pleural thickening vs loculated fluid, right perihilar opacities, bilateral effusions) but provides no recommendation for further evaluation (e.g., CT chest, ultrasound, or clinical correlation). Given the ambiguity ('versus') and potential pathology, a lack of guidance is a critical omission.",
+      "evidence": "Impression: '...pleural thickening versus loculated pleural fluid along the peripheral aspect of the right upper lobe.' [No follow-up recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression introduces new uncertainty ('versus a small pericardial effusion') for the cardiac silhouette that was not present in the Findings (which simply stated 'mildly enlarged'). This shifts the clinical interpretation from a straightforward observation to a differential diagnosis without sufficient justification in the text.",
+      "evidence": "Findings: 'The cardiac silhouette is mildly enlarged.' Impression: 'possibly consistent with mild cardiomegaly versus a small pericardial effusion.'"
+    }
+  ]
+}

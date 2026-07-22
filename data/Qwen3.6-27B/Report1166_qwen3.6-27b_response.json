@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'subsegmental atelectasis over infiltrate' is non-standard and slightly ambiguous. It likely intends to say 'favoring subsegmental atelectasis over infiltrate' or 'atelectasis rather than infiltrate', but the preposition 'over' creates syntactic confusion regarding whether both are present or if one is preferred.",
+      "evidence": "subsegmental atelectasis over infiltrate"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'streaky bibasilar airspace opacities' and expresses uncertainty about whether they represent atelectasis or infiltrate (pneumonia). In the context of low lung volumes, this is an equivocal finding that could represent early pneumonia. Standard practice requires a recommendation for clinical correlation or follow-up imaging to rule out infection, which is absent here.",
+      "evidence": "Streaky bibasilar airspace opacities... subsegmental atelectasis over infiltrate."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression presents the differential (atelectasis vs. infiltrate) as a static statement without appropriate hedging or guidance on how to resolve the uncertainty. By stating 'subsegmental atelectasis over infiltrate' without clarifying that this is a preference rather than a definitive diagnosis, it risks under-hedging a potentially significant finding (pneumonia).",
+      "evidence": "subsegmental atelectasis over infiltrate"
+    }
+  ]
+}

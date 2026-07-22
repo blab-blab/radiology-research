@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the 'low lung volumes' which may be associated with cardiomegaly or other cardiopulmonary conditions.",
+      "evidence": "Findings: 'Mild cardiomegaly. Low lung volumes without focal consolidation, pneumothorax or large pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a mildly abnormal finding (mild cardiomegaly), which may require further evaluation or monitoring.",
+      "evidence": "Impression: 'Mild cardiomegaly without heart failure.'"
+    }
+  ]
+}

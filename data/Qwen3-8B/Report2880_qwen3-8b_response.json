@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which includes a detailed description of the chest that could be summarized but is not reflected in the Impression.",
+      "evidence": "Findings: 'Heart and mediastinal contour normal. Pulmonary vascularity normal. Lungs clear. No pleural effusions or pneumothoraces.' Impression: 'Normal chest.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal finding, which is appropriate, but the absence of any actionable language for a normal finding is not a penalty, yet the report fails to provide any actionable language for a normal finding, which is not required but could be helpful in some contexts.",
+      "evidence": "Impression: 'Normal chest.'"
+    }
+  ]
+}

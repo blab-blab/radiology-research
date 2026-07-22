@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (i.e., 'Sternotomy overlie the heart'), which may be important for surgical or procedural context.",
+      "evidence": "Findings: 'Sternotomy overlie the heart.' Impression: 'Clear lungs. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for a potentially clinically relevant finding (i.e., 'Sternotomy overlie the heart'), which may require correlation with surgical or procedural history.",
+      "evidence": "Findings: 'Sternotomy overlie the heart.' Impression: 'Clear lungs. No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

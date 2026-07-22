@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'old rib fractures and pleural thickening' mentioned in the Findings. While these are chronic/incidental, they are distinct anatomical findings that should ideally be acknowledged or explicitly excluded from the acute summary to ensure completeness.",
+      "evidence": "Findings: 'Old rib fractures and pleural thickening are present on the right.' Impression: 'Hypoinflation with bibasilar focal atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and non-standard phrasing that make it difficult to read. 'Lung volumes remain' is incomplete (remain what?), and 'Heart and pulmonary are normal' is syntactically incorrect (pulmonary is an adjective, not a noun).",
+      "evidence": "Findings: 'Lung volumes remain. ... Heart and pulmonary are normal.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight discrepancy in terminology. The Findings describe 'opacities' (which can imply consolidation/pneumonia) while the Impression interprets them as 'atelectasis'. While this is a valid radiological interpretation, the shift from a descriptive term to a diagnostic one without explicit bridging language creates minor ambiguity about whether infection was ruled out.",
+      "evidence": "Findings: 'opacities are present in both lower lobes.' Impression: 'bibasilar focal atelectasis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings state 'opacities' which is a neutral descriptor, but the Impression definitively labels them as 'atelectasis'. Given that opacities can represent pneumonia, edema, or atelectasis, and no comparison to prior studies is explicitly cited in the text to confirm stability (despite the word 'remain'), the definitive diagnosis of atelectasis may be over-confident without further qualification.",
+      "evidence": "Findings: 'opacities are present...' Impression: '...focal atelectasis.'"
+    }
+  ]
+}

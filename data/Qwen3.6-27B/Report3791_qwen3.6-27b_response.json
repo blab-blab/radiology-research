@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains information (masses, measurements, history) that is not supported by or derived from a visible findings section. The report structure is fundamentally broken as there are no findings to summarize.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression describes specific pathological findings (2 masses, measurements) that are completely absent from the Findings section. There is a total disconnect between the empty findings and the detailed impression.",
+      "evidence": "Findings: nan ... Impression: There are 2 masses within the right chest..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant abnormalities (masses concerning for metastasis) but provides no recommendation for next steps, such as biopsy, staging imaging, or oncology consultation. This is a critical omission for actionable findings.",
+      "evidence": "Impression: ...concerning for metastatic disease... [End of report]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "While 'concerning for' is an appropriate hedge for a radiological impression, the lack of findings makes it impossible to calibrate the certainty. However, assuming the findings existed, the language is reasonably calibrated. The score is lowered slightly because without findings, the basis for this uncertainty assessment is missing, but the phrasing itself isn't falsely certain.",
+      "evidence": "The appearance is concerning for metastatic disease"
+    }
+  ]
+}

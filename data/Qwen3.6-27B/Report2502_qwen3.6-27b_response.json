@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of small bilateral pleural effusions. While routine negatives can be condensed, pleural effusions are clinically significant findings that often require monitoring or management, especially in the context of pulmonary congestion. They should not be silently dropped from the summary.",
+      "evidence": "Findings: '...there are small bilateral pleural effusions.' Impression: [Does not mention effusions]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight disconnect in terminology. The Findings describe 'prominence of the pulmonary markings' and 'small bilateral pleural effusions,' which are objective observations. The Impression interprets this as 'Mild pulmonary vascular congestion.' While clinically reasonable, the shift from descriptive findings to a specific diagnosis without explicitly linking the effusions (a key component of congestion/heart failure) creates a minor gap in logical flow.",
+      "evidence": "Findings: 'prominence of the pulmonary markings... small bilateral pleural effusions' vs Impression: 'Mild pulmonary vascular congestion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a new focal opacity 'worrisome for pneumonitis' and signs of congestion/effusions but provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies to assess resolution. For an acute/new finding like this, a suggestion for short-interval follow-up or clinical correlation is standard and necessary.",
+      "evidence": "Impression: '1. Focal opacity in the right midlung zone worrisome for pneumonitis.' [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'worrisome for pneumonitis' is slightly non-standard and vague compared to 'consistent with pneumonia' or 'suggestive of infection.' It hedges the diagnosis but doesn't clearly state the differential (e.g., atelectasis vs. infection). However, it is not dangerously misleading.",
+      "evidence": "Impression: '...worrisome for pneumonitis.'"
+    }
+  ]
+}

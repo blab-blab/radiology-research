@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'numerous calcifications' noted in the Findings. While these may be chronic/incidental, they are explicitly mentioned as present ('again noted'), and their omission from the summary means the Impression does not fully reflect all findings raised, particularly if these represent known pathology (e.g., granulomatous disease) that requires no change but should be acknowledged for completeness.",
+      "evidence": "Findings: 'Numerous calcifications are again noted.' Impression: 'Clear lungs with heart size upper limits of normal.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency regarding the cardiac silhouette. The Findings describe it as 'upper limits of normal,' while the Impression repeats this phrasing but lacks the article 'the' and capitalization, which is a minor stylistic issue rather than a clinical contradiction. However, strictly speaking, the Impression captures the finding accurately.",
+      "evidence": "Findings: 'heart size is upper limits of normal.' Impression: 'heart size upper limits of normal.'"
+    }
+  ]
+}

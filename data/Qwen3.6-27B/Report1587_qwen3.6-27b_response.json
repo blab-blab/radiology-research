@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'elevation of the left hemidiaphragm' and 'multiple colonic loops in the left upper quadrant' (suggestive of Chilaiditi sign or eventration). While these may be chronic/incidental, they are distinct anatomical findings mentioned in the Findings that are not subsumed by the general statement 'No active cardiopulmonary disease'. Omitting them entirely reduces completeness.",
+      "evidence": "Findings: 'There is elevation of the left hemidiaphragm. Multiple colonic loops are demonstrated in the left upper quadrant.' Impression: '1. No active cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a concerning finding ('anterior shoulder subluxation') but provides no recommendation for clinical correlation, orthopedic evaluation, or dedicated imaging (e.g., shoulder series) to confirm the diagnosis and assess for associated injuries. Given the explicit concern raised, a next step is warranted.",
+      "evidence": "Impression: 'Left humeral head is positioned anterior and inferior to the glenoid, concerning for anterior shoulder subluxation.' [No follow-up recommendation provided]"
+    }
+  ]
+}

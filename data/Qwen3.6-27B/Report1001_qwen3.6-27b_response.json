@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'diffusely prominent' interstitial markings, which is a non-specific descriptor that can be caused by edema, infection, or fibrosis. The Impression jumps to a specific diagnosis of 'Diffuse fibrosis' without supporting evidence in the findings (such as reticulation, honeycombing, or traction bronchiectasis). This creates a disconnect where the conclusion is not fully supported by the descriptive data provided.",
+      "evidence": "Findings: 'Interstitial markings are diffusely prominent...' Impression: 'Diffuse fibrosis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty. 'Prominent interstitial markings' is an equivocal finding that requires clinical correlation or comparison to prior studies to determine if it represents chronic fibrosis, acute edema, or other pathology. Labeling it definitively as 'Diffuse fibrosis' without qualifying language (e.g., 'suggestive of', 'likely') or supporting morphological details is inappropriate and potentially misleading.",
+      "evidence": "Impression: 'Diffuse fibrosis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant abnormality ('Diffuse fibrosis' / prominent interstitial markings) but provides no recommendation for next steps. Standard practice for new or uncharacterized interstitial prominence includes recommending comparison with prior imaging to assess stability or progression, or suggesting clinical correlation/higher-resolution CT if the etiology is unclear. The absence of any guidance leaves the clinician without direction on how to manage this finding.",
+      "evidence": "Impression: 'Diffuse fibrosis. No visible focal acute disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Pulmonary normal' in the Findings is vague and contradictory when placed immediately after describing 'diffusely prominent' interstitial markings. It is unclear what anatomical structures are being referred to as normal (likely lung parenchyma excluding the interstitium?), creating ambiguity.",
+      "evidence": "Findings: 'Interstitial markings are diffusely prominent... Pulmonary normal.'"
+    }
+  ]
+}

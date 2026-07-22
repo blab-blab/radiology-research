@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and nonsensical phrasing that render it ambiguous and confusing. 'Lung volumes are.' is an incomplete sentence, and 'opacities are present in the angulate' uses a word ('angulate') that is not standard anatomical terminology in this context, likely a typo for 'lingula' or 'angle', but as written, it is unintelligible.",
+      "evidence": "\"Lung volumes are. opacities are present in the angulate.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression regarding the nature of the lung findings. The Findings explicitly state 'No focal infiltrates' (implying no consolidation or significant opacity), while the Impression diagnoses 'lingular focal atelectasis' (a specific type of focal opacity/collapse). Additionally, the location 'angulate' in findings does not clearly map to 'lingular' in the impression without assuming a typo.",
+      "evidence": "Findings: 'No focal infiltrates.' vs Impression: 'Hypoinflation with lingular focal atelectasis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty in the Impression by diagnosing specific pathology ('lingular focal atelectasis') despite the Findings being garbled and contradictory. The Findings mention 'opacities' in an unclear location but deny 'focal infiltrates'. Jumping to a specific diagnosis of atelectasis without clear supporting evidence in the text (due to the typos/contradictions) is unjustified.",
+      "evidence": "Impression: 'Hypoinflation with lingular focal atelectasis.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to accurately reflect the Findings because the Findings are incoherent. It introduces a specific diagnosis (lingular atelectasis) that is not clearly supported by the text 'opacities are present in the angulate' and contradicts the statement 'No focal infiltrates'.",
+      "evidence": "Findings: 'opacities are present in the angulate. No focal infiltrates.' Impression: 'lingular focal atelectasis.'"
+    }
+  ]
+}

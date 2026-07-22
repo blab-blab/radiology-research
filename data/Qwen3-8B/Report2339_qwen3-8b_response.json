@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, such as the presence of multiple filled loops of bowel and the noted gastrostomy, which may be relevant for clinical correlation or follow-up.",
+      "evidence": "Findings: 'Multiple -filled loops of bowel are present. Gastrostomy is noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to provide any actionable recommendation for the noted gastrostomy or bowel findings, which may be clinically relevant, especially if the gastrostomy is newly placed or if there is concern for bowel obstruction or other complications.",
+      "evidence": "Impression: '1. Clear lungs.'"
+    }
+  ]
+}

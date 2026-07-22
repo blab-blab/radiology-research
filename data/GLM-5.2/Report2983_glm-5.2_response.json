@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant findings. Both the right lower lobe scarring and the granulomas are mentioned in the Findings but are entirely excluded from the Impression.",
+      "evidence": "Findings: \"There is right lower lobe scarring... Granulomas present.\" Impression: \"1. No acute cardiopulmonary abnormalities. 2. No acute bony abnormalities.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute cardiopulmonary abnormalities, which broadly aligns with the lack of acute findings in the Findings. However, by omitting the scarring and granulomas entirely, the Impression implies a completely normal study rather than one with chronic sequelae.",
+      "evidence": "Findings: \"There is right lower lobe scarring... Granulomas present.\" vs Impression: \"No acute cardiopulmonary abnormalities.\""
+    }
+  ]
+}

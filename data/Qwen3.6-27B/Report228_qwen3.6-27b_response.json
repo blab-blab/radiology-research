@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error/typo in the Findings section ('Surgical is noted') which creates ambiguity about what surgical finding is being described (likely intended to be 'Surgical clips' or 'surgical changes'). While understandable in context, it is non-standard and slightly confusing.",
+      "evidence": "Surgical is noted in the right upper quadrant."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Subcutaneous emphysema is an abnormal finding that often indicates underlying pathology (e.g., pneumothorax, mediastinitis, trauma, or infection). The report identifies it but provides no recommendation for clinical correlation or further evaluation to determine the source, despite stating 'no acute cardiopulmonary abnormality' which might mask the need to investigate the cause of the air.",
+      "evidence": "Subcutaneous emphysema seen along the neck bilaterally... Impression: 2. Subcutaneous emphysema... noted."
+    }
+  ]
+}

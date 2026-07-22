@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of borderline cardiomegaly (heart size upper limits of normal). While routine negatives are correctly condensed, a specific positive/abnormal finding regarding cardiac silhouette size should be reflected in the summary to ensure clinical completeness.",
+      "evidence": "Findings: 'Heart size upper limits of normal...'; Impression: '1. No acute pulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings describe the heart size, but the Impression focuses exclusively on pulmonary status ('No acute pulmonary abnormality'), implicitly ignoring the cardiac finding mentioned in the text. While not a direct contradiction of facts, it creates a disconnect where the Impression does not fully summarize the Findings.",
+      "evidence": "Findings mention 'Heart size upper limits of normal'; Impression only states 'No acute pulmonary abnormality'."
+    }
+  ]
+}

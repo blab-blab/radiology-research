@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the small calcified granuloma noted in the Findings, which is a clinically relevant finding that may require follow-up or clarification.",
+      "evidence": "Findings: 'Small calcified 8 cm granuloma adjacent to the right diaphragm within the right chest.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Left midlung, and left basilar streaky opacity may represent atelectasis' is unnecessarily wordy and could be more concise.",
+      "evidence": "'Left midlung, and left basilar streaky opacity may represent atelectasis'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the left midlung and basilar opacity, which may be a clinically relevant finding that requires further evaluation.",
+      "evidence": "'Left midlung, and left basilar streaky opacity may represent atelectasis'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent atelectasis' is appropriately hedged, but the report could have been more precise in its language.",
+      "evidence": "'Left midlung, and left basilar streaky opacity may represent atelectasis'"
+    }
+  ]
+}

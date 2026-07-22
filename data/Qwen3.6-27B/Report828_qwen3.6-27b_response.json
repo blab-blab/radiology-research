@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error ('a opacity') and slightly wordy phrasing in the impression compared to standard concise radiology style.",
+      "evidence": "There is a opacity in the left lingula."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The impression identifies an indeterminate finding ('lingular atelectasis or infiltrate cannot be ruled out') but fails to provide any recommendation for clinical correlation, follow-up imaging, or comparison with prior studies. Given the uncertainty between benign fat/atelectasis and potential pneumonia (infiltrate), a suggestion for clinical correlation or short-interval follow-up is warranted.",
+      "evidence": "Opacity in the lingula is favored to represent prominent pericardial fat, but lingular atelectasis or infiltrate cannot be ruled out."
+    }
+  ]
+}

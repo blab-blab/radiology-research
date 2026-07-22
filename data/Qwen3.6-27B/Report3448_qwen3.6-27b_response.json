@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'calcific density in the left midlung zone represents old granulomatous disease'. While this is a chronic/incidental finding, it is explicitly identified in the Findings. A score of 4 requires every clinically significant finding to be reflected; while routine negatives can be condensed, specific positive identifications (even if benign/old) are often expected in the summary for completeness, or at least their omission makes the impression slightly less precise than ideal regarding what was actually seen vs just 'no acute disease'. However, given the calibration note that impressions are summaries, this is a borderline 3/4. I will score it 3 because the finding was explicitly characterized as 'old granulomatous disease' rather than just ignored, so omitting it entirely from the summary loses that specific characterization which might be relevant for baseline comparison.",
+      "evidence": "Findings: 'A calcific density in the left midlung zone represents old granulomatous disease.' Impression: 'Hyperexpanded lungs with no focal airspace disease.'"
+    }
+  ]
+}

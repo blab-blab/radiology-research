@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the relative elevation of the right hemidiaphragm and the surgical clips near the gastroesophageal junction, both of which were noted in the Findings.",
+      "evidence": "Findings: 'Relative elevation right hemidiaphragm... Surgical clips near the gastroesophageal junction.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Low lung findings' is vague and non-standard terminology, which could cause confusion. It likely intends to convey 'low lung volumes'.",
+      "evidence": "Impression: '2. Low lung findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'streaky left retrocardiac densities', while the Impression refers to them as 'Left retrocardiac opacities, subsegmental atelectasis'. Assigning a specific diagnosis (atelectasis) to a descriptor (streaky densities) without an intermediate conclusion is a minor inconsistency in phrasing.",
+      "evidence": "Findings: 'Streaky left retrocardiac densities.' vs Impression: 'Left retrocardiac opacities, subsegmental atelectasis.'"
+    }
+  ]
+}

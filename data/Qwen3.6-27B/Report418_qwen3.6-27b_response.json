@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute findings') fails to reflect clinically significant stable abnormalities described in the Findings, specifically cardiomegaly and chronic left base densities. While these are not 'acute', omitting them entirely from the summary leaves the clinician unaware of known baseline pathology that may be relevant for comparison or management.",
+      "evidence": "Findings: 'Stable enlargement of the cardiac silhouette... Stable densities in the left base compatible with scarring...' Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad Impression. The Findings explicitly describe specific stable pathologies (cardiomegaly, scarring), while the Impression provides a blanket negative statement ('No acute findings') that technically ignores the presence of these chronic conditions. While not a direct contradiction in terms of 'acute' vs 'chronic', it creates a disconnect where the summary does not accurately represent the full content of the findings.",
+      "evidence": "Findings describe 'Stable enlargement... Stable densities'; Impression states only 'No acute findings'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies stable cardiomegaly and chronic lung changes but provides no guidance. While these are stable, a high-quality report typically acknowledges the stability explicitly in the impression to reassure the clinician that no new workup is needed for these specific issues, rather than just saying 'no acute findings' which leaves ambiguity about whether the known abnormalities were seen or ignored. More critically, if there were any uncertainty (e.g., 'compatible with scarring'), clinical correlation or comparison to prior studies should be explicitly recommended in the impression to confirm stability, which is missing.",
+      "evidence": "Findings: 'Stable densities... compatible with scarring'; Impression: 'No acute findings' (no mention of stability confirmation or lack of need for follow-up on known issues)"
+    }
+  ]
+}

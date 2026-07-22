@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of degenerative changes of the thoracic spine, which is a clinically relevant detail in the Findings section.",
+      "evidence": "Lateral view reveals degenerative changes of the thoracic spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Low lung volumes atelectasis and bronchovascular crowding' is awkwardly phrased and could be more concise and precise.",
+      "evidence": "Low lung volumes atelectasis and bronchovascular crowding."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for the finding of low lung volumes causing atelectasis and bronchovascular crowding, which may require clinical correlation or further investigation.",
+      "evidence": "Low lung volumes atelectasis and bronchovascular crowding."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not explicitly mention the finding of 'no evidence of focal infiltrate or effusion', which is a routine negative but could be subsumed under the general statement of 'no acute cardiopulmonary abnormalities'.",
+      "evidence": "No evidence of focal infiltrate or effusion."
+    }
+  ]
+}

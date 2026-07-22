@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While the finding is chronic, a contour deformity of a rib is an abnormal finding that should be reflected in the summary to confirm it was reviewed and documented.",
+      "evidence": "Findings: \"Chronic appearing contour deformity of the right posterolateral 7th rib again noted suggestive of old injury.\" Impression: \"No acute findings\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically true that a chronic rib deformity is not an 'acute finding', the Impression's blanket statement contradicts the presence of an abnormality documented in the Findings. The Impression should acknowledge the chronic finding alongside the lack of acute disease.",
+      "evidence": "Findings: \"Chronic appearing contour deformity...\" Impression: \"No acute findings\""
+    }
+  ]
+}

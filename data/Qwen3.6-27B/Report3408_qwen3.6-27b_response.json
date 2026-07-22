@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the study as having 'No acute cardiopulmonary abnormality' but omits mention of the 'Multiple healed bilateral rib fractures' identified in the Findings. While these are chronic/healed and not acute, they are a distinct positive finding that distinguishes this report from a completely normal one. Omitting them makes the Impression slightly less precise than ideal, as it implies a totally unremarkable exam rather than an acute-negative exam with chronic skeletal changes.",
+      "evidence": "Findings: 'Multiple healed bilateral rib fractures.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

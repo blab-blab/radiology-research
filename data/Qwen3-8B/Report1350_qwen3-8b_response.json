@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits key findings from the Findings section, particularly the cortical and trabecular irregularity through the scaphoid, which is a clinically relevant finding that is not reflected in the Impression.",
+      "evidence": "Findings: 'There is also cortical and trabecular irregularity through the of the scaphoid.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unclear and awkwardly phrased, particularly in the Impression section, which contains grammatically incorrect and confusing statements.",
+      "evidence": "Impression: 'Minimally displaced fracture through the of the scaphoid. This may represent a vascular or if tenderness exists over this location then fracture is more.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains inconsistent and confusing phrasing that does not align with the Findings, particularly in the description of the scaphoid and fourth metacarpal findings.",
+      "evidence": "Impression: 'This may represent a vascular or if tenderness exists over this location then fracture is more.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for uncertain findings, such as the vascular lucency in the fourth metacarpal, which could have clinical implications.",
+      "evidence": "Impression: 'This may represent a vascular or if tenderness exists over this location then fracture is more.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent a vascular' is appropriately hedged for an uncertain finding, but the phrasing is awkward and could be more precise.",
+      "evidence": "Impression: 'This may represent a vascular or if tenderness exists over this location then fracture is more.'"
+    }
+  ]
+}

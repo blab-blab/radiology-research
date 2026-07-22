@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'no radiographic evidence of active tuberculosis'. This is a significant finding that should be reflected in the Impression.",
+      "evidence": "Findings: ... No acute osseous findings. Impression: No acute cardiopulmonary findings. Specifically, no radiographic evidence of active tuberculosis."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the finding of 'no radiographic evidence of active tuberculosis', which is a significant clinical finding that may require further investigation or follow-up.",
+      "evidence": "Impression: No acute cardiopulmonary findings. Specifically, no radiographic evidence of active tuberculosis."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant positive finding noted in the Findings.",
+      "evidence": "Findings: 'Atherosclerotic calcifications of the aortic are noted.' vs Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error/typo in the Findings makes the phrasing slightly non-standard.",
+      "evidence": "Atherosclerotic calcifications of the aortic are noted."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of persistent bilateral lower lobe airspace disease, which is explicitly mentioned in the Findings section. This omission could lead to underestimation of the clinical significance.",
+      "evidence": "Findings: 'Persistent bilateral lower lobe airspace disease, not significantly compared to prior.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the persistent airspace disease, which is a clinically relevant finding. The absence of a follow-up or correlation suggestion is inappropriate for a potentially significant finding.",
+      "evidence": "Impression: 'No significant change compared to prior. Bibasilar airspace disease may represent infection or mild edema.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects all documented findings or if the two sections are properly separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The capitalization and sentence structure in the Impression are inconsistent, which slightly detracts from professional presentation, though it does not impede clinical interpretation.",
+      "evidence": "No focal consolidation. blunting of the posterior right sulcus may reflect a right pleural effusion."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is missing, the Impression cannot be directly verified against the detailed radiographic observations, leaving a risk of unsupported additions or omissions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An uncertain finding (possible right pleural effusion) is mentioned without any recommendation for clinical correlation, lateral decubitus view, or follow-up ultrasound to confirm or exclude the effusion.",
+      "evidence": "blunting of the posterior right sulcus may reflect a right pleural effusion."
+    }
+  ]
+}

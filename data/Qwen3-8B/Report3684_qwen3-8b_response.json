@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mild cardiac enlargement and pulmonary vasculature prominence, which are important for clinical management.",
+      "evidence": "The heart is mildly enlarged and pulmonary vasculature appears somewhat more prominent on the left than on the right"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No specific next steps or recommendations are provided for the mildly enlarged heart or prominent pulmonary vasculature, which could be clinically significant.",
+      "evidence": "The lungs appear clear, with no evidence of pleural effusion."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'pulmonary vasculature appears somewhat more prominent on the left than on the right' is somewhat wordy and could be more concise without losing clarity.",
+      "evidence": "pulmonary vasculature appears somewhat more prominent on the left than on the right"
+    }
+  ]
+}

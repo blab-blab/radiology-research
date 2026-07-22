@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (left basilar subsegmental atelectasis) that is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'There are low lung volumes with left basilar subsegmental atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (left basilar subsegmental atelectasis) lacks any recommendation or follow-up language, which is clinically inappropriate.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

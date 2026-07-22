@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'Bilateral scapula appear unremarkable', but the Findings only state 'No acute osseus abnormality' without specifically mentioning the scapula. This introduces a new, specific finding not supported by the Findings text.",
+      "evidence": "Findings: 'No acute osseus abnormality.' vs Impression: 'Bilateral scapula appear unremarkable.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error in the Impression ('scapula' instead of 'scapulae' or 'scapulas').",
+      "evidence": "Bilateral scapula appear unremarkable."
+    }
+  ]
+}

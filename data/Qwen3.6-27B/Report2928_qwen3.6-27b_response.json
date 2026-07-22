@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression uses the vague phrase 'Multiple chronic changes as described above' rather than explicitly stating the specific significant findings (large hiatal hernia, thoracic deformity). While these are stable/chronic and do not require acute intervention, a score of 4 requires that clinically significant findings be reflected in the impression. Omitting the specific nature of the 'chronic changes' forces the reader to re-read the findings to understand what is being referred to, which is slightly less precise than ideal.",
+      "evidence": "Impression: '2. Multiple chronic changes as described above.'"
+    }
+  ]
+}

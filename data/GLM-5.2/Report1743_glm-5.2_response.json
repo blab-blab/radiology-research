@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (stable cardiomegaly) that was explicitly noted in the Findings.",
+      "evidence": "Findings: \"stable cardiomegaly\" vs Impression: \"No acute findings\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The opening phrase in Findings is slightly awkward and wordy, though it does not lead to clinical misinterpretation.",
+      "evidence": "Considering differences in technical factors stable cardiomegaly"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'No acute findings' technically encompasses the lack of consolidation and effusion, it fails to reflect the chronic positive finding of cardiomegaly mentioned in the Findings, creating a minor disconnect between the detailed report and the summary.",
+      "evidence": "Findings mention \"stable cardiomegaly\" but Impression simply states \"No acute findings\""
+    }
+  ]
+}

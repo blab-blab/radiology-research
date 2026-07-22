@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of the slightly enlarged heart and the tortuous aorta mentioned in the Findings.",
+      "evidence": "Heart is slightly large. Aorta remains tortuous."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain an internal contradiction that reduces clarity, stating 'No infiltrates' immediately after describing a 'persistent patchy infiltrate'.",
+      "evidence": "A persistent patchy infiltrate is present in the right middle lobe. No infiltrates."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings contain contradictory statements regarding infiltrates, which creates a minor inconsistency in the overall clinical message of the report.",
+      "evidence": "A persistent patchy infiltrate is present in the right middle lobe. No infiltrates."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A persistent airspace disease/infiltrate in the right middle lobe lacks any recommendation for clinical correlation or follow-up imaging to ensure resolution.",
+      "evidence": "A persistent patchy infiltrate is present in the right middle lobe."
+    }
+  ]
+}

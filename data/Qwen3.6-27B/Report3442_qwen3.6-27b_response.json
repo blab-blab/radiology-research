@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'minimal left basilar opacities' while the Impression interprets this as 'atelectasis versus infiltrate'. While clinically related, the Impression introduces a differential diagnosis (infiltrate) not explicitly stated in the Findings, creating a minor discrepancy in descriptive precision between sections.",
+      "evidence": "Findings: 'minimal left basilar opacities' vs Impression: 'Minimal left basilar atelectasis versus infiltrate'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an uncertain finding ('atelectasis versus infiltrate') which implies a potential pneumonia. Standard practice for such equivocal findings, especially when distinguishing between atelectasis and infection, is to recommend clinical correlation or follow-up imaging if symptoms persist. The report provides no guidance on next steps, leaving the clinician without direction on whether to treat or re-image.",
+      "evidence": "Impression: 'Minimal left basilar atelectasis versus infiltrate.' (No recommendation for clinical correlation or follow-up provided)"
+    }
+  ]
+}

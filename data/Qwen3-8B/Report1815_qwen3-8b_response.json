@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (mild thoracic spine degenerative changes) that is mentioned in the Findings section.",
+      "evidence": "Findings: 'There are mild thoracic spine degenerative changes.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A clinically relevant finding (mild thoracic spine degenerative changes) is not addressed with any recommendation or follow-up language, despite being a potential indicator of underlying pathology.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

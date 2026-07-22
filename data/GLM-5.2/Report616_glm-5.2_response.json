@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits multiple clinically significant findings documented in the Findings, including rib fractures, an elevated hemidiaphragm, and colonic interposition.",
+      "evidence": "Findings: \"broken 1st and 3rd-5... Left hemidiaphragm is mildly elevated. Interposition of the colon...\" vs Impression: \"No acute pulmonary findings.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains multiple incomplete and fragmented sentences that are clinically ambiguous and difficult to interpret.",
+      "evidence": "\"broken 1st and 3rd-5.\", \"Left-sided aortic.\", \"Central airways are.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute findings, which contradicts the presence of acute rib fractures detailed in the Findings.",
+      "evidence": "Findings: \"broken 1st and 3rd-5\" vs Impression: \"No acute pulmonary findings.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Significant findings such as rib fractures and an elevated hemidiaphragm are mentioned without any recommendations for clinical correlation or follow-up imaging.",
+      "evidence": "Findings: \"broken 1st and 3rd-5... Left hemidiaphragm is mildly elevated.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "Hedging is generally acceptable, but the lack of context or completion for some findings makes it hard to tell if the intended certainty level is appropriate.",
+      "evidence": "\"Left-sided aortic.\""
+    }
+  ]
+}

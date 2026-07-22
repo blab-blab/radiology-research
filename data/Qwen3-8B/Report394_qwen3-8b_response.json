@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (the large airspace opacity) and fails to address the routine negatives in a way that clearly separates Findings from Impression.",
+      "evidence": "Findings: 'There is a large airspace opacity in the right lower and middle lobes. There is no pneumothorax. Heart size is normal. Soft tissue and bony structures unremarkable.' Impression: 'Multilobar airspace consolidation.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for a large airspace opacity, which is an abnormal finding that may require further evaluation.",
+      "evidence": "Impression: 'Multilobar airspace consolidation.' No recommendation for further imaging, clinical correlation, or specialist consultation."
+    }
+  ]
+}

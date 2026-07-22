@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The calcified right hilar lymph node mentioned in the Findings is omitted from the Impression. While often benign, it is a positive finding that should ideally be acknowledged.",
+      "evidence": "Findings: \"Calcified right hilar lymph.\" / Impression: [No mention of hilar lymph node]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains incomplete sentences and grammatical errors, and the Impression contains a truncated phrase that cuts off mid-sentence.",
+      "evidence": "Findings: \"Calcified right hilar lymph.\" / Impression: \"since at.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the location and descriptor of the mediastinal finding between the Findings and Impression. Findings describes a 'focal contour abnormality' while the Impression calls it a 'focal convexity of the left inferior posterior mediastinum' (adding 'left' laterality not specified in Findings).",
+      "evidence": "Findings: \"focal contour abnormality of the level of the inferior posterior mediastinum\" vs Impression: \"Focal convexity of the left inferior posterior mediastinum\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a nonemergent chest CT is appropriate but slightly generic; specifying whether contrast is needed or recommending comparison with prior imaging (given the implied history of prior exams) would be more clinically useful.",
+      "evidence": "Impression: \"Nonemergent chest CT may be useful.\""
+    }
+  ]
+}

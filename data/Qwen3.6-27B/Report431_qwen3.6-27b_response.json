@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address the primary clinical question implied by the Findings (evaluation for TB/sarcoidosis) in the context of the study's limitations. More critically, it omits the significant limitation that lateral views were obscured by body habitus, which affects the confidence of the negative conclusion. It also ignores the incidental finding of thoracic spine osteophytes, though this is less critical than the missing context regarding image quality.",
+      "evidence": "Findings: 'Lateral views obscured by patient body habitus.' Impression: 'no radiographic evidence of tuberculosis or sarcoidosis.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction between the Findings and the Impression. The Findings explicitly state that lateral views were obscured, limiting the evaluation. The Impression states there is 'no radiographic evidence' of disease, implying a complete negative study. One cannot definitively rule out apical or mediastinal pathology (relevant for TB/sarcoid) if the lateral views are obscured. The Impression presents false certainty given the stated limitations in the Findings.",
+      "evidence": "Findings: 'Lateral views obscured by patient body habitus.' Impression: 'no radiographic evidence of tuberculosis or sarcoidosis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error and fragmented sentence structure that makes it difficult to read. Specifically, the phrase 'are unchanged from previous exam and appear normal' lacks a subject.",
+      "evidence": "Findings: 'There is no evidence of apical disease. are unchanged from previous exam and appear normal.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('no radiographic evidence') despite the Findings noting that lateral views were obscured. This represents false certainty; the report should have hedged (e.g., 'limited evaluation due to body habitus, but no definite evidence...') or explicitly stated the limitation in the impression.",
+      "evidence": "Findings: 'Lateral views obscured by patient body habitus.' Impression: 'no radiographic evidence of tuberculosis or sarcoidosis.'"
+    }
+  ]
+}

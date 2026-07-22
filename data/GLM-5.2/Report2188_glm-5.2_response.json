@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects the detailed observations or if findings were omitted.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is written in a conversational, narrative style rather than standard concise radiology phrasing, making it somewhat wordy.",
+      "evidence": "There may be some chronic indolent infection here associated with some chronic consolidation. Perhaps some slight progression, but overall change since prior examination."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An area of possible chronic indolent infection and slight progression is noted, but no specific recommendation for clinical correlation or follow-up imaging is provided to address this uncertain finding.",
+      "evidence": "There may be some chronic indolent infection here associated with some chronic consolidation. Perhaps some slight progression..."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'overall change since prior examination' is ambiguous regarding whether the change represents true progression or just expected chronic stability, slightly muddying the hedge on progression.",
+      "evidence": "Perhaps some slight progression, but overall change since prior examination."
+    }
+  ]
+}

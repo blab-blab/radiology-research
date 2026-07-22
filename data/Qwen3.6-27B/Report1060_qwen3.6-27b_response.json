@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute process') omits the specific chronic degenerative findings (thoracic spondylosis and mild dextrocurvature) identified in the Findings. While these are likely incidental, a score of 4 requires that clinically significant or notable findings be reflected in the impression, even if condensed. Omitting them entirely makes the impression less complete than it could be, as 'no acute process' does not explicitly account for the presence of chronic structural changes.",
+      "evidence": "Findings: 'Thoracic spondylosis. Mild dextrocurvature the spine.' Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency between the detailed Findings and the broad Impression. The Findings explicitly note structural abnormalities (spondylosis, curvature), while the Impression states 'No acute process.' While not a direct contradiction (since these are chronic), the Impression fails to acknowledge the positive findings present in the text, creating a slight disconnect where the reader must infer that the noted abnormalities are non-acute.",
+      "evidence": "Findings list specific spinal abnormalities; Impression only states 'No acute process' without referencing the spinal findings."
+    }
+  ]
+}

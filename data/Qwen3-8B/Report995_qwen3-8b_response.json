@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the presence of sternotomy sutures and bypass grafts, which are important for post-operative assessment.",
+      "evidence": "Findings: 'Sternotomy sutures and bypass grafts have been placed in the interval.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Post operative chest with no acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for follow-up, despite the presence of post-operative findings that may require monitoring.",
+      "evidence": "Impression: 'Post operative chest with no acute disease.'"
+    }
+  ]
+}

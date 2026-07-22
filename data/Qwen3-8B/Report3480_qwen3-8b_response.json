@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of cholecystectomy clips, which may be clinically relevant in certain contexts (e.g., surgical history, potential for complications, or correlation with other findings).",
+      "evidence": "Findings: 'Cholecystectomy clips are present.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the presence of cholecystectomy clips, which may be relevant in certain clinical scenarios, especially if the patient has a history of gallbladder disease or if the clips are associated with other findings.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

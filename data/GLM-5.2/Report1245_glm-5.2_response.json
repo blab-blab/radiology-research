@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no underlying detail to support the Impression. The Findings and Impression cannot be meaningfully separated or evaluated for completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Without a Findings section, the Impression is entirely unsupported by the preceding text, violating the expectation that the Impression follows directly from the Findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression mixes positive findings, a comparison, and routine negatives in a slightly disjointed manner. Separating the comparison statement from the positive findings, or placing routine negatives into a general summary statement, would improve flow.",
+      "evidence": "Cardiomegaly, aortic ectasia/tortuosity, cardiomediastinal silhouette appears similar to prior. No focal alveolar consolidation, no definite pleural effusion seen. No typical findings of pulmonary edema."
+    }
+  ]
+}

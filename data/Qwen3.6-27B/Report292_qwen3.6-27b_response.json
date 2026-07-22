@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error and awkward phrasing in the Impression section ('There is raises concern') which reduces professionalism and clarity.",
+      "evidence": "\"There is raises concern for pneumonia.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the opacity as 'vague' and 'not well-demonstrated on the lateral view,' indicating low certainty/visibility. The Impression jumps to a specific diagnosis ('pneumonia') without adequately reflecting the equivocal nature of the finding described in the Findings.",
+      "evidence": "Findings: \"vague area... not well-demonstrated\" vs Impression: \"raises concern for pneumonia\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to follow up after treatment assumes a diagnosis of pneumonia that is not definitively established. For a vague, poorly demonstrated opacity, clinical correlation or short-interval follow-up imaging (e.g., 4-6 weeks) regardless of treatment response is often more appropriate than assuming treatment will resolve it if it isn't infectious.",
+      "evidence": "\"Recommend followup after appropriate treatment to document complete resolution.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language shifts from 'vague' and 'not well-demonstrated' (high uncertainty) in the Findings to 'raises concern for pneumonia' (moderate certainty of specific etiology) in the Impression without sufficient bridging logic or hedging (e.g., 'possible pneumonia').",
+      "evidence": "\"There is raises concern for pneumonia.\""
+    }
+  ]
+}

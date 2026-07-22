@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant positive finding (the dense right base nodule) mentioned in the Findings.",
+      "evidence": "Findings: \"A dense nodule in the right base suggests a previous granulomatous process.\" Impression: \"No acute findings\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically true that a granuloma is not an acute finding, the Impression's blanket negative statement does not clearly align with the presence of an abnormality described in the Findings, creating a minor disconnect.",
+      "evidence": "Findings mention a \"dense nodule\" but Impression simply states \"No acute findings\" without referencing it."
+    }
+  ]
+}

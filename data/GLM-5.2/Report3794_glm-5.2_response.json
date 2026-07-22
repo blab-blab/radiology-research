@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the opacity as overlying the left anterior 5th rib, which is often an artifact or bony cortical irregularity, but the Impression labels it definitively as a 'left lung nodular opacity'. Additionally, the Impression mentions reviewing an old chest film, which is not mentioned in the Findings.",
+      "evidence": "Findings: \"nodular opacity overlies the left anterior 5th rib\" vs Impression: \"6 mm left lung nodular opacity... Old chest film from / from was reviewed\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical errors and awkward phrasing in the Impression: 'than' is used instead of 'then', and the reference to prior images is written as 'from / from'.",
+      "evidence": "If prior images are not available than further evaluation... Old chest film from / from was reviewed"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression refers to the finding as a 'questionable nodule' at the end, which introduces ambiguity after initially calling it a 'nodular opacity' without a hedge.",
+      "evidence": "6 mm left lung nodular opacity... the questionable nodule was not seen."
+    }
+  ]
+}

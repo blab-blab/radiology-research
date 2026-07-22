@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section, specifically the unchanged rib fracture with callus and the calcified hilar granuloma. While these are chronic/stable, omitting the fracture entirely when it is explicitly described as 'unchanged' (implying prior knowledge) reduces completeness compared to a report that acknowledges stability of all noted abnormalities.",
+      "evidence": "Findings: 'There is a unchanged fracture with callus at the left 9th lateral rib.' Impression: Does not mention the rib fracture."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains multiple severe grammatical errors, typos, and incomplete sentences that significantly hinder readability and professional quality. This includes repeated words ('There there'), missing words ('degenerative changes of the.'), and awkward phrasing ('through this is consistent').",
+      "evidence": "Findings: '...through this is consistent with scarring...', 'There there is no lobar pneumonia.', 'There are degenerative changes of the.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality,' which generally aligns with the Findings, but the Findings explicitly note a 'curvilinear density... which most represents a skinfold.' While likely benign, the Impression's broad negative statement ignores this specific artifact description found in the text, creating a slight disconnect between the detailed observation and the summary.",
+      "evidence": "Findings: 'There is a curvilinear density within and along the right costophrenic sulcus which most represents a skinfold.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language regarding the bibasilar opacities is appropriately hedged ('most representing'), but the description of the costophrenic density uses 'most represents' which is acceptable, yet the overall report quality issues (typos) make the confidence in these hedges feel less reliable. However, strictly on calibration, the hedges are not wildly off.",
+      "evidence": "Findings: '...which most represents a skinfold.'"
+    }
+  ]
+}

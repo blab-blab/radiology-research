@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant positive findings mentioned in the Findings, specifically the slightly enlarged heart and low lung volumes with bronchovascular crowding.",
+      "evidence": "Findings: \"The heart is slightly large. There are low lung volumes causing bronchovascular crowding.\" vs Impression: \"No acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no cardiopulmonary abnormalities, which contradicts the Findings that explicitly identify an enlarged heart and low lung volumes.",
+      "evidence": "Findings: \"The heart is slightly large. There are low lung volumes...\" vs Impression: \"No acute cardiopulmonary abnormalities.\""
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up despite the presence of uncertain findings (e.g., 'could represent mild interstitial edema, atypical infection, or chronic interstitial changes'). A recommendation for further evaluation or monitoring is warranted.",
+      "evidence": "Impression: 'Mild cardiomegaly with interstitial prominence, could represent mild interstitial edema, atypical infection, or chronic interstitial changes.'"
+    }
+  ]
+}

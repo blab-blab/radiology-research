@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the stable left mid lung calcified granuloma and the mild pectus excavatum deformity, which are specific findings mentioned in the Findings section.",
+      "evidence": "Stable left mid lung calcified granuloma. Mild pectus excavatum deformity."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'mild hyperinflation', but the Impression generalizes this as 'chronic lung disease'. While hyperinflation can suggest chronic lung disease, this phrasing represents a slight escalation and loss of specificity compared to the objective observation.",
+      "evidence": "Mild hyperinflation of the lungs. -> Changes of chronic lung disease"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "Labeling mild hyperinflation as 'chronic lung disease' introduces a degree of diagnostic certainty that may be slightly overstated for a mild, non-specific radiographic appearance without explicit clinical correlation.",
+      "evidence": "Changes of chronic lung disease"
+    }
+  ]
+}

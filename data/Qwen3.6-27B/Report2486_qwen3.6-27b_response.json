@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific structural finding (rib deformities) identified in the Findings. While 'acute cardiopulmonary abnormality' covers the negative findings, it fails to acknowledge the positive finding of rib deformities, which is clinically relevant for trauma assessment or chronic condition documentation.",
+      "evidence": "Findings: 'Right 7th and 8th rib deformities are noted.' Impression: 'No radiographic evidence of acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad summary in the Impression. The Findings explicitly note rib deformities, but the Impression states there is no acute cardiopulmonary abnormality without mentioning these deformities. While rib fractures/deformities are skeletal, their omission from the summary creates a disconnect where the reader might assume the chest wall was entirely unremarkable based on the Impression alone.",
+      "evidence": "Findings: 'Right 7th and 8th rib deformities are noted.' Impression: 'No radiographic evidence of acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'rib deformities' but provides no recommendation regarding their nature (acute fracture vs. chronic deformity) or need for clinical correlation. In the context of a chest X-ray, distinguishing between acute trauma and old injury is critical. The absence of any guidance (e.g., 'clinical correlation recommended to determine acuity') for an uncertain/positive finding constitutes a failure to provide actionable next steps.",
+      "evidence": "Findings: 'Right 7th and 8th rib deformities are noted.' Impression: [No mention of ribs or recommendation]"
+    }
+  ]
+}

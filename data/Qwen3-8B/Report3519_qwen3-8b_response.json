@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (the cardiac silhouette is not definitively identified and not fully evaluated), which could be important for assessing cardiac involvement or other structural abnormalities.",
+      "evidence": "The cardiac silhouette is not definitively identified and not fully evaluated."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more precise, though it remains understandable.",
+      "evidence": "Large left lower lobe opacity represents a large layering pleural effusion. Right lung is clear."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by attributing the opacity to a pleural effusion without sufficient evidence, which may mislead clinical interpretation.",
+      "evidence": "Large left lower lobe opacity represents a large layering pleural effusion."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for an abnormal finding (large opacity), which is required for actionable language.",
+      "evidence": "Right lung is clear."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('represents a large layering pleural effusion') for a finding that may not be certain, potentially leading to overconfidence in an uncertain diagnosis.",
+      "evidence": "Large left lower lobe opacity represents a large layering pleural effusion."
+    }
+  ]
+}

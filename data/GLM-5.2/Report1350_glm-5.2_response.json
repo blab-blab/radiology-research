@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Missing words and grammatical errors make the report awkward and slightly difficult to read.",
+      "evidence": "irregularity through the of the scaphoid"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Incomplete phrasing leaves the clinical meaning slightly vague, though context implies the intended diagnosis.",
+      "evidence": "fracture is more."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the scaphoid irregularity without explicitly calling it a fracture, while the Impression confidently diagnoses it as a minimally displaced fracture.",
+      "evidence": "Findings: 'cortical and trabecular irregularity' vs Impression: 'Minimally displaced fracture'"
+    }
+  ]
+}

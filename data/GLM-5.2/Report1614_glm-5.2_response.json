@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects the detailed imaging observations. The Findings and Impression cannot be meaningfully separated or evaluated against one another.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There are grammatical errors and awkward phrasing in the recommendations that detract from clarity. 'A followup study and 4 to 6 weeks' misuses 'and' instead of 'in', and 'further characterization with may be warranted' is missing a word (e.g., 'with CT').",
+      "evidence": "A followup study and 4 to 6 weeks could be considered... further characterization with may be warranted."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up is overly non-specific and lacks concrete modality suggestions. While a 4-6 week follow-up is reasonable for suspected pneumonia, the report does not specify the modality (e.g., repeat chest radiograph) and leaves the recommendation for further characterization incomplete.",
+      "evidence": "A followup study and 4 to 6 weeks could be considered... further characterization with may be warranted."
+    }
+  ]
+}

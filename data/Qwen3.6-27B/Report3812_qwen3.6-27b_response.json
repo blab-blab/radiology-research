@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the study as having 'No acute cardiopulmonary abnormality' but omits mention of the chronic findings (atherosclerotic calcification, emphysema/scarring). While these are not acute, explicitly noting 'chronic changes' or 'no acute process superimposed on chronic changes' is more precise than implying a completely normal baseline. However, per calibration notes, condensing routine negatives is acceptable, so this is a minor precision issue rather than a major omission.",
+      "evidence": "Findings: 'Atherosclerotic calcification... Stable biapical lucency and apical scarring...' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, which are all listed as 'nan' (missing). The report appears to be incomplete or improperly formatted, making it impossible to assess whether all findings are addressed.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily repetitive and verbose, with redundant phrases such as 'No of pleural effusions' and 'No of metastasis' which are not standard radiology phrasing.",
+      "evidence": "No of pleural effusions. No of metastasis."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for findings that are normal or routine, which is appropriate, but the formatting and content issues make the report unusable for clinical decision-making.",
+      "evidence": "Normal heart size. Normal pulmonary vasculature. Normal mediastinal contours. Lung parenchyma is clear. No airspace disease. No pulmonary edema. No of pleural effusions. No of metastasis. No of active cardiopulmonary disease."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "There is no uncertainty expressed in findings that are clearly normal, and no hedging is needed. However, the report is not actionable due to formatting and content issues.",
+      "evidence": "Normal heart size. Normal pulmonary vasculature. Normal mediastinal contours. Lung parenchyma is clear. No airspace disease. No pulmonary edema. No of pleural effusions. No of metastasis. No of active cardiopulmonary disease."
+    }
+  ]
+}

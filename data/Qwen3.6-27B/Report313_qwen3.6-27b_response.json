@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'right greater than left bibasilar consolidation' described in the Findings. While the interstitial opacities are mentioned, the distinct consolidative component is not explicitly carried forward, which is clinically significant as it may suggest pneumonia or atelectasis distinct from pure edema.",
+      "evidence": "Findings: 'There is right greater than left bibasilar consolidation.' Impression: 'Enlarged cardiac silhouette with coarse perihilar and lower lobe interstitial opacities...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the cardiac enlargement as 'moderately enlarged' with a specific ratio, while the Impression uses the vaguer term 'Enlarged'. While not a direct contradiction, it loses the severity descriptor provided in the findings.",
+      "evidence": "Findings: 'cardiac silhouette is moderately enlarged'; Impression: 'Enlarged cardiac silhouette'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant pathology (consolidation, effusions, cardiomegaly) and offers a differential diagnosis (infection vs heart failure) but provides no recommendation for clinical correlation or further workup. Given the ambiguity between infection and heart failure, suggesting clinical correlation or comparison with prior studies is standard of care to guide treatment.",
+      "evidence": "Impression: '...may be due to diffuse infection or heart failure.' [No subsequent recommendation provided]"
+    }
+  ]
+}

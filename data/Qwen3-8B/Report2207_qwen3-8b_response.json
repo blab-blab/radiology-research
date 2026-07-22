@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, including the tortuous thoracic aorta and mild degenerative changes in the thoracic spine.",
+      "evidence": "Findings: 'Heart size is within normal limits. Tortuous thoracic aorta. There is patchy right base airspace disease. No pneumothorax or pleural effusion. There mild degenerative changes throughout the thoracic spine.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by focusing only on the right lower lobe pneumonia, while the Findings mention 'patchy right base airspace disease' which may not be equivalent to pneumonia and is not addressed in the Impression.",
+      "evidence": "Findings: 'There is patchy right base airspace disease.' Impression: 'Right lower lobe pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend any follow-up or next steps for the identified findings, which include a possible infectious process (patchy airspace disease) and structural abnormalities (tortuous aorta, degenerative changes).",
+      "evidence": "Impression: 'Right lower lobe pneumonia.' No recommendation for further imaging, clinical correlation, or specialist consultation."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not mention the tortuous thoracic aorta or the mild degenerative changes, which are clinically relevant and should be addressed in the Impression.",
+      "evidence": "Findings: 'Tortuous thoracic aorta. There mild degenerative changes throughout the thoracic spine.' Impression: 'Right lower lobe pneumonia.'"
+    }
+  ]
+}

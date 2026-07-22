@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant chronic findings (atherosclerosis of the thoracic aorta and multilevel degenerative disc disease) that were specifically called out in the Findings.",
+      "evidence": "Impression: No acute cardiopulmonary abnormality."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary abnormality, which is consistent with the lungs and heart, but it ignores the positive finding of aortic atherosclerosis, making the summary slightly incomplete rather than a direct contradiction.",
+      "evidence": "Findings: \"atherosclerosis of the thoracic aorta\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

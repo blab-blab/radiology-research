@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression captures the main finding (improvement in aeration and airspace disease) but omits the secondary, uncertain finding of the minimal streaky opacities in the midlungs. While routine negatives are correctly omitted, this residual finding is clinically relevant enough to warrant at least a brief mention in the summary.",
+      "evidence": "Findings: \"...minimal streaky opacities in the bilateral midlung, which may represent mild residual airspace disease, atelectasis, or underlying changes of chronic lung disease.\" vs. Impression: \"Significant improvement in bilateral airspace disease and improved aeration bilaterally as described above.\""
+    }
+  ]
+}

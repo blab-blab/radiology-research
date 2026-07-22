@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits multiple clinically significant findings present in the Findings section, including a right humeral fracture, osteopenia, and spinal deformity. It fails to address any musculoskeletal pathology.",
+      "evidence": "Findings: 'interval fixation of the right humeral fracture... Osteopenia. Exaggerated kyphosis'; Impression: 'No acute cardiopulmonary finding.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiopulmonary finding,' which contradicts the Findings that describe a 'right humeral fracture' (an acute/subacute traumatic injury) and 'hyperinflated lungs' (suggestive of COPD/emphysema, a chronic but significant pulmonary condition). The impression is not supported by the full scope of findings.",
+      "evidence": "Findings: 'interval fixation of the right humeral fracture... Hyperinflated lungs'; Impression: 'No acute cardiopulmonary finding.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or mention regarding the right humeral fracture, which requires clinical correlation for healing status and potential complications. The report provides no guidance on the osteopenia or spinal kyphosis.",
+      "evidence": "Findings: 'interval fixation of the right humeral fracture'; Impression: [No mention of fracture or follow-up]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and awkward phrasing that hinder readability, such as 'from the -of-view' and 'There is the interval fixation'.",
+      "evidence": "Findings: 'bilateral apices are partially excluded from the -of-view. There is the interval fixation of the right humeral fracture'"
+    }
+  ]
+}

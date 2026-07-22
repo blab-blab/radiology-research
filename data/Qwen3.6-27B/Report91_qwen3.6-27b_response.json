@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression ends with an incomplete sentence fragment ('suggesting.'), rendering the report grammatically broken and clinically ambiguous. It fails to state what the shift suggests (e.g., tension physiology or mass effect).",
+      "evidence": "Impression: ...There is minimal right-to-left cardiomediastinal shift, suggesting."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A moderate pneumothorax (3.2 cm) with mediastinal shift is a potentially urgent finding requiring immediate clinical intervention or specific follow-up instructions (e.g., chest tube placement, admission). The report provides no recommendation whatsoever due to the truncated text.",
+      "evidence": "Impression: Moderate sized right pneumothorax... suggesting."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "While the main finding (pneumothorax) is present, the Impression fails to complete the clinical synthesis regarding the mediastinal shift. Because the sentence is cut off, it does not fully address the clinical significance of the shift mentioned in the Findings.",
+      "evidence": "Findings: Minimal right-to-left cardiomediastinal shift... Impression: ...suggesting."
+    }
+  ]
+}

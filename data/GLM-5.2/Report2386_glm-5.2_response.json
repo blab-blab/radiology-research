@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits multiple clinically significant findings detailed in the Findings section, specifically the two calcified nodules and the hyperexpanded lungs.",
+      "evidence": "Findings: 'There is an 8 mm calcified nodule in the left midlung. There is also a 7 mm calcified nodule near the left hilum. Hyperexpanded lungs...' vs Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings. The Findings explicitly describe chronic abnormalities (nodules and hyperexpansion), making the blanket statement of 'No acute cardiopulmonary findings' misleading without specifically addressing the documented abnormalities.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While calcified nodules are typically benign and hyperexpansion is chronic, documenting them in the Findings without any acknowledgment or recommendation in the Impression fails to provide appropriate clinical context or follow-up guidance (e.g., comparison to prior exams to confirm stability).",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple chronic but clinically significant findings detailed in the Findings, specifically the atherosclerotic calcifications, mild emphysematous changes, bilateral apical pleural scarring, and calcified granuloma.",
+      "evidence": "Impression: No acute cardiopulmonary abnormality."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a grammatical error/typo in the final sentence of the Findings, rendering the phrase incomplete and vague.",
+      "evidence": "The are generally unremarkable."
+    }
+  ]
+}

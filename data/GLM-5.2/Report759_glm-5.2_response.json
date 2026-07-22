@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant abnormal finding entirely. The ectasia of the thoracic aorta is not mentioned in the Impression.",
+      "evidence": "Findings: \"There is ectasia of the thoracic aorta.\" Impression: \"Normal chest film.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings. An abnormal finding is present in the Findings, but the Impression states the exam is normal.",
+      "evidence": "Findings: \"There is ectasia of the thoracic aorta.\" Impression: \"Normal chest film.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An abnormal finding (aortic ectasia) is identified but no clinical correlation or follow-up recommendation is provided.",
+      "evidence": "Findings: \"There is ectasia of the thoracic aorta.\""
+    }
+  ]
+}

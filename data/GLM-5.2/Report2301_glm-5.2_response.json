@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states the cardiomegaly is 'stable', but there is no mention of prior imaging or stability in the Findings to support this conclusion.",
+      "evidence": "Findings: \"Heart is large.\" vs Impression: \"Stable cardiomegaly\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Pulmonary are normal' is missing a noun (likely 'vasculature'), making the sentence grammatically incomplete and slightly ambiguous.",
+      "evidence": "Findings: \"Pulmonary are normal.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'gross evidence' in the Impression is slightly non-standard phrasing for hedging, though it appropriately reflects the limited visibility noted in the Findings.",
+      "evidence": "Impression: \"without gross evidence for failure or pneumonia.\""
+    }
+  ]
+}

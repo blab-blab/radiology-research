@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the 13 mm nodule) and fails to clearly distinguish between findings and impression, despite the presence of a significant abnormality.",
+      "evidence": "Findings: 'There is a 13 mm nodule in the right lower lobe that is relatively dense, but not obviously calcified on the corresponding rib series.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is ambiguous, repetitive, and contains grammatical errors that hinder clear interpretation.",
+      "evidence": "Impression: 'A low KV P chest radiograph can be obtained for confirmation as a there are no comparison studies available in the.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains inconsistent phrasing and grammatical errors that make it difficult to align with the Findings.",
+      "evidence": "Impression: 'If the patient has an outside chest radiograph, comparison can be and the report addended.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide a specific, actionable next step for the 13 mm nodule, which is a clinically significant finding.",
+      "evidence": "Impression: 'A low KV P chest radiograph can be obtained for confirmation as a there are no comparison studies available in the.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probably' is not appropriately calibrated for a finding that is not clearly uncertain, and the report lacks a clear recommendation for further evaluation.",
+      "evidence": "Impression: 'Large nodule at the right lung base that probably represents a granuloma although not it is not densely calcified.'"
+    }
+  ]
+}

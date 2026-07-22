@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (calcified mediastinal lymph node, prominent right paratracheal stripe) and fails to address the emphysema, which may have clinical implications.",
+      "evidence": "Findings: 'Calcified mediastinal lymph. Prominent right paratracheal stripe. Emphysema. No active pulmonary disease. Mild spondylosis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is overly vague and lacks specificity, failing to clearly convey the significance of the findings.",
+      "evidence": "Impression: 'Stable appearance of the chest, see above.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for findings such as calcified lymph nodes, prominent paratracheal stripe, and emphysema, which may require further evaluation.",
+      "evidence": "Impression: 'Stable appearance of the chest, see above.'"
+    }
+  ]
+}

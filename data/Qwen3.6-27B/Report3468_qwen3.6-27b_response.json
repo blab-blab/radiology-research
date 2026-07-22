@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section. Specifically, 'aortic atherosclerotic vascular calcification' and 'mild degenerative changes of the spine' are not mentioned. While routine negatives (no effusion/pneumothorax) can be condensed, positive incidental findings like significant atherosclerosis or spinal degeneration are often clinically relevant for patient management and risk stratification, and their omission reduces the completeness of the summary.",
+      "evidence": "Findings: 'There is aortic atherosclerotic vascular calcification... There are mild degenerative changes of the spine.' Impression: [Does not mention aorta or spine]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor terminology inconsistency regarding the lung findings. The Findings describe 'hyperexpanded' lungs, which is a descriptive term often associated with COPD/emphysema but is not synonymous with it. The Impression diagnoses 'Emphysema'. While clinically correlated, the jump from 'hyperexpanded' to a specific diagnosis of emphysema without explicit mention of parenchymal destruction or bullae in the findings creates a slight disconnect in precision.",
+      "evidence": "Findings: 'The lungs remain hyperexpanded.' Impression: '2. Emphysema.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute disease') omits the specific finding of 'significant degenerative changes' noted in the Findings. While these are likely chronic, describing them as 'significant' makes them clinically relevant details that should be acknowledged or summarized in the impression rather than completely ignored, especially since 'hypoinflated lungs' is also a notable state not fully captured by 'no acute disease'.",
+      "evidence": "Findings: 'Significant degenerative changes... bilaterally.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error/typo ('changes of the are again noted'), which creates ambiguity about the anatomical location (likely intended to be spine or joints) and reduces professional polish.",
+      "evidence": "Findings: 'Significant degenerative changes of the are again noted bilaterally.'"
+    }
+  ]
+}

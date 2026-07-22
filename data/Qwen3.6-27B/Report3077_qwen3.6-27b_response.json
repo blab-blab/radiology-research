@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant detail that the adenopathy is 'unchanged'. While the presence of adenopathy is noted, the stability (implying chronicity or lack of acute progression) is a key part of the clinical picture raised in the Findings. Omitting this forces the clinician to read the full text to determine if this is new or stable disease.",
+      "evidence": "Findings: 'This appears unchanged.' Impression: '1. Left paraspinal/retrocrural adenopathy.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in precision between the Findings and Impression. The Findings explicitly state the finding is 'unchanged', implying stability, but the Impression simply states the presence of adenopathy without qualifying its status relative to prior studies. This creates a slight disconnect where the Impression does not fully reflect the comparative assessment made in the Findings.",
+      "evidence": "Findings: 'This appears unchanged.' Impression: '1. Left paraspinal/retrocrural adenopathy.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a specific abnormality (adenopathy) but provides no guidance on next steps. Even if the finding is stable, standard practice often involves suggesting comparison with older studies if not already done, or noting that no acute change is seen. More importantly, for an indeterminate or persistent finding like adenopathy, simply stating its existence without context (stable vs new) or recommendation (e.g., 'stable, no further imaging required at this time' or 'clinical correlation recommended') leaves the clinician with an incomplete action plan. It falls short of providing a concrete recommendation or clear dismissal.",
+      "evidence": "Impression: '1. Left paraspinal/retrocrural adenopathy.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use the hedge 'appears unchanged', which is appropriate for visual comparison. However, the Impression presents the finding as a definitive statement of fact ('Left paraspinal/retrocrural adenopathy') without carrying forward the nuance of stability or uncertainty regarding its etiology. While not a severe error, it shifts from a comparative assessment to a static label, slightly under-hedging the clinical implication of what that adenopathy represents.",
+      "evidence": "Findings: 'This appears unchanged.' Impression: '1. Left paraspinal/retrocrural adenopathy.'"
+    }
+  ]
+}

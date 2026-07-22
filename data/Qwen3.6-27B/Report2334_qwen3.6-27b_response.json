@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'scattered bilateral granulomas' and 'degenerative changes'. While these are often incidental/stable, the prompt notes that clinically significant or uncertain findings should be reflected. Granulomas can be relevant for infection history (e.g., TB) or malignancy risk depending on context, though their omission is a minor issue given they are likely chronic. More importantly, the Impression does not explicitly mention the 'stable normal cardiomediastinal silhouette', condensing it into the negative space of the acute findings. This is acceptable per calibration notes ('routine negatives... condensed'), but the omission of granulomas makes it slightly less complete than a 4.",
+      "evidence": "Findings: 'Scattered bilateral granulomas.' Impression: [Does not mention granulomas]"
+    }
+  ]
+}

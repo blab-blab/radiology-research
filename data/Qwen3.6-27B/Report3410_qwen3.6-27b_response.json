@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to explicitly mention the stable calcified granuloma/hilar changes. While 'no acute disease' covers the lack of new pathology, omitting the specific chronic finding entirely from the summary when it was explicitly noted in the findings is a meaningful understatement of the report's content.",
+      "evidence": "Findings: 'No change calcified left hilar and left small granuloma.' Impression: 'change. COPD with no acute disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The word 'change' appears as a standalone fragment at the beginning of the Impression, which is grammatically incoherent and ambiguous. It is unclear if this refers to 'no change' (stability) or implies some other modification. This phrasing is confusing and non-standard.",
+      "evidence": "Impression: 'change. COPD with no acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in how stability is communicated. The Findings explicitly state 'No change' regarding the granuloma, but the Impression starts with the isolated word 'change', which could be misread as indicating that changes *are* present, contradicting the 'no acute disease' conclusion.",
+      "evidence": "Findings: 'No change...' vs Impression: 'change.'"
+    }
+  ]
+}

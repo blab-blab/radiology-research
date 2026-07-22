@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary descriptive detail in the Findings section to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic conclusions (decreasing lung volumes, probable effusions) that are completely unsupported by the Findings section, which is empty. There is no logical link between the two sections.",
+      "evidence": "Findings: nan ... Impression: Decreasing lung volumes. Probable bilateral pleural effusions..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant findings (probable bilateral pleural effusions) but provides no recommendation for clinical correlation, further imaging, or follow-up. Given the uncertainty ('probable') and potential clinical significance, a next step is warranted.",
+      "evidence": "Impression: Probable bilateral pleural effusions... [no recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'Probable' suggests uncertainty, but without supporting findings or context in the Findings section, it is unclear if this hedge is justified by image quality/limitations or simply a lack of evidence. It creates ambiguity about the certainty of the diagnosis.",
+      "evidence": "Impression: Probable bilateral pleural effusions"
+    }
+  ]
+}

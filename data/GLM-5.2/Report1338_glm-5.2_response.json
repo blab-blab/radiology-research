@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains a critical typographical omission that renders the sentence incomplete, making it impossible to determine what was being assessed, which compromises the structural completeness of the report.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'have in the interval' is missing a verb (e.g., 'remained stable'), resulting in ungrammatical and confusing language that could slow clinical interpretation.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency between Findings and Impression; Findings uses the positive phrasing 'Both lungs are clear' while the Impression uses the negative phrasing 'No active disease', though the clinical takeaway remains the same.",
+      "evidence": "Both lungs are clear... No active disease."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically significant findings. The report lacks the necessary descriptive detail in the Findings section to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic conclusions (stable cardiac size, granulomas, no fractures) that are completely unsupported by the Findings section, which is empty. There is a total disconnect between the two sections.",
+      "evidence": "Findings: nan ... Impression: Mediastinal cardiac size stable... Pulmonary granulomas."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Pulmonary granulomas' but provides no context regarding their stability, comparison to prior studies, or need for follow-up. Without the Findings section describing these lesions, it is unclear if they are new or old, making appropriate actionability impossible to assess or provide.",
+      "evidence": "Impression: Pulmonary granulomas."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report asserts definitive findings ('stable', 'No acute displaced rib fractures') without any supporting evidence in the Findings section. This creates false certainty as there is no documented observation to back up these claims.",
+      "evidence": "Impression: Mediastinal cardiac size stable... No acute displaced rib fractures."
+    }
+  ]
+}

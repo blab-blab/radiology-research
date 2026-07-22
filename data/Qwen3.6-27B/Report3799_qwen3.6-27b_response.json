@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report lacks the standard structure where Findings detail observations and Impression summarizes them.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a fundamental contradiction between the empty Findings section and the detailed Impression. The Impression contains specific diagnostic conclusions (normal heart, atelectasis, degenerative disease, granuloma) that have no source text in the Findings to support or align with.",
+      "evidence": "Findings: nan ... Impression: Heart size is normal. Minimal subsegmental atelectasis..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 5 mm pulmonary nodule (granuloma). While small nodules often require no immediate intervention, standard reporting usually includes a statement regarding stability or follow-up protocol (e.g., 'stable' implies comparison was made, but the lack of Findings makes this unverifiable; additionally, for an indeterminate nodule, even if likely benign, explicit guidance on surveillance is often expected unless clearly stated as stable with prior comparison). However, the primary failure here is that without Findings, we cannot assess if the recommendation (or lack thereof) matches the observed data.",
+      "evidence": "Stable left lower lobe 5 mm granuloma adjacent to the heart."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'stable' is used in the Impression regarding the granuloma. Stability is a comparative assessment that requires reference to prior imaging described in the Findings. Since Findings are missing, this assertion of stability is unsupported and represents false certainty or an unverified claim.",
+      "evidence": "Stable left lower lobe 5 mm granuloma"
+    }
+  ]
+}

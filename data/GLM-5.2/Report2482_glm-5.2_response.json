@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank, making it impossible to verify if the Impression accurately reflects all clinically significant findings or if routine negatives were properly summarized.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is blank, the Impression is entirely unsupported by the preceding text. There is no way to confirm the presence of the pneumothorax, atelectasis, or normal heart size based on the provided report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A 1 cm pneumothorax is a significant acute finding that requires follow-up language (e.g., clinical correlation, interval follow-up imaging, or comparison to prior imaging), but no recommendation is provided.",
+      "evidence": "Stable 1 cm right apical pneumothorax."
+    }
+  ]
+}

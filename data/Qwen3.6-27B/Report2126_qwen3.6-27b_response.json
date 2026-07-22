@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks a proper structure where findings are described before being summarized.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is incoherent and contains nonsensical phrases that prevent clinical interpretation. Specifically, 'and valve' appears abruptly without context, and the sentence structure is fragmented.",
+      "evidence": "Mild left apical pleural thickening. and valve."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There are no Findings to compare against the Impression, creating a fundamental structural contradiction. Additionally, the Impression itself is internally disjointed with abrupt topic shifts.",
+      "evidence": "Findings: nan ... Impression: Interval improvement... and valve."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the incoherence of the report, no actionable next steps can be derived. The mention of 'valve' is ambiguous (could refer to heart valve or a typo), preventing any specific recommendation.",
+      "evidence": "and valve."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report mixes definitive statements with unclear fragments. The phrase 'Probable prominent epicardial fat pads' uses appropriate hedging, but the surrounding text ('and valve') introduces confusion that undermines the reliability of any uncertainty calibration.",
+      "evidence": "Probable prominent epicardial fat pads on either side."
+    }
+  ]
+}

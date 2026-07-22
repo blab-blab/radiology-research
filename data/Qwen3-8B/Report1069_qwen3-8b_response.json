@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mild hyperexpansion with emphysema-like features, which is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There is mild hyperexpansion with flattening diaphragms and bronchovascular crowding in the lung bases compatible with emphysema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend appropriate follow-up for a potentially significant finding of emphysema-like changes, which may require further evaluation or monitoring.",
+      "evidence": "Impression: 'No acute abnormality.'"
+    }
+  ]
+}

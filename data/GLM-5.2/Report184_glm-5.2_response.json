@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (the right apical nodule) mentioned in the Findings.",
+      "evidence": "Findings: \"A 5 mm stable right apical nodule.\" | Impression: \"No acute cardiopulmonary process.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "While the nodule is described as stable, a pulmonary nodule typically warrants at least a brief mention of continued routine surveillance or clinical correlation in the Impression, rather than being entirely ignored.",
+      "evidence": "Impression: \"No acute cardiopulmonary process.\""
+    }
+  ]
+}

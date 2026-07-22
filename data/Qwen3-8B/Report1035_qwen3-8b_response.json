@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of increased prominence of the vague nodular opacities compared to the previous study, which is a clinically relevant change.",
+      "evidence": "Findings: 'These are slightly more prominent than on the previous study.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, particularly with terms like 'vague nodular opacities' and 'may represent' which do not convey clear diagnostic intent.",
+      "evidence": "Impression: 'Vague nodular opacities in the right lung zone may represent dilated bronchi filled with mucous or possibly focal areas of peribronchial pneumonia.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression uses 'may represent' for findings that are not clearly defined, which introduces minor inconsistency in the certainty of the findings.",
+      "evidence": "Impression: 'Perihilar opacities which may represent changes due to bronchiectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No specific recommendation is made for the indeterminate findings, which could be actionable (e.g., follow-up imaging or clinical correlation).",
+      "evidence": "Impression: 'Perihilar opacities which may represent changes due to bronchiectasis. Vague nodular opacities in the right lung zone may represent dilated bronchi filled with mucous or possibly focal areas of peribronchial pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' is slightly over-hedged for findings that are not clearly defined, which could lead to underestimation of the clinical urgency.",
+      "evidence": "Impression: 'Perihilar opacities which may represent changes due to bronchiectasis.'"
+    }
+  ]
+}

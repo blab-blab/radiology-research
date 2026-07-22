@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'chest in satisfactory position' which is a routine but important technical finding that may affect the interpretation of the study.",
+      "evidence": "Findings: 'The chest is in satisfactory position.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific next steps for a normal finding, which is appropriate, but the absence of any recommendation for a normal study may be seen as under-communicating the lack of findings, though it is not a penalty.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

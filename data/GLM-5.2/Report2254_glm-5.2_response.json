@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary finding mentioned in the Findings. While surgical clips in the upper abdomen are an incidental finding on a chest radiograph, they represent a clinically relevant detail that should be reflected in the summary to acknowledge the patient's surgical history.",
+      "evidence": "Findings: 'There are surgical clips seen within the upper abdomen.' | Impression: 'Clear lungs. No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

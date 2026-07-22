@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (atherosclerotic calcifications in the thoracic aorta) and fails to address the presence of a calcified granuloma, which may have clinical significance.",
+      "evidence": "Findings: 'Atherosclerotic calcifications present within the thoracic aorta. ... Calcified granuloma is present within the right lower lobe.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a calcified granuloma, which may be a sign of prior infection or tuberculosis and may require further evaluation.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the right lower lobe atelectasis mentioned in the Findings, which is a clinically relevant secondary finding. It also drops the descriptors 'loculated' and 'moderate sized' (though 'moderate' is retained).",
+      "evidence": "Findings: 'Moderate sized right loculated pleural effusion with right lower lobe atelectasis.' vs Impression: '1. Moderate right pleural effusion.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression drops the specification that the effusion is 'loculated', slightly altering the clinical picture of the finding described in the Findings.",
+      "evidence": "Findings: 'right loculated pleural effusion' vs Impression: 'right pleural effusion'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A loculated pleural effusion with atelectasis is a significant finding that often warrants clinical correlation or further evaluation (e.g., ultrasound or CT), but no next steps or recommendations are provided.",
+      "evidence": "Impression: '1. Moderate right pleural effusion.'"
+    }
+  ]
+}

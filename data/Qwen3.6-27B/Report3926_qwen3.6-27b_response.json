@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'without acute cardiopulmonary abnormalities' but omits the explicitly stated finding of cardiomegaly ('heart is large'). While cardiomegaly may be chronic/unchanged, it is a significant structural abnormality that should be acknowledged in the summary rather than subsumed under a blanket negative statement, which implies normal cardiac size.",
+      "evidence": "Findings: 'The heart is large...'; Impression: 'without acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings, which explicitly identify cardiomegaly and mediastinal widening (attributed to cardiomegaly/aorta), and the Impression, which broadly claims no cardiopulmonary abnormalities. While 'acute' qualifies the statement, the phrasing risks misleading the reader into thinking the heart size is normal, creating a disconnect between the detailed findings and the summary conclusion.",
+      "evidence": "Findings: 'The heart is large... Slightly widened mediastinum'; Impression: 'without acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

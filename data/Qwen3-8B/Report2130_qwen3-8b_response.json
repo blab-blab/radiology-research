@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of B-lines and the posterior effusion, which are clinically significant findings in the Findings section.",
+      "evidence": "Findings: 'There is interstitial pulmonary edema with the presence of B-lines. There is a posterior effusion.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'These lesions are and could be followed up radiographically after treatment of edema, or could be further characterized with CT' is wordy and repetitive, reducing clarity.",
+      "evidence": "Impression: 'These lesions are and could be followed up radiographically after treatment of edema, or could be further characterized with CT.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is overly vague and lacks specificity. The report suggests 'follow up radiographically after treatment of edema' and 'further characterized with CT' without specifying the timing or modality of follow-up.",
+      "evidence": "Impression: 'These lesions are and could be followed up radiographically after treatment of edema, or could be further characterized with CT.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not clearly address the 17 mm and 10 mm nodular opacities as separate findings, which could be important for clinical management.",
+      "evidence": "Findings: 'There is an oval, 17 mm nodular opacity projecting between the posterior left 5th and 6th ribs. There is a 10 mm nodular density projecting over the right posterior 4th rib.'"
+    }
+  ]
+}

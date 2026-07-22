@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings such as the calcified granuloma and coronary artery stent, which are explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Calcified granuloma in the anterior segment of the right lower lobe. Coronary artery stent.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend follow-up or clinical correlation for the calcified granuloma, which may be a sign of prior infection or TB, and the coronary artery stent, which may require monitoring.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

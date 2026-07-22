@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The Impression stands alone without supporting descriptive text, violating the requirement that Findings and Impression be distinguishable and that the Impression reflects findings from the Findings section.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error and vagueness in describing normal anatomy.",
+      "evidence": "Heart size and pulmonary appear normal"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('minimal streaky opacity... possibly... pneumonia') but provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies. For a potentially acute finding like pneumonia, lack of guidance is a significant omission.",
+      "evidence": "1. There is minimal streaky opacity in the posterior lungs, possibly cyst, scarring, or pneumonia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'possibly' is appropriate for uncertainty, but the list of differentials ('cyst, scarring, or pneumonia') mixes chronic/incidental findings with acute pathology without stratifying likelihood. While not false certainty, it fails to guide the clinician on which possibility is most likely given the description 'streaky opacity' (which favors atelectasis/scarring over cyst).",
+      "evidence": "possibly cyst, scarring, or pneumonia"
+    }
+  ]
+}

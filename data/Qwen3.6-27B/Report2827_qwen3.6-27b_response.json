@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings section, specifically the presence of shrapnel and a bullet (foreign bodies), as well as subcutaneous emphysema. While 'hemopneumothorax' covers the lung pathology, the retained foreign bodies are distinct actionable/clinical details that should be summarized or referenced.",
+      "evidence": "Findings: 'shrapnel is overlying the right lower lobe. There is a round bullet overlying the T10 vertebral body... right axillary subcutaneous emphysema.' Impression does not mention foreign bodies or emphysema."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in severity characterization. The Findings describe the pneumothorax as '10 mm in maximal thickness' (which is typically small/moderate depending on context, but certainly not large) and hemorrhage separately. The Impression labels this a 'Moderate right-sided hemopneumothorax'. While 10mm is not trivial, calling it 'moderate' without qualifying the hemorrhage component (described only as 'density... representing hemorrhage') creates a slight inconsistency in how the severity is aggregated versus described. More critically, the Findings list specific traumatic injuries (bullet, shrapnel) which imply a trauma context, but the Impression focuses heavily on the tube and pneumothorax, potentially underplaying the retained foreign bodies' clinical weight.",
+      "evidence": "Findings: 'right-sided pneumothorax with 10 mm in maximal thickness... density is seen within the right lower lobe representing hemorrhage.' Impression: 'Moderate right-sided hemopneumothorax'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and non-standard phrasing that reduce clarity. Specifically, 'shrapnel is overlying' lacks an article ('there is shrapnel'), and 'density is seen... representing hemorrhage' is awkwardly phrased compared to standard radiological syntax.",
+      "evidence": "Findings: 'shrapnel is overlying the right lower lobe... density is seen within the right lower lobe representing hemorrhage.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'Probable' is used for the rib fracture, which is appropriate hedging. However, the Impression aggregates the pneumothorax and hemorrhage into a single 'Moderate hemopneumothorax' statement without clarifying if the hemorrhage volume is significant enough to warrant that descriptor, or if it's just a small contusion. This is a minor calibration issue.",
+      "evidence": "Impression: '1. Moderate right-sided hemopneumothorax as detailed above.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'bibasilar and perihilar interstitial opacities' without assigning a severity, but the Impression specifically labels them as 'mild' interstitial pulmonary edema. While clinically reasonable, this addition of severity is not explicitly supported by the Findings text.",
+      "evidence": "Findings: \"Bibasilar and perihilar interstitial opacities.\" vs Impression: \"mild interstitial pulmonary edema.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings objectively describe 'interstitial opacities', which is a non-specific descriptor. The Impression converts this directly into a confident diagnosis of 'interstitial pulmonary edema' without any hedging (e.g., 'likely' or 'probably'). While edema is a common cause, stating it as a definitive diagnosis without clinical correlation or slight hedging may be an overstatement of certainty.",
+      "evidence": "Findings: \"interstitial opacities\" -> Impression: \"interstitial pulmonary edema\""
+    }
+  ]
+}

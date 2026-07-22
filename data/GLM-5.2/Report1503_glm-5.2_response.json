@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects all observed findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains a direct contradiction regarding the epiglottis. It states that evaluation is limited by rotation, but then immediately asserts the epiglottis is 'normal in size and caliber', which is unsupported if it cannot be fully evaluated.",
+      "evidence": "limits evaluation of the epiglottis which is normal in size and caliber."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge regarding the epiglottis is miscalibrated. If rotation limits the evaluation, the radiologist cannot confidently declare it definitively normal.",
+      "evidence": "limits evaluation of the epiglottis which is normal in size and caliber."
+    }
+  ]
+}

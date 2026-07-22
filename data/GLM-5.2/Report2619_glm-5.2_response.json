@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects the detailed radiographic observations. The report lacks the fundamental Findings/Impression separation.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is abruptly cut off mid-sentence, leaving the reference to the prior CT scan incomplete and creating ambiguity about the stability or context of the nodular opacities.",
+      "evidence": "The small nodular opacities were present on the old CT scan from"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because there are no Findings documented, the observations listed in the Impression (such as hilar lymph nodes, thoracic spurring, and interstitial opacities) are entirely unsupported by the rest of the report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a finding that could be consistent with sarcoidosis and is referenced as being present on an old CT scan, there is no recommendation for clinical correlation or further follow-up to ensure the ambiguous finding is addressed.",
+      "evidence": "This could be consistent with sarcoidosis."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'could be consistent with' is slightly non-standard phrasing for radiology (typically 'may represent' or 'is consistent with'), though it appropriately conveys uncertainty regarding the etiology of the nodular opacities.",
+      "evidence": "This could be consistent with sarcoidosis."
+    }
+  ]
+}

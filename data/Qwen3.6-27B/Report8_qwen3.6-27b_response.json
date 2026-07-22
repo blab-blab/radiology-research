@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the mention of the cervical spinal fusion hardware noted in the Findings. While 'No acute cardiopulmonary disease' accurately summarizes the negative pulmonary/cardiac findings, it fails to acknowledge the incidental/interim finding of the spinal fusion, which is a distinct anatomical observation present in the report body.",
+      "evidence": "Findings: 'There is an interim cervical spinal fusion partly evaluated.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency regarding scope. The Findings explicitly evaluate and comment on the cervical spine ('interim cervical spinal fusion'), but the Impression is strictly limited to cardiopulmonary status, ignoring the extra-thoracic finding mentioned in the body. This creates a slight disconnect where the reader must look back at the findings to know what was seen outside the lungs/heart.",
+      "evidence": "Findings mention 'cervical spinal fusion'; Impression only states 'No acute cardiopulmonary disease'."
+    }
+  ]
+}

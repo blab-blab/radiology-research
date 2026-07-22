@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression captures the primary abnormal finding but omits the secondary detail that the adenopathy is unchanged, which is a clinically relevant point regarding stability that was explicitly mentioned in the Findings.",
+      "evidence": "Findings: \"This appears unchanged.\" vs Impression: \"1. Left paraspinal/retrocrural adenopathy.\""
+    }
+  ]
+}

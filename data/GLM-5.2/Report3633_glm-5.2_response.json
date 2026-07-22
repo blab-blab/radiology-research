@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant secondary findings mentioned in the Findings, specifically degenerative spine changes and low lung volumes. Calling the exam 'unremarkable' buries these findings.",
+      "evidence": "Findings: 'Degenerative changes of the thoracic spine... Low lung volumes.' | Impression: 'Unremarkable examination of the chest.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. An exam with documented degenerative changes and low lung volumes is not strictly 'unremarkable', even if there is no acute cardiopulmonary disease.",
+      "evidence": "Findings: 'Degenerative changes... Low lung volumes.' vs Impression: 'Unremarkable examination...'"
+    }
+  ]
+}

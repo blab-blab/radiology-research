@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (calcified granuloma in the right lower lobe) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Calcified granuloma is present in the right lower lobe.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (calcified granuloma) lacks any recommendation or clinical correlation, which is inappropriate for a potentially clinically relevant lesion.",
+      "evidence": "Findings: 'Calcified granuloma is present in the right lower lobe.' Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

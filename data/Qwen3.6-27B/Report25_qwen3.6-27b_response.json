@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of emphysema (hyperlucent/hyperinflated lungs), which is a clinically significant chronic condition distinct from the acute airspace disease. While routine negatives are condensed, significant positive findings like COPD/emphysema should be acknowledged in the summary.",
+      "evidence": "Findings: 'The lungs are hyperlucent and hyperinflated compatible with emphysema.' Impression: Does not mention emphysema or chronic lung changes."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a specific etiology ('inhalational injury') that is not supported by the Findings. The Findings describe generic 'airspace disease' and effusions without mentioning tracheal burns, soot, or other signs specific to inhalation injury. This creates an unsupported leap in logic.",
+      "evidence": "Findings: 'left lower lobe airspace disease... moderate left pleural effusion'. Impression: 'This may be secondary to inhalational injury.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'Recommend followup to ensure complete resolution' is vague and non-specific. It does not specify the modality (e.g., repeat CXR or CT), the timing, or the clinical context for when this follow-up is appropriate. For a moderate effusion and airspace disease, more concrete guidance (e.g., 'clinical correlation recommended' or specific imaging interval if indicated) would be better.",
+      "evidence": "Impression: 'Recommend followup to ensure complete resolution.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses hedging ('may be') for a specific diagnosis (inhalational injury) that is not suggested by the imaging findings provided. This creates false uncertainty around a speculative etiology rather than appropriately hedging the nature of the airspace disease itself (e.g., pneumonia vs. atelectasis).",
+      "evidence": "Impression: 'This may be secondary to inhalational injury.'"
+    }
+  ]
+}

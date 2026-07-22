@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is missing entirely (recorded as 'nan'), meaning there is no underlying text to verify if the Impression accurately captures all clinically significant findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An equivocal finding ('pleural effusion versus minimal pleural thickening') is mentioned without any recommendation for clinical correlation or follow-up imaging (e.g., lateral or decubitus views, or comparison to prior exams) to resolve the uncertainty.",
+      "evidence": "pleural effusion versus minimal pleural thickening bilaterally."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrasing 'pleural effusion versus minimal pleural thickening' is slightly informal and non-standard for expressing radiographic uncertainty, though it does convey the equivocal nature of the finding.",
+      "evidence": "pleural effusion versus minimal pleural thickening bilaterally."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of chronic-appearing right base patchy airspace opacity/scarring, which was specifically described in the Findings.",
+      "evidence": "There is right base patchy airspace opacity. This appears chronic and may be due to scarring."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the routine negative finding of no pleural effusion and the stable cardiomediastinal silhouette. While routine negatives can be condensed, they are entirely dropped here without a general summary statement.",
+      "evidence": "unchanged cardiomediastinal silhouette... There is no significant pleural effusion."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression lacks punctuation between the primary finding and the recommendation, causing a minor run-on sentence that slightly reduces readability.",
+      "evidence": "Right upper lobe airspace consolidation Please correlate clinically for pneumonia."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the opacity as being in the 'mid right lung' and 'radiating from the right hilum', while the Impression localizes it definitively to the 'Right upper lobe'. While the fissural signs support upper lobe involvement, the localization in the Impression is more definitive than the descriptive language in the Findings.",
+      "evidence": "airspace opacity in the mid right lung... Right upper lobe airspace consolidation"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for clinical correlation is appropriate for a consolidation, but it is phrased somewhat generically. A more specific recommendation could mention evaluating for infectious signs or symptoms.",
+      "evidence": "Please correlate clinically for pneumonia."
+    }
+  ]
+}

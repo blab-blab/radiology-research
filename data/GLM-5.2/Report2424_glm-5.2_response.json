@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of arthritic changes noted in the Findings.",
+      "evidence": "Findings: \"Arthritic changes of the skeletal structures are noted.\" Impression: \"No acute pulmonary disease. No gross evidence for rib fracture.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'No gross evidence for rib fracture', but rib fractures were not evaluated or mentioned in the Findings section.",
+      "evidence": "Findings: \"The lungs are clear... Arthritic changes of the skeletal structures are noted.\" Impression: \"No gross evidence for rib fracture.\""
+    }
+  ]
+}

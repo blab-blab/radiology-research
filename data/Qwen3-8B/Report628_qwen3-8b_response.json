@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of a retrocardiac left paraspinal bulge concerning for a descending thoracic aortic aneurysm, which is explicitly mentioned in the Findings.",
+      "evidence": "There is a retrocardiac left paraspinal bulge concerning for a descending thoracic aortic aneurysm."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Chest CTA could be obtained as a' is incomplete and lacks clarity, making it ambiguous and unprofessional.",
+      "evidence": "Chest CTA could be obtained as a."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The term 'aneurysmal enlargement' is used in the Impression, but the Findings only describe the aorta as 'near 5 cm in diameter' without explicitly stating it is an aneurysm, which could lead to confusion.",
+      "evidence": "The aortic is near 5 cm in diameter. There is a retrocardiac left paraspinal bulge concerning for a descending thoracic aortic aneurysm."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'Chest CTA' is incomplete and lacks specificity, and no further follow-up is suggested for the potential aneurysm, which is a significant finding.",
+      "evidence": "Chest CTA could be obtained as a."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'concerning for a descending thoracic aortic aneurysm' is used in the Findings, but the Impression does not reflect this concern with appropriate hedging or urgency, which could lead to underestimation of the risk.",
+      "evidence": "There is a retrocardiac left paraspinal bulge concerning for a descending thoracic aortic aneurysm."
+    }
+  ]
+}

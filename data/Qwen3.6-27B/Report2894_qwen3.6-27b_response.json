@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the status of multiple indwelling medical devices (tracheostomy tube, right subclavian catheter, left PICC line). While routine negatives are condensed, the position and stability of these lines are clinically significant findings that should be reflected in the summary to confirm proper placement and rule out complications like malposition or pneumothorax related to insertion.",
+      "evidence": "Findings: 'The tracheostomy tube is in stable position. Right subclavian catheter tip is in the lower SVC. The left upper extremity PICC tip is in the mid SVC.' Impression: '1. No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed device assessment in the Findings and the broad negative summary in the Impression. The phrase 'No acute cardiopulmonary findings' technically covers the lung/heart status but fails to explicitly acknowledge the confirmed stable position of the lines, creating a slight disconnect where the reader must assume line stability is implied by 'no acute findings' rather than it being stated.",
+      "evidence": "Findings detail specific line positions; Impression only states 'No acute cardiopulmonary findings' without mentioning device status."
+    }
+  ]
+}

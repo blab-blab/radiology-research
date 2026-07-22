@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of right greater than left biapical bullous emphysema, which is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'There is right greater than left biapical bullous emphysema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to address the clinical significance of bullous emphysema, which may require further evaluation or follow-up, especially if it is a new or progressive finding.",
+      "evidence": "Impression: 'No evidence of acute cardiopulmonary process.'"
+    }
+  ]
+}

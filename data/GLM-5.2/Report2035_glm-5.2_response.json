@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant secondary findings mentioned in the Findings, specifically the old granulomatous disease and the degenerative spine changes.",
+      "evidence": "Findings: \"Sequelae of old granulomatous disease... Degenerative changes in the spine.\" vs Impression: \"Hyperexpanded but clear lungs.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression loses the specific diagnostic implication of the hyperexpansion noted in the Findings.",
+      "evidence": "Findings: \"Hyperexpanded lungs suggesting obstructive lung disease.\" vs Impression: \"Hyperexpanded but clear lungs.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's phrasing ('but clear lungs') slightly understates the explicit abnormal finding of hyperexpansion by contrasting it with a negative, making the overall takeaway less precise than the Findings.",
+      "evidence": "Impression: \"Hyperexpanded but clear lungs.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Findings suggest a specific clinical condition (obstructive lung disease), but the Impression provides no recommendation for clinical correlation to ensure this is addressed.",
+      "evidence": "Findings: \"suggesting obstructive lung disease\""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute abnormality' and 'Stable chest', which omits the specific finding of 'Persistent prominent interstitial markings of the right upper lobe'. While this may be chronic, it is a distinct radiological finding that should be acknowledged or explicitly stated as stable/chronic in the impression to ensure the reader knows it was seen and assessed, rather than implying a completely normal lung parenchyma.",
+      "evidence": "Findings: 'Persistent prominent interstitial markings of the right upper lobe.' Impression: 'No acute abnormality. Stable chest.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad Impression. The Findings note specific persistent abnormalities (interstitial markings), while the Impression uses the blanket term 'No acute abnormality'. While not a direct contradiction if the markings are chronic, it creates ambiguity about whether the 'stable chest' comment accounts for those specific markings or ignores them.",
+      "evidence": "Findings: 'Persistent prominent interstitial markings...' vs Impression: 'No acute abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a persistent abnormality ('prominent interstitial markings') but provides no guidance on its nature (e.g., fibrosis, edema, infection) or need for follow-up. For a 'persistent' finding, the impression should ideally clarify if this is expected/chronic or if clinical correlation/follow-up imaging is needed to rule out progression or underlying pathology. The complete absence of recommendation language for a persistent parenchymal abnormality is a significant omission.",
+      "evidence": "Findings: 'Persistent prominent interstitial markings...' Impression: [No mention of the markings or follow-up]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'No acute abnormality' implies a high degree of certainty that nothing clinically significant is present. However, 'prominent interstitial markings' can represent early pulmonary edema, fibrosis, or atypical infection. By labeling the study as having 'no acute abnormality' without qualifying the nature of these persistent markings (e.g., 'likely chronic fibrotic changes'), the report under-hedges a finding that retains some diagnostic uncertainty regarding its etiology and clinical significance.",
+      "evidence": "Impression: 'No acute abnormality.'"
+    }
+  ]
+}

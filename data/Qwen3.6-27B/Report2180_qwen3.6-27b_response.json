@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary descriptive evidence (e.g., measurements, comparison to prior studies) to support the conclusions in the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression claims a 'Marked increase in heart size' and identifies specific stable findings ('Stable 1.5 cm nodule', 'Stable left hilar lymphadenopathy'), but the Findings section is missing entirely. There is no textual basis in the provided text to support these conclusions, creating a disconnect between evidence and conclusion.",
+      "evidence": "Findings: nan ... Impression: Marked increase in heart size... Stable 1.5 cm nodule"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant findings ('Marked increase in heart size', 'Question pericardial effusion') but provides no recommendation for further evaluation (e.g., echocardiogram) or clinical correlation. For a potentially acute or worsening condition like marked cardiomegaly with suspected effusion, silence on next steps is clinically unsafe.",
+      "evidence": "Impression: Marked increase in heart size. Cardiomegaly. Question pericardial effusion."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language for changes ('Marked increase', 'Stable') without providing the comparative data or measurements in the Findings section to justify this certainty. Additionally, 'Question pericardial effusion' is a hedge, but without supporting findings (e.g., water-bottle sign description), it is an unsupported assertion.",
+      "evidence": "Impression: Marked increase... Stable... Question pericardial effusion."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'Marked increase in heart size. Cardiomegaly.' is redundant and slightly informal. While brief, the lack of context makes it unclear whether this is a new finding or a progression, which is critical for clinical interpretation.",
+      "evidence": "Marked increase in heart size. Cardiomegaly."
+    }
+  ]
+}

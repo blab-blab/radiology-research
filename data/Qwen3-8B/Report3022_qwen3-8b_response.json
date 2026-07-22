@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits key clinical details from the Findings, such as the size and location of the masses, and fails to clearly distinguish between findings and impression.",
+      "evidence": "Findings: nan; Impression: Multiple cavitary bilateral pulmonary masses and nodules. These are and increased from prior radiograph of, but were seen chest, with largest in the left base measuring approximately 3.3 x 6.1 cm."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unclear and contains grammatical errors, such as 'These are and increased from prior radiograph of, but were seen chest,' which is nonsensical and unprofessional.",
+      "evidence": "These are and increased from prior radiograph of, but were seen chest"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains grammatically incorrect and incoherent phrasing that undermines the consistency between Findings and Impression.",
+      "evidence": "These are and increased from prior radiograph of, but were seen chest"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the identified pulmonary masses, which are potentially significant findings requiring further evaluation.",
+      "evidence": "Impression: Multiple cavitary bilateral pulmonary masses and nodules. No pleural effusion, no pneumothorax. Heart size is normal."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "There is no indication of uncertainty in the findings, which are presented as definitive, despite the lack of clarity in the report.",
+      "evidence": "Impression: Multiple cavitary bilateral pulmonary masses and nodules."
+    }
+  ]
+}

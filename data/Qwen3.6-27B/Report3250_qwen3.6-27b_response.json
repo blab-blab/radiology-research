@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several findings described in the Findings section. While 'unfolded aorta' and 'T-spine osteophytes/DISH' are often considered incidental/chronic and may be condensed, the omission of 'Heart size normal' is less standard if one wishes to be comprehensive, but more importantly, the Impression fails to summarize the overall negative pulmonary status beyond just pneumonia. However, the primary issue is that the Impression only lists the hiatal hernia and rules out pneumonia, ignoring the skeletal and aortic findings entirely without a general 'no acute cardiopulmonary process' summary that would implicitly cover them. It captures the main positive (hernia) but understates/omits the other chronic positives.",
+      "evidence": "Findings: 'Unfolded aorta... T-spine osteophytes and DISH.' Impression: 'Moderate hiatal hernia. No definite pneumonia.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in how the negative findings are handled. The Findings state 'Lungs are relatively clear,' which is a positive statement of normalcy (with slight hedge). The Impression states 'No definite pneumonia.' While clinically similar, the Impression does not fully capture the 'clear' nature of the lungs described in the findings, focusing only on the absence of infection rather than the general clarity. This is a minor wording inconsistency.",
+      "evidence": "Findings: 'Lungs are relatively clear.' Impression: 'No definite pneumonia.'"
+    }
+  ]
+}

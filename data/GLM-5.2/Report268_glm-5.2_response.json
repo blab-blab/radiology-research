@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error/omission in the Findings makes the sentence slightly awkward.",
+      "evidence": "Pulmonary vasculature and are normal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression assigns a specific diagnosis (pneumonia) to a finding that was only described generically as an 'opacity' in the Findings. While common in radiology shorthand, this represents a slight leap in terminology between the two sections.",
+      "evidence": "Findings: There is a right upper lobe opacity. / Impression: Right upper lobe pneumonia."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For a new diagnosis of pneumonia, there is no recommendation for clinical correlation (e.g., to assess for infectious symptoms) or follow-up imaging to ensure resolution, which is typically warranted.",
+      "evidence": "Impression: Right upper lobe pneumonia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses false certainty by definitively diagnosing pneumonia based solely on a generic 'opacity', which could represent other etiologies (e.g., atelectasis, neoplasm, infarct). Appropriate hedging or a recommendation for clinical correlation is missing.",
+      "evidence": "Findings: There is a right upper lobe opacity. / Impression: Right upper lobe pneumonia."
+    }
+  ]
+}

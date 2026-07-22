@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the presence of a pulmonary nodule or other abnormality that may have been present in the Findings but is not reflected in the Impression.",
+      "evidence": "Findings: Cardiac and mediastinal contours are within normal limits. The lungs are clear. Bony structures are intact."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical implications for a finding that is described as 'clear' but may have been abnormal or uncertain. The absence of any recommendation is inappropriate for a report that may have contained significant findings.",
+      "evidence": "Impression: No acute process."
+    }
+  ]
+}

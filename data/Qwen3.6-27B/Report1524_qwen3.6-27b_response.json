@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'residual to prior granulomatous infection' and 'degenerative change of the spine'. While degenerative changes are often incidental, the mention of residual granulomatous disease is a specific positive finding that should be acknowledged or summarized in the impression if it contributes to the overall clinical picture, rather than being completely ignored while claiming 'No acute cardiopulmonary process' which might imply normal lungs.",
+      "evidence": "Findings: 'There residual to prior granulomatous infection.' Impression: '1. No acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'There residual to prior granulomatous infection' is grammatically incorrect and slightly ambiguous (likely missing the word 'are' or 'scarring'). It is understandable but non-standard.",
+      "evidence": "Findings: 'There residual to prior granulomatous infection.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant uncertainty ('cannot exclude ascending aortic aneurysm') but provides no recommendation for further evaluation (e.g., CT angiography or echocardiogram). Given the potential severity of an ascending aortic aneurysm, failing to suggest next steps is a critical omission in actionability.",
+      "evidence": "Findings: 'cannot exclude ascending aortic aneurysm.' Impression: '2. Tortuous aorta, cannot exclude ascending aortic aneurysm.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'cannot exclude' is appropriate for the limitation of the study (likely CXR) regarding the aorta. However, the lack of guidance on how to resolve this uncertainty (see actionability) makes the handling incomplete. The phrasing itself is not poorly calibrated, but the clinical utility is low without next steps.",
+      "evidence": "Findings: 'cannot exclude ascending aortic aneurysm.'"
+    }
+  ]
+}

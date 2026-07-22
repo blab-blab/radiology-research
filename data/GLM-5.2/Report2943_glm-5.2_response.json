@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects the detailed imaging observations. The report lacks the standard separation of Findings and Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is disjointed and grammatically awkward, particularly the first sentence which strings together multiple distinct findings and a differential diagnosis without proper punctuation or structure.",
+      "evidence": "Mild left costophrenic blunting basilar pleural effusion, increased left suprahilar opacity, differential diagnosis includes increased volume loss, apical pleural fluid, tumor progression."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report raises a broad differential diagnosis including 'tumor progression' and 'apical pleural fluid' but provides no specific recommendation for next steps (e.g., CT correlation, clinical correlation, or comparison to prior exams) to resolve these uncertain and potentially significant findings.",
+      "evidence": "differential diagnosis includes increased volume loss, apical pleural fluid, tumor progression."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The differential diagnosis is presented as a flat list without indicating the relative likelihood of the entities. While 'tumor progression' is mentioned, it is unclear if this is the leading concern or a less likely possibility, which could affect how urgently the clinician responds.",
+      "evidence": "differential diagnosis includes increased volume loss, apical pleural fluid, tumor progression."
+    }
+  ]
+}

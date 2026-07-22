@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the 8mm opacity overlying the sixth anterior rib) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There is an approximately 8mm opacity overlying the sixth anterior rib.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (the 8mm opacity) is not addressed with any recommendation or follow-up, which is inappropriate for a potentially clinically relevant lesion.",
+      "evidence": "Impression: 'No acute cardiopulmonary finding.'"
+    }
+  ]
+}

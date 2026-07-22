@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary findings of the right shoulder radiodensity and the scattered calcified granulomas mentioned in the Findings.",
+      "evidence": "There is a radiodensity overlying the right shoulder... Scattered calcified granulomas."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the bony structures 'appear intact', which is a slightly hedged statement, whereas the Impression states definitively 'No fracture visualized'. While clinically similar, the level of certainty shifts slightly between the two sections.",
+      "evidence": "visualized bony structures appear intact vs. No fracture visualized"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Findings explicitly recommend clinical correlation for the right shoulder radiodensity, but this actionable recommendation is entirely omitted from the Impression.",
+      "evidence": "however clinical correlation recommended"
+    }
+  ]
+}

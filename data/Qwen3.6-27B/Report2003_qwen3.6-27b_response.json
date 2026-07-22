@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, it fails to mention 'Possible right shoulder calcific tendinitis' and 'Calcifications of the abdominal aorta'. While routine negatives are correctly condensed, positive or potentially actionable incidental findings (like vascular calcification indicating atherosclerosis burden) should be reflected in the summary.",
+      "evidence": "Findings: 'Possible right shoulder calcific tendinitis. Calcifications of the abdominal aorta are seen.' Impression: '1. Borderline enlarged heart without acute abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings explicitly list multiple observations (heart, lungs, bones, shoulder, aorta), but the Impression summarizes only the cardiac finding and uses the broad phrase 'without acute abnormality'. While 'acute abnormality' technically covers the lack of pneumonia/effusion, it creates ambiguity regarding whether the chronic/incidental findings (aortic calcification, tendinitis) were considered part of the final assessment or ignored. It is not a direct contradiction, but the summary does not fully align with the breadth of the detailed findings.",
+      "evidence": "Findings lists 'Calcifications of the abdominal aorta' and 'Possible right shoulder calcific tendinitis', which are absent from the Impression."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Possible right shoulder calcific tendinitis'. This is a specific, potentially symptomatic finding that often warrants clinical correlation (e.g., does the patient have shoulder pain?) or further evaluation if symptoms are present. The Impression provides no guidance on this finding, nor does it acknowledge it. For a 'possible' diagnosis of a condition that causes significant morbidity, omitting any mention in the impression leaves the referring clinician unaware of the radiologist's observation.",
+      "evidence": "Findings: 'Possible right shoulder calcific tendinitis.' Impression: [No mention of shoulder or recommendation for clinical correlation]."
+    }
+  ]
+}

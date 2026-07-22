@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of blunted costophrenic angles (suggestive of pleural effusions) and the streaky opacity in the left base. While 'basilar atelectasis' covers some findings, it fails to address the bilateral nature of the lower lung zone abnormalities or the specific mention of effusion signs.",
+      "evidence": "Findings: 'The costophrenic are blunted.' Impression: Does not mention effusions or left-sided opacity."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the characterization of the right hemidiaphragm. The Findings describe it as 'elevated,' while the Impression labels it 'eventration.' While eventration causes elevation, these are distinct etiologies (paralysis vs. muscular thinning). Without prior comparison or specific imaging features cited in the findings to support the diagnosis of eventration over simple elevation/paralysis, this is an unsupported addition/change in the impression.",
+      "evidence": "Findings: 'mild elevation of the right hemidiaphragm.' Impression: 'Eventration of right hemidiaphragm.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant findings including cardiomegaly, pulmonary vascular congestion (suggesting heart failure), and air space disease/atelectasis (suggesting pneumonia or edema). No clinical correlation or next steps are recommended. Given the potential for acute decompensated heart failure or infection, a recommendation for clinical correlation is standard and necessary.",
+      "evidence": "Impression: '1. Cardiomegaly and pulmonary vascular congestion. 2. Eventration of right hemidiaphragm with basilar atelectasis.' (No follow-up or correlation suggested)."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('Air space disease and/or atelectasis'), but the Impression presents 'basilar atelectasis' as a definitive conclusion without acknowledging the differential of infection/edema suggested by the vascular congestion. Additionally, labeling elevation as 'eventration' implies a level of certainty not supported by the brief finding description.",
+      "evidence": "Findings: 'Air space disease and/or atelectasis...' Impression: '...with basilar atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The costophrenic are blunted' contains a grammatical error ('are' instead of 'angles are'), which slightly detracts from professional clarity, though the meaning is recoverable.",
+      "evidence": "Findings: 'The costophrenic are blunted.'"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the stable T12 deformity mentioned in the Findings. While routine negatives are condensed appropriately, omitting a specific secondary finding (T12) that was explicitly described as 'stable' creates an incomplete summary of the skeletal findings.",
+      "evidence": "Findings: 'Mild deformity of T12, stable.' Impression: Does not mention T12."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and incomplete sentences that render it confusing and unprofessional. Phrases like 'since X- thoracic spine,' and 'since study dated,.' are incoherent.",
+      "evidence": "Findings: 'There is deformity of T6, since X- thoracic spine,.' Impression: 'Age-indeterminate deformity of T6, since study dated,.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the T6 deformity with a broken comparison clause ('since X- thoracic spine,'), implying a comparison was attempted but failed. The Impression labels it 'Age-indeterminate' and repeats the broken syntax ('since study dated,.'). While not a direct contradiction of fact, the failure to resolve the comparison status (new vs old) creates ambiguity about whether this is an acute fracture or chronic change.",
+      "evidence": "Findings: 'deformity of T6, since X- thoracic spine,' vs Impression: 'Age-indeterminate deformity of T6, since study dated,.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an 'age-indeterminate' vertebral deformity (T6) but provides no recommendation for further evaluation (e.g., MRI or bone scan if acute fracture is suspected clinically, or comparison with older films if available). Given the uncertainty expressed ('age-indeterminate'), a suggestion to correlate clinically or obtain prior imaging is warranted.",
+      "evidence": "Impression: 'Age-indeterminate deformity of T6...'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'Age-indeterminate' is used for the T6 deformity, which is appropriate hedging. However, the broken syntax ('since study dated,.') suggests the radiologist intended to compare with a prior study but failed to complete the thought or access the image, leaving the uncertainty unresolved rather than properly characterized.",
+      "evidence": "Impression: 'Age-indeterminate deformity of T6, since study dated,.'"
+    }
+  ]
+}

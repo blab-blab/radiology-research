@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings such as the sternotomy, aortic calcification and tortuosity, and scattered calcified granulomas, which are explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There are sternotomy identified. The heart is within normal limits in size. The aorta is calcified and tortuous. There are scattered calcified granulomas throughout both lungs.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for findings such as the sternotomy, aortic calcification, and scattered granulomas, which may have clinical significance.",
+      "evidence": "Impression: '1. Stable appearance of the chest. No acute process.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'sternotomy identified' is awkward and less concise than 'sternotomy noted', which is more standard in radiology reporting.",
+      "evidence": "Findings: 'There are sternotomy identified.'"
+    }
+  ]
+}

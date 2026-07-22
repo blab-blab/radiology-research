@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report lacks standard structural headers (e.g., 'Findings:', 'Impression:'), relying on a single block of text. While the content is understandable, the lack of separation between the procedural confirmation (catheter tip) and the diagnostic findings reduces readability slightly.",
+      "evidence": "Catheter tip mid SVC. Heart size is normal..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a bone scan is clinically inappropriate/overreaching for a finding described as 'likely old healed fracture' with no acute symptoms mentioned. A bone scan is typically reserved for detecting occult *acute* fractures or metabolic activity; it adds little value to characterizing an already identified, likely chronic bony change in an asymptomatic context. This constitutes a clear overreach.",
+      "evidence": "The 9th posterior lateral right rib is slightly expanded and this may be the site of an old healed fracture... Bone scan may be informative"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'may be the site of an old healed fracture' uses appropriate hedging for the diagnosis, but the subsequent recommendation ('Bone scan may be informative') introduces uncertainty about the utility of the test rather than providing a definitive clinical path. It is vague on whether the scan is needed to rule out acute injury or just for curiosity.",
+      "evidence": "this may be the site of an old healed fracture... Bone scan may be informative"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'The are unremarkable' which may refer to the mediastinum or other structures, and is not reflected in the Impression.",
+      "evidence": "Findings: 'Lungs are clear. Heart size normal. The are unremarkable.' Impression: 'No acute cardiopulmonary finding.'"
+    }
+  ]
+}

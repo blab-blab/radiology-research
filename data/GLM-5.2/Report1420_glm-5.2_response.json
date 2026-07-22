@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains 'nan' (not a number/missing data), meaning there are no findings documented to support the Impression. The Findings and Impression cannot be meaningfully separated or evaluated for completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is missing, the Impression is entirely unsupported by the preceding text in the report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is a run-on sentence that awkwardly strings together multiple distinct clinical conclusions, making it difficult to read.",
+      "evidence": "Considering differences in technical factors stable cardiomediastinal silhouette with normal heart size, bronchovascular crowding without typical findings of pulmonary edema."
+    }
+  ]
+}

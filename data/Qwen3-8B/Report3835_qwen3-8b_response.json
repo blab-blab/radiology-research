@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of paratracheal widening, which may be significant.",
+      "evidence": "There is widening adjacent to the right paratracheal stripe, most represents the SVC with rotated position."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains grammatical errors and awkward phrasing that reduce clarity.",
+      "evidence": "There is widening adjacent to the right paratracheal stripe, most represents the SVC with rotated position. are unremarkable."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not fully reflect the finding of paratracheal widening, which may be clinically significant.",
+      "evidence": "Findings: ... widening adjacent to the right paratracheal stripe ... Impression: No acute cardiopulmonary abnormality."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend further evaluation for a potentially significant finding of paratracheal widening.",
+      "evidence": "Impression: No acute cardiopulmonary abnormality."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'are unremarkable' is grammatically incorrect and disrupts the flow of the report.",
+      "evidence": "are unremarkable."
+    }
+  ]
+}

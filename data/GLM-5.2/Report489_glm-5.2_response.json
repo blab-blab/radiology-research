@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Multiple granulomas' mentioned in the Findings. While granulomas are typically benign, they represent a positive finding that should be acknowledged in the summary.",
+      "evidence": "Findings: 'Multiple granulomas.' Impression: '1. No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are 'No acute cardiopulmonary abnormalities', which broadly covers the lungs, but the Findings explicitly note 'Multiple granulomas'. This creates a minor inconsistency as the Impression implies a completely unremarkable cardiopulmonary system.",
+      "evidence": "Findings: 'Multiple granulomas.' Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Findings state 'No acute bony abnormalities', yet the Impression recommends a dedicated rib series if there is continued concern for occult fracture. Recommending further imaging for a finding explicitly described as normal in the Findings is an overreach without clinical context provided in the report.",
+      "evidence": "Findings: 'No acute bony abnormalities.' Impression: 'If there is continued concern for occult fracture, consider dedicated rib series.'"
+    }
+  ]
+}

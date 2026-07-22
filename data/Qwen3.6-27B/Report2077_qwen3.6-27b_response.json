@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of the right jugular catheter and its tip position. While routine negatives are condensed appropriately, the presence of an indwelling medical device is a clinically significant finding that should be acknowledged in the summary to confirm proper placement or note its presence for clinical awareness.",
+      "evidence": "Findings: 'Right jugular catheter present with tip overlying the lower SVC.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy between the Findings and the Impression regarding the lung parenchyma. The Findings explicitly note 'scar/subsegmental atelectasis in the lingula,' which is an abnormality, yet the Impression states 'No acute cardiopulmonary findings' without qualifying that chronic changes are present. While atelectasis may not be 'acute,' stating 'no findings' implies a completely normal study, contradicting the specific positive finding of scarring/atelectasis.",
+      "evidence": "Findings: 'scar/subsegmental atelectasis in the lingula.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Findings identify a 'Curvilinear density projecting over the upper chest' and explicitly state 'Correlate clinically,' indicating uncertainty about whether it is external or internal. The Impression fails to carry forward this uncertainty or the recommendation for clinical correlation, leaving the clinician unaware of an uncharacterized finding that requires verification.",
+      "evidence": "Findings: 'Curvilinear density projecting over the upper chest appears external on the lateral projection. Correlate clinically.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence structure in the Findings is grammatically poor and slightly ambiguous, specifically 'Normal heart size and mediastinal contour appear normal pulmonary vascularity.' It conflates two separate assessments (heart/mediastinum and vascularity) into a single run-on phrase that lacks clear separation.",
+      "evidence": "Findings: 'Normal heart size and mediastinal contour appear normal pulmonary vascularity.'"
+    }
+  ]
+}

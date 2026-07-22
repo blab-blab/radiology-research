@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks a detailed descriptive body. The Impression contains all the diagnostic information, but without a Findings section to support it, the report structure is fundamentally incomplete and fails to distinguish between observation and conclusion.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is grammatically poor and confusing. Phrases like 'Comparison,.' are nonsensical. The sentence structure regarding the right hilar opacity is convoluted ('is on lateral view to represent'), making it difficult to parse whether this is a definitive finding or an interpretation of a projectional artifact.",
+      "evidence": "Comparison,. right pleural opacity... Round opacity seen projecting adjacent to right hilum on PA view is on lateral view to represent some discoid atelectasis..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant abnormalities (pleural opacity/effusion, airspace disease, new scarring/inflammatory changes) but provides no recommendation for clinical correlation, further imaging (e.g., CT chest), or follow-up. Given the presence of 'airspace disease' and 'loculated effusion,' a lack of next-step guidance is a critical omission.",
+      "evidence": "Impression: ...compatible with thickening and/or some loculated effusion... accompanied with some adjacent atelectasis / airspace disease..."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'compatible with' for pleural findings, which is appropriate hedging. However, it states opacities in the left lower lung are 'more conspicuous versus previous examination' without clarifying if this represents progression of disease or just better visualization, creating ambiguity about clinical significance.",
+      "evidence": "Some opacities compatible with scarring/chronic inflammatory change are seen within the left lower lung which are more conspicuous versus previous examination."
+    }
+  ]
+}

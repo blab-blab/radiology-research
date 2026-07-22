@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary, clinically relevant finding. While calcified hilar lymph nodes are typically benign and chronic, they represent an abnormal finding that should be acknowledged in the Impression to confirm the radiologist noted it and to serve as a baseline for future comparisons.",
+      "evidence": "Findings: \"Calcified right hilar lymph noted.\" Impression: \"No acute abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical omission in the Findings; the word 'node' or 'nodes' is missing after 'lymph'.",
+      "evidence": "Calcified right hilar lymph noted."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a nonsensical or garbled phrase ('Right -a- remains in') that is ambiguous and likely a transcription error or typo. This violates the requirement for clear, unambiguous language.",
+      "evidence": "Right -a- remains in."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed negative findings in the body (which explicitly rule out focal airspace disease, effusion, and pneumothorax) and the vague summary in the impression ('No evidence of active disease'). While 'active disease' generally covers these negatives, the phrasing is less precise than the findings provided, and the garbled text in the findings creates a disconnect with the clean impression.",
+      "evidence": "Findings: 'The lungs are free of focal airspace disease... Right -a- remains in.' vs Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

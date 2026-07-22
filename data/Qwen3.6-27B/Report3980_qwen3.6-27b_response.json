@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of right hemidiaphragm eventration. While this may be an incidental chronic finding, it is a distinct anatomical observation noted in the Findings that is not addressed or subsumed in the summary, leading to incomplete coverage of all reported observations.",
+      "evidence": "Findings: 'Right hemidiaphragm eventration noted.' Impression: [Does not mention diaphragm]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in the description of cardiac size. The Findings describe it as 'moderately enlarged,' while the Impression uses the general term 'Cardiomegaly.' While not contradictory, the specific degree of enlargement ('moderate') is lost in the summary, which could slightly alter clinical perception of severity.",
+      "evidence": "Findings: 'Heart size moderately enlarged.' Impression: '1. Cardiomegaly...'"
+    }
+  ]
+}

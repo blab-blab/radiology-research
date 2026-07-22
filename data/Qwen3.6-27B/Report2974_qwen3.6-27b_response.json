@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, 'tortuosity and/or ectasia of the thoracic and upper abdominal aorta' is a notable vascular finding that is not mentioned in the summary. Additionally, 'multilevel anterior osteophytes' are omitted. While routine negatives can be condensed, specific positive findings like aortic ectasia should generally be reflected in the impression or explicitly stated as unremarkable if deemed insignificant, but their total absence creates an incomplete picture.",
+      "evidence": "Findings: 'There is tortuosity and/or ectasia of the thoracic and upper abdominal aorta.' Impression: Does not mention aorta."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in the characterization of the left base. The Findings describe 'blunting... may represent residual postsurgical effusion or pleural-parenchymal scarring,' implying uncertainty between fluid and scar. The Impression states 'Small left basilar parenchymal scarring and/or effusion.' While not a direct contradiction, the Impression drops the context of it being 'residual postsurgical' which helps explain the etiology, and slightly shifts the focus. More importantly, the Findings state 'Cardiomediastinal silhouette within normal limits' but also note 'Postsurgical changes... in the mediastinum.' The Impression lists postsurgical changes separately, which is acceptable, but the omission of the aortic finding (noted above) creates a consistency gap between the detailed findings and the summary.",
+      "evidence": "Findings: 'Blunting... may represent residual postsurgical effusion or pleural-parenchymal scarring.' Impression: 'Small left basilar parenchymal scarring and/or effusion.'"
+    }
+  ]
+}

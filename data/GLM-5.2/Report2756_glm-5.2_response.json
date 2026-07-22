@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section regarding the interval placement of a left chest tube/CVC and its termination in the left-sided SVC.",
+      "evidence": "There has been interval placement of a left chest, with its distal tip in the Left sided SVC"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a missing noun in the Findings section, making the sentence grammatically incomplete and slightly ambiguous (presumably 'chest tube' or 'central venous catheter' was intended).",
+      "evidence": "interval placement of a left chest"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression suggests pneumonia but lacks any recommendation for clinical correlation or follow-up imaging to confirm the diagnosis and ensure resolution.",
+      "evidence": "Right lower lobe infiltrate, suggestive of pneumonia"
+    }
+  ]
+}

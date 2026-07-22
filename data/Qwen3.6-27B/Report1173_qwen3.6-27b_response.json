@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section, specifically the 'stable moderate cardiomediastinal silhouette' (cardiomegaly) and 'atherosclerotic calcifications of the aortic and mild aortic ectasia'. While routine negatives are condensed appropriately, positive chronic findings like cardiomegaly and aortic disease should be reflected in the impression for clinical awareness.",
+      "evidence": "Findings: 'stable moderate cardiomediastinal silhouette with atherosclerotic calcifications... Impression: Emphysematous changes without evidence of focal airspace disease or pulmonary edema.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is riddled with grammatical errors, typos, and nonsensical phrasing that severely impairs readability. 'PA and moderate loss of the chest' is incoherent (likely meant 'PA and lateral views'). 'Atherosclerotic calcifications of the aortic' is missing a noun (aorta). 'Blunting of the costophrenic, and secondary to scarring/emphysematous changes' is a sentence fragment with unclear syntax.",
+      "evidence": "'PA and moderate loss of the chest demonstrate...', 'atherosclerotic calcifications of the aortic', 'Blunting of the costophrenic, and secondary to...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency regarding the pleural findings. The Findings mention 'Blunting of the costophrenic' (implying small effusions or scarring), but the Impression states 'without evidence of... pulmonary edema' and focuses only on emphysema. While 'blunting' can be chronic/scarring, the omission of any mention of pleural changes in the impression when they were noted in findings creates a slight disconnect, though not a direct contradiction since the impression summarizes as 'no acute disease'.",
+      "evidence": "Findings: 'Blunting of the costophrenic... Impression: ...without evidence of focal airspace disease or pulmonary edema.'"
+    }
+  ]
+}

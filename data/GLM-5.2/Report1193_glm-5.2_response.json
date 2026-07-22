@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the stable enlarged cardiac silhouette, which is a clinically significant finding that should be carried forward.",
+      "evidence": "Findings: 'Stable enlarged cardiac silhouette.'; Impression: 'No significant change compared to prior. Bibasilar airspace disease...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'not significantly compared to prior' is awkwardly worded and missing a verb (e.g., 'not significantly changed'), which slightly hinders readability.",
+      "evidence": "Persistent bilateral lower lobe airspace disease, not significantly compared to prior."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the airspace disease is 'not significantly [changed] compared to prior', while the Impression broadly states 'No significant change compared to prior', which inadvertently subsumes the airspace disease into a general stability statement rather than specifically addressing it.",
+      "evidence": "Findings: 'not significantly compared to prior'; Impression: 'No significant change compared to prior.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For an uncertain finding (bibasilar airspace disease that may represent infection or edema), there is no recommendation for clinical correlation or further evaluation to help differentiate the etiology.",
+      "evidence": "Bibasilar airspace disease may represent infection or mild edema."
+    }
+  ]
+}

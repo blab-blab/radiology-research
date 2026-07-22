@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the positive finding of opacities in the right mid lung, stating only 'No acute disease'.",
+      "evidence": "Findings: \"opacities in right mid lung.\" | Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings; concluding 'No acute disease' ignores the presence of lung opacities, which could represent an acute process such as pneumonia.",
+      "evidence": "Findings: \"opacities in right mid lung.\" vs Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (lung opacities) is mentioned but no follow-up, clinical correlation, or specific recommendation is provided.",
+      "evidence": "Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings sentence describing the opacities is missing an article and capitalization, making it grammatically disjointed, though clinically understandable.",
+      "evidence": "\"opacities in right mid lung.\""
+    }
+  ]
+}

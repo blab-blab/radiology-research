@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits clinically significant findings present in the Findings section, specifically mild cardiomegaly and platelike atelectasis. It fails to summarize any positive findings.",
+      "evidence": "Findings: 'Mild cardiomegaly. Small area of platelike atelectasis...' Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings. The Findings explicitly identify abnormalities (cardiomegaly, atelectasis), while the Impression states there is 'No active disease,' implying a normal study.",
+      "evidence": "Findings describe 'Mild cardiomegaly' and 'atelectasis'; Impression states 'No active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any clinical context or next steps for the identified abnormalities (cardiomegaly, atelectasis). By labeling the study as having 'no active disease,' it implicitly advises no follow-up for findings that may require clinical correlation.",
+      "evidence": "Impression: 'No active disease.' (Omits recommendation for cardiomegaly or atelectasis)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty by declaring 'No active disease' despite the presence of documented abnormalities. This is a significant under-hedging/error in interpretation that misrepresents the study results.",
+      "evidence": "Impression: 'No active disease.'"
+    }
+  ]
+}

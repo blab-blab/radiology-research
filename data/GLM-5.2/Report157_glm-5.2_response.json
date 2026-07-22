@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state that the bibasilar interstitial infiltrates and pulmonary venous engorgement have 'resolved' and the heart size is 'now normal'. However, the Impression states they are 'resolving', which implies they are still present. This is a noticeable clinical contradiction regarding the current status of the patient's pulmonary edema.",
+      "evidence": "Findings: \"...have resolved.\" vs Impression: \"Resolving pulmonary interstitial edema...\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression includes the word 'Chest.' which appears to be an errant artifact or modality label mistakenly placed at the beginning of the conclusion, slightly reducing the precision of the summary.",
+      "evidence": "Impression: \"Chest. Resolving pulmonary interstitial edema...\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The inclusion of the isolated word 'Chest.' in the Impression is non-standard and introduces minor ambiguity, as it is not a complete thought or relevant summary statement.",
+      "evidence": "Impression: \"Chest. Resolving...\""
+    }
+  ]
+}

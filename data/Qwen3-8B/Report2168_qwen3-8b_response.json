@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'dextroscoliosis of thoracic spine unchanged' which is included in the Impression but not clearly linked to the overall clinical context.",
+      "evidence": "Findings: 'The heart size is within normal limits. Negative for focal pulmonary consolidation, pleural effusion, or pneumothorax.' Impression: '1. No acute abnormality. 2. Dextroscoliosis of thoracic spine unchanged.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not clearly integrate the 'dextroscoliosis of thoracic spine unchanged' into a broader clinical summary, which could be more meaningful for the referring clinician.",
+      "evidence": "Impression: '1. No acute abnormality. 2. Dextroscoliosis of thoracic spine unchanged.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces a finding (tuberculosis) that is entirely absent from the Findings section, while failing to reflect the actual contents of the Findings.",
+      "evidence": "Impression: '...No evidence of active or changes from chronic tuberculosis infection.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is unsupported by the Findings. There is no mention of TB, granulomas, calcifications, or chronic changes in the Findings to justify the conclusion regarding tuberculosis.",
+      "evidence": "Findings: 'No focal consolidation, suspicious pulmonary opacity...' vs Impression: '...No evidence of active or changes from chronic tuberculosis infection.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'active or changes from chronic tuberculosis infection' is awkward and grammatically incorrect, making it slightly ambiguous.",
+      "evidence": "No evidence of active or changes from chronic tuberculosis infection."
+    }
+  ]
+}

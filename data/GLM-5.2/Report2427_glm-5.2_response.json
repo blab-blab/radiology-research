@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically significant finding (hiatal hernia) that was explicitly identified in the Findings.",
+      "evidence": "Findings: 'There is hiatal hernia.' vs Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression's 'acute' qualifier technically doesn't contradict the chronic nature of a hiatal hernia, stating 'No acute cardiopulmonary abnormalities' without mentioning the hernia creates a subtle disconnect between the detailed Findings and the summary.",
+      "evidence": "Findings: 'There is hiatal hernia.' vs Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

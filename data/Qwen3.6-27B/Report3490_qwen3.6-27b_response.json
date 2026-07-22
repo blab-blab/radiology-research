@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The Impression contains detailed observations (liver calcification, diaphragm elevation) that should ideally be supported by a corresponding Findings section.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for further evaluation is vague ('if clinically indicated') rather than specific. For a 6 cm hepatic lesion, standard practice would suggest a specific modality (e.g., CT abdomen or MRI) to characterize the lesion definitively, rather than leaving it entirely to clinical discretion without guidance.",
+      "evidence": "Could be further evaluated with CT if clinically indicated."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'near spherical shaped' is slightly redundant and non-standard; 'spherical' or 'round' would be more concise. Additionally, mixing the primary finding (liver) with secondary findings (lungs/diaphragm) in a single paragraph without clear separation reduces readability.",
+      "evidence": "There is a near spherical shaped calcification..."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'This may represent' is appropriate for an indeterminate finding, but the lack of comparison to prior studies (if available) or specific characterization limits makes the uncertainty slightly broader than necessary. However, it is not a major error.",
+      "evidence": "This may represent a calcified hepatic cyst."
+    }
+  ]
+}

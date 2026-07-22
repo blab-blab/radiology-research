@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the clinically significant finding of pneumothorax. A pneumothorax is an acute, potentially life-threatening condition that must be explicitly stated in the impression, not subsumed under a general negative statement.",
+      "evidence": "Findings: 'There is pneumothorax.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression directly contradicts the Findings. The findings explicitly state the presence of a pneumothorax, while the impression states there is no acute cardiopulmonary disease. A pneumothorax is by definition an acute cardiopulmonary abnormality.",
+      "evidence": "Findings: 'There is pneumothorax.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation for a significant, acute finding (pneumothorax). Standard of care requires immediate clinical attention or specific management instructions for this finding.",
+      "evidence": "Findings: 'There is pneumothorax.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty by declaring the absence of acute disease despite identifying a clear acute pathology (pneumothorax) in the findings. This is not a matter of hedging but of factual error leading to dangerous under-reporting.",
+      "evidence": "Findings: 'There is pneumothorax.' Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

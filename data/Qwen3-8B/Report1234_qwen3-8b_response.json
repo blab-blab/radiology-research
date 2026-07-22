@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of atherosclerotic calcifications in the thoracic aorta, which is a clinically significant finding.",
+      "evidence": "Findings: 'Thoracic aortic atherosclerotic calcifications are present.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and repetitive, with redundant phrasing such as 'This could indicate a small amount of pleural fluid versus pleural-parenchymal scarring.'",
+      "evidence": "Impression: 'This could indicate a small amount of pleural fluid versus pleural-parenchymal scarring.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the atelectasis or scar, which could be clinically relevant, especially if it is related to the prior sternotomy and CABG.",
+      "evidence": "Impression: 'Minimal left midlung atelectasis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'could indicate' is slightly over-hedged for a finding that is more likely to be a scar rather than pleural fluid, which could affect the urgency of further evaluation.",
+      "evidence": "Impression: 'This could indicate a small amount of pleural fluid versus pleural-parenchymal scarring.'"
+    }
+  ]
+}

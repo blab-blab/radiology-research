@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The stable calcified granuloma is mentioned in the Findings but is not acknowledged in the Impression.",
+      "evidence": "Findings: \"Stable calcified granuloma left upper lobe.\" vs Impression: \"1. No acute cardiopulmonary abnormalities\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While stating \"No acute cardiopulmonary abnormalities\" is technically true, it incompletely reflects the Findings by ignoring the presence of the granuloma, making the overall summary slightly disconnected from the documented positive finding.",
+      "evidence": "Impression: \"1. No acute cardiopulmonary abnormalities\""
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical and grammatical errors in the Findings section, including a missing word ('pulmonary' likely meant to be 'pulmonary vasculature') and a missing 'There' ('There no focal...').",
+      "evidence": "Heart size and pulmonary are normal. There no focal airspace opacities..."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Missing noun in the Impression section; 'High-resolution' should be 'High-resolution CT'.",
+      "evidence": "High-resolution would be recommended to evaluate these findings"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'opacities in the lung bases', while the Impression characterizes them specifically as 'bibasilar subpleural interstitial opacities'. While this is a reasonable radiologic interpretation of the finding, the specific descriptors are introduced only in the Impression.",
+      "evidence": "Findings: opacities in the lung bases... Impression: Worsening bibasilar subpleural interstitial opacities..."
+    }
+  ]
+}

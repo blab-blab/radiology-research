@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of hyperinflation and flattening of the diaphragms, which are key features of emphysema and should be explicitly mentioned.",
+      "evidence": "Findings: 'The lungs are hyperinflated with flattening of the diaphragms and tapering of the distal pulmonary vasculature.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or further evaluation for a finding that could represent a significant condition (emphysema), despite the absence of any mention of clinical correlation or management.",
+      "evidence": "Impression: 'Emphysema without superimposed pneumonia.'"
+    }
+  ]
+}

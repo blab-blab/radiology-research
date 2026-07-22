@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of surgical clips in the left mediastinum. While often incidental, this is a distinct positive finding mentioned in the Findings that is not reflected in the summary, leading to a slight lack of completeness.",
+      "evidence": "Findings: 'There are surgical clips in the left mediastinum.' Impression: Does not mention surgical clips."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies mediastinal adenopathy but fails to provide a specific recommendation for follow-up or further characterization (e.g., comparison with prior studies, biopsy consideration, or oncology referral). Simply stating it is 'better evaluated on the CT' without directing the clinician to review that specific study or suggesting next steps leaves the management plan ambiguous.",
+      "evidence": "Impression: 'Mediastinal adenopathy noted but better evaluated on the CT.'"
+    }
+  ]
+}

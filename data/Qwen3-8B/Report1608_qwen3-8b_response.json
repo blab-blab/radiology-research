@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'If clinically indicated, further evaluation with CT of the thorax can be performed to identify a small nodule' is unnecessarily wordy and could be more concise without losing meaning.",
+      "evidence": "If clinically indicated, further evaluation with CT of the thorax can be performed to identify a small nodule."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for CT is somewhat vague and could be more specific. The report suggests CT for a small nodule that may not require immediate imaging, potentially leading to overutilization.",
+      "evidence": "If clinically indicated, further evaluation with CT of the thorax can be performed to identify a small nodule."
+    }
+  ]
+}

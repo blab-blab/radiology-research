@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (right chest tip low SVC) and fails to address the thoracolumbar deformity with acute kyphosis, which may have clinical implications.",
+      "evidence": "Findings: 'Right chest tip low SVC. Cardiac and mediastinal contours are within normal limits. The lungs are clear. Prosthetic right humeral head. Prior lower cervical spine surgery. deformity at the thoracolumbar junction with an acute kyphosis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the low SVC and thoracolumbar deformity, which may require further evaluation, especially given the presence of prior spine surgery.",
+      "evidence": "Impression: 'No acute pulmonary findings.'"
+    }
+  ]
+}

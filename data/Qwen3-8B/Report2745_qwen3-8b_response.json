@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (scattered calcified granulomas), which may be of clinical significance depending on context (e.g., TB, sarcoidosis).",
+      "evidence": "Findings: 'Clear lungs besides scattered calcified granulomas.' Impression: 'No acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the calcified granulomas, which may require clinical correlation, especially if the patient has a history of tuberculosis or sarcoidosis.",
+      "evidence": "Findings: 'Clear lungs besides scattered calcified granulomas.' Impression: 'No acute cardiopulmonary process.'"
+    }
+  ]
+}

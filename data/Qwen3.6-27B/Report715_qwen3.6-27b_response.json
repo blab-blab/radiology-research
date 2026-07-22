@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'stable hilar prominence'. While this may be a chronic/incidental finding, it is explicitly mentioned in the Findings as a distinct observation. A score of 4 requires every clinically significant or noted finding to be reflected; omitting a specific positive finding (even if stable) without subsuming it into a general negative statement reduces completeness slightly.",
+      "evidence": "Findings: 'Hilar prominence appears stable.' Impression: [Does not mention hilar structures]"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'mildly increased streaky airspace disease' and hedges between atelectasis and infiltrate (pneumonia). This is an uncertain/abnormal finding that warrants clinical correlation or follow-up imaging to rule out infection. The Impression provides no recommendation for clinical correlation, comparison with symptoms, or follow-up, which is a missed opportunity for actionable guidance on a potentially acute process.",
+      "evidence": "Impression: '...atelectasis versus infiltrate.' [No recommendation provided]"
+    }
+  ]
+}

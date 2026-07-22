@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings: the presence of the endotracheal tube and left internal jugular central venous catheter, which are important for clinical management.",
+      "evidence": "Findings: 'Endotracheal tube noted with tip approximately 4.5 cm above the carina. Left internal jugular central venous catheter with tip approximating the high SVC.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not address the 'persistent patchy left lung airspace disease' as a potential actionable finding, which may require further evaluation or follow-up.",
+      "evidence": "Findings: 'Persistent patchy left lung airspace disease is noted.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'interval improvement in aeration of left lung with interval reduction in size of left pleural effusion' is wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Interval improvement in aeration of left lung with interval reduction in size of left pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the 'persistent patchy left lung airspace disease' or the presence of the central venous catheter, which may require clinical correlation or further imaging.",
+      "evidence": "Impression: 'Stable left-sided chest tubes.'"
+    }
+  ]
+}

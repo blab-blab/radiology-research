@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of pericardial effusion mentioned in the Findings.",
+      "evidence": "The Findings mention 'a pericardial effusion on an abdominal CT in.' but the Impression does not include this."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Cardiac generator projects over the left mid hemithorax with a terminating in the right ventricle' is unclear and awkwardly phrased.",
+      "evidence": "'Cardiac generator projects over the left mid hemithorax with a terminating in the right ventricle'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'no acute cardiopulmonary findings' is inconsistent with the mention of 'marked cardiomegaly' and 'central pulmonary vascular congestion' which are not considered acute in the context of a stable finding.",
+      "evidence": "'Stable marked cardiomegaly... no acute cardiopulmonary findings'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a stable but significant finding of marked cardiomegaly, which may require further evaluation.",
+      "evidence": "Impression: 'Cardiomegaly with central pulmonary vascular congestion and no acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'stable' is used without clear justification or hedging, which may imply certainty where there is none.",
+      "evidence": "'Stable marked cardiomegaly'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant musculoskeletal findings present in the Findings section. Specifically, 'Mild loss of a mid thoracic vertebral body' (suggestive of compression fracture) and 'Osteopenia' are not mentioned. While routine negatives can be condensed, acute or subacute structural changes like vertebral height loss require explicit mention in the Impression for clinical safety.",
+      "evidence": "Findings: 'Mild loss of of a mid thoracic vertebral body.' Impression: '1. Minimal right basilar subsegmental atelectasis. Otherwise, no acute cardiopulmonary abnormality demonstrated.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding ('Mild loss of a mid thoracic vertebral body') is present in the Findings but completely ignored in the Impression with no recommendation for clinical correlation, comparison with prior imaging to determine acuity, or further evaluation. This constitutes a failure to provide necessary next steps for an uncertain/abnormal finding.",
+      "evidence": "Findings: 'Mild loss of of a mid thoracic vertebral body.' Impression: [No mention of spine or vertebral findings]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a typo in the Findings section ('loss of of'), which slightly detracts from professional polish, though it does not impede understanding.",
+      "evidence": "Findings: 'Mild loss of of a mid thoracic vertebral body.'"
+    }
+  ]
+}

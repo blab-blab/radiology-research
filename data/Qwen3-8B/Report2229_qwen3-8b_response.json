@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (surgical clips) and fails to address the presence of surgical clips, which may be important for clinical correlation.",
+      "evidence": "Findings: 'Surgical clips are seen the right upper quadrant.' Impression: 'No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is overly brief and lacks specificity, making it difficult to determine the full scope of the findings.",
+      "evidence": "Impression: '1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for the surgical clips, which may be relevant in the patient's clinical context.",
+      "evidence": "Impression: '1. No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

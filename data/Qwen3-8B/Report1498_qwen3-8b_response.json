@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mild aortic ectasia/tortuosity, which is mentioned in the Findings section.",
+      "evidence": "Findings: 'mild aortic ectasia/tortuosity'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'chronic appearing contour irregularity of the distal left clavicle and widening may be posttraumatic or postsurgical, verterbroplasty noted at the thoracolumbar junction' is wordy and could be more concise.",
+      "evidence": "chronic appearing contour irregularity of the distal left clavicle and widening may be posttraumatic or postsurgical, verterbroplasty noted at the thoracolumbar junction"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend follow-up for a potentially significant finding of mild aortic ectasia/tortuosity, which may require further evaluation.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings'"
+    }
+  ]
+}

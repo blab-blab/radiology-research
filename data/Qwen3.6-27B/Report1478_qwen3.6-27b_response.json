@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute findings') omits the specific chronic/stable abnormalities identified in the Findings (mediastinal calcifications and apical scarring). While these are not acute, a high-quality report should distinguish between 'no acute disease' and 'stable chronic changes' to provide complete clinical context. The current impression implies a completely normal study rather than one with known stable sequelae.",
+      "evidence": "Findings: 'mediastinal calcifications suggest a previous granulomatous process... Apical irregularities... suggestive of scarring.' Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly describe positive findings (calcifications, scarring), whereas the Impression states 'No acute findings'. While technically true that these are not acute, the phrasing creates a slight disconnect where the reader might assume the lungs/mediastinum are entirely normal without reading the detailed findings. It is not a contradiction, but the summary does not fully align with the descriptive content.",
+      "evidence": "Findings describe 'calcifications' and 'scarring'; Impression says 'No acute findings'"
+    }
+  ]
+}

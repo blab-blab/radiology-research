@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant incidental findings noted in the Findings. While 'No acute cardiopulmonary disease' correctly summarizes the negative pulmonary/cardiac status, it fails to mention the tortuous/ectatic aorta or degenerative changes. Although these are often chronic/incidental, omitting them entirely from the summary can lead to missed clinical context (e.g., vascular risk assessment) compared to a report that at least acknowledges 'chronic degenerative changes' or 'aortic ectasia'.",
+      "evidence": "Findings: 'The aorta is tortuous and ectatic. There are degenerative changes... Impression: No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error in the Findings section ('There degenerative changes' instead of 'There are degenerative changes'). Additionally, stating 'There is an IVC identified' is non-standard and slightly verbose phrasing for a normal anatomical finding; typically, this is either omitted if normal or stated as 'IVC is patent/normal'.",
+      "evidence": "Findings: 'There degenerative changes of the spine. There is an IVC identified.'"
+    }
+  ]
+}

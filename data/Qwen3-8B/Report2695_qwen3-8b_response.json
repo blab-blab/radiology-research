@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (hyperinflation with flattened diaphragms) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'The lungs are hyperinflated with flattened diaphragms.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (hyperinflation with flattened diaphragms) lacks any recommendation or follow-up language, which is clinically inappropriate.",
+      "evidence": "Impression: 'No acute process.'"
+    }
+  ]
+}

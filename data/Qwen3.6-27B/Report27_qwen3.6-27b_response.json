@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'degenerative changes in the thoracic spine'. While often incidental, it is a distinct positive finding explicitly stated in the Findings section. A score of 4 requires every clinically significant or actionable finding to be reflected; omitting a noted abnormality (even if minor) drops the completeness score. It captures the main pulmonary findings but misses the secondary skeletal detail.",
+      "evidence": "Findings: 'Degenerative changes in the thoracic spine.' Impression: 'Hyperexpanded but clear lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency regarding the lung status. The Findings describe the lungs as 'overall hyperexpanded' with specific negatives (no consolidation, etc.), while the Impression summarizes them as 'Hyperexpanded but clear'. While clinically equivalent in this context (clear implies no consolidation/effusion), the Impression does not explicitly carry forward the negative findings for effusion/pneumothorax which were listed separately in Findings, relying on the word 'clear' to subsume them. This is acceptable per calibration notes but represents a slight deviation from strict alignment of all listed negatives.",
+      "evidence": "Findings: 'No pleural effusions or pneumothoraces.' Impression: '...clear lungs.'"
+    }
+  ]
+}

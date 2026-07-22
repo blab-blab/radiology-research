@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the presence of a bullet in the soft tissues, which is a highly significant finding noted in the Findings.",
+      "evidence": "Findings: \"A bullet is noted in the soft tissues of the inferior right chest wall.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary abnormality, which contradicts the presence of a bullet in the chest wall and ignores the documented aortic tortuosity.",
+      "evidence": "Findings: \"Mild tortuosity of the thoracic aorta... A bullet is noted in the soft tissues of the inferior right chest wall.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a bullet in the chest wall but provides no recommendation for clinical correlation, further imaging to assess trajectory, or evaluation for associated injuries.",
+      "evidence": "Findings: \"A bullet is noted in the soft tissues of the inferior right chest wall.\""
+    }
+  ]
+}

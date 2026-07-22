@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence describing the abnormality is grammatically incomplete and confusing. It ends with an adjective ('free') without a noun, making it difficult to parse immediately.",
+      "evidence": "There is subphrenic intraperitoneal extraluminal free."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the finding as 'free' (implying free air/gas) but do not explicitly use the term 'pneumoperitoneum' or 'air'. The Impression introduces the specific diagnosis 'Pneumoperitoneum'. While likely intended to be consistent, the jump from a grammatically broken fragment in Findings to a specific diagnosis in Impression creates a minor disconnect in descriptive precision.",
+      "evidence": "Findings: '...extraluminal free.' vs Impression: 'Pneumoperitoneum'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Pneumoperitoneum is a potentially critical finding. Even when attributed to recent surgery, it requires clinical correlation to ensure the patient is stable and that there are no signs of anastomotic leak or other complications. The report provides no recommendation for clinical correlation or comparison with prior imaging to confirm stability, which is a significant omission for an abnormal finding.",
+      "evidence": "Impression: 'Pneumoperitoneum, attributed to the patient's recent abdominal surgery.' (No follow-up or correlation recommended)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report states the pneumoperitoneum is 'attributed to' recent surgery with high certainty. Without explicitly stating that the appearance is stable compared to prior studies or that clinical signs of sepsis/leak are absent, this attribution is an assumption rather than a radiological fact. It should be hedged (e.g., 'likely related to...') or coupled with a recommendation for clinical correlation.",
+      "evidence": "Impression: 'Pneumoperitoneum, attributed to the patient's recent abdominal surgery.'"
+    }
+  ]
+}

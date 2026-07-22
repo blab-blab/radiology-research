@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple secondary but clinically relevant findings mentioned in the Findings, specifically the calcified granuloma and atherosclerotic changes. While 'No acute pulmonary disease' subsumes routine negatives, it fails to reflect these specific positive findings.",
+      "evidence": "A calcified granuloma is present in the right middle lobe. There are atherosclerotic changes of the aorta. ... Impression: No acute pulmonary disease."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is technically supported by the Findings (as the findings are chronic/non-acute), but it is incomplete rather than directly contradictory.",
+      "evidence": "Impression: No acute pulmonary disease."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding. While 'no acute cardiopulmonary abnormality' subsumes the routine negatives, it fails to reflect the positive finding of right basilar atelectasis and hemidiaphragm elevation noted in the Findings.",
+      "evidence": "Findings: \"Mild right basilar atelectasis and relative elevation of the right hemidiaphragm noted.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings explicitly identify a mild abnormality (atelectasis), but the Impression states there is no cardiopulmonary abnormality at all, rather than specifying no *acute* abnormality.",
+      "evidence": "Findings: \"Mild right basilar atelectasis...\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the study as having 'No acute cardiopulmonary findings' but omits mention of the stable eventration of the right hemidiaphragm. While this is a chronic/stable finding and not an emergency, it is a specific anatomical abnormality noted in the Findings. A score of 4 requires every clinically significant finding to be reflected; omitting a known structural anomaly (even if stable) slightly reduces completeness compared to a report that explicitly states 'Stable right hemidiaphragm eventration; otherwise no acute cardiopulmonary disease.' However, since it is not an acute issue requiring immediate action, it does not drop to a 2.",
+      "evidence": "Findings: 'There is stable eventration of the anterior right hemidiaphragm.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings describe the heart as 'near upper limits of normal,' which implies a borderline state that might warrant monitoring or context, whereas the Impression categorically states 'No acute cardiopulmonary findings.' While 'borderline' is not 'acute,' the Impression's broad negative summary slightly glosses over the specific nuance provided in the Findings regarding cardiac size. This is a minor wording inconsistency (3) rather than a contradiction (1 or 2), as borderline cardiomegaly is indeed not an acute finding.",
+      "evidence": "Findings: 'The cardiac silhouette measures near upper limits of normal in size.' Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

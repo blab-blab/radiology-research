@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding. Hyperexpanded lungs are noted in the Findings but are not reflected in the Impression.",
+      "evidence": "Findings: 'Lungs are hyperexpanded.' vs Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings identify a positive abnormality (hyperexpanded lungs), but the Impression states there are no cardiopulmonary abnormalities, which contradicts the documented finding.",
+      "evidence": "Findings: 'Lungs are hyperexpanded.' vs Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

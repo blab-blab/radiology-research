@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of low lung volumes and the left-sided PICC line, which are clinically relevant, especially in the context of atelectasis and potential artifact.",
+      "evidence": "Findings: 'Lung volumes are low. There is vague opacity... There is left-sided PICC line...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report uses vague and redundant phrasing, such as 'vague nodular opacity' and 'minimal streaky atelectasis', which could slow clinical interpretation.",
+      "evidence": "Impression: 'Vague nodular opacity... minimal streaky atelectasis'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up or clinical correlation, despite the presence of a possible artifact and minimal atelectasis, which may require further evaluation.",
+      "evidence": "Impression: 'Vague nodular opacity... minimal streaky atelectasis'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'vague' to describe the opacity may be slightly over-hedged, as the finding is not clearly uncertain and could be interpreted as a minor artifact.",
+      "evidence": "Impression: 'Vague nodular opacity near the anterior right first rib costicartilage junction. This may be calcification.'"
+    }
+  ]
+}

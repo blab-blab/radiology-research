@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits two secondary but clinically relevant findings mentioned in the Findings: mild lung hyperinflation and degenerative changes in the midthoracic spine.",
+      "evidence": "Mild lung hyperinflation. ... Degenerative changes seen within the midthoracic spine."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's summary statement does not explicitly account for the positive finding of hyperinflation, which represents a chronic rather than acute process. The overall clinical takeaway is still recoverable, but the alignment is imperfect.",
+      "evidence": "Mild lung hyperinflation. ... vs. ... 1. No acute radiographic cardiopulmonary process."
+    }
+  ]
+}

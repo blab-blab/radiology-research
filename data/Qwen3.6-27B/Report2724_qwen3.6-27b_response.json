@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits all clinically significant or notable findings present in the Findings section. While 'clear lungs' is a valid summary of the pulmonary status, it fails to address the noted tortuosity of the aorta and degenerative changes in the thoracic spine. Although these may be incidental/chronic, a complete impression should acknowledge them (e.g., 'No acute cardiopulmonary process. Incidental note made of aortic tortuosity and spinal degenerative changes') rather than ignoring them entirely.",
+      "evidence": "Findings: 'There is some tortuosity of the aorta. Degenerative changes in the thoracic spine' vs Impression: 'Clear lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is not fully consistent with the Findings because it presents an incomplete picture. By stating only 'Clear lungs', it implies a normal study or one limited to pulmonary assessment, whereas the Findings explicitly document vascular and skeletal abnormalities. This creates a discrepancy where the reader of the Impression alone would miss documented findings.",
+      "evidence": "Findings list multiple non-pulmonary findings; Impression lists only pulmonary status."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of the unfolded aorta mentioned in the Findings.",
+      "evidence": "Findings: \"The aorta is unfolded.\" | Impression: \"Cardiomegaly with mild bibasiliar infiltrates versus atelectasis.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a typographical error in the Findings section ('The' instead of 'They' or 'The lungs'), and the phrasing 'infiltrates versus atelectasis' is slightly wordy compared to standard terminology like 'infiltrates/atelectasis'.",
+      "evidence": "Findings: \"The are grossly normal.\" | Impression: \"...with mild bibasilar infiltrates versus atelectasis.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of bibasilar opacities is equivocal (infiltrates versus atelectasis) but lacks any recommendation for clinical correlation or follow-up imaging to help differentiate the etiology.",
+      "evidence": "Impression: \"Cardiomegaly with mild bibasilar infiltrates versus atelectasis.\""
+    }
+  ]
+}

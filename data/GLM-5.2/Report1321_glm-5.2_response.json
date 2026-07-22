@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is missing entirely (recorded as 'nan'), making it impossible to verify if the Impression accurately reflects the detailed observations of the study.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because there are no Findings provided, the Impression is entirely unsupported by the preceding text in this report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report notes 'stable interstitial fibrotic changes', implying comparison to prior imaging, but fails to explicitly state the need for or dates of prior comparisons in the Findings, and lacks any recommendation for clinical correlation or follow-up regarding the fibrotic changes.",
+      "evidence": "stable interstitial fibrotic changes throughout both lungs."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'Lungs are clear of pneumonia' is slightly non-standard for radiology; typically, one would state the lungs are clear or clear of acute consolidative opacities, as X-rays cannot definitively rule out all types of pneumonia.",
+      "evidence": "Lungs are clear of pneumonia."
+    }
+  ]
+}

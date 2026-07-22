@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section (opacity in the left lung base), which is explicitly mentioned in the Findings but not clearly reflected in the Impression.",
+      "evidence": "Findings: 'opacity in the left lung base. Otherwise, no focal alveolar consolidation, no definite pleural effusion seen. No typical findings of pulmonary edema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the opacity in the left lung base, which is a clinically significant finding that may require further investigation.",
+      "evidence": "Impression: '1. Cardiomegaly 2. opacity in the left base atelectasis'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'opacity in the left base atelectasis' is somewhat vague and could be interpreted as a definitive diagnosis rather than a finding that requires further evaluation.",
+      "evidence": "Impression: 'opacity in the left base atelectasis'"
+    }
+  ]
+}

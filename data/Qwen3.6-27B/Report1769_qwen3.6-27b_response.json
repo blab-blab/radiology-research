@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error and slightly non-standard phrasing in the Findings section. 'Heart and pulmonary are normal' is incomplete (missing noun like 'vasculature' or 'arteries') and awkward.",
+      "evidence": "Heart and pulmonary are normal."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant acute pathology (consolidation, atelectasis, infiltrates, pleural fluid) suggestive of pneumonia or other acute processes. However, it provides no recommendation for clinical correlation, comparison with prior studies, or follow-up imaging, which is standard practice for such findings to guide treatment and monitor resolution.",
+      "evidence": "Impression: Bibasilar airspace disease, left worse right. Bilateral pleural fluid."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant secondary findings mentioned in the Findings, specifically the aortic calcifications, calcified lymph nodes, and emphysema/chronic changes.",
+      "evidence": "Aortic calcifications are noted. There are small calcified lymph. Emphysema and chronic changes are identified."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain slightly fragmented and non-standard phrasing, such as omitting 'nodes' after 'lymph' and using the somewhat vague phrase 'developing density'.",
+      "evidence": "There are small calcified lymph. ... This may represent acute infiltrate or developing density."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in the anatomic location of the opacity between the Findings and the Impression. Findings localizes it to the left perihilar upper lobe, while the Impression describes it as a left midlung opacity.",
+      "evidence": "Findings: \"opacity in the left perihilar upper lobe\" vs Impression: \"Left midlung opacity\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to follow up to resolution is problematic because one of the primary diagnostic considerations offered is a developing mass lesion, which would not resolve. A more specific recommendation for further imaging (e.g., chest CT) or a defined timeframe for follow-up would be more appropriate.",
+      "evidence": "Left midlung opacity may be secondary to acute infectious process or developing mass lesion. Followup to resolution is recommended."
+    }
+  ]
+}

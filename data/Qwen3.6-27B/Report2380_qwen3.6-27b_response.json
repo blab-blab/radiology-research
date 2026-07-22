@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a specific anatomical finding present in the Findings. While 'No evidence of active disease' covers the negative pulmonary findings, it fails to mention the 'eventration of the right hemidiaphragm' identified in the Findings. Although eventration is often incidental, it is a distinct structural abnormality separate from the left-sided elevation, and its omission means the Impression does not fully reflect all clinically significant (or at least notable) findings raised.",
+      "evidence": "Findings: 'There is eventration of the right hemidiaphragm.' Impression: '1. Continued elevation of the left hemidiaphragm. 2. No evidence of active disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains redundant statements regarding negative findings, which reduces concision. The absence of focal airspace disease and pleural effusion/pneumothorax is stated twice.",
+      "evidence": "Findings: 'The lungs are free of focal airspace disease... No focal airspace disease is seen.' and 'No pleural effusion or pneumothorax is seen... No pneumothorax or pleural effusion is noted.'"
+    }
+  ]
+}

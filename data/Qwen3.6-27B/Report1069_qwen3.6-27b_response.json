@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute abnormality' but omits the clinically significant finding of emphysema (mild hyperexpansion, flattened diaphragms). While emphysema is chronic, it is a distinct pathological finding that should be summarized in the impression rather than being subsumed under a generic negative statement, especially since 'acute' does not cover chronic parenchymal disease.",
+      "evidence": "Findings: '...compatible with emphysema.' Impression: 'No acute abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly identify pathology (emphysema), while the Impression claims 'No acute abnormality'. While emphysema is not acute, stating 'no abnormality' (even with the qualifier 'acute') can be misleading if the reader interprets it as 'normal study'. A more consistent phrasing would acknowledge the chronic changes.",
+      "evidence": "Findings: '...compatible with emphysema.' Impression: 'No acute abnormality.'"
+    }
+  ]
+}

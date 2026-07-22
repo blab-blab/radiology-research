@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the incidental findings of scoliosis and degenerative spinal changes. While these are not acute pulmonary issues, they are distinct anatomical observations noted in the Findings. A score of 2 is assigned because the main clinical question (acute disease) is answered, but secondary relevant details present in the body text are not reflected in the summary, which could lead to them being overlooked by a clinician scanning only the Impression.",
+      "evidence": "Findings: 'Scoliosis and degenerative changes are present in the spine.' Impression: '1. No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency between the specific negatives listed in the Findings and the broad positive assertion in the Impression. The Findings explicitly state normal heart size and vascularity, yet the Impression states 'No evidence of active disease.' While 'active disease' usually implies infection or malignancy, it does not strictly encompass structural abnormalities like scoliosis which were found. This creates a slight disconnect where the Impression implies a completely normal study regarding pathology, while the Findings document chronic structural issues.",
+      "evidence": "Findings: 'The heart size and pulmonary vascularity appear within normal limits... Scoliosis and degenerative changes are present.' Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

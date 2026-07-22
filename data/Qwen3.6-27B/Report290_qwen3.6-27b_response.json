@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a screw in the right shoulder, which is a distinct and clinically relevant hardware finding mentioned in the Findings. While 'No active disease' covers the negative findings, positive incidental findings like orthopedic hardware should be acknowledged or summarized if not explicitly listed.",
+      "evidence": "Findings: 'There is a screw in the right shoulder.' Impression: '1. No active disease. 2. There are numerous small surgical clips...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'multiple surgical seen' in the Findings is grammatically incomplete and unclear (likely missing the word 'clips'). Additionally, describing them as being of 'uncertain significance' in the Impression is vague; surgical clips are typically benign post-operative changes, so labeling them uncertain adds unnecessary confusion without adding clinical value.",
+      "evidence": "Findings: 'There are multiple surgical seen near the apical regions...' Impression: '...of uncertain significance.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report labels the surgical clips as being of 'uncertain significance' but provides no recommendation for further evaluation, comparison with prior studies, or clinical correlation. If a finding is deemed uncertain, a next step (e.g., 'correlate clinically' or 'compare with priors') is required to guide the referring physician. Leaving it at 'uncertain' without direction is unactionable.",
+      "evidence": "Impression: '...of uncertain significance.' [No follow-up recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "Surgical clips are generally benign post-surgical artifacts. Describing them as being of 'uncertain significance' is an inappropriate hedge that implies potential pathology or ambiguity where none typically exists for standard surgical clips. This over-hedging may cause unnecessary alarm or confusion.",
+      "evidence": "Impression: 'There are numerous small surgical clips... of uncertain significance.'"
+    }
+  ]
+}

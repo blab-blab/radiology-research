@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several chronic but clinically relevant findings noted in the Findings section. While 'No acute pulmonary disease' correctly summarizes the lack of pneumonia/effusion, it fails to mention the biapical scarring, calcified granuloma, atherosclerotic changes, and arthritic changes. Although these are often incidental, omitting them entirely from the summary can lead to missed clinical context (e.g., baseline for future comparison or comorbidity awareness). A score of 2 is assigned because while the main acute question is answered, secondary relevant details are understated/omitted.",
+      "evidence": "Findings: 'minimal biapical scarring... calcified granuloma... atherosclerotic changes... Arthritic changes'. Impression: 'No acute pulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings describe specific chronic abnormalities (scarring, granuloma, atherosclerosis), while the Impression provides a broad negative summary ('No acute pulmonary disease') that implicitly dismisses these findings as irrelevant to the 'acute' query without explicitly stating they are stable/chronic/incidental. This creates a slight disconnect where the reader must infer that the mentioned findings are not considered part of the 'acute' assessment, rather than seeing them acknowledged as chronic background.",
+      "evidence": "Findings list multiple specific abnormalities; Impression only states absence of acute disease."
+    }
+  ]
+}

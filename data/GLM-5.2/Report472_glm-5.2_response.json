@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the chronic/stable findings mentioned in the Findings, specifically the postoperative changes and thoracic spine degenerative disc disease.",
+      "evidence": "Impression: \"No acute cardiopulmonary abnormalities.\" omits Findings: \"Stable postoperative and degenerative changes of the. Stable degenerative disc disease of the thoracic spine.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a dangling, incomplete sentence in the Findings that cuts off mid-sentence, leaving the anatomical location of the postoperative changes unspecified.",
+      "evidence": "\"Stable postoperative and degenerative changes of the.\""
+    }
+  ]
+}

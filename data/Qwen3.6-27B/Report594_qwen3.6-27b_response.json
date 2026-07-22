@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'streaky opacities in both lung bases' described in the Findings. While these are attributed to atelectasis or scarring, they represent a clinically relevant pulmonary observation that should be summarized in the impression (e.g., as 'bibasilar atelectasis/scarring') rather than being completely ignored, especially since the impression does not use a broad negative summary like 'no acute cardiopulmonary process' to subsume them.",
+      "evidence": "Findings: 'There are streaky opacities in both lung bases which may represent atelectasis or scarring.' Impression: [Does not mention lungs]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and awkward phrasing ('There calcified costochondral cartilages', 'loss of disc of a midthoracic vertebral body') which reduce professional polish, though the meaning remains recoverable.",
+      "evidence": "Findings: 'There calcified costochondral cartilages. There is loss of disc of a midthoracic vertebral body.'"
+    }
+  ]
+}

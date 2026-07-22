@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary structure to distinguish between observed data and conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression lists specific pathological findings (effusions, atherosclerosis) without any supporting description in the Findings section. This creates a disconnect where conclusions are presented without evidence.",
+      "evidence": "Findings: nan ... Impression: Small volume effusions and basilar airspace disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'mild -distention of this stomach' contains a typographical error ('-distention') and awkward phrasing ('this stomach'), which reduces clarity.",
+      "evidence": "There is mild -distention of this stomach."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'basilar airspace disease' and 'small volume effusions,' which are clinically significant findings often requiring correlation with clinical status or follow-up. No recommendation for clinical correlation or further evaluation is provided.",
+      "evidence": "Small volume effusions and basilar airspace disease."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents definitive diagnoses ('Aortic atherosclerosis', 'basilar airspace disease') without any descriptive findings to support the level of certainty. Without Findings, it is unclear if these are confirmed observations or speculative impressions.",
+      "evidence": "Impression: Aortic atherosclerosis."
+    }
+  ]
+}

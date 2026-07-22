@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of the tracheostomy tube, which is a clinically significant device noted in the Findings. While not a disease process, its presence is relevant for clinical context and safety (e.g., airway management).",
+      "evidence": "Findings: 'Tracheostomy tube.' Impression: Does not mention tracheostomy."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction between the overall conclusion and specific findings. The Impression states 'No acute cardiopulmonary disease' (Item 1), but then lists 'Stable mild cardiomegaly' (Item 2) and 'Prominent central vasculature' (Item 3). While these may be chronic/stable, listing them as separate positive findings contradicts the blanket statement of 'no disease' in the same impression block. It creates ambiguity about whether the cardiomegaly/vasculature prominence is considered part of the 'no acute disease' summary or distinct active issues.",
+      "evidence": "Impression: '1. No acute cardiopulmonary disease. 2. Stable mild cardiomegaly. 3. Prominent central vasculature.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings describe 'Probable mild cardiomegaly' (indicating uncertainty), but the Impression states 'Stable mild cardiomegaly' with confident language. While 'stable' implies comparison to prior studies which might justify confidence, the shift from 'probable' in findings to definitive in impression without explicitly referencing the prior study comparison in the impression text is a slight calibration mismatch.",
+      "evidence": "Findings: 'Probable mild cardiomegaly.' Impression: 'Stable mild cardiomegaly.'"
+    }
+  ]
+}

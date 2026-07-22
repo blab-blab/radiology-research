@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the presence of a non-urgent but potentially significant finding that may require follow-up.",
+      "evidence": "Findings: 'The cardiomediastinal silhouette is normal in size and appearance. No pleural effusion or pneumothorax. Lungs are clear.' Impression: 'Normal chest.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that, while normal, may have clinical implications if there is a subtle abnormality or if the patient has a known risk factor.",
+      "evidence": "Findings: 'Lungs are clear.' Impression: 'Normal chest.'"
+    }
+  ]
+}

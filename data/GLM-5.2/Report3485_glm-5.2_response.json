@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical omission in the Findings section; 'pulmonary vascular' should be 'pulmonary vasculature' or 'pulmonary vascular markings'.",
+      "evidence": "The heart size and pulmonary vascular appear within normal limits."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Slightly non-standard phrasing in the Findings section; 'lymph' should typically be specified as 'lymph node'.",
+      "evidence": "Calcified lymph and granuloma are noted."
+    }
+  ]
+}

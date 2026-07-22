@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary finding mentioned in the Findings. Calcified hilar lymph nodes are a chronic, benign finding but are clinically significant enough to be acknowledged in the summary.",
+      "evidence": "Findings: \"Calcified hilar lymph.\" | Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Calcified hilar lymph' is slightly non-standard and elliptical, missing the word 'nodes' for optimal clarity.",
+      "evidence": "Findings: \"Calcified hilar lymph.\""
+    }
+  ]
+}

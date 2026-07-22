@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No evidence of acute cardiopulmonary disease' but omits the clinically significant finding of 'marked centrilobular emphysema' and the indeterminate 'streaky opacities'. While these may not be 'acute', they are significant chronic findings that define the patient's baseline pulmonary status. A score of 2 is assigned because the Impression fails to reflect the severity ('marked') of the underlying lung disease, which is clinically relevant for management and comparison, effectively burying a major finding under a generic negative summary.",
+      "evidence": "Findings: 'There is a background of marked centrilobular emphysema.' Impression: 'No evidence of acute cardiopulmonary disease...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression regarding the lung bases. The Findings describe 'streaky opacities' that are indeterminate ('may represent atelectasis or scarring'), whereas the Impression declares 'No evidence of acute cardiopulmonary disease'. While atelectasis/scarring is not 'acute', the presence of opacities contradicts a completely clean impression. The phrasing in the Impression is slightly too absolute given the equivocal nature of the basal findings described in the Findings.",
+      "evidence": "Findings: 'Streaky opacities in the lung bases may represent atelectasis or scarring.' Impression: 'No evidence of acute cardiopulmonary disease...'"
+    }
+  ]
+}

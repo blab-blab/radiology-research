@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are 'bilateral pleural effusions', but the Findings explicitly state 'no ... pleural effusion'. This is a direct contradiction where the Impression asserts a finding that was specifically ruled out in the detailed description.",
+      "evidence": "Findings: '...with no focal consolidation, pleural effusion, or pneumothoraces.' vs Impression: '...and bilateral pleural effusions.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error and fragmented sentence structure ('...pneumothoraces. and soft tissues are unremarkable.') which reduces clarity and professionalism.",
+      "evidence": "Findings: '...no focal consolidation, pleural effusion, or pneumothoraces. and soft tissues are unremarkable.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('pulmonary interstitial edema') for findings described as 'mild diffuse interstitial opacities'. While likely correct in context, the jump from non-specific opacities to a specific diagnosis of edema without qualifying language (e.g., 'consistent with') is slightly over-confident given the non-specific nature of interstitial markings.",
+      "evidence": "Findings: 'Mild diffuse interstitial opacities' vs Impression: 'pulmonary interstitial edema'"
+    }
+  ]
+}

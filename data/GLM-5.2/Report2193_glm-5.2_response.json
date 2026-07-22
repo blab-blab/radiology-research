@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the documented interval improvement in heart size, which is a clinically relevant detail mentioned in the Findings.",
+      "evidence": "Heart size appears normal, improved from prior study."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains awkward grammar and phrasing that detracts from readability.",
+      "evidence": "Again noted and is blunting of the right pleural space, a effusion or scarring."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the right pleural abnormality as 'a effusion or scarring', while the Impression states it specifically as 'pleural thickening', introducing a minor descriptor inconsistency.",
+      "evidence": "Findings: \"a effusion or scarring\" vs Impression: \"right pleural thickening\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately present diagnostic uncertainty regarding the right pleural space ('effusion or scarring'), but the Impression resolves this by stating only 'pleural thickening' without a hedge, slightly understating the uncertainty.",
+      "evidence": "Findings: \"a effusion or scarring\" vs Impression: \"right pleural thickening\""
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of scoliosis and focal eventration of the left hemidiaphragm, which are explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'Scoliosis and focal eventration of the posterior left hemidiaphragm.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily vague and lacks precision, particularly in describing the technical factors and the rotated position.",
+      "evidence": "Findings: 'Rotated position, considering technical factors heart size within normal limits.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not align with the Findings, as it fails to mention the scoliosis and eventration, which are significant structural abnormalities.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings' vs. Findings: 'Scoliosis and focal eventration of the posterior left hemidiaphragm.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the scoliosis and eventration, which are clinically relevant findings that may require further evaluation.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses overly confident language ('No acute cardiopulmonary findings') without acknowledging the presence of scoliosis and eventration, which may have clinical implications.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings'"
+    }
+  ]
+}

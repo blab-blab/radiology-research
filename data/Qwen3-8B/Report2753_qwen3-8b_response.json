@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a stable calcified superior mediastinal lymph node, which is a clinically relevant detail that should be included.",
+      "evidence": "Findings: 'Stable calcified superior mediastinal lymph. Lungs are clear bilaterally. There is no focal consolidation, pleural effusion, or pneumothoraces. Cardiomediastinal silhouette is within normal limits. are unremarkable.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'are unremarkable' is vague and unnecessary, and the sentence is grammatically incorrect, which reduces clarity.",
+      "evidence": "Findings: '...Cardiomediastinal silhouette is within normal limits. are unremarkable.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend follow-up for a stable calcified lymph node, which may be incidental but could have clinical relevance if there is a history of malignancy or other risk factors.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

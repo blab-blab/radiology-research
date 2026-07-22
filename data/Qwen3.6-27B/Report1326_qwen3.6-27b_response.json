@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The Impression lists multiple distinct findings (catheter, mass, pneumothorax, etc.) without a corresponding detailed description in the Findings section to support them.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is fragmented and contains grammatical errors that hinder readability. Phrases like 'no recent for comparison' are incomplete, and the list of findings lacks cohesive sentence structure.",
+      "evidence": "opacity right midlung, question fluid level, incompletely evaluated, no recent for comparison."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A pneumothorax measuring 1.8 cm is a clinically significant acute finding that requires immediate clinical attention or specific management recommendations (e.g., 'clinical correlation recommended' or 'notify provider'). The report states the finding but provides no guidance on next steps, which is dangerous for an acute condition.",
+      "evidence": "Right-sided pneumothorax noted measuring approximately 1.8 cm from the the right apex."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an opacity that is 'incompletely evaluated' and notes there are 'no recent for comparison'. This uncertainty necessitates a recommendation for further imaging or clinical correlation, which is absent.",
+      "evidence": "opacity right midlung, question fluid level, incompletely evaluated, no recent for comparison."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'question fluid level' indicates uncertainty about the nature of the opacity (fluid vs. solid), but this uncertainty is not resolved or addressed with a recommendation to clarify it (e.g., CT scan). While the hedge itself is appropriate for the ambiguity, the lack of follow-up language makes the handling of this uncertainty clinically insufficient.",
+      "evidence": "question fluid level, incompletely evaluated"
+    }
+  ]
+}

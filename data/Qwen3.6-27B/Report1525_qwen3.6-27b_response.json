@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a large hydropneumothorax with complete lung collapse, which is a medical emergency requiring immediate intervention (e.g., chest tube placement). While the impression correctly lists this as the primary finding, it fails to explicitly recommend urgent clinical correlation or intervention for this life-threatening condition. The recommendation provided ('Tuberculosis should be excluded clinically') addresses the secondary finding but omits explicit guidance for the acute, critical primary finding. Per the rubric, a significant finding lacking specific next-step language warrants a lower score, though 'clinical correlation' is often implied in emergencies, the lack of explicit urgency phrasing (e.g., 'Urgent clinical attention required') makes it less actionable than ideal.",
+      "evidence": "Impression: 1. Large left hydropneumothorax, with complete collapse of the left lung."
+    }
+  ]
+}

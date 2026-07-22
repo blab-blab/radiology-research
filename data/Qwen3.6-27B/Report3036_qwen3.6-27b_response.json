@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of cardiac generator leads (pacemaker/ICD), which is a clinically significant finding regarding patient history and potential interference with other imaging or devices. While routine negatives are condensed, positive hardware findings should generally be acknowledged in the summary.",
+      "evidence": "Findings: 'Cardiac generator leads over the right atrium and right ventricle.' Impression: Does not mention leads."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings explicitly state that evaluation is limited by body habitus and AP technique, yet the Impression lists 'Technically limited exam' as a separate numbered point rather than integrating this limitation into the interpretation of the findings (e.g., noting that effusions are seen despite limitations). While not a direct contradiction, the separation creates a slight disconnect between the technical assessment and the clinical conclusion.",
+      "evidence": "Findings: 'Evaluation is limited by body habitus and AP technique.' Impression: '1. Technically limited exam.'"
+    }
+  ]
+}

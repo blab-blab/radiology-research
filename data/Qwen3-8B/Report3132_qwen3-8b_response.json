@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of the aortic being on the left, which may be a subtle but important anatomical detail.",
+      "evidence": "Findings: 'The aortic is on the left.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not address the finding of the trachea being 'well seen and appears normal,' which is a routine but potentially important finding in certain clinical contexts.",
+      "evidence": "Findings: 'The trachea is well seen and appears normal.'"
+    }
+  ]
+}

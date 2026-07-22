@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe an 'opacity' without specifying its nature (e.g., consolidation vs atelectasis), while the Impression definitively labels it as 'atelectasis'. This creates a discrepancy where the conclusion adds diagnostic specificity not present in the descriptive findings, potentially masking pneumonia if the distinction was uncertain.",
+      "evidence": "Findings: 'opacity in the left lung base.' Impression: 'opacity in the left base atelectasis'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty. The Findings note an 'opacity' (a non-specific term that could represent pneumonia, effusion, or atelectasis), but the Impression asserts it is 'atelectasis' without qualifying language (e.g., 'likely', 'suggestive of') or justification in the findings. Given that left base opacities are frequently due to pneumonia, stating it is definitively atelectasis without clear supporting evidence (like volume loss signs) is over-confident.",
+      "evidence": "Impression: 'opacity in the left base atelectasis'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A pulmonary opacity is a clinically significant finding that requires differentiation between infection (pneumonia) and collapse (atelectasis). The report provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies to confirm stability or resolution. This omission is critical because management differs significantly between pneumonia and atelectasis.",
+      "evidence": "Impression: '1. Cardiomegaly 2. opacity in the left base atelectasis' (No recommendation provided)"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is grammatically awkward and slightly ambiguous ('opacity in the left base atelectasis'). It is unclear if this means 'Opacity in the left base, likely atelectasis' or 'Opacity in the left base AND atelectasis'. Standard phrasing would be 'Left basilar opacity, likely representing atelectasis.'",
+      "evidence": "Impression: 'opacity in the left base atelectasis'"
+    }
+  ]
+}

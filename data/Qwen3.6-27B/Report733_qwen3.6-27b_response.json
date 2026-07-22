@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a CT chest to characterize 'stable right upper lung lucency' is slightly aggressive/non-specific. Since the finding is described as 'stable,' it implies prior imaging exists and the condition is chronic (likely bullous disease or emphysema). Unless there is new concern for infection or malignancy not mentioned, routine follow-up or no further action is often sufficient for stable findings. Recommending a CT is a mild overreach compared to simply noting stability, though not clinically unreasonable if the radiologist suspects underlying pathology needs better definition than CXR allows.",
+      "evidence": "Stable right upper lung lucency. CT chest may be helpful to further characterize."
+    }
+  ]
+}

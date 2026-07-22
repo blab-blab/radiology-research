@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is missing entirely (marked as 'nan'), making it impossible to verify if the Impression addresses all clinically significant findings raised in the detailed observations. The report lacks the necessary structural component of a full radiology report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Senescent changes with sternotomy' is non-standard and slightly ambiguous. It conflates age-related degenerative changes with post-surgical status in a way that is not standard radiological terminology, potentially causing confusion about whether the sternotomy itself is the primary finding or just context.",
+      "evidence": "Senescent changes with sternotomy."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'suggested' and 'probably' for subsegmental atelectasis is appropriate given the limitations of a lateral view, but the phrasing 'Some focal subsegmental atelectasis suggested... probably involving...' is slightly wordy. However, it correctly hedges an uncertain finding.",
+      "evidence": "Some focal subsegmental atelectasis suggested on lateral view, probably involving the basilar portion of the right middle lobe."
+    }
+  ]
+}

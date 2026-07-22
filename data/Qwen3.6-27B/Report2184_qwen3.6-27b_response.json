@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild cardiomegaly ('heart is mildly enlarged') and the left upper lung granuloma. While 'No acute cardiopulmonary abnormalities' covers the lack of pneumonia/effusion, it fails to reflect the chronic structural findings (enlarged heart, granuloma) present in the Findings, which are clinically relevant for baseline comparison.",
+      "evidence": "Findings: 'The heart is mildly enlarged... There is a left upper lung granuloma.' Impression: 'Left basilar atelectasis. No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction between the Findings and the Impression regarding the heart. The Findings explicitly state the heart is 'mildly enlarged,' but the Impression states there are 'No acute cardiopulmonary abnormalities.' While cardiomegaly may not be 'acute,' describing it as an abnormality in findings and then claiming no abnormalities in the impression creates confusion about whether the enlargement was noted or ignored.",
+      "evidence": "Findings: 'The heart is mildly enlarged.' Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical fragment at the end ('appear intact') that lacks a subject, likely referring to bones or soft tissues but left ambiguous. This reduces clarity.",
+      "evidence": "Findings: '...or pneumothorax. appear intact.'"
+    }
+  ]
+}

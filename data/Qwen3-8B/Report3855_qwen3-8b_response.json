@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits key clinical details from the Findings, such as the previously identified left lower lobe nodule increasing in size, which is a significant finding that should be reflected in the Impression.",
+      "evidence": "Findings: 'The previously identified left lower lobe nodule has increased in size.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains redundant and unclear phrasing, such as 'In the interval, the interval,' which is grammatically incorrect and adds unnecessary confusion.",
+      "evidence": "Findings: 'In the interval, the interval, there has been development of multiple nodules...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'multiple pulmonary nodules consistent with metastases,' which is an assumption not directly supported by the Findings, which only describe the presence of nodules without specifying their etiology.",
+      "evidence": "Impression: 'Multiple pulmonary nodules consistent with metastases.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommended next steps are somewhat vague and lack specificity. While a CT with contrast is reasonable, the report does not specify the timing or the exact nature of the follow-up, which could be more precise.",
+      "evidence": "Impression: 'Chest, abdomen, and pelvis CT with contrast would be helpful for further evaluation.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses 'consistent with metastases' without acknowledging the uncertainty of the diagnosis, which could lead to overconfidence in an uncertain finding.",
+      "evidence": "Impression: 'Multiple pulmonary nodules consistent with metastases.'"
+    }
+  ]
+}

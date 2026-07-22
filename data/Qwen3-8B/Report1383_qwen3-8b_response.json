@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the persistent small right pleural effusion and atelectasis mentioned in the Findings, which are clinically relevant and require follow-up.",
+      "evidence": "Findings: 'Persistent small right pleural effusion and atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No recommendation is provided for the persistent pleural effusion and atelectasis, which are clinically significant and may require further evaluation.",
+      "evidence": "Impression: 'Improved right mid lung and right basilar consolidation. Decreasing right pleural effusion.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is somewhat verbose and could be more concise, with redundant phrasing such as 'Improved right mid lung and right basilar consolidation' which could be simplified to 'Improved right middle and lower lobe opacification.'",
+      "evidence": "Impression: 'Improved right mid lung and right basilar consolidation.'"
+    }
+  ]
+}

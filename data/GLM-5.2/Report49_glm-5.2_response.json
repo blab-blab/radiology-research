@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings mentioned in the Findings, specifically the asymmetric right apical pleural thickening, calcified granuloma, and aortic tortuosity.",
+      "evidence": "Impression: No acute cardiopulmonary disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section ends abruptly with an incomplete sentence, leaving the final thought unfinished and potentially omitting relevant clinical information.",
+      "evidence": "There are severe degenerative changes of the."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The asymmetric right apical smooth pleural thickening is a finding that typically warrants at least clinical correlation or comparison to prior imaging to ensure stability, but no follow-up language is provided.",
+      "evidence": "There is asymmetric right apical smooth pleural thickening."
+    }
+  ]
+}

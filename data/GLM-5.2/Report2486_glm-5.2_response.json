@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The rib deformities are mentioned in the Findings but are not acknowledged in the Impression.",
+      "evidence": "Findings: \"Right 7th and 8th rib deformities are noted.\" | Impression: \"No radiographic evidence of acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression does not strictly contradict the Findings, it fails to reflect the positive anatomical finding of the rib deformities, creating a slight disconnect between the detailed report and the summary.",
+      "evidence": "Findings mention \"Right 7th and 8th rib deformities\" but Impression states only \"No radiographic evidence of acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

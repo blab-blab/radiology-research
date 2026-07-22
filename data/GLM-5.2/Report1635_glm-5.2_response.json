@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Missing grammatical structure makes the sentence read as a fragment, slightly reducing clarity and professional polish.",
+      "evidence": "The appearance scarring or atelectasis."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Phrasing in the Impression is slightly fragmented and lacks a preposition to smoothly link the finding to its etiology.",
+      "evidence": "The appearance atelectasis/scar."
+    }
+  ]
+}

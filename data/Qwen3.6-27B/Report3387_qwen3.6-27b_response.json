@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence in the Findings contains a grammatical error ('which may minimal') that makes it difficult to read and interpret. It appears to be missing a verb like 'represent' or 'be', creating ambiguity about whether the opacity is confirmed disease or just an artifact.",
+      "evidence": "There is slightly increased opacity of the right base compared to the left which may minimal right basilar airspace disease, in the right middle lobe."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the location as 'right base' and 'right middle lobe', while the Impression simplifies this to 'right basilar'. While clinically similar, the specific anatomical localization (RML) mentioned in the findings is dropped in the impression, which is a minor loss of precision.",
+      "evidence": "Findings: '...right base... right middle lobe.' vs Impression: 'Minimal right basilar airspace disease...'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use the hedge 'may' (likely intended as 'may represent') to describe the opacity, indicating uncertainty. The Impression states 'Minimal right basilar airspace disease' as a definitive fact without retaining the uncertainty qualifier (e.g., 'suggestive of' or 'likely'). This shifts the tone from uncertain observation to confirmed diagnosis.",
+      "evidence": "Findings: '...which may minimal...' vs Impression: 'Minimal right basilar airspace disease...'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'secondary mild lymphoid enlargement' is awkward and missing a preposition (e.g., 'secondary to'), making it slightly ambiguous. Additionally, 'Followup chest x-' is abruptly truncated.",
+      "evidence": "may be secondary mild lymphoid enlargement. Followup chest x- versus further imaging"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces the specific diagnosis of 'lymphoid enlargement' which is not explicitly mentioned or described in the Findings, though it is implied as a potential cause for the bihilar prominence.",
+      "evidence": "Findings: \"There is bihilar prominence.\" vs Impression: \"may be secondary mild lymphoid enlargement.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendations are non-specific and vague. The phrase 'may be indicated' lacks a definitive recommendation, and 'chest x- versus further imaging' is unclear and truncated.",
+      "evidence": "Followup chest x- versus further imaging may be indicated."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'may be' is slightly non-committal for a primary impression, though it is appropriately recognizing the uncertainty of the underlying cause.",
+      "evidence": "Bihilar prominence may be secondary mild lymphoid enlargement."
+    }
+  ]
+}

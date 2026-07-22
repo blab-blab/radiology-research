@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the Impression. A complete radiology report must distinguish between detailed observations (Findings) and the summary conclusion (Impression). Without Findings, the Impression cannot be verified or contextualized.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The opening phrase is wordy and syntactically awkward. 'Considering differences in technical factors' is a justification for the comparison, not a finding itself, and its placement at the start of the sentence creates ambiguity about what is being modified.",
+      "evidence": "Considering differences in technical factors stable cardiomediastinal silhouette with mild cardiomegaly."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'no definite pleural effusion' implies uncertainty about the absence of an effusion. While technically hedging, it is slightly non-standard for a clear negative; typically, if no effusion is seen, one states 'no pleural effusion.' However, this is a minor calibration issue rather than a major error.",
+      "evidence": "no definite pleural effusion seen"
+    }
+  ]
+}

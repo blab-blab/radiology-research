@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the postoperative changes noted in the Findings, which may be clinically relevant, especially if they suggest complications or require follow-up.",
+      "evidence": "Findings: 'Postoperative changes are noted in the mediastinum and lower cervical spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for postoperative changes, which may require clinical correlation or imaging evaluation, especially if the changes are suspicious or evolving.",
+      "evidence": "Impression: 'No evidence of acute cardiopulmonary disease.'"
+    }
+  ]
+}

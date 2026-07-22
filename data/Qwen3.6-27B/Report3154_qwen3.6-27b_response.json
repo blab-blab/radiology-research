@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the significant skeletal findings (severe dextroscoliosis and chronic rib deformity) described in the Findings. While these are chronic, they are clinically significant structural abnormalities that explain the limited exam quality and lung hypoinflation; omitting them entirely from the summary reduces the report's completeness regarding the patient's overall anatomical status.",
+      "evidence": "Findings: 'There is severe dextroscoliosis of the thoracic spine with chronic deformity of the bilateral ribs.' Impression: [Does not mention scoliosis or rib deformity]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains incomplete sentences due to missing dates/references, likely from a template error. This creates ambiguity about which prior study is being compared.",
+      "evidence": "Findings: '...similar to the prior study from.' Impression: '...without significant interval change from.'"
+    }
+  ]
+}

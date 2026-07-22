@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a significant grammatical error/typo ('The are intact') which renders that sentence nonsensical and ambiguous. It is unclear what anatomical structure was intended (likely ribs or bones), creating confusion.",
+      "evidence": "The are intact."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the severity descriptor for the emphysema. The Findings describe 'Chronic bilateral emphysematous changes' (neutral/chronic), while the Impression escalates this to 'Significant bilateral emphysematous changes'. While not a direct contradiction, the addition of 'significant' in the summary without specific supporting metrics or descriptors in the findings is an unsupported intensification.",
+      "evidence": "Findings: 'Chronic bilateral emphysematous changes.' Impression: 'Significant bilateral emphysematous changes.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The shift from 'Chronic' in the findings to 'Significant' in the impression introduces a level of certainty regarding severity that is not calibrated by the preceding text. 'Significant' implies clinical impact or extent that was not explicitly established in the findings section.",
+      "evidence": "Findings: 'Chronic...' vs Impression: 'Significant...'"
+    }
+  ]
+}

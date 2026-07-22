@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the cardiomegaly and adjacent compressive atelectasis described in the Findings, which are clinically relevant positive findings.",
+      "evidence": "Findings: \"The heart is enlarged... There is adjacent compressive atelectasis.\" Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency between Findings and Impression regarding the contents of the hiatal hernia (colon vs. large bowel).",
+      "evidence": "Findings: \"...containing stomach and colon.\" Impression: \"...containing stomach and large bowel...\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A large hiatal hernia containing multiple loops of bowel (stomach, colon, possible small bowel) with adjacent compressive atelectasis warrants at least a recommendation for clinical correlation or surgical/GI evaluation to assess for obstruction or volvulus risk, but none is provided.",
+      "evidence": "Impression: \"Stable appearance of large hiatal hernia containing stomach and large bowel as well as possible small bowel loops.\""
+    }
+  ]
+}

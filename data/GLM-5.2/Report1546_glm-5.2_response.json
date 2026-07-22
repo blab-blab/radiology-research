@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings and Impression cannot be meaningfully separated. The Findings section reads like a fragmentary impression rather than a detailed radiological description, and the Impression is a generic conclusion that does not clearly outline the routine negatives (e.g., no pneumothorax, no effusion) mentioned in the findings.",
+      "evidence": "Findings: The heart and lungs have in the interval. Both lungs are clear and expanded. Heart and mediastinum normal. Impression: No active disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a missing verb in the first sentence of the Findings, making the phrase grammatically incomplete and ambiguous.",
+      "evidence": "The heart and lungs have in the interval."
+    }
+  ]
+}

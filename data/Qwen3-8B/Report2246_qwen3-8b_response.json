@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the 'mild wedge deformity of T12' which is a clinically relevant finding, and the routine negatives are not clearly subsumed into the summary.",
+      "evidence": "Findings: 'Mild wedge deformity of T12.' Impression: 'Right lung base airspace disease and left base atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a potentially significant finding (mild wedge deformity of T12), which may represent a pulmonary embolism or other pathology requiring further evaluation.",
+      "evidence": "Impression: 'Right lung base airspace disease and left base atelectasis.' No mention of follow-up or further imaging for the wedge deformity."
+    }
+  ]
+}

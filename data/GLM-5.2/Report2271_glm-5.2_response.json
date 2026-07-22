@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the right midlung zone density as 'pulmonary scarring or thickening of the right fissure', but the Impression introduces 'atelectasis' as a new differential diagnosis that was not mentioned in the Findings.",
+      "evidence": "Findings: \"may represent some pulmonary scarring or thickening of the right fissure\" vs Impression: \"Minimal atelectasis in the right midlung zone versus pleural scarring\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is abruptly truncated, cutting off mid-sentence and failing to complete the thought regarding the comparison to the prior study.",
+      "evidence": "4. No abnormalities as compared to prior study of earlier the same"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings mention degenerative changes and mild dextroscoliosis of the thoracic spine, but these are omitted from the Impression. While often routine, their omission from an otherwise itemized Impression is a slight understatement.",
+      "evidence": "There are degenerative changes and a mild dextroscoliosis in the thoracic spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'Again observed is' is slightly wordy and less direct than standard radiology phrasing.",
+      "evidence": "Again observed is a curvilinear density..."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'may represent' is slightly less calibrated than 'likely represents' or 'probably represents' for a finding that is stable and being specifically characterized, though this does not significantly alter clinical interpretation.",
+      "evidence": "which may represent some pulmonary scarring"
+    }
+  ]
+}

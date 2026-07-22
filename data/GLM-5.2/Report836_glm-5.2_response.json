@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of a calcified granuloma at the left lung base, which is a clinically significant observation documented in the Findings.",
+      "evidence": "There is a calcified granuloma at the left lung base."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains fragmented, incomplete, and grammatically incorrect sentences that render the clinical meaning ambiguous and confusing.",
+      "evidence": "No evidence of acute thoracic. chest radiograph is recommended if is not."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation language is nonsensical and fails to provide a coherent or clinically appropriate next step.",
+      "evidence": "chest radiograph is recommended if is not."
+    }
+  ]
+}

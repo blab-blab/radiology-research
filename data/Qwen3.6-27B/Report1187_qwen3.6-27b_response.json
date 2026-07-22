@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('nonspecific' opacities) with a differential diagnosis including infection and edema. However, it fails to provide any recommendation for clinical correlation or follow-up imaging (e.g., 'clinical correlation recommended' or 'follow-up CXR in X days if symptoms persist'). Per the scoring rubric, a borderline/uncertain finding lacking any clinical-correlation language where at least a general mention was warranted scores a 2.",
+      "evidence": "Findings are nonspecific, but may represent subsegmental atelectasis versus mild interstitial edema or an atypical infectious process."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' is appropriate for uncertainty, but the list of differentials (atelectasis vs edema vs infection) is broad without prioritizing based on clinical context or imaging features. While not a severe error, it leans slightly towards under-hedging by presenting three distinct pathologies as equally likely possibilities without further qualification, though this is common in brief reports. It scores 3 because the hedge word choice itself ('may represent') is correct, but the lack of prioritization makes the uncertainty handling slightly less precise than ideal.",
+      "evidence": "Findings are nonspecific, but may represent subsegmental atelectasis versus mild interstitial edema or an atypical infectious process."
+    }
+  ]
+}

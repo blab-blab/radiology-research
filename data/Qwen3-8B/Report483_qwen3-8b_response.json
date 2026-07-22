@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of prominent interstitial markings, which could be clinically relevant, especially in the context of possible interstitial lung disease.",
+      "evidence": "Findings: 'There are prominent interstitial markings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The use of 'hyperexpanded lungs with flattened hemidiaphragm suggesting COPD' is somewhat verbose and could be more concise without losing clarity.",
+      "evidence": "Impression: '1. Hyperexpanded lungs with flattened hemidiaphragm suggesting COPD.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the prominent interstitial markings, which may require further evaluation, especially if they are suspicious for interstitial lung disease.",
+      "evidence": "Impression: '3. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'borderline enlarged heart' is appropriately hedged, but the report does not clearly address the uncertainty around the interstitial markings.",
+      "evidence": "Findings: 'There are prominent interstitial markings.'"
+    }
+  ]
+}

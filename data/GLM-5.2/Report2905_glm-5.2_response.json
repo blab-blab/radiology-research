@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no detailed radiographic description to support the Impression. The Findings and Impression cannot be meaningfully separated or evaluated against one another.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains awkward, non-standard phrasing and grammatical errors that reduce clarity. 'Patient is a large left effusion' is nonsensical, and 'admission to for dyspnea' contains a grammatical error.",
+      "evidence": "Patient is a large left effusion extending up to the level of the aortic. ...admission to for dyspnea evaluation."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is blank, the Impression is entirely unsupported by the preceding text.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

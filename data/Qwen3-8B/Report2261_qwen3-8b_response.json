@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the incidental azygos fissure and surgical clips) that could be important for clinical correlation or follow-up.",
+      "evidence": "Findings: 'Incidental note of an azygos fissure. There are surgical clips, perhaps from cholecystectomy, in the right upper quadrant.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend follow-up for an incidental finding (azygos fissure and surgical clips) that may require clinical correlation, especially given the surgical clips may be from a prior procedure.",
+      "evidence": "Impression: 'No acute or active cardiac, pulmonary or pleural disease.'"
+    }
+  ]
+}

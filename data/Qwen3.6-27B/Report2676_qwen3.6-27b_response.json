@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section, including the position of the nasogastric tube (important for patient safety/verification), atherosclerosis of the thoracic aorta, and the relative elevation of the right hemidiaphragm. While routine negatives are condensed appropriately, these specific positive or device-related findings should be reflected in the summary.",
+      "evidence": "Findings mention 'Nasogastric tube tip within the stomach body', 'Atherosclerosis of the thoracic aorta', and 'Relative elevation of right hemidiaphragm'. Impression only mentions 'Stable subsegmental bibasilar atelectasis' and 'Cardiomegaly'."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'without heart failure', which is a clinical diagnosis that cannot be definitively ruled out by a chest X-ray alone, especially given the finding of an 'enlarged cardiomediastinal silhouette'. Furthermore, the Findings describe 'Stable obscuration of lateral left diaphragm' but the Impression diagnoses 'bibasilar atelectasis' without explicitly linking the two or acknowledging that the obscuration could represent other pathology (e.g., effusion, though 'large' was excluded). The statement 'without heart failure' is an unsupported addition/contradiction to the radiographic evidence which only shows cardiomegaly.",
+      "evidence": "Findings: 'Stable enlarged cardiomediastinal silhouette'. Impression: 'Cardiomegaly without heart failure.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'without heart failure' presents a false certainty. A chest radiograph can suggest signs of heart failure (e.g., pulmonary edema, cephalization) but cannot definitively exclude it in the absence of such signs, particularly when cardiomegaly is present. It is more appropriate to state 'no radiographic evidence of acute pulmonary edema' or similar, rather than making a definitive clinical exclusion.",
+      "evidence": "Impression: 'Cardiomegaly without heart failure.'"
+    }
+  ]
+}

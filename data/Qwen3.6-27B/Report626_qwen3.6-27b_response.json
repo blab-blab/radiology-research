@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Contains a grammatical error/typo ('The are intact') which renders the sentence nonsensical and slightly reduces clarity, though the overall meaning (likely referring to bones or soft tissues being normal) is implied by the negative context.",
+      "evidence": "The are intact."
+    }
+  ]
+}

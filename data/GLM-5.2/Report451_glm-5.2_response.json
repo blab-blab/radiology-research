@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical errors in the Findings section introduce minor wordiness and unprofessional phrasing.",
+      "evidence": "For of the Left hip shows... There are calcified mediastinal lymph."
+    }
+  ]
+}

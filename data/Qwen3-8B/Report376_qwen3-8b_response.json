@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of non-calcified nodules, which is an important negative finding that could have clinical implications.",
+      "evidence": "Findings: 'No non-calcified nodules are identified.' Impression: '1. No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for a finding that is negative but could have relevance in certain clinical contexts (e.g., screening, follow-up for a previously identified nodule).",
+      "evidence": "Impression: '1. No evidence of active disease.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning no anatomical structures were evaluated or described. The Impression cannot address clinically important findings that do not exist in the report text.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression claims 'No active disease' but there are no Findings to support this conclusion. A negative impression requires positive evidence of normal anatomy in the Findings section.",
+      "evidence": "Findings: nan ... Impression: No active disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report provides a definitive clinical conclusion ('No active disease') without any underlying data, making it impossible to determine if appropriate next steps were considered or if the study was technically adequate.",
+      "evidence": "Impression: No active disease."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report expresses false certainty. Stating 'No active disease' is a confident assertion that cannot be made when no findings are recorded, representing a complete failure to handle the uncertainty of a missing/invalid study.",
+      "evidence": "Impression: No active disease."
+    }
+  ]
+}

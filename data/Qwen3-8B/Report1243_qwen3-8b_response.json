@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the bibasilar opacity noted in the Findings, which is a clinically relevant finding.",
+      "evidence": "Findings: 'Bibasilar opacity, left greater than right is appreciated.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is unnecessarily wordy and repetitive, such as 'left-sided central line with a lumen' which is redundant and unclear.",
+      "evidence": "Findings: 'There is left-sided central line with a lumen.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings mention 'left-sided central line with a lumen' but the Impression refers to 'left pleural effusion' without clear connection or explanation.",
+      "evidence": "Findings: 'There is left-sided central line with a lumen.' Impression: 'Left pleural effusion with adjacent atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a bibasilar opacity, which may be clinically significant and warrants further evaluation.",
+      "evidence": "Findings: 'Bibasilar opacity, left greater than right is appreciated.' Impression: 'Cardiomegaly without overt edema.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'left-sided central line with a lumen' is unnecessarily wordy and lacks clarity, making it difficult to interpret clinically.",
+      "evidence": "Findings: 'There is left-sided central line with a lumen.'"
+    }
+  ]
+}

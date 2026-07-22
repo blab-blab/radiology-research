@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding noted in the Findings. The elevated right hemidiaphragm is not mentioned or alluded to in the summary.",
+      "evidence": "Findings: \"Stable elevation of the right hemidiaphragm.\" vs Impression: \"No acute cardiopulmonary finding.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically true that the finding is not 'acute' (as it is described as 'stable'), the Impression does not acknowledge the presence of the abnormal finding at all, creating a slight disconnect between the details in the Findings and the summary conclusion.",
+      "evidence": "Findings: \"Stable elevation of the right hemidiaphragm.\" vs Impression: \"No acute cardiopulmonary finding.\""
+    }
+  ]
+}

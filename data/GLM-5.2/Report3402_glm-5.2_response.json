@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding mentioned in the Findings. While calcified granulomas are benign, they represent an abnormal finding that should be acknowledged in the summary so it is clear they were not overlooked.",
+      "evidence": "Findings: Scattered calcified granulomas bilaterally. | Impression: No acute cardiopulmonary findings."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute cardiopulmonary findings, which is technically consistent with the acute negatives in the Findings, but it ignores the presence of the documented calcified granulomas, making the summary incomplete rather than perfectly aligned.",
+      "evidence": "Findings: Scattered calcified granulomas bilaterally. | Impression: No acute cardiopulmonary findings."
+    }
+  ]
+}

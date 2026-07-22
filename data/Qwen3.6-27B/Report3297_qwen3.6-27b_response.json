@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'mild emphysematous changes'. While this is a chronic/incidental finding, it is a distinct positive observation in the Findings section. The Impression 'No acute disease' correctly summarizes the absence of acute pathology but fails to reflect the presence of the noted chronic change, which is clinically relevant for patient history and baseline comparison.",
+      "evidence": "Findings: 'Mild emphysematous changes are noted.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly identify a positive finding (emphysema), while the Impression states 'No acute disease'. While not a direct contradiction (since emphysema is chronic, not acute), the Impression phrasing implies a completely normal study to a casual reader, whereas the Findings document an abnormality. A more consistent impression would be 'Mild emphysema. No acute cardiopulmonary process.'",
+      "evidence": "Findings: 'Mild emphysematous changes are noted.' Impression: 'No acute disease.'"
+    }
+  ]
+}

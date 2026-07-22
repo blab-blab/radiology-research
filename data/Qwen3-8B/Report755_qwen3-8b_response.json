@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely. The report includes 'nan' in the Findings, which is likely an error or placeholder, but the actual findings are not present, making it impossible to assess whether the Impression reflects all clinically important findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report contains no actionable language or clinical recommendations for the finding of 'flowing syndesmophytes in the thoracic spine, DISH,' which is a significant and potentially progressive condition that may require further evaluation or follow-up.",
+      "evidence": "Impression: Lungs clear. Heart size normal. Flowing syndesmophytes in the thoracic spine, DISH."
+    }
+  ]
+}

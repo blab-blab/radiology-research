@@ -1,0 +1,21 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 5,
+    "actionability_language": 5,
+    "uncertainty_handling": 5
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding entirely, specifically the presence of clips in the gallbladder region, which is mentioned in the Findings but not reflected in the Impression.",
+      "evidence": "Clips in the gallbladder region"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report is unnecessarily verbose and repetitive, listing each anatomical region separately without meaningful clinical context.",
+      "evidence": "Lumbar spine. No fractures. No dislocations. Disc spaces are normal. No degenerative disease. Clips in the gallbladder region. Thoracic spine. No fractures or dislocations. No significant degenerative disease. Chest. Heart size is normal. Lungs are clear. No effusion or pneumothorax."
+    }
+  ]
+}

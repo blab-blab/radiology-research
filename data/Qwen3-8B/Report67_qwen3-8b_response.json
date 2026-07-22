@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of displaced fracture, which may be important for clinical correlation.",
+      "evidence": "Findings: 'No displaced fracture identified.' Impression: 'Low volumes with bronchovascular crowding. No acute abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that may have clinical relevance, such as the absence of a displaced fracture, which could be important in the context of trauma or other conditions.",
+      "evidence": "Impression: 'Low volumes with bronchovascular crowding. No acute abnormality.'"
+    }
+  ]
+}

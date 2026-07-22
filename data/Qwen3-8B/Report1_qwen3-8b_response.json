@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is incomplete and does not address the clinically significant findings from the Findings section. The report ends abruptly with 'Normal chest x-' which is an incomplete sentence and omits all findings.",
+      "evidence": "Impression: Normal chest x-"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is not clear, concise, or complete. It is cut off and does not provide a meaningful summary of the findings.",
+      "evidence": "Impression: Normal chest x-"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is inconsistent with the Findings, as it is incomplete and does not reflect the content of the Findings section.",
+      "evidence": "Findings: The cardiac silhouette and mediastinum size are within normal limits. There is no pulmonary edema. There is no focal consolidation. There are no of a pleural effusion. There is no evidence of pneumothorax."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any actionable language or recommendation, even though it is a normal chest x-ray. The absence of a complete Impression makes it impossible to determine whether follow-up is needed.",
+      "evidence": "Impression: Normal chest x-"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report does not address uncertainty, as the Impression is incomplete and does not provide a proper summary of findings. The lack of a complete Impression prevents proper interpretation.",
+      "evidence": "Impression: Normal chest x-"
+    }
+  ]
+}

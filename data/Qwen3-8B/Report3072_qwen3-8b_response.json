@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of the left-sided medication injection tip projecting at the cavoatrial junction, which is explicitly stated in the Findings. While the Impression does mention the medication injection, it does not clearly link it to the cavoatrial junction, which is a clinically significant detail.",
+      "evidence": "Findings: 'Left-sided medication injection has its tip projecting at the cavoatrial junction.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is unnecessarily wordy and could be more concise. The phrase 'not significantly from prior' is vague and adds unnecessary complexity without clear clinical benefit.",
+      "evidence": "Impression: 'Extensive pulmonary bronchiectasis and scarring from cystic fibrosis, not significantly from prior.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the significant finding of the medication injection tip projecting at the cavoatrial junction, which could be a potential source of complications such as arrhythmia or embolism. No actionable language is provided for this finding.",
+      "evidence": "Impression: 'Left-sided medication injection has its tip projecting over the cavoatrial junction.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not mention the normal heart size or the absence of focal pulmonary infiltrate, pleural effusion, or pneumothorax, which are important negative findings that should be summarized in the Impression.",
+      "evidence": "Findings: 'No evidence of focal pulmonary infiltrate or pleural effusion. No large pneumothorax has developed in the interim. The heart size is normal.'"
+    }
+  ]
+}

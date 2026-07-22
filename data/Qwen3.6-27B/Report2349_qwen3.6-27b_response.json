@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'These contour normal' is grammatically incorrect and non-standard radiology phrasing. It likely intends to refer to mediastinal or hilar contours, but the antecedent for 'These' is unclear (possibly referring to heart size/vascularity from the previous sentence, which would be anatomically nonsensical). While the meaning is recoverable as 'normal mediastinum/hila', the phrasing is awkward.",
+      "evidence": "These contour normal."
+    }
+  ]
+}

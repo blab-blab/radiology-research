@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'No stable cardiomegaly' (indicating the heart size is normal or not enlarged), while the Impression states 'Stable cardiomegaly' (indicating an enlarged heart). This is a direct contradiction regarding the presence of cardiomegaly.",
+      "evidence": "Findings: 'No stable cardiomegaly' vs Impression: 'Stable cardiomegaly'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No stable cardiomegaly' in the Findings is non-standard and potentially confusing. Standard phrasing would be 'No cardiomegaly' or 'Normal cardiac silhouette'. The modifier 'stable' usually applies to a known abnormality; negating it with 'No' creates syntactic ambiguity.",
+      "evidence": "Findings: 'No stable cardiomegaly'"
+    }
+  ]
+}

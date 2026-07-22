@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of a calcified right hilar lymph node. While likely benign and incidental, it is a distinct positive finding that should be reflected in the summary.",
+      "evidence": "Findings: \"There is a calcified right hilar lymph node.\" | Impression: \"Bibasilar atelectasis.\""
+    }
+  ]
+}

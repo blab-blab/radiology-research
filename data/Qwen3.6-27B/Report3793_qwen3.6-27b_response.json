@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings present in the Findings section. Specifically, it fails to mention the 'tortuous and dilated aorta' (vascular abnormality), 'chronic interstitial markings' (potential chronic lung disease), and 'scattered degenerative changes'. While routine negatives can be condensed, positive abnormalities like aortic dilation must be included in the summary.",
+      "evidence": "Findings: 'Tortuous and dilated aorta. Chronic interstitial markings.' Impression: 'Left basilar airspace disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the characterization of the left base finding. The Findings describe it as an 'opacity' (non-specific), while the Impression characterizes it specifically as 'airspace disease' (implying consolidation/pneumonia). While not a direct contradiction, the Impression adds specificity not explicitly supported by the brief Finding description without further elaboration.",
+      "evidence": "Findings: 'Left base opacity.' Impression: 'Left basilar airspace disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'tortuous and dilated aorta' but provides no recommendation for further evaluation (e.g., CT angiography or echocardiogram) to assess for aneurysm size or dissection risk. Similarly, the 'left basilar airspace disease' lacks guidance on clinical correlation or follow-up imaging to distinguish between pneumonia, atelectasis, or other etiologies.",
+      "evidence": "Findings: 'Tortuous and dilated aorta.' Impression: [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'airspace disease' in the Impression implies a specific pathological process (consolidation) which may be an over-interpretation of the non-specific 'opacity' noted in the Findings. A more cautious phrasing like 'left basilar opacity, likely representing airspace disease' or simply repeating 'opacity' would better reflect the uncertainty inherent in a plain film finding.",
+      "evidence": "Findings: 'Left base opacity.' Impression: 'Left basilar airspace disease.'"
+    }
+  ]
+}

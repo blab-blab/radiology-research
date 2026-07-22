@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of stable borderline cardiac enlargement, which is a clinically significant finding that should be addressed.",
+      "evidence": "Findings: 'Stable borderline cardiac enlargement.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and vague, such as 'the be difficult to completely exclude a superimposed pneumonia,' which is grammatically incorrect and unclear.",
+      "evidence": "Findings: 'The be difficult to completely exclude a superimposed pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the uncertain finding of possible pneumonia, which could impact clinical management.",
+      "evidence": "Impression: 'It would be difficult to completely exclude a superimposed pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probably mostly atelectasis' is slightly over-hedged for a finding that is not definitively uncertain, potentially downplaying the significance of the atelectasis.",
+      "evidence": "Findings: '...probably mostly atelectasis from an elevated left diaphragm.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the primary clinical context of the study: the interval performance of the anterior cervical spinal fusion. While routine negatives are condensed, the status of the surgical hardware is a key actionable finding that should be explicitly stated in the impression to confirm stability/intactness.",
+      "evidence": "Findings: 'Interval performance of anterior cervical spinal fusion, intact without complicating features.' Impression: 'Stable cardiomegaly and persistent minimal bibasilar atelectasis.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the description of the bibasilar findings. The Findings describe them as 'opacities atelectasis and/or infiltrate' (implying potential pathology/infection), whereas the Impression simplifies this to 'minimal bibasilar atelectasis.' This downgrades the uncertainty regarding possible infiltrate without explicit justification, creating a minor inconsistency in clinical severity.",
+      "evidence": "Findings: 'persistent bibasilar opacities atelectasis and/or infiltrate' vs Impression: 'persistent minimal bibasilar atelectasis'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression subsumes the finding of hyperexpanded lungs under the general statement of 'no acute cardiopulmonary abnormalities'. While not acutely dangerous, hyperexpansion is a clinically relevant finding (often indicating COPD/asthma) that is omitted from the Impression.",
+      "evidence": "Findings: 'Clear hyperexpanded lungs bilaterally' vs Impression: '1. No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

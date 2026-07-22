@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of spinal endplate changes mentioned in the Findings. While routine negatives are correctly subsumed, clinically significant non-pulmonary findings should still be carried forward.",
+      "evidence": "Findings: \"There are endplate changes in the spine.\" / Impression: \"Clear lungs. No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Clear lungs' in the Impression is slightly less formal than standard radiology phrasing (e.g., 'No acute cardiopulmonary abnormality' alone would suffice, or 'Clear lung fields').",
+      "evidence": "Impression: \"Clear lungs.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings mention calcified granulomas, which are not explicitly addressed in the Impression. While they are benign and fit under the umbrella of 'no acute cardiopulmonary abnormality', their omission creates a minor disconnect between the detailed findings and the summary.",
+      "evidence": "Findings: \"There are calcified granulomas.\" / Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

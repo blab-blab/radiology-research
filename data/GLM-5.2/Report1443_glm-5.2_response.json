@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant positive findings mentioned in the Findings, specifically the increased interstitial markings (probable COPD) and the calcified hilar lymph nodes.",
+      "evidence": "Findings: \"Lungs demonstrate increased interstitial markings probably COPD. There is calcified hilar lymph.\" vs Impression: \"1. No acute pulmonary disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains minor typographical and grammatical errors that slightly reduce clarity, though the clinical meaning remains recoverable.",
+      "evidence": "\"and lateral chest examination was obtained\" (missing 'PA'), \"Aortic appear unremarkable\" (missing 'knuckle' or 'contours'), \"calcified hilar lymph\" (missing 'nodes')."
+    }
+  ]
+}

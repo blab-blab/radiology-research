@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary clinically relevant finding of mild interstitial marking prominence. While routine negatives are correctly subsumed, this positive finding and its stability (unchanged) should be reflected in the summary.",
+      "evidence": "Findings: \"There is mild prominence of the interstitial markings which are unchanged.\" vs Impression: \"1. No evidence of acute disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no evidence of acute disease, which is supported by the Findings, but it fails to acknowledge the positive finding of prominent interstitial markings, creating a slight disconnect between the detailed Findings and the summary.",
+      "evidence": "Findings mention \"mild prominence of the interstitial markings\" but Impression only states \"No evidence of acute disease.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor punctuation error in the Findings section. A period is incorrectly placed between 'spine' and 'disc spaces', creating a fragmented sentence structure.",
+      "evidence": "Lumbosacral spine., disc spaces, and alignment are normal."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No active disease' in the Impression is slightly less precise than standard radiology phrasing (e.g., 'No acute cardiopulmonary disease'), though it does not risk clinical misreading.",
+      "evidence": "1. Chest. No active disease."
+    }
+  ]
+}

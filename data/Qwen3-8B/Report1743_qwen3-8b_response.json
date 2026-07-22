@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of stable cardiomegaly and stable mediastinal contours, which are explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Considering differences in technical factors stable cardiomegaly and stable mediastinal contours. No focal alveolar consolidation, no definite pleural effusion seen. Bronchovascular crowding without typical findings of pulmonary edema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a finding of stable cardiomegaly, which may require further evaluation or monitoring.",
+      "evidence": "Impression: 'No acute findings'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is somewhat wordy and could be more concise without losing clarity.",
+      "evidence": "Findings: 'Considering differences in technical factors stable cardiomegaly and stable mediastinal contours.'"
+    }
+  ]
+}

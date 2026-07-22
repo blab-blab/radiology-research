@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error and capitalization inconsistency in the Impression section. The second point starts with a lowercase letter ('ill-defined') and lacks an article, making it slightly less professional than ideal, though meaning is clear.",
+      "evidence": "2. ill-defined focal opacities."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a malpositioned PICC line (tip in left innominate vein instead of SVC/RA junction) and new pulmonary opacities suggestive of pneumonia, but provides no specific recommendation for next steps. For a malpositioned central line, standard practice is to recommend repositioning or confirmation of placement. For new opacities concerning for pneumonia, clinical correlation or follow-up imaging is typically warranted. The absence of any guidance on these actionable findings constitutes an under-recommendation.",
+      "evidence": "Impression: 1. Malpositioned right PICC line tip... 2. ill-defined focal opacities... [No recommendation provided]"
+    }
+  ]
+}

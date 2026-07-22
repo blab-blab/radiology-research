@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant secondary findings. While 'No acute findings' correctly summarizes the routine negatives, it entirely ignores the postoperative state (CABG, sternotomy) and the presence of a coronary artery stent, which are significant documented findings in the patient's medical history.",
+      "evidence": "Findings: \"There are sternotomy and surgical clips compatible with prior CABG. There is at one left-sided coronary artery stent.\" Impression: \"No acute findings.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There are minor typographical and grammatical errors in the Findings section.",
+      "evidence": "\"There is at one left-sided coronary artery stent.\""
+    }
+  ]
+}

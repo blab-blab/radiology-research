@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the clinically significant finding of disrupted inferior sternotomy wires. While routine negatives (lungs, heart size) are correctly summarized, a structural abnormality like wire disruption is actionable and must be included in the summary.",
+      "evidence": "Findings: 'Inferior sternotomy is disrupted.' Impression: '1. No acute pulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by presenting a complete absence of abnormalities ('No acute pulmonary abnormality') while ignoring the explicit positive finding of sternal wire disruption noted in the Findings section. The summary does not reflect the full content of the findings.",
+      "evidence": "Findings state 'Inferior sternotomy is disrupted' but Impression only lists 'No acute pulmonary abnormality'."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or clinical correlation for the disrupted sternotomy wires. Disrupted sternal wires can indicate instability or non-union, which may require clinical evaluation or further imaging; omitting this leaves the clinician without guidance on a significant finding.",
+      "evidence": "Findings: 'Inferior sternotomy is disrupted.' Impression lacks any mention of this finding or recommendation for clinical correlation."
+    }
+  ]
+}

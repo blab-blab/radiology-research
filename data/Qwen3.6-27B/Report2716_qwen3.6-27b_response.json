@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'consolidation' mentioned in the Findings, grouping it broadly under 'airspace disease'. While acceptable for brevity, it loses the specificity that consolidation often implies pneumonia/infection versus pure atelectasis. Additionally, it fails to mention the bibasilar subsegmental atelectasis explicitly, though this is minor.",
+      "evidence": "Findings: 'airspace opacities representing consolidation and atelectasis'; Impression: 'Right lower lobe airspace disease'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and awkward phrasing that reduce clarity. Specifically, 'Within the right lower lobes' is anatomically incorrect (singular vs plural) or poorly phrased, and 'blunting of the bilateral costophrenic' is incomplete (missing 'angles').",
+      "evidence": "Findings: 'Within the right lower lobes... with blunting of the bilateral costophrenic.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant pathology (consolidation, pleural effusions) which typically requires clinical correlation or follow-up imaging to determine etiology (e.g., pneumonia vs. other causes). The Impression provides no recommendation for clinical correlation, comparison with prior studies, or follow-up, leaving the clinician without guidance on next steps for these acute findings.",
+      "evidence": "Impression: 'Right lower lobe airspace disease with bilateral pleural effusions.' (No recommendation provided)"
+    }
+  ]
+}

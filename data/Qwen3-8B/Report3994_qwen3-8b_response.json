@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the prominence of pulmonary vascularity, which may be associated with cardiomegaly or other cardiac pathology.",
+      "evidence": "Findings: 'Of the pulmonary vascularity is prominent.' Impression: 'Mild cardiomegaly with of early failure.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'with of early failure' is grammatically incorrect and unclear, which reduces the clarity and conciseness of the report.",
+      "evidence": "Impression: 'Mild cardiomegaly with of early failure.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'early failure' without clear support from the Findings, which do not mention any signs of heart failure or related findings.",
+      "evidence": "Findings: 'Similar mild cardiomegaly. Of the pulmonary vascularity is prominent. No focal consolidations or effusions. No pneumothorax. No acute bony abnormality.' Impression: 'Mild cardiomegaly with of early failure.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression does not provide any actionable next steps for a mildly abnormal finding, which is required for appropriate clinical management.",
+      "evidence": "Impression: 'Mild cardiomegaly with of early failure.' No recommendation for further imaging, clinical correlation, or follow-up."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('with of early failure') for a finding that is only mildly abnormal and not clearly indicative of heart failure, which overstates certainty.",
+      "evidence": "Impression: 'Mild cardiomegaly with of early failure.'"
+    }
+  ]
+}

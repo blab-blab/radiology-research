@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor terminology inconsistency between Findings and Impression. The Findings describe the heart as 'top normal in size' (implying within normal limits, albeit at the upper limit), while the Impression labels it 'Borderline cardiomegaly' (implying a deviation from normal). While clinically similar, these are distinct descriptors.",
+      "evidence": "Findings: 'The heart is top normal in size.' vs Impression: 'Borderline cardiomegaly'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "Slight over-hedging/escalation of severity. Describing a 'top normal' heart as 'cardiomegaly' (even with the modifier 'borderline') introduces a pathological label where none was present in the findings. 'Top normal' is a confident statement of normality; 'borderline cardiomegaly' suggests uncertainty about whether it is enlarged.",
+      "evidence": "Findings: 'top normal in size' vs Impression: 'Borderline cardiomegaly'"
+    }
+  ]
+}

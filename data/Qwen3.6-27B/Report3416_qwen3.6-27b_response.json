@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' but omits the redemonstration of left basilar patchy atelectasis. While atelectasis is often benign, it is a specific finding mentioned in the Findings section that distinguishes this exam from a completely normal one. Omitting it entirely makes the Impression less complete than ideal, as it fails to reflect the known chronic/subacute condition present.",
+      "evidence": "Findings: 'Redemonstration of the left basilar patchy atelectasis...'; Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There are minor grammatical errors and typos that reduce professionalism, though they do not obscure meaning. Specifically, 'a focal calcified nodules' mixes singular article with plural noun, and 'from of' is a typo for 'from prior' or similar.",
+      "evidence": "'There is a focal calcified nodules in the left upper lung, stable in appearance from of.'"
+    }
+  ]
+}

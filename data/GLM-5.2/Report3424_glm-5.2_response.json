@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding. Calcified granulomas are a notable abnormal finding that should be reflected in the Impression, even if they are benign and of no acute consequence.",
+      "evidence": "Findings: \"There are multiple calcified granulomas within the left lower lobe.\" vs Impression: \"No acute radiographic cardiopulmonary process.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a typographical error and a missing noun in the Findings section, resulting in an incomplete sentence.",
+      "evidence": "\"The are grossly normal.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' but omits the explicitly identified hiatal hernia found in the Findings. While a hiatal hernia is often incidental, it is a distinct anatomical finding mentioned in the body of the report. A score of 4 requires every clinically significant or actionable finding to be reflected; omitting a positive finding entirely from the summary reduces completeness. It is not a 1 because the main cardiopulmonary status (normal) is captured, but it fails to reflect the secondary finding present in the text.",
+      "evidence": "Findings: 'There is opacity at the base of the mediastinum which is a hiatal hernia.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad Impression. The Findings explicitly identify a hiatal hernia, while the Impression declares no abnormality. While a hiatal hernia is not an 'acute cardiopulmonary' issue, the phrasing 'No acute cardiopulmonary abnormality' can be interpreted as a blanket statement of normalcy for the chest exam in some contexts, potentially causing confusion if the reader expects all findings to be listed. However, since a hiatal hernia is technically not a cardiopulmonary parenchymal or vascular acute process, this is a minor wording inconsistency rather than a direct contradiction.",
+      "evidence": "Findings: '...hiatal hernia.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

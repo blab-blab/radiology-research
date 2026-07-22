@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant secondary findings mentioned in the Findings, specifically the lumbar spine fusion and the cholecystectomy.",
+      "evidence": "Incompletely evaluated the lumbar spine fusion. cholecystectomy."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in both the Findings and Impression is slightly non-standard and awkward, such as using 'orthopedic' as a noun and an incomplete recommendation phrase.",
+      "evidence": "Interval placement of right humeral orthopedic, incompletely evaluated. If attention is desired to this area, consider dedicated shoulder x-."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression section is missing entirely (marked as 'nan'). While the text 'Pression: Low lung volumes without acute cardiopulmonary findings.' appears at the end of the Findings paragraph, it is structurally embedded within the Findings rather than separated into a distinct Impression section. This makes the Findings and Impression indistinguishable, violating the requirement that they be clearly distinguishable.",
+      "evidence": "Findings: ... Pression: Low lung volumes without acute cardiopulmonary findings. Impression: nan"
+    }
+  ]
+}

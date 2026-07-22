@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and missing words that render sentences incoherent and difficult to interpret. Phrases like 'through the of the scaphoid' and 'may be a vascular' are syntactically broken.",
+      "evidence": "\"may be a vascular\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression section ends with an incomplete sentence fragment, failing to convey the final clinical thought regarding the fourth metacarpal.",
+      "evidence": "\"if tenderness exists over this location then fracture is more.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'irregularity' and a 'lucency that may be vascular,' while the Impression jumps to diagnosing a 'Minimally displaced fracture.' While clinically plausible, the leap from 'irregularity' (which can be degenerative or old) to acute 'fracture' without mentioning displacement details in the findings creates a slight disconnect in descriptive precision.",
+      "evidence": "Findings: \"cortical and trabecular irregularity\" vs Impression: \"Minimally displaced fracture\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For the scaphoid fracture, which has a high risk of non-union and avascular necrosis, no specific follow-up imaging (e.g., MRI or CT) or orthopedic consultation is recommended. For the indeterminate lucency in the metacarpal, the report suggests clinical correlation ('if tenderness exists') but fails to provide a concrete next step for definitive diagnosis if tenderness is absent or ambiguous.",
+      "evidence": "Impression: \"Minimally displaced fracture through the of the scaphoid.\" [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The language regarding the fourth metacarpal is confusingly hedged. It states it 'may represent a vascular' (incomplete) and then says fracture is 'more' (incomplete). This lack of clear probabilistic language ('likely', 'possible') makes it impossible for the clinician to gauge the urgency or likelihood of pathology.",
+      "evidence": "\"This may represent a vascular or if tenderness exists over this location then fracture is more.\""
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits multiple clinically significant findings mentioned in the Findings, specifically the large hiatal hernia, the age-indeterminate vertebral fracture, and the scoliosis.",
+      "evidence": "Findings: \"A large hiatal hernia is present. An age-indeterminate fracture is present in the lower thoracic vertebra. Scoliosis is present...\" vs Impression: \"No visible active cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain a fragmented and confusing sentence that appears to have a typographical error, making it ambiguous.",
+      "evidence": "\"Lumbar and are low.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not align with the Findings. By concluding there is no active disease, it ignores the presence of a vertebral fracture, which is an acute or active finding until proven otherwise.",
+      "evidence": "Findings: \"An age-indeterminate fracture is present...\" vs Impression: \"No visible active cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An age-indeterminate vertebral fracture is a significant finding that requires further evaluation (e.g., correlation with prior imaging or clinical history, or potentially a dedicated CT/MRI), but no recommendations or next steps are provided.",
+      "evidence": "\"An age-indeterminate fracture is present in the lower thoracic vertebra.\""
+    }
+  ]
+}

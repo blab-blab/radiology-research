@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of blunting of the bilateral costophrenic sulci, which is a sign of pleural effusion, and incorrectly attributes the bibasilar airspace opacities to 'pleural effusions' rather than identifying them as airspace disease.",
+      "evidence": "Findings: 'Low lung volumes bilaterally with bibasilar airspace opacities, right greater than left. There is blunting of the bilateral costophrenic sulci. Cardiac device overlies left chest, leads intact, tips overlying right atrium and right ventricle. No pneumothorax. Cardiomegaly. Degenerative changes of the spine.' Impression: 'Cardiomegaly with bibasilar airspace disease and bilateral pleural effusions, right greater than left.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'bibasilar airspace disease' is somewhat vague and could be more specific, and the mention of 'cardiac device' is unnecessary and adds confusion.",
+      "evidence": "Impression: 'Cardiomegaly with bibasilar airspace disease and bilateral pleural effusions, right greater than left.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for the identified findings, which include cardiomegaly, bibasilar airspace disease, and possible pleural effusions, all of which may require clinical correlation or further imaging.",
+      "evidence": "Impression: 'Cardiomegaly with bibasilar airspace disease and bilateral pleural effusions, right greater than left.'"
+    }
+  ]
+}

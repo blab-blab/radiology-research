@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the significant finding of advanced bilateral glenohumeral joint degenerative changes (bone-on-bone articulation, remodeling, cysts). While these may be incidental to a chest exam, they are clinically significant musculoskeletal findings explicitly detailed in the Findings. Omitting them entirely from the summary means the clinician might miss this diagnosis if they only read the Impression.",
+      "evidence": "Findings: 'advanced degenerative changes of the glenohumeral joints bilaterally with bone-on-bone articulation...' vs Impression: [No mention of shoulder pathology]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in how the spine findings are framed. The Findings describe 'diffuse osteopenia' and 'deformities, age-indeterminate'. The Impression states 'Limited evaluation... secondary to osteopenia'. While osteopenia can limit detail, the radiologist did identify specific deformities in the findings. Phrasing it as a 'limited evaluation' in the impression slightly contradicts the positive identification of deformities in the findings, though the clinical takeaway (age-indeterminate fractures) is preserved.",
+      "evidence": "Findings: '...mid thoracic and several lower thoracic deformities, age-indeterminate.' vs Impression: 'Limited evaluation of the thoracic spine secondary to osteopenia...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'age-indeterminate' vertebral compression deformities. This is a clinically significant finding that requires specific next steps (e.g., comparison with prior imaging, clinical correlation for pain/trauma, or further characterization if acute injury is suspected). The Impression provides no recommendation or guidance on how to handle these indeterminate fractures, leaving the clinician without direction on whether this represents old trauma or an acute pathological fracture.",
+      "evidence": "Impression: '...age-indeterminate fracture deformities.' [No follow-up recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'Probable' is used for the hiatal hernia. The Findings describe an 'air-fluid level in the middle mediastinum, most secondary to a large hiatal hernia.' 'Most secondary to' implies high likelihood but not certainty. 'Probable' is an appropriate hedge here, so this score is 3 rather than lower, but it could be tighter given the classic appearance described.",
+      "evidence": "Findings: '...most secondary to a large hiatal hernia.' Impression: 'Probable large hiatal hernia.'"
+    }
+  ]
+}

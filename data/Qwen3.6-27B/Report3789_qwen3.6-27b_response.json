@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the study as 'Stable appearance of the chest' and 'No acute cardiopulmonary findings'. While this captures the lack of acute pathology, it omits the specific positive finding of 'Mild cardiomegaly' which was explicitly noted in the Findings. Although described as unchanged, omitting a known chronic abnormality like cardiomegaly from the summary can be considered slightly less precise than ideal, as the reader must look back to the findings to confirm the heart size status rather than having it summarized alongside the stability.",
+      "evidence": "Findings: 'Mild cardiomegaly is unchanged.' Impression: 'Stable appearance of the chest. No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence structure in the Findings is grammatically broken and confusing, making it difficult to parse which descriptors apply to which anatomical structures. The phrase 'Stable superior mediastinal contour appear normal pulmonary vascularity' lacks a verb or conjunction connecting the two distinct observations (mediastinal contours and pulmonary vascularity), creating ambiguity.",
+      "evidence": "Findings: 'Stable superior mediastinal contour appear normal pulmonary vascularity.'"
+    }
+  ]
+}

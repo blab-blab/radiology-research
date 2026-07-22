@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to explicitly state the primary negative findings (clear lungs, normal heart/mediastinum) which are clinically important for ruling out acute pathology. While the calibration note allows condensing routine negatives, omitting them entirely in favor of only discussing an uncertain incidental finding leaves the reader without a clear 'no acute cardiopulmonary disease' conclusion.",
+      "evidence": "Findings: 'The lungs are clear... heart and pulmonary appear normal.' Impression: '1. Vague increased sclerotic focus...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is wordy and contains grammatical errors that reduce professionalism and clarity. Phrases like 'from prior study' appear in the impression without context (was it compared?), and 'within the thoracic' is a fragment missing the noun 'spine'. The phrasing 'Unclear whether this is...' in findings is passive and verbose.",
+      "evidence": "Impression: '...from prior study.' / '...sclerotic focus within the thoracic cannot be excluded.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a bone scan is aggressive for a finding described as 'minimal' and potentially artifactual. Standard practice for an indeterminate sclerotic spot on CXR, especially if asymptomatic and minimal, is often comparison with prior imaging or short-interval follow-up CXR, rather than immediate nuclear medicine imaging which has lower spatial resolution for small bony details than CT. This represents a mild overreach.",
+      "evidence": "Findings: 'Bone scan would be helpful to evaluate for potential metastatic disease.' Impression: 'Bone scan would be helpful...'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report hedges appropriately ('cannot be excluded', 'may be artifact'), but the jump from 'minimal sclerotic change' to evaluating for 'metastatic disease' implies a higher pre-test probability of malignancy than the finding itself supports. The uncertainty is handled, but the clinical implication attached to that uncertainty is slightly disproportionate.",
+      "evidence": "Findings: 'minimal sclerotic change... evaluate for potential metastatic disease.'"
+    }
+  ]
+}

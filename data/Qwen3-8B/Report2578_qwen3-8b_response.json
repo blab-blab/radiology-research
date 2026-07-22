@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (sclerotic lesions) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There are sclerotic lesions within the, better visualized on the comparison scan.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains unnecessary wordiness and awkward phrasing, such as 'better visualized on the comparison scan', which is unclear and adds unnecessary detail.",
+      "evidence": "Findings: 'There are sclerotic lesions within the, better visualized on the comparison scan.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not mention the sclerotic lesions, which are explicitly stated in the Findings, creating a minor inconsistency.",
+      "evidence": "Findings: 'There are sclerotic lesions within the, better visualized on the comparison scan.' Impression: 'Clear lungs. Several bilateral healing rib fractures, pathologic fracture.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the sclerotic lesions or rib fractures, despite their potential clinical significance.",
+      "evidence": "Impression: 'Clear lungs. Several bilateral healing rib fractures, pathologic fracture.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'better visualized on the comparison scan' is vague and unnecessary, adding confusion rather than clarity.",
+      "evidence": "Findings: 'There are sclerotic lesions within the, better visualized on the comparison scan.'"
+    }
+  ]
+}

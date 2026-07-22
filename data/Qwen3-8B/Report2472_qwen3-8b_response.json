@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The Findings section is empty, but the Impression includes only a few routine findings, omitting any abnormal or actionable findings that may have been present.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a potentially significant finding (pacemaker defibrillator placement), which may require clinical correlation or further imaging.",
+      "evidence": "Impression: Pacemaker defibrillator tips in the right atrium, right ventricle and a coronary vein."
+    }
+  ]
+}

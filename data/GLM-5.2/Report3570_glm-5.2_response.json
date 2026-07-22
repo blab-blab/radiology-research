@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Missing punctuation in the Findings section makes the first sentence a run-on, slightly reducing readability.",
+      "evidence": "Normal heart size mediastinal contours."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression slightly alters the Findings by adding the descriptor 'patchy' and reversing the primary differential consideration (Findings lists 'atelectasis versus scarring', Impression lists 'scarring versus atelectasis'). This does not change the clinical meaning but represents a minor wording inconsistency.",
+      "evidence": "Findings: 'Subsegmental atelectasis versus scarring' vs Impression: 'patchy bilateral scarring versus atelectasis'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is slightly awkward; 'no acute or pulmonary abnormality' would read more standardly as 'no acute pulmonary abnormality'.",
+      "evidence": "Otherwise, no acute or pulmonary abnormality."
+    }
+  ]
+}

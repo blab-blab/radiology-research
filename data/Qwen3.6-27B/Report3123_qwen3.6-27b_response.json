@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section, specifically the history of sternotomy/bypass grafts and the presence of granulomatous sequelae. While 'without acute disease' covers the lack of infiltrate/pneumothorax, it fails to acknowledge the chronic structural changes (sternotomy, granulomas) which are part of the patient's baseline status often relevant for comparison.",
+      "evidence": "Findings: 'Changes of sternotomy and bypass graft... Mild granulomatous sequela are noted.' Impression: 'Mild stable cardiomegaly without acute disease. Possible right pleural effusion.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy in the description of the cardiac size. The Findings state 'The heart is enlarged' (a definitive statement), whereas the Impression qualifies this as 'Mild stable cardiomegaly'. While 'stable' implies comparison with prior studies not shown here, adding 'mild' and 'stable' introduces specific qualifiers not supported by the text of the Findings provided, creating a minor inconsistency in severity characterization.",
+      "evidence": "Findings: 'The heart is enlarged.' Impression: 'Mild stable cardiomegaly...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence structure in the Findings is grammatically broken and confusing, merging two distinct observations into one run-on sentence without proper punctuation or conjunctions.",
+      "evidence": "'Changes of sternotomy and bypass graft are identified in the lungs are grossly clear.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings describe 'right pleural thickening versus pleural effusion', indicating diagnostic uncertainty between two distinct pathologies. The Impression simplifies this to 'Possible right pleural effusion', dropping the differential of pleural thickening. While concise, this slightly under-hedges by ignoring one half of the stated differential, though it remains clinically reasonable if effusion is the primary concern.",
+      "evidence": "Findings: 'right pleural thickening versus pleural effusion is noted.' Impression: 'Possible right pleural effusion.'"
+    }
+  ]
+}

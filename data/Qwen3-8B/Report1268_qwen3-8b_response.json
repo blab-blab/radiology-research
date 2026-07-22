@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of a tortuous thoracic aorta, which may have clinical implications, especially in patients with risk factors for aortic pathology.",
+      "evidence": "Findings: 'The thoracic aorta is tortuous.' Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No acute cardiopulmonary disease' is vague and does not clearly convey the specific findings, such as the normal cardiomediastinal silhouette and well-aerated lungs, which are routine negatives but could be more precisely summarized.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the tortuous thoracic aorta, which may require further evaluation, especially if there is concern for aortic pathology.",
+      "evidence": "Findings: 'The thoracic aorta is tortuous.' Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

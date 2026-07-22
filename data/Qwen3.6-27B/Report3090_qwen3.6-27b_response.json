@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a right-sided pleural effusion but provides no recommendation for clinical correlation or further evaluation (e.g., ultrasound-guided thoracentesis if symptomatic, or follow-up imaging). While small effusions may be incidental, the absence of any guidance on whether this is acute, chronic, or requires intervention leaves the next steps ambiguous. A score of 3 is assigned because while not every effusion needs immediate drainage, standard practice usually involves at least suggesting clinical correlation to determine etiology (e.g., heart failure vs. infection) rather than silence.",
+      "evidence": "Impression: 1. Right sided pleural effusion."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a calcified and tortuous aorta, which is a clinically relevant observation that was specifically called out in the Findings.",
+      "evidence": "Findings: \"The aorta is calcified and tortuous.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression introduces the word 'consolidation' to describe the right basilar airspace disease, whereas the Findings did not explicitly use this term (it only said 'airspace disease'). While clinically similar in this context, it is a slight phrasing inconsistency.",
+      "evidence": "Findings: \"mild right basilar airspace disease\" vs Impression: \"Mild right basilar airspace consolidation\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute posttraumatic finding', but the Findings do not explicitly mention trauma or posttraumatic evaluation, nor do they confirm the absence of all traumatic findings (e.g., they only state 'no displaced rib fracture identified', leaving room for non-displaced fractures).",
+      "evidence": "Findings: \"There is no displaced rib fracture identified.\" vs Impression: \"No acute posttraumatic finding.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For an equivocal finding of right basilar airspace disease (atelectasis versus infiltrate), no clinical correlation or follow-up recommendation is provided to help resolve the uncertainty.",
+      "evidence": "Impression: \"Mild right basilar airspace consolidation may represent atelectasis versus infiltrate.\""
+    }
+  ]
+}

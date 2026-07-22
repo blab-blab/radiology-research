@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of a calcified granuloma, which is a clinically relevant finding that may require follow-up or correlation with prior imaging.",
+      "evidence": "Findings: 'Calcified right upper lobe granuloma unchanged from prior.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for follow-up despite the presence of a granuloma that may require correlation with prior imaging, which is a clinically relevant detail.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, which is missing entirely. The Findings section is empty, but the Impression appears to be incomplete and lacks any meaningful clinical context.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is awkwardly phrased and lacks clarity, with unnecessary wordiness and poor structure.",
+      "evidence": "Impression: Grossly, the heart size is normal in the lungs are clear. No displaced bony injuries are present."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or follow-up language for any abnormal or uncertain findings, which is inappropriate given the lack of clarity and the potential for a significant finding to be missed.",
+      "evidence": "Impression: Grossly, the heart size is normal in the lungs are clear. No displaced bony injuries are present."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is completely missing, which is a critical issue as it prevents any meaningful interpretation of the case.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

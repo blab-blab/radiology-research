@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant chronic findings described in the Findings section. While 'No acute pulmonary abnormality' covers the negative lung parenchyma, it fails to mention the right midlung scar with adjacent pleural thickening, bilateral costophrenic blunting, and the tortuous/ectatic aorta. These are not routine negatives; they are specific chronic abnormalities that should be summarized in the Impression for completeness.",
+      "evidence": "Findings: 'scar in the right lateral midlung... Chronic blunting of both lateral costophrenic... Tortuous, ectatic thoracic aorta'. Impression: '1. No acute pulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies specific findings (scar with pleural thickening, ectatic aorta) but provides no guidance on their clinical significance or need for follow-up. For an 'ectatic' aorta, even if unchanged, noting stability is part of the actionability/clinical implication. More critically, omitting these findings from the Impression entirely means the clinician receives no summary of what chronic conditions are present, failing to provide appropriate context or next steps (e.g., confirming stability vs. change).",
+      "evidence": "Impression: '1. No acute pulmonary abnormality.' (Missing mention of aorta or pleural changes)"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains minor grammatical fragmentation and non-standard phrasing that slightly impedes flow, though meaning is recoverable.",
+      "evidence": "Findings: 'Chronic blunting of both lateral costophrenic.' (Missing noun 'angles' or 'sulci')"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific chronic findings mentioned in the Findings (focal pleural thickening/scarring and atherosclerotic calcifications). While 'without acute cardiopulmonary findings' covers the absence of emergency pathology, it fails to reflect the presence of documented chronic abnormalities like apical scarring and vascular calcification, which are clinically relevant for baseline comparison.",
+      "evidence": "Findings: 'Focal pleural thickening in the left apex is scarring. Atherosclerotic calcifications of the aortic.' Impression: 'Emphysema without acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence fragment 'Atherosclerotic calcifications of the aortic' is grammatically incomplete and slightly ambiguous (likely meant 'aorta' or 'aortic arch'), though the clinical meaning is recoverable.",
+      "evidence": "Atherosclerotic calcifications of the aortic."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of cardiomegaly and the widened mediastinum/tortuous aorta, burying them under the general statement 'without acute cardiopulmonary abnormalities'.",
+      "evidence": "Findings: \"The heart is large, unchanged from prior exam. Slightly widened mediastinum...\" vs Impression: \"Low volume study without acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute cardiopulmonary abnormalities, but the Findings explicitly document a large heart and a widened mediastinum. While these may be chronic, they are still abnormalities.",
+      "evidence": "Findings: \"The heart is large... Slightly widened mediastinum\" vs Impression: \"without acute cardiopulmonary abnormalities.\""
+    }
+  ]
+}

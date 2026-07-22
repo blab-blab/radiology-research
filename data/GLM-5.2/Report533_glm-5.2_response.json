@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The scoliotic curvature of the thoracic spine is omitted from the Impression. While often a chronic finding, it is a positive finding that should ideally be acknowledged, even if briefly.",
+      "evidence": "There is scoliotic curvature the thoracic spine."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces new, unsupported clinical language not present in the Findings. The Findings state the mediastinal prominence 'may be partially due to' the thyroid mass, but the Impression upgrades this to an 'enlarging thyroid mass' without prior comparison or evidence of enlargement. Furthermore, the Impression introduces a 'concern for dissection' which is entirely absent from the Findings.",
+      "evidence": "Impression: ...may be secondary to enlarging thyroid mass. With increasing tortuosity of the thoracic aorta and concern for dissection..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Recommending a chest CT to evaluate aortic dissection based solely on increased tortuosity is an overreach. Tortuosity is typically a chronic, age-related change; without acute chest pain or an actual widened mediastinum described in the Findings, suggesting dissection is clinically unwarranted.",
+      "evidence": "...and concern for dissection, chest CT is recommended for further evaluation."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'may be partially due to' in the Findings is appropriate, but the Impression shifts to false certainty by implying the thyroid mass is definitively 'enlarging'. Additionally, raising a 'concern for dissection' from simple aortic tortuosity is an inappropriate calibration of clinical concern.",
+      "evidence": "Findings: ...may be partially due to patient's known thyroid mass. / Impression: ...may be secondary to enlarging thyroid mass."
+    }
+  ]
+}

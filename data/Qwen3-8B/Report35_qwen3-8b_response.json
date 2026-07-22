@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (hyperexpansion of the lungs with flattening of the hemidiaphragms), which is a significant finding that could suggest underlying lung disease such as emphysema or chronic obstructive pulmonary disease.",
+      "evidence": "Findings: 'There is hyperexpansion of the lungs with flattening of the hemidiaphragms.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'however no acute cardiopulmonary finding' is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Emphysema, however no acute cardiopulmonary finding.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report does not provide any specific next steps or recommendations for the hyperexpansion of the lungs, which could be a significant finding requiring further evaluation.",
+      "evidence": "Findings: 'There is hyperexpansion of the lungs with flattening of the hemidiaphragms.'"
+    }
+  ]
+}

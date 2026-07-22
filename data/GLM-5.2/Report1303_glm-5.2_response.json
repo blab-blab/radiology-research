@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the 8 mm left retrocardiac opacity, which is an uncertain but clinically actionable finding that warrants follow-up or at least acknowledgment in the summary.",
+      "evidence": "Findings: \"an 8 mm opacity is adjacent to the left of the heart... another mass on the left cannot be excluded.\" | Impression: \"right upper lobe mass, suspicious for neoplasm.\""
+    }
+  ]
+}

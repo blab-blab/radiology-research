@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects all clinically significant findings or if they are properly separated.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a significant typographical error in the first impression point that disrupts clarity.",
+      "evidence": "calcified right hilar lymph as."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Capitalization is inconsistent, and the phrasing in the second point lacks a verb, making it slightly less polished.",
+      "evidence": "2. opacities in the left lung base, atelectasis or scarring"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is blank, the Impression is entirely unsupported by the preceding text, constituting a complete failure of internal consistency.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

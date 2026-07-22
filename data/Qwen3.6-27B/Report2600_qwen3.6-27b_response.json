@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to mention the interval change in the heart and lungs noted in the Findings, nor does it address the cervical spine hardware. It provides a generic negative summary that ignores specific observations made in the body of the report.",
+      "evidence": "Findings: 'The heart and lungs have in the interval.' Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains severe grammatical errors and nonsensical phrasing that render it ambiguous. 'The heart and lungs have in the interval' is missing a verb/adjective (e.g., 'changed', 'remained stable'). 'Note of placement of a retention' is unclear terminology for hardware/retention sutures.",
+      "evidence": "'The heart and lungs have in the interval.' ... 'Note of placement of a retention in the lower cervical spine.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a disconnect between the specific observation of interval change in the Findings and the blanket statement of 'No active disease' in the Impression. While 'no active disease' might be true, it contradicts the implication that something notable happened ('have in the interval') which should be clarified or summarized.",
+      "evidence": "Findings: 'The heart and lungs have in the interval.' vs Impression: 'No active disease.'"
+    }
+  ]
+}

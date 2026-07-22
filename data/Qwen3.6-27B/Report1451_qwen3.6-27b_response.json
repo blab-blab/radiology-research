@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a 'Left lower lobe calcified granuloma'. While this is likely a benign, incidental finding that does not require specific follow-up, it is a distinct positive finding mentioned in the Findings section. A score of 4 requires every clinically significant finding to be reflected; omitting it entirely (rather than subsuming it under a general 'no acute process' or noting it as stable/incidental) makes the Impression slightly less complete than ideal, though not clinically dangerous.",
+      "evidence": "Findings: 'Left lower lobe calcified granuloma.' Impression: 'Emphysema and mild medial right atelectasis. No acute process.'"
+    }
+  ]
+}

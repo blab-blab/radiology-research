@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary clinically relevant details mentioned in the Findings, specifically the presence of a central venous catheter (implied by 'Left noted with tip approximating the high SVC') and thoracic spine degenerative changes.",
+      "evidence": "Findings: 'Left noted with tip approximating the high SVC... Degenerative changes thoracic spine.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain a grammatically incomplete and non-standard phrase that makes it slightly ambiguous, likely missing the word 'PICC' or 'catheter' after 'Left'.",
+      "evidence": "Left noted with tip approximating the high SVC, stable."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'No acute cardiopulmonary abnormality' is a valid summary of the negative findings, it does not acknowledge the positive finding of the catheter or the degenerative changes, making the Impression an incomplete reflection of the Findings rather than a direct, fully consistent derivation.",
+      "evidence": "Findings mention a line and degenerative changes; Impression states 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is an exact copy-paste of the Findings rather than a synthesized summary. While it contains all information, it fails to distinguish between detailed observations and the final clinical conclusion, violating the principle that an Impression should be a concise summary of clinically important points.",
+      "evidence": "Findings: 'Normal cardiac size... No active/acute cardiopulmonary disease.' Impression: 'Normal cardiac size... No active/acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is slightly non-standard and run-on, lacking punctuation between distinct anatomical assessments (e.g., combining cardiac and mediastinal findings into one breathless sentence). While understandable, it is less precise than standard radiology syntax.",
+      "evidence": "'Normal cardiac size and contour unremarkable mediastinal silhouette.'"
+    }
+  ]
+}

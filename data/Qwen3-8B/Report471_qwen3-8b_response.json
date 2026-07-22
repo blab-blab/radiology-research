@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of mild pectus excavatum, which may have implications for cardiac function or chest wall deformity.",
+      "evidence": "Findings: 'Mild pectus excavatum deformity is noted.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the mild pectus excavatum, which may require further evaluation, especially if it is associated with cardiac or respiratory symptoms.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

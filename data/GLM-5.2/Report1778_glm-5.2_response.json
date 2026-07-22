@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report is completely empty; there are no findings or impressions documented, making it clinically useless.",
+      "evidence": "Findings: nan Impression: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The text 'nan' (Not a Number/Not a Name) is a technical artifact indicating a failure to populate the report fields, rather than any form of clinical communication.",
+      "evidence": "nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because there is no actual content, there is no clinical alignment or consistency between findings and impression.",
+      "evidence": "Findings: nan Impression: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report provides zero clinical context or recommendations for next steps.",
+      "evidence": "Impression: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "No findings are presented, so uncertainty cannot be assessed or managed.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

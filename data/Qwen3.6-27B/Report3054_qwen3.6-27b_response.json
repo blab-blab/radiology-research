@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant incidental findings present in the Findings. Specifically, the presence of right ureteral stents and status post CABG are not mentioned. While 'No evidence of active disease' covers the negative pulmonary/cardiac findings, it fails to acknowledge the positive hardware findings which may be relevant for clinical context or future imaging interpretation.",
+      "evidence": "Findings: 'Ureteral stents are noted on the right.' Impression: '1. No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly state 'Degenerative changes are present in the spine,' which is a positive finding. The Impression states 'No evidence of active disease.' While degenerative changes are not 'active' in the acute infectious/inflammatory sense, describing the report as having 'no evidence of [any] disease' when chronic structural disease (degeneration) is explicitly noted is slightly imprecise phrasing, though the clinical takeaway (no acute pathology) remains recoverable.",
+      "evidence": "Findings: 'Degenerative changes are present in the spine.' Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

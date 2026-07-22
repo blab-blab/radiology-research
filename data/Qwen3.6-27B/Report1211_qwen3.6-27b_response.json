@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence 'Visualized are unremarkable in appearance' is grammatically incomplete and ambiguous. It lacks a subject (e.g., 'bones', 'soft tissues', or 'abdomen'), making it unclear which anatomical structures were evaluated and found normal. This phrasing is non-standard and could cause momentary confusion.",
+      "evidence": "Visualized are unremarkable in appearance."
+    }
+  ]
+}

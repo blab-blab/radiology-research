@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary but clinically relevant finding (old rib fractures) that was specifically mentioned in the Findings.",
+      "evidence": "Findings: 'Multiple old right-sided rib fractures again noted.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically true that there are no acute findings, the Impression's blanket negative statement does not acknowledge the positive finding of the old rib fractures mentioned in the Findings, creating a slight disconnect in the overall clinical takeaway.",
+      "evidence": "Findings: 'Multiple old right-sided rib fractures again noted.' vs Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression begins with the isolated word 'change.', which is grammatically incomplete and ambiguous. It is unclear if this refers to interval change, technical change, or is a typo/artifact. This violates the requirement for precise, unambiguous language.",
+      "evidence": "Impression: change. Hypoinflation..."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor terminology inconsistency between Findings and Impression. The Findings state 'Lung volumes are low,' while the Impression uses 'Hypoinflation.' While clinically synonymous in this context, the shift in descriptor without clear linkage creates a slight disconnect. Additionally, the word 'change' in the impression has no corresponding antecedent in the findings section.",
+      "evidence": "Findings: 'Lung volumes are low.' Impression: 'Hypoinflation...'"
+    }
+  ]
+}

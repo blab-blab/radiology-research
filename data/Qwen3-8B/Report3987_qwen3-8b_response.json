@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the stable scattered endplate degenerative changes and osteophyte formation in the thoracic spine.",
+      "evidence": "Findings: 'Stable scattered endplate degenerative changes and osteophyte formation in the thoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for the stable thoracic spine changes, which may be relevant for long-term monitoring or further evaluation.",
+      "evidence": "Impression: '1. No acute radiographic cardiopulmonary or osseous process.'"
+    }
+  ]
+}

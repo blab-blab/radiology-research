@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, specifically the normal size and contour of the heart and mediastinum, which are important for ruling out cardiac or mediastinal pathology.",
+      "evidence": "Findings: 'Heart and mediastinum of normal size and contour.' Impression: 'Clear lungs.'"
+    }
+  ]
+}

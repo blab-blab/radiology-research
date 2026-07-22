@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report lacks the necessary structural component (Findings) to support the Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific positive findings ('Calcified granuloma') and negative conclusions ('No acute cardiopulmonary abnormality'), but there is no corresponding text in the Findings section to support or derive these conclusions from. The Impression is unsupported by the provided Findings.",
+      "evidence": "Findings: nan ... Impression: Calcified granuloma periphery left lung."
+    }
+  ]
+}

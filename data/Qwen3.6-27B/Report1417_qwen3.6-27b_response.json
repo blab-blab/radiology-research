@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the clinically significant findings described in the Findings section (increased lucencies/bullae and scarring). It only addresses the negative findings, failing to summarize the positive abnormalities.",
+      "evidence": "Findings: 'There are increased lucencies in the bilateral apices along with horizontal oblique scarring... This could suggest emphysematous bullae.' Impression: '1. No active disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a severe grammatical error and incoherent sentence fragment at the end, rendering part of the report unreadable.",
+      "evidence": "'This could suggest emphysematous bullae. are grossly unremarkable.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No active disease' which is technically consistent with the negative findings, but it creates a misleading overall conclusion by ignoring the chronic changes (scarring/bullae) noted in the Findings. The report is internally disjointed because the Impression does not reflect the full content of the Findings.",
+      "evidence": "Findings describe scarring and bullae; Impression only mentions lack of active disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies potential emphysematous bullae and scarring but provides no recommendation for clinical correlation, comparison with prior studies, or further evaluation (e.g., CT chest) to characterize these findings. This is a significant omission for uncertain/abnormal findings.",
+      "evidence": "Findings: 'This could suggest emphysematous bullae.' Impression: '1. No active disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('could suggest') for the bullae, but the Impression fails to carry this uncertainty forward or address the finding at all, effectively presenting a false certainty of normalcy regarding the lung parenchyma's structural integrity.",
+      "evidence": "Findings: 'This could suggest emphysematous bullae.' Impression: '1. No active disease.'"
+    }
+  ]
+}

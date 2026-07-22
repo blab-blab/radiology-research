@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically significant finding of stable cardiomegaly, which is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'Stable cardiomegaly. Calcified tortuous aorta. No focal air space disease. Stable chronic lung changes. No large pleural effusion or pneumothorax. Diffuse degenerative changes of the thoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend follow-up for a stable cardiomegaly, which may require monitoring or further evaluation, especially if the finding is new or concerning.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormalities.'"
+    }
+  ]
+}

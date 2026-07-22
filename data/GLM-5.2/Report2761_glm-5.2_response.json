@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, but clinically relevant, findings mentioned in the Findings section. Specifically, the stable mild background chronic interstitial changes and the multilevel midthoracic degenerative changes are not carried forward or summarized.",
+      "evidence": "Stable mild background chronic interstitial changes. Multilevel midthoracic degenerative changes, with prominent anterolateral marginal osteophytes."
+    }
+  ]
+}

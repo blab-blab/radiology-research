@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 3,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the opacity as 'vague' and state it 'may be artifact', leaving it genuinely uncertain. The Impression directly contradicts this by stating with false certainty that it 'represents an artifact'.",
+      "evidence": "Findings: 'This may be artifact.' / Impression: 'represents an artifact.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty. An uncertain, vague finding that requires fluoroscopy to confirm is inappropriately presented as a definitive conclusion in the Impression.",
+      "evidence": "Impression: 'Nodular density noted on recent PA chest radiograph represents an artifact.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the calcified lymph nodes, which are a clinically relevant finding that should be carried forward from the Findings.",
+      "evidence": "Findings: 'There are calcified subcarinal and right hilar lymph.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a significant typographical error ('outside from' instead of likely 'outside film/form') that hinders clinical interpretation.",
+      "evidence": "Impression: 'No nodules noted within the lungs on a recent outside from.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Findings appropriately recommend chest fluoroscopy to confirm the finding, but the Impression overrides this by declaring the finding an artifact, rendering the recommended next step confusing and contradictory.",
+      "evidence": "Findings: 'Chest fluoroscopy would confirm this.' / Impression: 'represents an artifact.'"
+    }
+  ]
+}

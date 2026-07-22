@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of a calcified granuloma, failing to reflect all clinically significant observations from the Findings.",
+      "evidence": "Findings: \"A calcified small granuloma is present in the left lower lobe.\" Impression: \"No active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'No active disease' is a reasonable clinical conclusion for a calcified granuloma, it is a slight understatement as it subsumes a specific positive finding into a general negative statement without explicitly acknowledging it.",
+      "evidence": "Findings: \"A calcified small granuloma is present...\" Impression: \"No active disease.\""
+    }
+  ]
+}

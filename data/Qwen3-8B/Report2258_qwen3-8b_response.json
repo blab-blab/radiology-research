@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not clearly reflect the 'mild hypoventilation' and 'bronchovascular crowding' from the Findings, which are clinically significant and should be explicitly mentioned.",
+      "evidence": "Findings: 'Mild hypoventilation with bronchovascular crowding and prominent central and basilar interstitial markings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity, particularly in the phrase 'differential considerations include interstitial infiltrates of inflammatory or infectious etiology and mild pulmonary edema.'",
+      "evidence": "Impression: 'Differential considerations include interstitial infiltrates of inflammatory or infectious etiology and mild pulmonary edema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'clinical correlation' is appropriate, but it lacks specificity for the specific findings (e.g., hypoventilation, interstitial markings), which could benefit from more targeted follow-up.",
+      "evidence": "Impression: 'Clinical correlation is recommended.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may be secondary to low lung volumes' introduces uncertainty that is not fully justified by the findings, which could lead to over-interpretation or unnecessary concern.",
+      "evidence": "Impression: 'Prominent interstitial markings in the central lungs and bases which may be secondary to low lung volumes with bronchovascular crowding.'"
+    }
+  ]
+}

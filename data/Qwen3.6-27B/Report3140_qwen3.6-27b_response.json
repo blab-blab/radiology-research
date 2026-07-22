@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report lacks the standard structure where Findings detail observations and Impression summarizes them.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic conclusions (atelectasis, infection) that are not supported by any text in the Findings section. There is a complete disconnect between the empty Findings and the detailed Impression.",
+      "evidence": "Findings: nan ... Impression: Streaky opacities in the right lower lobe..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a differential diagnosis including 'atypical infection' but provides no recommendation for clinical correlation, follow-up imaging, or further workup. Given the uncertainty between atelectasis and infection, guidance on next steps is clinically necessary.",
+      "evidence": "differential diagnosis includes atypical infection."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'most suggestive of' implies a high degree of confidence in atelectasis over infection. Without the supporting Findings text to justify this weighting, the level of certainty is uncalibrated and potentially misleading regarding the likelihood of infection.",
+      "evidence": "most suggestive of atelectasis"
+    }
+  ]
+}

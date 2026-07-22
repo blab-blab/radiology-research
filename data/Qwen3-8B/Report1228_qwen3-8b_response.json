@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'mildly ectatic appearing ascending aorta' which is not reflected in the Impression.",
+      "evidence": "Findings: 'Tortuous aorta including mildly ectatic appearing ascending aorta.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'mildly ectatic appearing ascending aorta' is unnecessarily wordy and could be more concise without losing clarity.",
+      "evidence": "Findings: 'Tortuous aorta including mildly ectatic appearing ascending aorta.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the mildly ectatic aorta, which may require further evaluation or follow-up.",
+      "evidence": "Impression: 'No comparisons are available to evaluate stability.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No comparisons are available to evaluate stability' is vague and does not provide meaningful clinical context.",
+      "evidence": "Impression: 'No comparisons are available to evaluate stability.'"
+    }
+  ]
+}

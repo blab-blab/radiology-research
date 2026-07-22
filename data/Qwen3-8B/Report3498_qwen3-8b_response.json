@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a small amount of pleural fluid, which is clinically relevant and should be mentioned, especially in the context of a rib fracture.",
+      "evidence": "Findings: 'The small amount of pleural fluid is deep to the fracture.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report uses redundant and verbose phrasing, such as 'Chest. A minimally displaced fracture is present on right rib 4.' which is unnecessarily wordy and lacks conciseness.",
+      "evidence": "Findings: 'Chest. A minimally displaced fracture is present on right rib 4.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, despite the presence of a rib fracture which may require imaging or clinical correlation.",
+      "evidence": "Impression: '1. Chest. Right 4th rib fracture. No cardiopulmonary injury. No pleural air collection.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report uses inconsistent formatting and phrasing, such as 'Right shoulder., soft tissues, and alignment are normal.' which is grammatically incorrect and reduces clarity.",
+      "evidence": "Findings: 'Right shoulder., soft tissues, and alignment are normal.'"
+    }
+  ]
+}

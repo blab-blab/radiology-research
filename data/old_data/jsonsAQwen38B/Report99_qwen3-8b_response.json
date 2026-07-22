@@ -1,0 +1,21 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 5,
+    "internal_consistency": 5,
+    "actionability_language": 1,
+    "uncertainty_handling": 5
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (radiopaque foreign body overlying left chest) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Radiopaque foreign body overlying left chest.' Impression: 'No acute abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (radiopaque foreign body) lacks any recommendation or clinical correlation, which is critical for patient safety.",
+      "evidence": "Findings: 'Radiopaque foreign body overlying left chest.' Impression: 'No acute abnormality.'"
+    }
+  ]
+}

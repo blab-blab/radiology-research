@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the abnormal pulmonary findings (coarse interstitial markings and bibasilar opacities/atelectasis) mentioned in the Findings, burying them under a general statement of 'No acute cardiopulmonary abnormality'.",
+      "evidence": "Findings: \"prominent coarse interstitial markings throughout the lungs, with more focal streaky bibasilar opacities, seen only on the frontal, atelectasis.\" vs Impression: \"1. No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence describing the bibasilar opacities is grammatically awkward and confusing, making it unclear if 'atelectasis' is a descriptor for the opacities or a separate finding. Additionally, the final sentence is missing a noun, leaving the reader to guess what is 'grossly intact'.",
+      "evidence": "\"...with more focal streaky bibasilar opacities, seen only on the frontal, atelectasis.\" and \"Limited evaluation reveals the are grossly intact.\""
+    }
+  ]
+}

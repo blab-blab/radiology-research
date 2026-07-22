@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is missing entirely (marked as 'nan'), making it impossible to verify if the Impression addresses all clinically significant findings raised in the detailed description. The report structure is fundamentally incomplete.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is overly verbose and repetitive for a normal/negative study. It lists multiple routine negative findings (heart, lungs, pleura, mediastinum) individually rather than summarizing them concisely (e.g., 'No acute cardiopulmonary abnormality'). Additionally, there is a grammatical error ('Heart and pulmonary appear normal' should likely be 'pulmonary vasculature' or similar).",
+      "evidence": "3. Lungs appear grossly clear... 4. Heart and pulmonary appear normal 5. Pleural spaces are clear 6. Mediastinal contours appear normal"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report notes the exam is 'limited' due to technical factors (superimposed soft tissue/bony structures). While it concludes 'No acute cardiopulmonary disease,' it does not explicitly state that this conclusion is limited by the technical quality, which could imply false certainty. A more calibrated hedge would acknowledge the limitation's impact on sensitivity.",
+      "evidence": "2. Exam limited on lateral view... 7. No acute cardiopulmonary disease on this exam"
+    }
+  ]
+}

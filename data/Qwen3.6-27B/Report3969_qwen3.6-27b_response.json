@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits clinically significant findings present in the Findings section, specifically emphysema/hyperexpansion and spinal degenerative changes/osteopenia. It fails to summarize the actual diagnostic content of the study.",
+      "evidence": "Findings: 'The lungs hyperexpanded suggesting emphysema... Osteopenia and degenerative changes are present in the spine.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a notable inconsistency between the Findings, which identify specific chronic conditions (emphysema, osteopenia), and the Impression, which states there is 'no evidence of active disease.' While emphysema is not 'active' in the infectious sense, describing the report as having no findings contradicts the presence of documented pathology. The takeaway is misleading because it implies a normal study.",
+      "evidence": "Findings: 'suggesting emphysema... Osteopenia and degenerative changes'. Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies emphysema and osteopenia but provides no clinical correlation or next steps. While these may be chronic, the omission from the impression removes any opportunity for the clinician to address smoking cessation, pulmonary function testing, or bone density evaluation if not already known.",
+      "evidence": "Findings: 'suggesting emphysema... Osteopenia'. Impression: 'No evidence of active disease.' (No recommendation provided)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'suggesting' for emphysema is appropriate hedging in the Findings, but the Impression's definitive statement of 'No evidence of active disease' creates a false sense of normalcy regarding the lung parenchyma status, ignoring the uncertainty/finding of hyperexpansion.",
+      "evidence": "Findings: 'suggesting emphysema'. Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

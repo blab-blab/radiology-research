@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (heart size at upper limit of normal) and fails to address the stable calcified lymph nodes, which may be relevant for follow-up or correlation with prior exams.",
+      "evidence": "Findings: 'Heart size is upper limit of normal. Calcified lymph stable from prior exam.' Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend follow-up for a finding that may require clinical correlation, particularly the heart size at upper limit of normal, which could be a sign of underlying pathology.",
+      "evidence": "Impression: 'No active disease.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression focuses exclusively on the indeterminate focal density. It omits mention of other clinically relevant findings present in the Findings section, specifically the status post left mastectomy and aortic calcifications. While these may be incidental or known, omitting the surgical history entirely from the summary can be problematic if the referring clinician relies on the Impression for a quick overview of patient anatomy/status.",
+      "evidence": "Findings: 'There has been a left mastectomy.' ... Impression: [Does not mention mastectomy]"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to perform a 'scan of the chest' (CT) for a 1.2 cm density that is likely overlapping structures (rib/clavicle) and potentially benign (bony origin) is overly aggressive without first attempting standard problem-solving views (e.g., apical lordotic view or shallow oblique). Standard practice for an indeterminate opacity overlying the rib cage on CXR is usually to obtain additional plain film views to rule out artifact before proceeding to radiation-intensive CT, unless there are high-risk features not mentioned here. This represents a mild overreach in escalation.",
+      "evidence": "Impression: 'Otherwise scan of the chest.'"
+    }
+  ]
+}

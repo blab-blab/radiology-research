@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary but clinically relevant findings mentioned in the Findings, specifically the mildly tortuous and calcified thoracic aorta, the mild thoracic spine degenerative changes, and the mild levoscoliosis.",
+      "evidence": "Findings: \"The thoracic aorta is mildly tortuous and calcified... Mild degenerative changes of the thoracic spine. Mild levoscoliosis of the thoracolumbar spine.\" Impression: \"1. No acute intrathoracic abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no intrathoracic abnormality, which slightly contradicts the Findings that note an abnormality of the intrathoracic aorta (tortuous and calcified). While these are chronic/non-acute findings, stating 'no intrathoracic abnormality' is slightly less precise than 'no acute intrathoracic abnormality' would be if the aortic findings were also included in the impression.",
+      "evidence": "Findings: \"The thoracic aorta is mildly tortuous and calcified.\" Impression: \"No acute intrathoracic abnormality.\""
+    }
+  ]
+}

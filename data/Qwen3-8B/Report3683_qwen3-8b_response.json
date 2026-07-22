@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail about the previously noted nodule being obscured by summation artifact, which may affect follow-up or clinical correlation.",
+      "evidence": "Findings: 'The previously noted small nodule in the right lower lung is not well-seen on today's study and may have been secondary to summation of structures.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for follow-up or clinical correlation regarding the obscured nodule, which could impact management.",
+      "evidence": "Impression: 'No acute disease. Previously visualized nodule in right lower lobe not well-seen on today's study, summation artifact.'"
+    }
+  ]
+}

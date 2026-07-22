@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'left basilar opacities' (plural), while the Impression states 'left basilar atelectasis' (singular). While atelectasis is a common cause of basilar opacity, the Impression introduces a slightly more specific diagnosis than the Findings support without explicitly stating the correlation.",
+      "evidence": "Findings: \"left basilar opacities\" vs Impression: \"left basilar atelectasis\""
+    }
+  ]
+}

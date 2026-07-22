@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific chronic findings (granulomas, calcified lymph nodes, lingular scarring) that were explicitly described in the Findings. While these are likely benign/chronic, a score of 4 requires every clinically significant finding to be reflected. Omitting them entirely rather than summarizing them as 'stable chronic changes' or similar reduces completeness below the ideal standard, though it is not a critical omission (hence 2, not 1).",
+      "evidence": "Findings: 'Scattered granulomas and bilateral perihilar calcified lymph. Stable lingular scarring.' Impression: '1. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in granularity. The Findings detail specific chronic abnormalities (granulomas, calcifications, scarring), while the Impression provides a blanket negative for 'acute' disease without acknowledging the presence of these chronic findings. This creates a slight disconnect where the reader must look back at the findings to know what non-acute pathology exists.",
+      "evidence": "Findings describe specific chronic pathologies; Impression only states 'No acute cardiopulmonary abnormality'."
+    }
+  ]
+}

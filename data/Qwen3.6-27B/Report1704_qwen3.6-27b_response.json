@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the presence of two indwelling catheters (left-sided tunneled and right IJ), which are clinically significant findings regarding line placement and potential complications. While 'Lines and tubes as above' is a reference, it fails to explicitly state that lines are present in the summary, which is a key actionable finding for clinical management.",
+      "evidence": "Findings: 'Left-sided tunneled catheter... Right IJ venous catheter...' Impression: 'Lines and tubes as above.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the left costophrenic angle blunting as 'compatible with' fluid, implying some diagnostic uncertainty or reliance on indirect signs. The Impression states 'Moderate-to-large left pleural effusion' with definitive language. While likely correct, this shifts from a compatible description to a definitive diagnosis without acknowledging the slight ambiguity present in the findings section.",
+      "evidence": "Findings: 'blunting... compatible with...' vs Impression: 'Moderate-to-large left pleural effusion'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a moderate-to-large pleural effusion and airspace opacity (possible infiltrate/pneumonia). These are significant acute findings that typically warrant clinical correlation, consideration for thoracentesis if symptomatic/large, or antibiotic therapy. The Impression provides no recommendation for clinical correlation, follow-up imaging, or intervention, leaving the clinician without guidance on next steps for a potentially serious condition.",
+      "evidence": "Impression: 'Moderate-to-large left pleural effusion, with adjacent airspace disease or atelectasis.' (No recommendation provided)"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' but fails to mention the presence of a foreign body in the posterior soft tissues, which is an abnormal finding explicitly noted in the Findings. While not cardiopulmonary, it is a clinically significant positive finding that should be reflected in the summary or impression to ensure the referring clinician is aware of its stability.",
+      "evidence": "Findings: 'foreign body in the posterior soft tissues appear stable.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence describing the foreign body is grammatically incomplete and awkward, lacking a subject or verb structure that clearly links the finding to its status. It reads as a fragment appended to the previous sentence.",
+      "evidence": "foreign body in the posterior soft tissues appear stable."
+    }
+  ]
+}

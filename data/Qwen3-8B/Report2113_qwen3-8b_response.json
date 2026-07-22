@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (mild lung hyperinflation) and degenerative changes in the midthoracic spine, which are explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Mild lung hyperinflation. There are no nodules or masses. No visible pneumothorax. No visible pleural fluid. Degenerative changes seen within the midthoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression provides no recommendation for the mild lung hyperinflation or degenerative changes, which may require further evaluation or follow-up, especially if the hyperinflation is significant or symptomatic.",
+      "evidence": "Impression: '1. No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

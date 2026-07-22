@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (tortuous aorta) raised in the Findings, instead giving a generic 'No active disease' statement that buries the positive finding.",
+      "evidence": "Findings: 'Aorta is tortuous.' vs Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No active disease', which slightly contradicts the Findings by ignoring the documented tortuous aorta, even though the overall clinical takeaway (no acute cardiopulmonary disease) is recoverable.",
+      "evidence": "Findings: 'Aorta is tortuous.' vs Impression: 'No active disease.'"
+    }
+  ]
+}

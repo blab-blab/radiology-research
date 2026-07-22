@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild cardiomegaly. While 'interstitial edema' implies cardiac involvement, the specific structural finding of an enlarged heart is a distinct clinically significant observation that should be explicitly stated or clearly linked in the summary to guide management (e.g., evaluating for heart failure).",
+      "evidence": "Findings: 'Heart size is mildly enlarged.' Impression: 'Findings concerning for interstitial edema or infection.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant pathology (diffusely increased interstitial opacities) with differential diagnoses of edema or infection, but provides no recommendation for clinical correlation, comparison with prior studies, or further workup. Given the potential seriousness of these findings, a lack of guidance on next steps is a critical omission.",
+      "evidence": "Impression: 'Findings concerning for interstitial edema or infection.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor disconnect between the descriptive findings and the impression. The Findings describe 'diffusely increased interstitial opacities' but do not explicitly mention cardiomegaly in the context of the lung findings, whereas the Impression jumps to 'edema' (which links heart and lungs) without restating the cardiac finding that supports this hypothesis.",
+      "evidence": "Findings: 'Heart size is mildly enlarged... diffusely increased interstitial opacities.' Impression: 'concerning for interstitial edema...'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'Findings concerning for' is slightly vague. While it appropriately hedges between edema and infection, it could be more precise by stating 'Interstitial opacities likely representing pulmonary edema given cardiomegaly, though infection cannot be excluded.' However, the current phrasing is not clinically misleading, just less calibrated.",
+      "evidence": "Impression: 'Findings concerning for interstitial edema or infection.'"
+    }
+  ]
+}

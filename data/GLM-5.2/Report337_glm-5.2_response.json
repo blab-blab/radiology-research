@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the abnormal findings described in the Findings, such as the posterior sulci opacities, septal lines, and cardiac/aortic findings.",
+      "evidence": "Findings: 'Minimal opacities at the posterior sulci. A few septal lines... Heart size upper normal thin LV contour. Unfolded calcified aorta.' vs Impression: 'No pneumothorax. Similar appearance.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain fragmented, non-standard phrasing and typographical errors that make it ambiguous and difficult to interpret.",
+      "evidence": "'Otherwise, The lungs are clear with granulomas and sulci.' and 'Heart size upper normal thin LV contour.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No pneumothorax' and 'Similar appearance', which fails to logically follow or summarize the actual positive and uncertain findings detailed in the Findings section.",
+      "evidence": "Impression: 'No pneumothorax. Similar appearance.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no follow-up or clinical correlation recommended for the septal lines and posterior sulci opacities, which may represent early edema or effusion and typically warrant clinical correlation or comparison to prior exams.",
+      "evidence": "Findings: 'Minimal opacities at the posterior sulci. A few septal lines of the left lateral sulcus.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'Similar appearance' is an implicit hedge that lacks context, as no prior exam is referenced in the Findings to justify this comparison.",
+      "evidence": "Impression: 'Similar appearance.'"
+    }
+  ]
+}

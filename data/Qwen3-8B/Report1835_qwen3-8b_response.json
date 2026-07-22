@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific next steps for the finding of low lung volumes, which may be clinically relevant depending on context (e.g., chronic obstructive pulmonary disease, neuromuscular disease, etc.). A recommendation for further clinical correlation or imaging is warranted but missing.",
+      "evidence": "Impression: Low lung volumes. No acute cardiopulmonary abnormalities."
+    }
+  ]
+}

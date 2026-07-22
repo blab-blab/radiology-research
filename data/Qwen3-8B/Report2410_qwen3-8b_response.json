@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of persistent calcified nodule in the left lower lobe, which is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'There is persistence of a left lower lobe calcified nodule representing a granuloma.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Stable left calcified hilar lymph' is slightly vague and could be more precise, though it is understandable.",
+      "evidence": "Impression: 'Stable left calcified hilar lymph.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up for a persistent calcified nodule, which may require clinical correlation or monitoring, especially given its location and potential for malignancy.",
+      "evidence": "Findings: 'There is persistence of a left lower lobe calcified nodule representing a granuloma.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "No hedging is used for findings that are clearly described, which is appropriate. However, the report does not address uncertainty in the interpretation of the calcified nodule, which may be benign or require further evaluation.",
+      "evidence": "Findings: 'There is persistence of a left lower lobe calcified nodule representing a granuloma.'"
+    }
+  ]
+}

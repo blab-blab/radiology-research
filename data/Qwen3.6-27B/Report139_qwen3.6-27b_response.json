@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'severe degenerative changes of the thoracic spine'. While often incidental, 'severe' degenerative disease can be clinically relevant for pain management or surgical planning. Omitting it entirely from the summary is a minor completeness issue, though not critical.",
+      "evidence": "Findings: 'Severe degenerative changes of the thoracic spine.' Impression: [Does not mention spine]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence recommending further evaluation contains a grammatical error ('would to further evaluate') which makes it awkward and slightly unclear. It should read 'would be helpful to further evaluate' or similar.",
+      "evidence": "Contrast-enhanced examination would to further evaluate if clinically indicated."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for contrast-enhanced examination is hedged with 'if clinically indicated'. While technically true, this is a vague hedge-action. For an indeterminate mediastinal opacity (mass vs vascular), a more specific recommendation such as 'CT chest with contrast to characterize' is standard and actionable without requiring the clinician to decide if it's indicated based on the radiologist's uncertainty.",
+      "evidence": "Contrast-enhanced examination would to further evaluate if clinically indicated."
+    }
+  ]
+}

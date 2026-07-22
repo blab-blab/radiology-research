@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The impression omits the finding of 'no visualized pneumothorax' and 'no acute bone abnormality', which are routine negatives but may be relevant in certain clinical contexts.",
+      "evidence": "Findings: 'No visualized pneumothorax. No acute bone abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The impression is somewhat wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'airspace disease within the superior segment of the right lower lobe with moderate layering right pleural effusion with air fluid level.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'cross sectional imaging of the chest' is somewhat vague and lacks specificity, and the suggestion to 'rule out malignancy' is overly broad without justification for the specific findings.",
+      "evidence": "Impression: 'Follow up to resolution or cross sectional imaging of the chest recommended to rule out malignancy.'"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding entirely, and the Findings section is missing, making it impossible to meaningfully separate Findings from Impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat clear but lacks specificity and precision, particularly with the phrase 'Unchanged loculated right pleural fusion' which is vague and lacks context.",
+      "evidence": "Impression: Unchanged loculated right pleural fusion. No change chronic interstitial lung disease."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings, which are missing, and the phrase 'No change chronic interstitial lung disease' is unsupported and lacks clinical context.",
+      "evidence": "Impression: Unchanged loculated right pleural fusion. No change chronic interstitial lung disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant or uncertain finding has no recommendation at all, and the report fails to suggest any clinical follow-up or correlation for the findings.",
+      "evidence": "Impression: Unchanged loculated right pleural fusion. No change chronic interstitial lung disease."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'No change chronic interstitial lung disease' is overly certain without any indication of uncertainty or need for follow-up, which may mislead the clinician.",
+      "evidence": "Impression: Unchanged loculated right pleural fusion. No change chronic interstitial lung disease."
+    }
+  ]
+}

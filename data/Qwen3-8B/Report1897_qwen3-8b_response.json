@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the pectus deformity and the presence of a left IJ dual-lumen catheter, which are clinically relevant findings that should be addressed.",
+      "evidence": "Findings: 'Pectus deformity is noted. Left IJ dual-lumen catheter is visualized without pneumothorax.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the pectus deformity or the presence of a left IJ catheter, which may require further evaluation or monitoring.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

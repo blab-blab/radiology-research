@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute findings') omits specific chronic/incidental findings noted in the Findings section (prior granulomatous disease, thoracic spondylosis, cervical degenerative arthritis). While these are not acute, a high-quality report typically acknowledges known chronic conditions or significant incidental findings in the impression to ensure the clinician is aware of them, rather than burying them entirely under a generic 'no acute' statement. It captures the main negative (no acute disease) but understates the presence of documented chronic pathology.",
+      "evidence": "Findings: 'Prior granulomatous disease... Thoracic spondylosis. Lower cervical degenerative arthritis.' Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency between the detailed Findings and the broad Impression. The Findings explicitly list several positive observations (spondylosis, arthritis, granulomatous disease), whereas the Impression states 'No acute findings.' While clinically consistent in that none are emergencies, the phrasing creates a slight disconnect where the Impression implies a completely normal study rather than a study with chronic changes but no acute pathology. This is a minor wording issue (Score 3) rather than a contradiction (Score 1).",
+      "evidence": "Findings list multiple positive findings; Impression summarizes as 'No acute findings' without qualifying that chronic changes are present."
+    }
+  ]
+}

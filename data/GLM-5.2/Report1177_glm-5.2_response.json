@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary skeletal findings (scoliosis and degenerative changes) that were explicitly noted in the Findings. While these are routine chronic findings, failing to mention them in the Impression means the summary is incomplete.",
+      "evidence": "Findings: \"Scoliosis of lower thoracic spine. Degenerative changes of thoracic spine.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While not a direct contradiction, the Impression's focus solely on cardiopulmonary findings does not fully align with the Findings, which also include musculoskeletal observations.",
+      "evidence": "Findings mention thoracic spine findings; Impression only states \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

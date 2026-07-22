@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant incidental findings present in the Findings. Specifically, 'Heart size slightly upper normal' (borderline cardiomegaly) and 'Atherosclerotic calcifications within the aorta' are not mentioned. While routine negatives can be condensed, positive structural findings like borderline heart enlargement and vascular calcification should typically be reflected in the summary to ensure complete clinical awareness.",
+      "evidence": "Findings: 'Heart size slightly upper normal. Atherosclerotic calcifications within the aorta.' Impression: '1. Emphysematous change without acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology regarding the cardiac silhouette. The Findings describe it as 'slightly upper normal,' implying a borderline abnormality, while the Impression states 'without acute radiographic cardiopulmonary process.' While not a direct contradiction (as borderline enlargement is not an acute process), the Impression fails to acknowledge the specific finding of borderline cardiomegaly noted in the Findings, creating a slight disconnect between the detailed observation and the summary conclusion.",
+      "evidence": "Findings: 'Heart size slightly upper normal.' Impression: '...without acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

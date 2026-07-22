@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression condenses the findings into 'Surgical changes of the right hemithorax' and 'mild cardiomegaly'. While it captures the main clinical picture, it omits specific mention of the stable rib irregularities and the left shoulder hardware. Although these are likely incidental/stable, a score of 4 requires every clinically significant finding to be reflected. Omitting the specific osseous findings (ribs/shoulder) reduces precision slightly, as 'surgical changes' primarily refers to the lobectomy/diaphragm elevation. However, since they are stable and non-acute, this is a minor omission rather than a critical failure.",
+      "evidence": "Findings: 'Irregularity of the right fifth and sixth ribs... Left shoulder rotator bone anchor noted.' Impression: 'Surgical changes of the right hemithorax...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error or typo that makes the sentence ambiguous and difficult to parse quickly. The phrase 'stable since at and postsurgical/post traumatic in' is incoherent. It likely meant to say 'stable since prior, consistent with postsurgical/post-traumatic changes.' This poor phrasing slows clinical interpretation.",
+      "evidence": "Findings: 'Irregularity of the right fifth and sixth ribs stable since at and postsurgical/post traumatic in.'"
+    }
+  ]
+}

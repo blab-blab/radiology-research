@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of a focal opacity representing healing rib callus, which may be important for clinical correlation, especially given the history of prior granulomatous disease.",
+      "evidence": "Findings: 'Focal opacity is noted in the left midlung overlying the 9th posterior rib which represents healing rib callus.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a finding that may be clinically significant, especially in the context of prior granulomatous disease.",
+      "evidence": "Impression: 'No acute abnormality seen.'"
+    }
+  ]
+}

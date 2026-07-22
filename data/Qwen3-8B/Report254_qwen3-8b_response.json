@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of scattered thoracic spine spurring, which may be a sign of degenerative changes or other underlying pathology.",
+      "evidence": "Findings: Scattered thoracic spine spurring. Impression: No acute cardiopulmonary finding."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the thoracic spine spurring, which may require further evaluation depending on clinical context.",
+      "evidence": "Impression: No acute cardiopulmonary finding."
+    }
+  ]
+}

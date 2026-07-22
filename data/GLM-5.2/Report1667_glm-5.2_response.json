@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The second sentence in the Impression is grammatically incomplete and confusing. The phrase 'This may be related to, however,' is missing an object (e.g., related to prior trauma) and awkwardly interrupts the thought process.",
+      "evidence": "This may be related to, however, if there is no known history, consider comparison with prior studies if available of the chest for further evaluation"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to compare with prior studies is appropriate, but the phrasing is wordy and non-standard, which slightly reduces the clarity of the recommended next step.",
+      "evidence": "consider comparison with prior studies if available of the chest for further evaluation"
+    }
+  ]
+}

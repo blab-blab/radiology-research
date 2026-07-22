@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mild bibasilar opacities and atelectasis, which are not included in the summary.",
+      "evidence": "Findings: 'Mild bibasilar opacities, atelectasis. The lungs are free of any focal infiltrates.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend further evaluation for the mild bibasilar opacities and atelectasis, which may require clinical correlation or follow-up.",
+      "evidence": "Impression: 'No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Hyperexpanded lungs' (suggestive of COPD/emphysema) and 'Atherosclerosis of the aortic'. While 'Chronic lung changes' is a broad summary, it fails to capture the specific structural abnormality of hyperinflation which is clinically distinct from parenchymal densities. Additionally, vascular calcification/atherosclerosis is a significant incidental finding often worth noting in the impression for cardiovascular risk stratification, though its omission is less critical than the lung findings.",
+      "evidence": "Findings: 'Hyperexpanded lungs... Atherosclerosis of the aortic.' Impression: 'Chronic lung changes without acute abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Atherosclerosis of the aortic' is grammatically incomplete and non-standard. It should read 'Atherosclerosis of the aorta' or 'Aortic atherosclerosis'. This minor error creates slight ambiguity regarding whether it refers to the vessel wall or an aneurysm, though context implies plaque.",
+      "evidence": "Findings: 'Atherosclerosis of the aortic.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings: the motion artifact limiting the lateral images.",
+      "evidence": "Findings: 'The lateral images limited secondary to motion artifact.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the motion artifact, which may affect diagnostic accuracy and requires clinical correlation.",
+      "evidence": "Impression: 'Limited exam, no definite acute intrathoracic finding.'"
+    }
+  ]
+}

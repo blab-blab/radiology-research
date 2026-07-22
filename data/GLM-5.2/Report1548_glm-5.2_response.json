@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary finding mentioned in the Findings. While routine negatives are correctly subsumed, the positive finding of T-spine osteophytes is not reflected in the Impression.",
+      "evidence": "Findings: \"Small T-spine osteophytes.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression does not contradict the Findings, it ignores the one positive (albeit incidental) finding, making the summary slightly incomplete relative to the reported anatomy.",
+      "evidence": "Findings mention \"Small T-spine osteophytes\" but the Impression only states \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

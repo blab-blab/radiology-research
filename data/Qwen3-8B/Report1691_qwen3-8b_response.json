@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of persistent low lung volumes and left-sided rib fractures, which are clinically relevant and should be addressed.",
+      "evidence": "Findings: 'There are persistent low lung volumes. There is stable streaky left lower lobe airspace disease. Probable residual left pneumothorax. No large pleural effusion. Stable cardiomediastinal contour. Left-sided rib fractures are better appreciated on the chest comparison.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Stable streaky left basilar airspace disease, possibly atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for follow-up, despite the presence of a probable residual pneumothorax and stable airspace disease, which may require clinical correlation.",
+      "evidence": "Impression: 'Probable residual left pneumothorax. Stable streaky left basilar airspace disease, possibly atelectasis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'possibly atelectasis' is slightly over-hedged for a stable finding, which may unnecessarily suggest uncertainty where none is warranted.",
+      "evidence": "Impression: 'Stable streaky left basilar airspace disease, possibly atelectasis.'"
+    }
+  ]
+}

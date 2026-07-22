@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings section, including bilateral calcified hilar/perihilar lymph nodes, left lateral lung calcified granuloma, and stable degenerative changes of the thoracic spine.",
+      "evidence": "Findings: 'Bilateral calcified hilar/perihilar lymph. Left lateral lung calcified granuloma. Stable degenerative changes of the thoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for the calcified granuloma or hilar lymph nodes, which may be of clinical significance.",
+      "evidence": "Impression: 'Chest radiograph. 1. No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

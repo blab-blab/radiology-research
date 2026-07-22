@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a sentence fragment ('The lung volumes.') that awkwardly trails off, lacking a verb or descriptive conclusion, though the Impression clarifies the intended meaning.",
+      "evidence": "The lung volumes."
+    }
+  ]
+}

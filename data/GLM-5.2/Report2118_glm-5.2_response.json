@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (left upper lobe opacity/atelectasis/scarring) that was specifically mentioned in the Findings.",
+      "evidence": "Findings: 'opacity in the left upper lobe, atelectasis or scarring.' vs Impression: 'No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Missing words and grammatical errors make the Findings awkward and slightly ambiguous. 'with the left chest wall' is missing a verb (e.g., 'in'), 'Surgical cervical' is missing a noun (e.g., 'hardware'), and 'Cardiac and mediastinal' is missing 'silhouette' or 'contours'.",
+      "evidence": "There is redemonstration of an AICD with the left chest wall... Surgical cervical is redemonstrated. Cardiac and mediastinal appear normal."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Incorrect word choice in the Impression; 'replacement' is used instead of 'placement'.",
+      "evidence": "Impression: 'Stable AICD with intact replacement.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency between Findings and Impression regarding the AICD.",
+      "evidence": "Findings: 'intact placement' vs Impression: 'intact replacement'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'consider nonemergent chest' is grammatically incomplete and ambiguous. It likely intends to say 'nonemergent chest CT', but as written, it is unclear whether the recommendation is for a plain film or cross-sectional imaging, which creates minor confusion regarding the specific next step.",
+      "evidence": "If none are available consider nonemergent chest for further characterization."
+    }
+  ]
+}

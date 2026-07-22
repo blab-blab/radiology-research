@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant incidental findings mentioned in the Findings. While routine negatives (normal heart size, no effusion/pneumothorax) can be condensed, 'atherosclerotic aorta' and 'surgical clips' are specific positive findings that contribute to the patient's clinical picture (vascular risk status, surgical history). Omitting them entirely from the summary reduces the report's completeness.",
+      "evidence": "Findings: 'The aorta is atherosclerotic... Surgical clips overlying the right breast.' Impression: 'left lower lobe airspace disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'airspace disease' (suggestive of pneumonia or other pathology) but provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies. For an abnormal finding like airspace disease, a lack of guidance on next steps is a significant deficiency.",
+      "evidence": "Impression: 'left lower lobe airspace disease.' (No mention of clinical correlation, antibiotic response monitoring, or follow-up CT/CXR)."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is slightly fragmented and non-standard. 'airspace disease within the left lower lung' lacks a verb (e.g., 'There is...') and feels like a note rather than a complete sentence, though it is understandable.",
+      "evidence": "Findings: '...The aorta is atherosclerotic. airspace disease within the left lower lung. The remainder of the lungs are clear.'"
+    }
+  ]
+}

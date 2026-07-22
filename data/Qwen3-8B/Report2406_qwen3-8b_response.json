@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the large hiatus hernia) that was explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'No change in the large hiatus hernia.' Impression: 'No change. No visible active cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the large hiatus hernia, which may require clinical correlation or further evaluation.",
+      "evidence": "Impression: 'No change. No visible active cardiopulmonary disease.'"
+    }
+  ]
+}

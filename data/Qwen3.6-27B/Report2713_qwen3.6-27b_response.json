@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, 'elevation of the right hemidiaphragm' and 'calcified and tortuous aorta' are not mentioned or subsumed into the summary. While 'stable chest' implies no acute change, it does not explicitly account for the diaphragmatic elevation which may require clinical correlation (e.g., phrenic nerve palsy, eventration) depending on patient history.",
+      "evidence": "Findings: 'There is elevation of the right hemidiaphragm.' Impression: '1. Low lung volume study with minimal bibasilar atelectasis. Stable chest.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The term 'Stable chest' in the Impression is slightly inconsistent with the Findings because stability cannot be determined from a single report without comparison to prior studies. While this is common shorthand, strictly speaking, the Findings describe current anatomy (calcified aorta, elevated diaphragm) but do not provide evidence of stability themselves. This creates a minor logical gap where the conclusion asserts a temporal relationship (stability) not explicitly supported by the text provided.",
+      "evidence": "Impression: 'Stable chest.' Findings: [No mention of comparison to prior exams or explicit statement that findings are unchanged from previous studies, only current description]."
+    }
+  ]
+}

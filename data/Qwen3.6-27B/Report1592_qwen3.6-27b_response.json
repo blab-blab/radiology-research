@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits clinically significant findings present in the Findings section, specifically 'diffuse interstitial opacities' and 'nodular densities consistent with chronic granulomatous disease'. It falsely summarizes the study as entirely negative for acute disease, ignoring these abnormalities.",
+      "evidence": "Findings: 'Diffuse interstitial opacities. Nodular densities consistent with chronic granulomatous disease.' Impression: 'Negative for acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings describe specific pathological changes (interstitial opacities, nodular densities), while the Impression states there is no acute cardiopulmonary disease, effectively denying the existence of the findings described.",
+      "evidence": "Findings: 'Diffuse interstitial opacities.' Impression: 'Negative for acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or clinical correlation for the identified abnormalities (interstitial opacities and granulomatous disease). Given that these findings may represent chronic conditions requiring comparison with prior imaging or specific management, the lack of guidance is a significant omission.",
+      "evidence": "Impression: 'Negative for acute cardiopulmonary disease.' (No mention of follow-up for interstitial opacities or granulomas)"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses false certainty ('Negative for...') to dismiss findings that are explicitly described as present in the Findings section. This creates a misleading sense of normalcy regarding the patient's lung parenchyma.",
+      "evidence": "Findings: 'Diffuse interstitial opacities.' Impression: 'Negative for acute cardiopulmonary disease.'"
+    }
+  ]
+}

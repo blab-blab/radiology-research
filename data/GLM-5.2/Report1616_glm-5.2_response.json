@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report uses inline modality/anatomy labels ('Chest.', 'Ribs.') as pseudo-subheadings within the text, which is slightly non-standard and interrupts the flow of reading.",
+      "evidence": "Impression: Chest. No acute cardiopulmonary abnormality. Ribs. No displaced rib fractures..."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression repeats the exact, somewhat wordy phrasing for the rib finding from the Findings section verbatim. It could have been condensed for the summary.",
+      "evidence": "No displaced rib fractures, or obvious nondisplaced rib fractures."
+    }
+  ]
+}

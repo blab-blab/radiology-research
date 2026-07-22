@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of an elevated left hemidiaphragm. While 'without acute disease' covers the lack of infiltrate/effusion, an elevated hemidiaphragm is a distinct structural abnormality that may require clinical correlation (e.g., phrenic nerve palsy, subpulmonic effusion, eventration) and should not be silently subsumed under a general negative statement.",
+      "evidence": "Findings: 'Left hemidiaphragm is elevated.' Impression: 'Borderline cardiomegaly without acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in the descriptor for cardiac size. The Findings state the heart is 'mildly enlarged,' while the Impression describes it as 'borderline cardiomegaly.' While clinically similar, 'mild enlargement' usually implies a definite abnormality, whereas 'borderline' suggests it is on the threshold of normal. This slight shift in severity descriptor creates minor inconsistency.",
+      "evidence": "Findings: 'The heart is mildly enlarged.' Impression: 'Borderline cardiomegaly...'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge level shifts from 'mildly enlarged' (a positive finding of abnormality) in the Findings to 'borderline' (suggesting uncertainty or near-normal status) in the Impression. This under-hedges the certainty of the enlargement described in the body, potentially minimizing the clinical significance.",
+      "evidence": "Findings: 'mildly enlarged' vs Impression: 'Borderline cardiomegaly'"
+    }
+  ]
+}

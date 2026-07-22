@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'heart size upper limits of normal', which is a clinically relevant negative finding that could impact differential diagnosis or clinical management.",
+      "evidence": "Findings: 'Heart size upper limits of normal.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or next step for the 'right base airspace disease', which is an abnormal finding that may require further evaluation.",
+      "evidence": "Impression: 'Low lung volumes with right base airspace disease.'"
+    }
+  ]
+}

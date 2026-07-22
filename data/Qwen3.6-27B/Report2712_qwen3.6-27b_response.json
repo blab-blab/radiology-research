@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the body of the report. The report lacks the standard structure where detailed observations are separated from the summary.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic details (heart size, lung clarity, granuloma) that have no corresponding description in the Findings section. The Impression is unsupported by the provided text.",
+      "evidence": "Findings: nan ... Impression: Heart size is normal. Lungs are clear..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 5 mm calcified granuloma but provides no recommendation regarding follow-up or characterization, despite this being an abnormal finding that typically requires documentation of stability or comparison with prior imaging.",
+      "evidence": "Calcified left upper lobe 5 mm peripheral granuloma."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report asserts definitive findings (normal heart, clear lungs) without any supporting observational data in the Findings section, creating false certainty based on missing evidence.",
+      "evidence": "Findings: nan ... Impression: Heart size is normal."
+    }
+  ]
+}

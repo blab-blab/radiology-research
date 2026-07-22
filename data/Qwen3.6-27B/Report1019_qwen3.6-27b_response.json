@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error ('a effusion' instead of 'an effusion') and slight redundancy in phrasing compared to standard concise radiology style, though meaning is clear.",
+      "evidence": "could be secondary to a effusion versus scarring"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an equivocal finding (blunting of the costophrenic sulcus, indeterminate between small effusion and scarring) but provides no recommendation for clinical correlation or follow-up imaging to resolve the uncertainty. Per guidelines, an uncertain finding warrants at least a suggestion for comparison with prior studies or clinical correlation.",
+      "evidence": "Blunting of the right costophrenic sulcus could be secondary to a effusion versus scarring."
+    }
+  ]
+}

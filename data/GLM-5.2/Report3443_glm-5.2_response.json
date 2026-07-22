@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section contains no descriptive text, making it impossible to verify that the Impression accurately reflects the imaging observations.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings are blank, the Impression is entirely unsupported by the preceding text.",
+      "evidence": "Findings: nan ... Impression: Winged right scapula consistent with supporting structure soft tissue injury."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A winged scapula indicates a specific injury (e.g., long thoracic nerve palsy), but the report lacks any recommendation for clinical correlation or follow-up despite noting a significant soft tissue injury.",
+      "evidence": "Winged right scapula consistent with supporting structure soft tissue injury."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'supporting structure soft tissue injury' is slightly vague, though the hedge 'consistent with' is appropriately applied for the implied underlying cause.",
+      "evidence": "consistent with supporting structure soft tissue injury"
+    }
+  ]
+}

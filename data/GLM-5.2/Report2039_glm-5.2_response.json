@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of large calcified hilar granulomas and the prior anterior cervical fusion, stating only a general negative. While routine negatives can be condensed, clinically significant positive findings in the Findings section must be reflected in the Impression.",
+      "evidence": "Findings: \"Large calcified granulomas in the right hilum... Prior anterior cervical fusion.\" vs Impression: \"No acute pulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute pulmonary findings, which is acceptable, but it completely ignores the presence of the documented large hilar granulomas, making the summary feel disconnected from the positive findings in the Findings section.",
+      "evidence": "Findings: \"Large calcified granulomas in the right hilum.\" vs Impression: \"No acute pulmonary findings.\""
+    }
+  ]
+}

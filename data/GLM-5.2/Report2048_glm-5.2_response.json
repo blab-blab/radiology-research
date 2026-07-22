@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, non-acute findings that were specifically mentioned in the Findings. While 'no acute pulmonary abnormality' correctly subsumes the negative findings, it fails to reflect the chronic/incidental findings (calcified granulomas, lingular scar, and surgical clips).",
+      "evidence": "Impression: 1. No acute pulmonary abnormality."
+    }
+  ]
+}

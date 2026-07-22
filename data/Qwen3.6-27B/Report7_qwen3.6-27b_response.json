@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the incidental musculoskeletal findings (thoracic spondylosis and lower cervical arthritis) mentioned in the Findings. While these are often non-urgent, a score of 4 requires every clinically significant finding to be reflected; omitting them entirely drops the completeness score as they are distinct positive findings not subsumed by 'no acute pulmonary disease'.",
+      "evidence": "Findings: 'Thoracic spondylosis. Lower cervical arthritis.' Impression: 'Basilar atelectasis. No confluent lobar consolidation or pleural effusion.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency regarding the cardiac silhouette. The Findings state 'The cardiac contours are normal,' but the Impression does not explicitly confirm this negative finding, instead focusing only on lung pathology. While not a direct contradiction, the omission of the explicit negative cardiac assessment in the summary creates a slight disconnect from the detailed findings.",
+      "evidence": "Findings: 'The cardiac contours are normal.' Impression: [Does not mention cardiac status]"
+    }
+  ]
+}

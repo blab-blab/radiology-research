@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mild hyperinflation, which may be significant in the context of chronic obstructive pulmonary disease (COPD) or other obstructive lung diseases.",
+      "evidence": "Findings: 'Mild hyperinflation appears similar to prior.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any recommendation or follow-up for a potentially significant finding of mild hyperinflation, which may require further evaluation or monitoring.",
+      "evidence": "Impression: 'No acute findings'"
+    }
+  ]
+}

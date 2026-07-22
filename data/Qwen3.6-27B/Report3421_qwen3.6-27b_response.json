@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the absence of acute disease but omits specific chronic/incidental findings noted in the Findings (mildly tortuous aorta, mild elevation of right hemidiaphragm). While these are often non-urgent, they are distinct observations that could be relevant for clinical correlation or baseline comparison. The phrasing 'No acute cardiopulmonary disease' is slightly imprecise as it implies a complete negative workup rather than acknowledging the presence of minor chronic changes.",
+      "evidence": "Findings: 'Mildly tortuous thoracic aorta... Mild elevation right hemidiaphragm.' Impression: '1. No acute cardiopulmonary disease.'"
+    }
+  ]
+}

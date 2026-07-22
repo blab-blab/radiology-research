@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'Question large pulmonary arteries' and 'Aortic calcifications'. While 'No evidence of acute cardiopulmonary abnormality' covers the lack of acute distress, it fails to address the potential chronic pathology (pulmonary hypertension or aortic disease) raised in the Findings. The Impression should reflect these uncertainties or incidental findings rather than dismissing them entirely under a general negative statement.",
+      "evidence": "Findings: 'Question large pulmonary arteries... Aortic calcifications.' Impression: 'No evidence of acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding 'Question large pulmonary arteries' suggests possible pulmonary hypertension or vascular dilation. The report provides no recommendation for further evaluation (e.g., comparison with prior studies, echocardiogram, or CT angiography if clinically indicated). Given the uncertainty expressed in the findings, a lack of guidance on how to resolve this question is a deficiency.",
+      "evidence": "Findings: 'Question large pulmonary arteries.' Impression: [No mention of pulmonary arteries or follow-up recommendation].'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Prominent substernal air space' is non-standard and slightly ambiguous. It likely refers to the retrosternal clear space seen on lateral views, often associated with hyperinflation/COPD, but the phrasing is awkward. Additionally, 'Calcified hilar' is grammatically incomplete (likely meant 'Calcified hilar lymph nodes').",
+      "evidence": "Findings: 'Prominent substernal air space... Calcified hilar.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use the hedge 'Question' for large pulmonary arteries, indicating uncertainty. The Impression resolves this by stating 'No evidence of acute cardiopulmonary abnormality,' which effectively dismisses the uncertainty without acknowledging it. This creates a slight mismatch where the uncertainty in the findings is not carried forward or addressed in the conclusion.",
+      "evidence": "Findings: 'Question large pulmonary arteries.' Impression: 'No evidence of acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of a 'vague nodular density' in the right upper lobe, which is explicitly mentioned in the Findings, and instead refers to a 'vague left upper lobe nodular density' which is not present in the Findings.",
+      "evidence": "Findings: 'Vague nodular density right upper lobe overlying the right anterior 2nd and posterior 6th ribs.' Impression: 'Vague left upper lobe nodular density as described above.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily vague and wordy, such as 'vague nodular density' and 'Further imaging may be helpful,' which lacks specificity and precision.",
+      "evidence": "Impression: 'Vague left upper lobe nodular density as described above. Further imaging may be helpful.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'Further imaging may be helpful' is too vague and lacks specificity, which is suboptimal for actionable next steps.",
+      "evidence": "Impression: 'Further imaging may be helpful.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'vague' to describe the nodular density is slightly over-hedged, as the finding is not clearly uncertain and could be interpreted as a benign or incidental finding.",
+      "evidence": "Findings: 'Vague nodular density right upper lobe overlying the right anterior 2nd and posterior 6th ribs. This could represent healing fracture or superimposed structures.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of bilateral hyperinflation, which is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'There is bilateral hyperinflation, without focal consolidation, pneumothorax, or pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a finding of bilateral hyperinflation, which may have clinical implications (e.g., obstructive lung disease, COPD).",
+      "evidence": "Impression: 'Mildly hyperinflated, clear lungs.'"
+    }
+  ]
+}

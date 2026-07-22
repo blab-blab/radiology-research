@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency: The Findings describe the nodule as 'possibly granuloma' (suggesting a benign etiology), while the Impression simply states 'Left lung nodule' without retaining that specific characterization. While not clinically contradictory, it loses the specific diagnostic impression formed in the findings.",
+      "evidence": "Findings: 'Small nodule seen in the left upper lung, possibly granuloma.' Impression: 'Left lung nodule.'"
+    }
+  ]
+}

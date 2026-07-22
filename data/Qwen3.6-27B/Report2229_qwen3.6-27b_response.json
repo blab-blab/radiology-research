@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the negative cardiopulmonary findings well but omits mention of the incidental finding (surgical clips). While often not clinically urgent, omitting it entirely from the summary can be considered slightly less precise than ideal for completeness, as it is a distinct positive finding in the Findings section.",
+      "evidence": "Findings: 'Surgical clips are seen the right upper quadrant.' Impression: '1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error/typo ('The are grossly normal') which creates ambiguity about what anatomical region is being described (likely abdomen/liver given the context of surgical clips, but it is unclear). Additionally, 'No visible' is used repeatedly where 'None seen' or simply stating the absence would be more concise.",
+      "evidence": "'The are grossly normal.' and 'No visible pneumothorax. No visible pleural fluid.'"
+    }
+  ]
+}

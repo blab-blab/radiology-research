@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'extremely low lung volumes' is unnecessarily wordy and could be more concise. 'Extremely low' is not a standard radiology term and may be confusing.",
+      "evidence": "There extremely low lung volumes."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the right basilar opacity, which may be a clinically relevant finding that requires further evaluation.",
+      "evidence": "Right basilar opacity. Otherwise, no acute cardiopulmonary disease."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute disease') omits the specific finding of rib deformities/fractures. While these may be old, they are a distinct structural abnormality mentioned in the Findings that is not captured by the generic summary, potentially leading to missed clinical correlation regarding trauma history or bone health.",
+      "evidence": "Findings: 'There are deformities of the left lateral 7th and 8th ribs possibly healing or old fractures.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an uncertain finding ('possibly healing or old fractures') but provides no recommendation for clinical correlation or follow-up. Given the ambiguity (healing vs. old), suggesting clinical correlation with history of trauma is appropriate to determine if this represents a new injury requiring management.",
+      "evidence": "Findings: '...possibly healing or old fractures.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('possibly healing or old'), but the Impression resolves this uncertainty by stating 'No acute disease' without qualification. This creates a false sense of certainty that excludes the possibility of an acute/subacute fracture, which contradicts the uncertainty expressed in the findings.",
+      "evidence": "Findings: 'possibly healing or old fractures.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the nuanced description of rib pathology in the Findings and the blanket negative conclusion in the Impression. While 'No acute disease' might technically be true if the fractures are old, it fails to reflect the presence of the abnormality described, creating a disconnect between the detailed observation and the summary.",
+      "evidence": "Findings describe specific rib deformities; Impression states only 'No acute disease'."
+    }
+  ]
+}

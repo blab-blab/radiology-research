@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings. The Findings explicitly state 'No suspicious pulmonary mass or nodule is identified' and describe only a calcified granuloma. The Impression suddenly introduces 'small nodules on the chest CT scan' which were not mentioned in the Findings section of this report, creating a direct contradiction regarding what was seen.",
+      "evidence": "Findings: 'No suspicious pulmonary mass or nodule is identified.' vs Impression: 'given the presence of small nodules on the chest CT scan'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to summarize the actual findings present in the report (calcified granuloma, hyperexpanded lungs, stable mediastinum) and instead focuses entirely on a finding ('small nodules') that is absent from the Findings text. It omits the primary conclusion of the exam (no acute disease/mass).",
+      "evidence": "Impression ignores 'calcified left upper lobe granuloma' and 'lungs remain hyperexpanded' found in Findings."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is based on a finding not present in the report text. Furthermore, the recommendation 'recommend further evaluation with scan (unless already recently performed)' is vague and non-specific regarding modality or timing, driven by a hallucinated finding.",
+      "evidence": "Impression: 'recommend further evaluation with scan (unless already recently performed).'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty about the presence of nodules in the Impression, despite the Findings stating no suspicious nodules were identified. This creates a confusing clinical picture where the radiologist is certain of a finding they did not document.",
+      "evidence": "Impression asserts 'presence of small nodules' while Findings say 'No suspicious pulmonary mass or nodule is identified.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language in the Impression is confusing due to the contradiction. The phrase 'However, given the presence...' implies a contrast with the previous sentence ('No suspicious...'), but logically it contradicts it rather than contrasting it.",
+      "evidence": "Impression: 'No suspicious pulmonary mass or nodule identified. However, given the presence of small nodules...'"
+    }
+  ]
+}

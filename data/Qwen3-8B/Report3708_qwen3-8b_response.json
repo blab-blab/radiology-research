@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of decreased lung volumes and resultant bronchovascular crowding, which is a significant structural abnormality that may have clinical implications.",
+      "evidence": "Findings: 'Lung volumes are decreased from, and there is resultant bronchovascular crowding.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend any follow-up or clinical correlation for a finding that may have clinical significance, such as decreased lung volumes and bronchovascular crowding, which could suggest underlying pulmonary or thoracic pathology.",
+      "evidence": "Impression: 'No acute pulmonary disease.'"
+    }
+  ]
+}

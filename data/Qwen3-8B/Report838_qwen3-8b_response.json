@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding of 'stable prominence of the cardiac apex from ventricular hypertrophy' and 'mid sternotomy again noted', which are important for clinical follow-up and management.",
+      "evidence": "Findings: 'Stable prominence of the cardiac apex, from ventricular hypertrophy. Mid sternotomy again noted.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise, though it remains understandable.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for a finding of ventricular hypertrophy or mid sternotomy, which are potentially significant and warrant clinical correlation.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not address the 'significant pulmonary edema' mentioned in the Findings, which is a clinically important finding that may require further evaluation.",
+      "evidence": "Findings: 'No significant pulmonary edema or large pleural effusions.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'pulmonary vascular congestion again noted' and 'no evidence of pneumothorax' which are clinically relevant and should be addressed.",
+      "evidence": "Findings: 'Pulmonary vascular congestion again noted. Stable enlarged cardiomediastinal silhouette. Stable left. No evidence of pneumothorax. No large pleural effusions.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and repetitive, such as 'Multifocal scattered bibasilar patchy and pulmonary opacities again noted, most consistent with atelectasis/infiltrate.'",
+      "evidence": "Impression: 'Multifocal scattered bibasilar patchy and pulmonary opacities again noted, most consistent with atelectasis/infiltrate.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the findings of interval improvement in consolidative opacity and pulmonary vascular congestion, which may require clinical correlation or follow-up.",
+      "evidence": "Impression: 'Interval improvement in consolidative left base opacity. Multifocal scattered bibasilar patchy and pulmonary opacities again noted, most consistent with atelectasis/infiltrate.'"
+    }
+  ]
+}

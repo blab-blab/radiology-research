@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (suspected right lower lobe airspace opacity) and fails to address the significance of the cardiomegaly.",
+      "evidence": "Findings: 'There is suspected right lower lobe airspace opacity demonstrated on the lateral study.' Impression: 'Possible right lower lobe pneumonia. Cardiomegaly'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (suspected pneumonia) has no recommended next steps or clinical correlation, which is a critical omission.",
+      "evidence": "Findings: 'There is suspected right lower lobe airspace opacity demonstrated on the lateral study.' Impression: 'Possible right lower lobe pneumonia. Cardiomegaly'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'possible' for a suspected opacity may be slightly over-hedged, but it is still appropriate given the lack of definitive imaging features.",
+      "evidence": "Impression: 'Possible right lower lobe pneumonia'"
+    }
+  ]
+}

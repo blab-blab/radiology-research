@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the finding of 'multiple radiopaque densities overlying the patient'. While these may be external artifacts, they are explicitly noted in the Findings and require clarification or exclusion of internal pathology (e.g., calcifications, foreign bodies) in the Impression to ensure clinical safety. Omitting them creates a gap where a potentially significant finding is ignored.",
+      "evidence": "Findings: 'They're multiple radiopaque densities overlying the patient.' Impression: '1. No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute radiographic cardiopulmonary process,' which contradicts or ignores the specific finding of 'multiple radiopaque densities.' If these densities are internal, they represent a pulmonary/cardiovascular abnormality. If external, the report should clarify this distinction rather than simply stating no acute process exists, as the presence of unexplained opacities is itself an issue that needs resolution in the summary.",
+      "evidence": "Findings: 'They're multiple radiopaque densities overlying the patient.' Impression: 'No acute radiographic cardiopulmonary process.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains significant grammatical errors and typos that hinder professional clarity. 'They're' is used instead of 'There are', and 'Degenerative changes of the spinal' is an incomplete sentence fragment.",
+      "evidence": "'They're multiple radiopaque densities...' and 'Degenerative changes of the spinal.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'multiple radiopaque densities' but provides no recommendation to determine if they are external artifacts (e.g., clothing, monitoring leads) or internal pathology. A standard next step would be to correlate with clinical history or suggest a repeat exam without artifacts if internal pathology is suspected.",
+      "evidence": "Findings: 'They're multiple radiopaque densities overlying the patient.' Impression lacks any mention of these densities or recommendation for clarification."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report expresses false certainty in the Impression ('No acute... process') while leaving a significant ambiguity in the Findings ('radiopaque densities'). It fails to hedge appropriately regarding the nature of these densities (artifact vs. pathology), presenting a definitive negative conclusion despite unresolved visual data.",
+      "evidence": "Impression: 'No acute radiographic cardiopulmonary process' despite uncharacterized opacities in Findings."
+    }
+  ]
+}

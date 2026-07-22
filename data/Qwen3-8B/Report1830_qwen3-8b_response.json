@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the exaggerated thoracic kyphosis and spurring of thoracic spine) that may have clinical implications, particularly in the context of chronic conditions or potential spinal pathology.",
+      "evidence": "Findings: 'Exaggerated thoracic kyphosis. Spurring of thoracic spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the findings, despite the presence of potentially significant findings such as exaggerated thoracic kyphosis and thoracic spine spurring, which may require further evaluation or follow-up.",
+      "evidence": "Impression: 'Negative for acute abnormality.'"
+    }
+  ]
+}

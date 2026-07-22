@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits documented positive findings. Low lung volumes and left basilar subsegmental atelectasis are clinically relevant details that are not reflected in the summary.",
+      "evidence": "Findings: \"There are low lung volumes with left basilar subsegmental atelectasis.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute cardiopulmonary findings, which slightly contradicts the Findings that explicitly identify low lung volumes and atelectasis. While atelectasis may not be 'acute', it is a positive cardiopulmonary finding.",
+      "evidence": "Findings: \"...left basilar subsegmental atelectasis.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the absence of acute cardiopulmonary disease but omits mention of the stable musculoskeletal findings (degenerative changes, retrolisthesis) noted in the Findings. While these are chronic/stable and often excluded from the 'acute' summary, a score of 4 requires every clinically significant finding to be reflected or clearly subsumed. The omission is minor because they are stable and non-urgent, but strictly speaking, they are not addressed in the impression.",
+      "evidence": "Findings: 'Stable degenerative change throughout the thoracic spine. Stable thoracolumbar retrolisthesis.' Impression: 'No acute radiographic cardiopulmonary process.'"
+    }
+  ]
+}

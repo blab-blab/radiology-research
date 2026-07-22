@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects the imaging observations.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The first sentence of the Impression is grammatically incomplete and trails off, leaving the clinical context missing.",
+      "evidence": "most consistent with atypical infectious process in the setting of."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because there are no Findings provided, the Impression is entirely unsupported by the report itself.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An active infectious process is identified, but there is no recommendation for clinical correlation, follow-up imaging, or further workup.",
+      "evidence": "most consistent with atypical infectious process"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'most consistent with' is appropriately used for an uncertain but likely diagnosis, though the overall report quality severely limits its utility.",
+      "evidence": "most consistent with atypical infectious process"
+    }
+  ]
+}

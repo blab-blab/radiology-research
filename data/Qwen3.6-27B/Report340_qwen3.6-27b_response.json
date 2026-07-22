@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, 'diaphragm eventration' is a distinct anatomical abnormality that should be mentioned or summarized, and 'coronary artery stents' are relevant medical history/devices noted on the study. While 'no acute pulmonary findings' covers the lung parenchyma, it does not account for the diaphragmatic anomaly or the presence of stents.",
+      "evidence": "Findings: 'Diaphragm eventration... suggestive of coronary artery stents.' Impression: 'Cardiomegaly, no acute pulmonary findings'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in the description of the heart size. The Findings describe it as 'moderately enlarged,' while the Impression uses the general term 'Cardiomegaly.' While not a contradiction, the specific severity ('moderate') noted in the findings is lost in the impression, which could be more precise.",
+      "evidence": "Findings: 'Heart size moderately enlarged' vs Impression: 'Cardiomegaly'"
+    }
+  ]
+}

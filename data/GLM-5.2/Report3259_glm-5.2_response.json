@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the large calcified granuloma in the right apex, which is a clinically significant finding that should be reflected in the summary.",
+      "evidence": "Findings: \"There is a large calcified granuloma in the right apex.\" Impression: \"Persistent and biapical opacities. No acute pulmonary disease identified.\""
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the scoliosis and arthritic changes of the spine mentioned in the Findings.",
+      "evidence": "Findings: \"Scoliosis and arthritic changes of the spine are present.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'biapical opacities', but the Findings specify opacities in the 'upper lung zones bilaterally' and separately identify a 'large calcified granuloma in the right apex'. The phrasing in the Impression slightly conflates the location descriptors.",
+      "evidence": "Findings: \"large calcified granuloma in the right apex. Mild patchy opacities are seen in the upper lung zones bilaterally\" vs Impression: \"Persistent and biapical opacities.\""
+    }
+  ]
+}

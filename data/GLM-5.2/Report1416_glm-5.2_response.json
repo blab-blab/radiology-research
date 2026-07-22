@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the left lung scar, which was noted as a stable finding in the Findings. While it is a chronic finding, it is a distinct abnormality that should be acknowledged in the summary.",
+      "evidence": "Findings: 'Stable opacity in the left, representing a scar.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Stable opacity in the left' is slightly non-standard and vague as it does not specify the exact location (e.g., lower lobe, upper lobe).",
+      "evidence": "Findings: 'Stable opacity in the left, representing a scar.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation 'Please correlate clinically' is generic. For suspected pulmonary hypertension, suggesting a more specific next step such as echocardiography or comparison with prior imaging would be more actionable.",
+      "evidence": "Impression: 'possibly consistent with enlarged pulmonary arteries/pulmonary hypertension. Please correlate clinically.'"
+    }
+  ]
+}

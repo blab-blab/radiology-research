@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding (left humeral head bone anchors) that was specifically mentioned in the Findings.",
+      "evidence": "Findings: \"Left humeral head bone anchors.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings mention low lung volumes, which is an abnormality, but the Impression concludes there is no cardiopulmonary abnormality. While 'acute' is used as a qualifier to bridge this, it represents a minor inconsistency in summarizing the exam.",
+      "evidence": "Findings: \"Low lung volumes.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

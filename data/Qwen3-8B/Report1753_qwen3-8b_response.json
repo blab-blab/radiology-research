@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (persistent cardiomegaly) and fails to address the low lung volumes, which may be clinically relevant.",
+      "evidence": "Findings: 'The heart size is persistently enlarged. Lung volumes are low.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by stating 'No acute cardiopulmonary findings' despite the presence of 'persistently enlarged heart' and 'low lung volumes', which are potentially acute or significant.",
+      "evidence": "Findings: 'The heart size is persistently enlarged. Lung volumes are low.' Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up for the persistently enlarged heart and low lung volumes, which may require further evaluation.",
+      "evidence": "Impression: 'No acute cardiopulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression fails to acknowledge the 'persistently enlarged heart', which is a key finding and may imply chronic or acute pathology.",
+      "evidence": "Findings: 'The heart size is persistently enlarged.' Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

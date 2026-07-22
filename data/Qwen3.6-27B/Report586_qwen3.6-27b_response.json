@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings section, specifically the 'improved right midlung opacity' (which implies a resolving process worth noting), 'extensive atherosclerotic disease', and 'sternotomy wires'. While routine negatives are condensed appropriately, omitting active or chronic significant pathology like extensive atherosclerosis and changes in lung opacities reduces clinical utility.",
+      "evidence": "Findings: 'There is improved right midlung opacity... Extensive atherosclerotic disease.' Impression: 'Probable left midlung and left basilar atelectasis. Cardiomegaly.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and awkward phrasing that hinder readability, such as 'Again noted is and left midlung airspace opacity' (likely a typo for 'is a') and the fragmented sentence 'sternotomy are intact.'",
+      "evidence": "Findings: 'Again noted is and left midlung airspace opacity atelectasis... sternotomy are intact.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the description of cardiomegaly. The Findings state the heart size is 'moderately enlarged,' while the Impression simply states 'Cardiomegaly' without specifying severity. While not a contradiction, it loses specific descriptive detail.",
+      "evidence": "Findings: 'The heart size is moderately enlarged.' Impression: 'Cardiomegaly.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'Probable' for atelectasis is appropriate given the context, but the Findings describe the opacity as 'atelectasis' definitively ('Again noted is... atelectasis'). The shift to 'Probable' in the impression is a slight hedge not explicitly supported by uncertainty in the findings description, though clinically reasonable. This is a minor calibration issue.",
+      "evidence": "Findings: 'left midlung airspace opacity atelectasis.' Impression: 'Probable left midlung... atelectasis.'"
+    }
+  ]
+}

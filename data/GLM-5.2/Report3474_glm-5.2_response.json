@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings raised in the Findings, specifically the right diaphragmatic hump and the soft tissue density in the left cardiophrenic angle representing an ectatic aorta or hiatal hernia.",
+      "evidence": "Impression: \"No acute cardiopulmonary abnormality.\" Findings: \"There is a right diaphragmatic hump. The soft tissues seen in the left cardiophrenic, could represent an ectatic descending aorta or hiatal hernia.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain grammatically incorrect and non-standard phrasing that makes interpretation slightly difficult.",
+      "evidence": "\"The soft tissues seen in the left cardiophrenic, could represent...\" and \"Visualized of the chest are within normal limits.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary abnormality, but the Findings describe an uncertain cardiophrenic soft tissue density (ectatic aorta vs. hiatal hernia) and a right diaphragmatic hump. While these may not be 'acute', summarizing them simply as a negative study buries the actionable/uncertain findings.",
+      "evidence": "Impression: \"No acute cardiopulmonary abnormality.\" vs Findings: \"The soft tissues seen in the left cardiophrenic, could represent an ectatic descending aorta or hiatal hernia.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An equivocal finding (left cardiophrenic soft tissue) is mentioned in the Findings but receives no recommendation for clinical correlation or comparison with prior imaging in the Impression to help characterize it.",
+      "evidence": "\"The soft tissues seen in the left cardiophrenic, could represent an ectatic descending aorta or hiatal hernia.\""
+    }
+  ]
+}

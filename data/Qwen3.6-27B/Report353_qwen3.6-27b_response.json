@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'calcified mediastinal lymph' nodes. While often incidental, this is a distinct positive finding mentioned in the Findings that is not captured in the summary. Additionally, the heart size (normal) is omitted, though less critical than the lymph nodes.",
+      "evidence": "Findings: 'There is calcified mediastinal lymph.' Impression: Does not mention lymph nodes."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section begins with a grammatically incomplete sentence fragment ('and lateral chest examination was obtained'), which is unprofessional and confusing. The phrasing 'calcified mediastinal lymph' is also non-standard; it should be 'calcified mediastinal lymph nodes'.",
+      "evidence": "Findings: 'and lateral chest examination was obtained.' ... 'There is calcified mediastinal lymph.'"
+    }
+  ]
+}

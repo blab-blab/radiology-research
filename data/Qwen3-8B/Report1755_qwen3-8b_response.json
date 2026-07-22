@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'dense nodule in the left suprahilar lung' which suggests a previous granulomatous process. This finding is not explicitly mentioned in the Impression, though it is implied in the context of 'mediastinal calcifications and dense nodule'.",
+      "evidence": "Findings: 'Mediastinal calcifications and dense nodule in the left suprahilar lung suggest a previous granulomatous process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the dense nodule in the left suprahilar lung, which may suggest a prior granulomatous process. While the finding is not clearly abnormal or actionable, the absence of a recommendation for further evaluation (e.g., CT, biopsy, or follow-up) is inappropriate for a potentially significant finding.",
+      "evidence": "Impression: 'Mediastinal calcifications and dense nodule in the left suprahilar lung suggest a previous granulomatous process.'"
+    }
+  ]
+}

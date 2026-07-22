@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error (lowercase start of sentence) and slightly redundant phrasing in the impression where 'postoperative changes' is restated alongside the specific surgery already mentioned, though this does not impede clinical understanding.",
+      "evidence": "Findings: '...there is continued cardiomegaly...' (lowercase t); Impression: 'Cardiomegaly with especially enlarged left atrium with postoperative changes of mitral valve surgery.'"
+    }
+  ]
+}

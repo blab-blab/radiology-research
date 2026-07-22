@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings. The prominent interstitial markings, particularly the focal area in the right upper lobe, are not mentioned. While they are noted as stable, this is still a positive finding that should be reflected in the summary.",
+      "evidence": "Findings: \"There are prominent interstitial markings, including focally in right upper lobe, which are similar from prior examination.\" vs Impression: \"1. No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings describe a chronic/active abnormality (prominent interstitial markings), which slightly contradicts the absolute statement 'No acute cardiopulmonary findings' without acknowledging the non-acute abnormality.",
+      "evidence": "Findings: \"prominent interstitial markings...\" vs Impression: \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

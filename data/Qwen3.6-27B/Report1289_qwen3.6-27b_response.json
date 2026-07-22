@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address the primary finding described in the Findings section ('Pulmonary are normal. No visible infiltrates'). By focusing solely on the effusions and their etiology, it omits the negative pulmonary parenchymal findings which are clinically relevant for ruling out pneumonia or other acute lung pathology.",
+      "evidence": "Findings: 'Pulmonary are normal. No visible infiltrates...' Impression: 'Bilateral large pleural effusion...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language in the Findings is grammatically broken and non-standard, making it difficult to read ('One are low', 'Both costophrenic are blunted', 'Pulmonary are normal'). This violates standard radiology reporting conventions for clarity.",
+      "evidence": "'One are low. Both costophrenic are blunted. Pulmonary are normal.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a significant contradiction between the severity described in the Findings and the Impression. The Findings describe 'blunted' costophrenic angles, which typically indicates small to moderate effusions, whereas the Impression characterizes them as 'large'. Additionally, the Findings state lungs are normal/no infiltrates, while the Impression speculates on pleuritis without supporting evidence in the findings.",
+      "evidence": "Findings: 'Both costophrenic are blunted' vs Impression: 'Bilateral large pleural effusion'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant abnormality (pleural effusions) and speculates on etiology but provides no recommendation for next steps, such as thoracentesis, ultrasound confirmation, or clinical correlation regarding the volume/impact of the effusion.",
+      "evidence": "Impression: 'Bilateral large pleural effusion, possibly from pleuritis or sympathetic from the known pancreatitis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('Bilateral large pleural effusion') that is not supported by the vague and contradictory Findings ('blunted' angles). Furthermore, it introduces a specific differential diagnosis ('pleuritis') without sufficient evidence in the findings to support this level of specificity over other causes.",
+      "evidence": "Impression: 'possibly from pleuritis...'"
+    }
+  ]
+}

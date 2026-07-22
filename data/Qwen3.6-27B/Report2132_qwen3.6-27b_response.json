@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific clinically relevant findings mentioned in the Findings section. While 'No acute findings' covers the negative results, it fails to explicitly mention the 'Stable granuloma' and 'Thoracic spondylosis'. Although these are likely chronic/incidental, a complete impression should acknowledge known abnormalities (even if stable) to confirm they were reviewed and deemed non-acute, rather than implying a completely normal study.",
+      "evidence": "Findings: 'Stable granuloma in the left lower lung zone. Thoracic spondylosis.' Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the summary Impression. The Findings explicitly identify two positive entities (granuloma, spondylosis), while the Impression states 'No acute findings' without qualifying that chronic/stable findings are present. This creates a slight disconnect where the reader might assume the lungs and spine were entirely normal based on the impression alone.",
+      "evidence": "Findings: 'Stable granuloma... Thoracic spondylosis.' Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a pulmonary nodule (granuloma). Even though it is described as 'stable', standard radiology practice usually requires explicit confirmation of stability by referencing prior imaging or stating that no change is seen compared to previous studies. The Impression provides no guidance on whether this stability was confirmed against specific priors, nor does it address the incidental spondylosis. More critically, for a nodule, simply saying 'no acute findings' is insufficient actionability language; it should ideally confirm stability or recommend routine surveillance if not already established as benign/stable over long term.",
+      "evidence": "Findings: 'Stable granuloma...' Impression: 'No acute findings.'"
+    }
+  ]
+}

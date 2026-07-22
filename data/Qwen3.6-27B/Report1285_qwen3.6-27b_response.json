@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the finding of 'mild nodular prominence of the right hilum'. While low lung volumes are noted, the hilar abnormality is a distinct, potentially clinically significant finding (e.g., lymphadenopathy or vascular prominence) that requires inclusion in the summary to ensure it is not overlooked by the referring clinician.",
+      "evidence": "Findings: 'Mild nodular prominence of the right hilum...'; Impression: '1. Low lung volumes with mild crowding.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a specific abnormality ('nodular prominence') but provides no recommendation for follow-up, comparison with prior studies (beyond the vague 'without significant change' in findings), or further characterization. For an indeterminate hilar finding, suggesting clinical correlation or noting stability compared to specific priors is standard; omitting this entirely leaves the clinical significance ambiguous.",
+      "evidence": "Findings: 'Mild nodular prominence of the right hilum...'; Impression: [No mention of hilar findings or recommendations]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a disconnect between the Findings and the Impression. The Findings describe two distinct issues (low lung volumes and hilar prominence), but the Impression only addresses one. This creates an inconsistency where the reader might assume the hilar finding was deemed insignificant or normal, despite being explicitly described as 'prominence' in the body.",
+      "evidence": "Findings mention 'nodular prominence'; Impression ignores it."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'without significant change' in the Findings implies a comparison was made and stability was noted, which is a form of uncertainty management. However, because this finding is dropped from the Impression, the context of its stability is lost to the clinician reading only the summary. The hedging is present in the wrong section.",
+      "evidence": "Findings: 'without significant change'"
+    }
+  ]
+}

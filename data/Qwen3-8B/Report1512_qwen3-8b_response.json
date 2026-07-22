@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of a 'noncalcified pulmonary nodule' which is not included in the Impression. However, in the provided report, there is no mention of a nodule, so this issue may not apply. The report appears to be missing a key finding from the Findings section, which is not present in the provided text. The report as given does not include a nodule, so this issue may not be applicable. The report appears to be missing a key finding from the Findings section, which is not present in the provided text. The report as given does not include a nodule, so this issue may not be applicable.",
+      "evidence": "Findings: The lungs appear clear. The heart and pulmonary are normal. Pleural spaces are clear. The mediastinal contours are normal."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal finding, which is appropriate, but the absence of any actionable language for a normal finding is not a problem. However, the report does not include any actionable language for a normal finding, which is correct. The report does not include any actionable language for a normal finding, which is correct.",
+      "evidence": "Impression: No acute cardiopulmonary disease"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not reflect the full range of findings from the Findings section, which includes the normal appearance of the lungs, heart, pleura, and mediastinum. However, the Impression does capture the overall normal appearance of the chest, which is appropriate.",
+      "evidence": "Findings: The lungs appear clear. The heart and pulmonary are normal. Pleural spaces are clear. The mediastinal contours are normal."
+    }
+  ]
+}

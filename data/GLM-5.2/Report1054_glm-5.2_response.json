@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding mentioned in the Findings.",
+      "evidence": "Mild thoracic spine degenerative change."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression accurately summarizes the acute cardiopulmonary findings, it does not reflect the incidental skeletal finding, making it a slightly incomplete summary of the radiological observations.",
+      "evidence": "Findings: \"Mild thoracic spine degenerative change.\" vs Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

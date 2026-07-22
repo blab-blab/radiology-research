@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'heart size is upper limits of normal' (borderline cardiomegaly). While routine negatives are correctly condensed, a borderline abnormality regarding cardiac silhouette is clinically significant and should be reflected in the summary to ensure the clinician is aware of potential cardiac enlargement.",
+      "evidence": "Findings: 'heart size is upper limits of normal.' Impression: 'Hyperexpanded but clear lungs.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings explicitly state the lungs are 'consistent with obstructive lung disease,' implying a chronic pathological process. The Impression describes them as 'Hyperexpanded but clear lungs.' While not a direct contradiction, the Impression fails to carry forward the clinical interpretation (obstructive disease) provided in the Findings, creating a slight disconnect between the descriptive finding and the diagnostic conclusion.",
+      "evidence": "Findings: 'consistent with obstructive lung disease' vs Impression: 'Hyperexpanded but clear lungs.'"
+    }
+  ]
+}

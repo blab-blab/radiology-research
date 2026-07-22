@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the positive finding of a left midlung opacity, instead stating there is no acute disease.",
+      "evidence": "Findings: \"opacity in left midlung.\" vs Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings; an opacity is an abnormal finding, but the Impression concludes there is no acute disease without addressing it.",
+      "evidence": "Findings: \"opacity in left midlung.\" vs Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A lung opacity requires clinical correlation or follow-up imaging, but no recommendation or next step is provided.",
+      "evidence": "Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence describing the opacity is a fragment and lacks an article, making it slightly non-standard, though it does not risk clinical misreading.",
+      "evidence": "Findings: \"opacity in left midlung.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The finding of an opacity is stated without any descriptor of its nature or uncertainty (e.g., indeterminate, likely infectious), though the lack of hedging is overshadowed by the outright omission in the Impression.",
+      "evidence": "Findings: \"opacity in left midlung.\""
+    }
+  ]
+}

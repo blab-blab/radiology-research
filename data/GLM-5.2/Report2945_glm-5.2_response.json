@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding raised in the Findings. The diffuse bilateral coarse interstitial markings are not mentioned in the summary.",
+      "evidence": "Findings: \"Diffuse bilateral coarse interstitial markings are unchanged.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression's 'acute' qualifier technically covers the chronic interstitial markings, stating 'No acute cardiopulmonary abnormality' without acknowledging the chronic abnormality in the summary creates a slight disconnect between the detailed Findings and the final conclusion.",
+      "evidence": "Findings: \"Diffuse bilateral coarse interstitial markings are unchanged.\" Impression: \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

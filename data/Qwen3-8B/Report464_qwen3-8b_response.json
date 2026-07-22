@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (right hemidiaphragm eventration) that is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'There is eventration of the right hemidiaphragm.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to address the eventration of the right hemidiaphragm, which may have clinical implications (e.g., diaphragmatic dysfunction, underlying pathology), and no recommendation is provided for further evaluation.",
+      "evidence": "Impression: '1. No evidence of active disease.'"
+    }
+  ]
+}

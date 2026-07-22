@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute disease') omits the specific chronic findings noted in the Findings section (scarring and emphysematous changes). While these are not acute, they are clinically significant chronic conditions that should be explicitly stated or summarized in the impression to ensure the referring physician is aware of the patient's baseline pulmonary status, rather than implying a completely normal study.",
+      "evidence": "Findings: 'scarring and emphysematous changes noted.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly identify pathological changes (scarring, emphysema), while the Impression states 'No acute disease'. While technically true that these are not acute, the phrasing creates a slight disconnect where the impression sounds like a normal study despite the presence of documented chronic pathology. A more consistent phrasing would be 'Chronic pulmonary changes without acute cardiopulmonary process.'",
+      "evidence": "Findings: 'scarring and emphysematous changes noted.' Impression: 'No acute disease.'"
+    }
+  ]
+}

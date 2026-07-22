@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Prominent bilateral, right greater than left' is missing a noun, making it grammatically incomplete and vague. It is unclear what structure is prominent without referring back to the Findings.",
+      "evidence": "Prominent bilateral, right greater than left."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression references a comparison to prior studies ('slightly increased from the prior studies'), but there is no mention of prior studies or comparison being made in the Findings section.",
+      "evidence": "This appears slightly increased from the prior studies."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a contrast-enhanced CT is somewhat generic and uses the phrase 'could be performed' rather than a more definitive recommendation, though it is clinically appropriate to offer further evaluation for this uncertain finding.",
+      "evidence": "If clinically indicated, further evaluation with contrast-enhanced CT of the thorax could be performed."
+    }
+  ]
+}

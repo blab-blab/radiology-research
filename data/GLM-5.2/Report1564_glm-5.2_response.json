@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is overly brief and uses a generic summary phrase that buries specific secondary clinical details, such as the presence of coronary artery stents/CABG clips and vertebral fractures, which are clinically relevant for context.",
+      "evidence": "Impression: Chronic changes as described, no acute findings"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'near and nodular irregularities' is slightly non-standard and awkward, which could momentarily slow clinical interpretation.",
+      "evidence": "bilateral upper lobe pleuroparenchymal near and nodular irregularities"
+    }
+  ]
+}

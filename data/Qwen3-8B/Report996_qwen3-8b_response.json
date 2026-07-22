@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, which is missing entirely. The Findings section is blank, but the Impression does not reflect any findings that may have been present, and the report lacks any indication of what was actually assessed.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report lacks any Findings section, making it impossible to determine what was evaluated, and the Impression does not reflect any findings that may have been present. This is a critical omission for a structured radiology report.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

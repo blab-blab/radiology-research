@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' but omits the specific finding of 'eventration of the left hemidiaphragm versus small hernia (Bochdalek)'. While this may be chronic, distinguishing between eventration and a Bochdalek hernia is clinically significant for surgical or medical management, and labeling it merely as 'no acute abnormality' fails to capture this specific anatomical uncertainty/finding raised in the Findings.",
+      "evidence": "Findings: 'Unchanged eventration of the left hemidiaphragm versus small hernia (Bochdalek). Impression: No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Pulmonary vasculature is normal. intact.' contains a grammatical error or redundant fragment ('intact') that disrupts the flow and clarity of the sentence.",
+      "evidence": "Pulmonary vasculature is normal. intact."
+    }
+  ]
+}

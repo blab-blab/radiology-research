@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the incidental finding of an azygos fissure. While this is a normal anatomic variant and not a primary clinical concern, explicitly stating it in the Findings makes it a secondary detail that is not reflected in the Impression.",
+      "evidence": "Findings: 'Incidental note is of an azygos fissure.' vs Impression: 'Mildly hyperinflated, clear lungs.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding mentioned in the Findings.",
+      "evidence": "Findings: 'Mild spine curvature noted.' Impression: 'No acute cardiopulmonary findings'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings introduce a hedge ('no definite') for a pleural effusion, but the Impression uses completely confident language ('No acute cardiopulmonary findings'), slightly under-hedging the original uncertainty.",
+      "evidence": "Findings: 'no definite pleural effusion seen' vs Impression: 'No acute cardiopulmonary findings'"
+    }
+  ]
+}

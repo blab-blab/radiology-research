@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report lacks a distinct 'Findings' section (marked as 'nan'), placing all descriptive details in the 'Impression'. However, per the calibration note, an Impression is a summary and does not need to be verbose. Since all clinically significant findings (granulomatous disease, vertebral deformity) are present and clearly stated, and routine negatives are condensed appropriately, this structural deviation does not detract from clinical utility or completeness.",
+      "evidence": "Findings: nan ... Impression: Heart size is normal... Right hilar and right lung base calcifications... very mild anterior wedge deformity..."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical error ('vertebrae' is plural, but 'a midthoracic vertebrae' implies singular) and slightly non-standard phrasing ('Correlate for midthoracic tenderness' instead of 'Clinical correlation for...'). These are minor issues that do not risk misreading.",
+      "evidence": "Correlate for midthoracic tenderness"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the abnormal finding described in the Findings, instead stating there are no acute cardiopulmonary abnormalities.",
+      "evidence": "Findings: \"opacities are seen in the left lower lobe and left costodiaphragmatic, which could represent scarring or atelectasis.\" vs Impression: \"1. No acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression directly contradicts the Findings by declaring no acute cardiopulmonary abnormalities while the Findings describe opacities that could represent atelectasis (an acute or clinically relevant process).",
+      "evidence": "Findings: \"opacities are seen... which could represent scarring or atelectasis.\" vs Impression: \"No acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The equivocal lung opacities lack any recommendation for clinical correlation or follow-up imaging to ensure they resolve or are appropriately characterized.",
+      "evidence": "opacities are seen in the left lower lobe and left costodiaphragmatic, which could represent scarring or atelectasis."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The differential provided for the opacities is reasonable, but the Impression's false certainty ('No acute cardiopulmonary abnormalities') inappropriately dismisses the uncertainty mentioned in the Findings.",
+      "evidence": "Impression: \"No acute cardiopulmonary abnormalities.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain a minor grammatical error (lowercase 'o' at the start of a sentence) and use slightly non-standard phrasing ('left costodiaphragmatic' instead of 'left costodiaphragmatic angle' or 'recess').",
+      "evidence": "opacities are seen in the left lower lobe and left costodiaphragmatic"
+    }
+  ]
+}

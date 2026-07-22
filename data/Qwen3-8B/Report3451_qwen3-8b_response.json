@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of calcified AP lymph nodes, which is a clinically relevant detail that should be addressed.",
+      "evidence": "Findings: 'Calcified AP lymph are seen.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is vague and lacks precision, particularly with the term 'Stable blunting of right costophrenic' which is not standard radiology terminology.",
+      "evidence": "Impression: 'Stable blunting of right costophrenic with small pleural effusion versus thickening and associated healed right rib deformities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The term 'Stable blunting of right costophrenic' is inconsistent with the finding of a 'small right-sided pleural effusion versus thickening' which may imply a more acute or chronic process.",
+      "evidence": "Findings: 'A small right-sided pleural effusion versus thickening.' Impression: 'Stable blunting of right costophrenic.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a small pleural effusion, which may require further evaluation depending on clinical context.",
+      "evidence": "Impression: 'Stable blunting of right costophrenic with small pleural effusion versus thickening and associated healed right rib deformities.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'versus thickening' is ambiguous and could be misinterpreted, especially without clear context or clarification.",
+      "evidence": "Impression: 'Stable blunting of right costophrenic with small pleural effusion versus thickening.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is the normal size of the heart. While the report is brief, the Impression does not explicitly reflect the normal cardiac size, which is a key finding.",
+      "evidence": "Findings: The heart is normal in size. The mediastinum is unremarkable. The lungs are clear."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific next steps for a normal finding, which is appropriate, but the absence of any recommendation for a normal finding is not penalized. However, the report does not provide any actionable language for a normal finding, which is correct.",
+      "evidence": "Impression: No acute disease."
+    }
+  ]
+}

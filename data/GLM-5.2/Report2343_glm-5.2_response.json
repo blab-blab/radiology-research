@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary, but clinically relevant, positive findings mentioned in the Findings. While 'No acute pulmonary disease' is an accurate summary of the negative pulmonary findings, it fails to address the atherosclerotic changes and arthritic changes, which are the only positive findings in the report.",
+      "evidence": "Findings: \"There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.\" Impression: \"No acute pulmonary disease.\""
+    }
+  ]
+}

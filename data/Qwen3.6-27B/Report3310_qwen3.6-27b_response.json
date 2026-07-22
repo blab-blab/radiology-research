@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The sentence describing the chondral cartilages is grammatically incoherent and contains a dangling modifier ('intact'), making it difficult to parse. It reads like a transcription error or fragmented thought rather than a clear clinical statement.",
+      "evidence": "Pulmonary vasculature is normal. intact. Chondral cartilages causing over the anterior lungs on lateral view."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings section mentions a specific anatomical observation ('Chondral cartilages causing over the anterior lungs'), which implies a finding of costal cartilage calcification or prominence. While this is often incidental, the Impression states 'No acute cardiopulmonary abnormality' without acknowledging this noted feature. While not a direct contradiction (as it is likely benign), the phrasing in Findings is so broken that it is unclear if this was intended as a significant finding or an artifact description, creating a minor disconnect between the detailed (albeit garbled) findings and the broad negative impression.",
+      "evidence": "Findings: 'Chondral cartilages causing over the anterior lungs...' vs Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

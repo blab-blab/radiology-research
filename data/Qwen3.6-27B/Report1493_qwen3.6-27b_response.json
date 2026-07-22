@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a grammatical error/typo ('high for lung cancer' instead of 'high risk') and uses slightly informal phrasing ('bullets overlie') which, while understandable, is less precise than standard radiological terminology (e.g., 'radiopaque foreign bodies consistent with bullets').",
+      "evidence": "CT scan may be informative if patient is at high for lung cancer."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for CT is conditional ('if patient is at high [risk]') rather than a direct, actionable next step. While clinically reasonable to tailor follow-up to risk, the phrasing places the burden of determining risk on the reader without providing a clear default pathway (e.g., 'Consider CT chest if clinical suspicion remains' or specific surveillance intervals). It borders on vague hedging.",
+      "evidence": "CT scan may be informative if patient is at high for lung cancer."
+    }
+  ]
+}

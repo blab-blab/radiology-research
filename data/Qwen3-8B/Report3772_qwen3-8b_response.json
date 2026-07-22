@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, specifically the presence of a calcified granuloma and degenerative changes in the spine.",
+      "evidence": "Findings: 'Calcified granuloma are present. Degenerative changes are present in the spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to address the presence of a calcified granuloma and degenerative changes, which may have clinical implications requiring follow-up or correlation with the patient's history.",
+      "evidence": "Impression: '1. No evidence of active disease.'"
+    }
+  ]
+}

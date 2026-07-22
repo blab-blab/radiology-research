@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary descriptive detail in the Findings section to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression makes specific claims about fibrosis, collapse, and pleural thickening that are not supported by any text in the Findings section. There is a complete disconnect between the empty Findings and the detailed Impression.",
+      "evidence": "Findings: nan ... Impression: Further fibrosis and collapse of the left upper lobe..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant pathology (fibrosis, collapse) but provides no recommendation for follow-up, comparison with prior studies, or clinical correlation. Given the phrase 'Further fibrosis,' implying progression, a specific next step is warranted.",
+      "evidence": "Impression: Further fibrosis and collapse... [End of report]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report asserts definitive findings ('No evidence of recurrence', 'Heart size normal') without any supporting description in the Findings section. This creates false certainty as there is no documented basis for these conclusions.",
+      "evidence": "Impression: No evidence of recurrence. Heart size normal."
+    }
+  ]
+}

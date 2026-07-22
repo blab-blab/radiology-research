@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'mild deformity in the lower thoracic spine' mentioned in the Findings. While this may be incidental, it is a distinct anatomical observation that was not subsumed under 'no evidence of active disease' nor listed separately, leading to an incomplete summary of all noted findings.",
+      "evidence": "Findings: 'Mild deformity is noted in the lower thoracic spine.' Impression: Does not mention spinal deformity."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency regarding the nature of the findings. The Findings describe 'Calcified lymph and granuloma' (plural/definite), while the Impression generalizes this to 'Evidence of previous granulomatous infection.' While clinically consistent, the shift from specific anatomical descriptions to a generalized etiological statement without explicitly linking the calcifications as the evidence creates a slight disconnect in precision.",
+      "evidence": "Findings: 'Calcified lymph and granuloma are noted.' Impression: 'Evidence of previous granulomatous infection.'"
+    }
+  ]
+}

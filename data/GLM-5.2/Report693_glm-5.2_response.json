@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the chronic/stable findings (calcified hilar lymph nodes, granulomas, and degenerative spine changes) mentioned in the Findings. While these are routine and non-acute, explicitly noting them as stable or chronic in the Impression (e.g., 'Stable calcified granulomas and degenerative changes') would perfectly reflect all clinically significant details.",
+      "evidence": "Grossly unchanged appearance of calcified hilar lymph and scattered calcified granulomas. Stable degenerative changes in the spine."
+    }
+  ]
+}

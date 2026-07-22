@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of mildly enlarged heart size and mildly tortuous thoracic aorta, which are not included in the summary.",
+      "evidence": "Findings: 'Heart size is upper limits normal or mildly enlarged. The thoracic aorta is mildly tortuous.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend follow-up for a mildly enlarged heart or mildly tortuous aorta, which may require further evaluation, especially if the findings are borderline or uncertain.",
+      "evidence": "Impression: 'No acute cardiopulmonary disease.'"
+    }
+  ]
+}

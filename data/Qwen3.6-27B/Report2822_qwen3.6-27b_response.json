@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings regarding the spine. While 'acute cardiopulmonary abnormality' covers the lung/heart findings, it fails to address the vertebral body loss (T4/T7) and postsurgical changes, which are distinct from cardiopulmonary issues and may require clinical correlation or further evaluation depending on patient history.",
+      "evidence": "Findings: 'mild loss of T4 and T7 vertebral bodies... Postsurgical changes'; Impression: 'Negative for acute cardiopulmonary abnormality'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings describe specific structural abnormalities in the spine (vertebral body loss), but the Impression claims negativity for 'acute cardiopulmonary abnormality' without acknowledging that non-cardiopulmonary findings were present. While not a direct contradiction of the lung/heart status, it creates a disconnect where the reader might assume the entire exam was normal based on the brief impression.",
+      "evidence": "Findings mention 'loss of T4 and T7 vertebral bodies'; Impression states only 'Negative for acute cardiopulmonary abnormality'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of 'mild loss of T4 and T7 vertebral bodies' is potentially significant (could indicate compression fracture, metastasis, or infection depending on context). The report provides no recommendation for clinical correlation, comparison with prior imaging, or further workup. Given the potential seriousness of vertebral body collapse/loss, a lack of any guidance is a failure in actionability.",
+      "evidence": "Findings: 'mild loss of T4 and T7 vertebral bodies'; Impression: [No mention of spine findings or recommendations]"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings present in the Findings section, specifically S-shaped thoracolumbar scoliosis, T-spine osteophytes, and calcified hilar lymph nodes. While routine negatives (pneumothorax, effusion) can be condensed, structural abnormalities like scoliosis and specific incidental findings like calcified nodes are often relevant for clinical context or future comparison and should be reflected in the summary.",
+      "evidence": "Findings: 'There is S-shaped thoracolumbar scoliosis. There are T-spine osteophytes... There are calcified hilar lymph.' Impression: 'opacity in left lung base represents atelectasis or scarring.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language contains minor grammatical errors and non-standard phrasing. 'There are calcified hilar lymph' is incomplete (should be 'lymph nodes'), and the sentence structure in the Findings is somewhat fragmented.",
+      "evidence": "'There are calcified hilar lymph.'"
+    }
+  ]
+}

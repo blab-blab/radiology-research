@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), making it impossible to verify if the Impression accurately reflects the reported findings or if any findings were omitted.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'calcification of aortic question hypertension' is grammatically incorrect and confusing. It is unclear if the calcification is causing the hypertension, if hypertension is a question, or if there is a typo (e.g., 'aortic knob').",
+      "evidence": "calcification of aortic question hypertension."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because there are no Findings provided, the Impression is entirely unsupported by the preceding text.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The word 'question' is used awkwardly as a hedge for hypertension, which is a clinical diagnosis rather than a radiographic finding. It fails to clearly communicate the appropriate level of uncertainty.",
+      "evidence": "question hypertension."
+    }
+  ]
+}

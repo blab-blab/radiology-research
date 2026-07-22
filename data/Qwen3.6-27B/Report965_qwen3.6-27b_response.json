@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the incidental finding of contrast within colonic diverticula. While this is likely an incidental/normal variant in the context of a CT with oral contrast, it is a distinct observation raised in the Findings that is not subsumed by 'No acute cardiopulmonary disease'. A score of 2 is assigned because the main clinical question (acute cardiopulmonary disease) is answered, but a secondary detail present in the findings is dropped entirely from the summary.",
+      "evidence": "Findings: 'There appears to the contrast within small colonic diverticula...' Impression: '1. No acute cardiopulmonary disease'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error/typo ('There appears to the contrast') which makes the sentence awkward and slightly unclear, though the meaning is recoverable.",
+      "evidence": "Findings: 'There appears to the contrast within small colonic diverticula...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a finding ('contrast within small colonic diverticula') which, while likely benign/incidental, is presented as an observation. The Impression provides no comment on this finding. If it is truly incidental and requires no action, the Findings should ideally state 'incidental contrast in diverticula' to clarify its nature, or the Impression should explicitly dismiss it if there is any ambiguity. However, given the strict scoring rubric: A score of 1 is assigned because a specific finding (diverticula with contrast) is noted in findings but completely ignored in the impression without clarification that it is incidental/normal, leaving the reader to wonder if it was missed or deemed irrelevant without explanation. More critically, if this were interpreted as an abnormality (e.g., perforation concern), the lack of recommendation would be severe. Even as incidental, the disconnect between noting it and ignoring it in the summary is a failure of actionability/clarity regarding that specific item.",
+      "evidence": "Findings mention diverticula; Impression mentions only cardiopulmonary status."
+    }
+  ]
+}

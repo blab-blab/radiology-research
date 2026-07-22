@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'diffuse degenerative changes of the spine'. While often incidental, this is a distinct positive finding mentioned in the Findings section that is not captured in the summary. The Impression focuses only on the pulmonary findings, leaving out the musculoskeletal observation entirely.",
+      "evidence": "Findings: 'There are diffuse degenerative changes of the spine.' Impression: '1. No focal airspace consolidation. 2. Mildly hyperexpanded lungs...'"
+    }
+  ]
+}

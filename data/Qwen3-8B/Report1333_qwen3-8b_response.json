@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of diffuse demineralization with stable anterior wedging, which may be significant and warrants further evaluation.",
+      "evidence": "Findings: 'Limited evaluation reveals diffuse demineralization with stable anterior wedging at the lower thoracic levels.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: '1. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or further evaluation for the finding of diffuse demineralization, which may be clinically significant.",
+      "evidence": "Impression: '1. No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

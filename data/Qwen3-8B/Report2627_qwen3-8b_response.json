@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, including postsurgical changes, mild elevation of the right hemidiaphragm, and degenerative changes in the spine.",
+      "evidence": "Findings: Postsurgical changes of the right chest. Mild elevation of the right hemidiaphragm. Lungs are clear without focal airspace disease. No pleural effusions or pneumothoraces. Heart and mediastinum of normal size and contour. Degenerative changes in the spine."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to recommend any follow-up or clinical correlation for findings such as postsurgical changes, hemidiaphragm elevation, and degenerative spine changes, which may require further evaluation.",
+      "evidence": "Impression: Clear lungs."
+    }
+  ]
+}

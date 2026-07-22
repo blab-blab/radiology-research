@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in the descriptor for heart size. The Findings state the heart size 'appears enlarged' (which can imply moderate to severe enlargement or simply presence of enlargement), while the Impression qualifies it as 'Mild cardiomegaly'. While not a contradiction that changes clinical management, the specific severity qualifier 'mild' is introduced in the Impression without explicit support in the Findings text.",
+      "evidence": "Findings: 'Heart size appears enlarged.' vs Impression: '2. Mild cardiomegaly.'"
+    }
+  ]
+}

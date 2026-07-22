@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the chronic findings of scarring and emphysematous changes noted in the Findings. While these are not acute diseases, they are clinically significant and should be reflected in the summary.",
+      "evidence": "Findings: \"scarring and emphysematous changes noted.\" vs Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings sentence regarding scarring and emphysema lacks anatomic specificity and is phrased somewhat informally/tersely.",
+      "evidence": "scarring and emphysematous changes noted."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While technically true that scarring and emphysema are not acute diseases, the Impression's blanket statement fails to directly acknowledge the specific abnormalities described in the Findings, creating a slight disconnect between the detailed findings and the summary.",
+      "evidence": "Findings mention \"scarring and emphysematous changes\" but Impression simply states \"No acute disease.\""
+    }
+  ]
+}

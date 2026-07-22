@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Visualized of the chest are within normal limits' is grammatically incorrect and awkward. It likely intends to say 'Visualized osseous structures of the chest' or similar, but as written, it is vague and non-standard phrasing that slightly detracts from professional polish.",
+      "evidence": "Visualized of the chest are within normal limits."
+    }
+  ]
+}

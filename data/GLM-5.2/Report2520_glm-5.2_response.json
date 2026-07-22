@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings raised in the Findings, specifically the eventration of the right hemidiaphragm and the calcified granuloma. It also fails to acknowledge the bandlike opacities.",
+      "evidence": "Impression: No evidence of active disease."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no evidence of active disease, which is acceptable regarding acute pulmonary disease, but it completely ignores the structural and incidental findings documented in the Findings, making the overall summary incomplete and misaligned with the detailed report.",
+      "evidence": "Findings: There is eventration of the right hemidiaphragm. Calcified granuloma is present in the left lung. / Impression: No evidence of active disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is slightly non-standard and awkward.",
+      "evidence": "A few bandlike opacities are present which are to represent small areas of scarring or atelectasis."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrasing used to describe the bandlike opacities is grammatically awkward and improperly frames the uncertainty regarding the etiology of the finding.",
+      "evidence": "which are to represent"
+    }
+  ]
+}

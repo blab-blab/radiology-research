@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of degenerative changes in the thoracic spine, which is a clinically relevant detail.",
+      "evidence": "Findings: 'Degenerative changes thoracic spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Comparison examinations would be useful. If no comparison examinations exist, would be helpful for further evaluation.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is vague and lacks specificity, failing to provide a clear next step for the opacity.",
+      "evidence": "Impression: 'Comparison examinations would be useful. If no comparison examinations exist, would be helpful for further evaluation.'"
+    }
+  ]
+}

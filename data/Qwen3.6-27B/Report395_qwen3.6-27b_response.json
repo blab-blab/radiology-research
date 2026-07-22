@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of calcified hilar lymph nodes. While these likely represent prior granulomatous disease and are often incidental, they are a distinct positive finding mentioned in the Findings section. A score of 4 requires every clinically significant or notable finding to be reflected; omitting this specific chronic finding reduces completeness, though it does not rise to the level of a critical omission (score 1) because the overall conclusion 'no acute process' is technically true regarding the primary clinical question.",
+      "evidence": "Findings: 'There are calcified hilar lymph suggesting prior granulomatous disease.' Impression: 'No evidence of acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency in scope. The Findings explicitly identify a chronic abnormality (calcified nodes), while the Impression provides a blanket negative statement ('No evidence of acute...') without acknowledging the presence of any non-acute findings. While not a direct contradiction, it creates a slight disconnect where the Impression implies a completely normal study rather than a study with stable/chronic incidental findings.",
+      "evidence": "Findings mention 'calcified hilar lymph', but Impression states only 'No evidence of acute cardiopulmonary process' without qualifying that chronic changes are present."
+    }
+  ]
+}

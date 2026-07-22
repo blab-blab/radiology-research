@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The arthritic changes noted in the Findings are not reflected in the Impression.",
+      "evidence": "Findings: \"Arthritic changes of the spine are present.\" Impression: \"No active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Findings state the lungs are clear and heart is normal, but the Impression generalizes this to 'No active disease', which slightly overstates the negative findings given the presence of spinal arthritic changes.",
+      "evidence": "Findings: \"Arthritic changes of the spine are present.\" Impression: \"No active disease.\""
+    }
+  ]
+}

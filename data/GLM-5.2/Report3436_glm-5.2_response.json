@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of a calcified granuloma identified in the Findings. While benign, it is a clinically significant observation that should ideally be reflected or subsumed in the summary.",
+      "evidence": "Findings: \"Calcified granuloma is identified.\" | Impression: \"2. No evidence of acute disease.\""
+    }
+  ]
+}

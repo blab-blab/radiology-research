@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and incoherent phrasing that render parts of it unreadable or confusing. Specifically, 'stable the electronic device any left anterior chest wall' is syntactically broken, and 'advanced degenerative changes in the bilaterally' is missing a noun (likely spine/joints). The Impression sentence 'a large geode is most' is incomplete.",
+      "evidence": "\"There is a stable the electronic device any left anterior chest wall. There are advanced degenerative changes in the bilaterally... a large geode is most.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the lesion margins as 'geographic 1A', while the Impression describes them as 'thin sclerotic margin'. While these may refer to the same benign feature, the terminology is inconsistent and the transition from 'geographic' (a shape descriptor) to 'sclerotic' (a density descriptor) without clarification creates minor confusion.",
+      "evidence": "Findings: \"geographic 1A margins\" vs Impression: \"thin sclerotic margin\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'a large geode is most' in the Impression is grammatically incomplete, likely intending to say 'most likely'. This truncation creates ambiguity about the level of confidence. Additionally, describing a 38mm lesion as 'most [likely]' without completing the thought undermines the clarity of the diagnostic certainty.",
+      "evidence": "\"a large geode is most.\""
+    }
+  ]
+}

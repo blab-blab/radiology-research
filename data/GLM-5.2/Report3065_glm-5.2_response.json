@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the post-sternotomy status, degenerative thoracic spine changes, and previous left rotator repair mentioned in the Findings. While these are secondary/incidental findings, the Impression fails to provide a complete summary of the patient's overall radiographic state, condensing the report down to only a single negative finding.",
+      "evidence": "Findings: \"heart size is normal status post sternotomy. Degenerative changes in the thoracic spine. incidental note is of previous left rotator repair.\" Impression: \"lungs without focal consolidation.\""
+    }
+  ]
+}

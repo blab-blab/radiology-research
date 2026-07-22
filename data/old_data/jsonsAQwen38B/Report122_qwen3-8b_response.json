@@ -1,0 +1,36 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 5
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, which is missing entirely. The Findings section is empty, but the Impression includes only minimal findings without addressing all relevant clinical context.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat clear but includes unnecessary and vague phrasing such as 'Minimal lingular scarring' which lacks specificity and context.",
+      "evidence": "Minimal lingular scarring. Overall, Well-expanded and clear lungs."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression includes findings that are not supported by the Findings section, which is empty. This creates a disconnect between the Findings and the Impression.",
+      "evidence": "No comparison chest x-. Minimal lingular scarring. Overall, Well-expanded and clear lungs."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next steps for the findings, which are minimal and non-urgent. The absence of follow-up language is not appropriate for findings that may require clinical correlation.",
+      "evidence": "No acute cardiopulmonary abnormality identified."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is completely missing, which is critical for assessing the completeness of the report and the alignment between Findings and Impression.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

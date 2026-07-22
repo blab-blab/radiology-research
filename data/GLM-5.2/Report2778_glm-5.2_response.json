@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the documentation of the right chest catheter and its tip position, which is an actionable finding noted in the Findings.",
+      "evidence": "Findings: \"There is a right chest with tip projecting over the lower SVC.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error (duplicated word) in the Findings section.",
+      "evidence": "\"masses masses\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Non-standard phrasing for a chest tube or central venous catheter, which is awkwardly described as a 'right chest'.",
+      "evidence": "\"There is a right chest with tip projecting over the lower SVC.\""
+    }
+  ]
+}

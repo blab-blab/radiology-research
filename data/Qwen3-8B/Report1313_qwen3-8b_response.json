@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the calcified hilar lymph nodes mentioned in the Findings, which is a clinically relevant finding that should be addressed.",
+      "evidence": "Findings: 'There are calcified hilar lymph bilaterally.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the small bilateral pleural effusions and bibasilar airspace opacities, which are actionable findings that warrant further evaluation.",
+      "evidence": "Impression: 'Small bilateral pleural effusions with bibasilar atelectasis and/or airspace disease, left greater than right.'"
+    }
+  ]
+}

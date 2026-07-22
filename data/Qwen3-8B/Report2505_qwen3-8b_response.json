@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the presence of a calcified aortic, which may be significant in certain clinical contexts (e.g., aortic calcification can be a marker for atherosclerosis or other vascular disease).",
+      "evidence": "Findings: 'Calcified aortic. No focal airspace consolidation. No pleural effusion or pneumothorax.' Impression: 'No acute or pulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for the calcified aortic, which may be of clinical significance depending on the patient's history and risk factors.",
+      "evidence": "Impression: 'No acute or pulmonary abnormality.'"
+    }
+  ]
+}

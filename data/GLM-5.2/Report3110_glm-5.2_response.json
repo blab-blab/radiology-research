@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "An elevated hemidiaphragm can be due to benign incidental causes (e.g., eventration) or significant pathology (e.g., phrenic nerve palsy, subpulmonic effusion, or underlying mass). A brief recommendation for clinical correlation or comparison with prior imaging would be appropriate to determine if this is a chronic finding.",
+      "evidence": "1. Elevated right hemidiaphragm."
+    }
+  ]
+}

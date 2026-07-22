@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'mildly prominent interstitial opacities' (a descriptive radiological sign), while the Impression interprets this as 'mild pulmonary interstitial edema' (a specific pathological diagnosis). While clinically plausible given the cardiomegaly, the report does not explicitly state that the opacities are consistent with edema in the Findings section, creating a minor gap between observation and conclusion.",
+      "evidence": "Findings: 'Mildly prominent interstitial opacities.' Impression: '...mild pulmonary interstitial edema.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('edema') in the Impression for a finding described only as 'prominent interstitial opacities' in the Findings. While likely correct, 'consistent with' or 'suggestive of' would be more calibrated hedging to acknowledge that other causes (e.g., fibrosis, atypical infection) exist, though the clinical context makes edema the primary differential.",
+      "evidence": "Impression: '...mild pulmonary interstitial edema.'"
+    }
+  ]
+}

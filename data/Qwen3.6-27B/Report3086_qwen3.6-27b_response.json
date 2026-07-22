@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a neurostimulator overlying the thoracic spine. While often incidental, medical devices are clinically significant findings that should be acknowledged in the summary to confirm their presence and position for clinical awareness, especially when other structural abnormalities (elevated diaphragm) are present.",
+      "evidence": "Findings: 'There is neurostimulator, overlying the mid and lower thoracic spine.' Impression: Does not mention the device."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'containing liver' in the Impression is slightly non-standard and potentially ambiguous. It likely refers to eventration or herniation of the liver into the hemithorax, but 'containing' is not precise radiological terminology for this anatomical relationship.",
+      "evidence": "Impression: 'Elevation of the right diaphragm, containing liver.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of hyperinflated lungs and streaky opacities compatible with scar, which are clinically significant and should be reflected in the summary.",
+      "evidence": "Findings: 'There are changes of chronic lung disease noticed by hyperinflated lungs and streaky opacities compatible with scar.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Interval placement of the chest with the tip in the superior' is unclear and lacks precision, potentially leading to confusion.",
+      "evidence": "'Interval placement of the chest with the tip in the superior.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend a specific follow-up or clinical correlation for the chronic lung changes, which may require monitoring or further evaluation.",
+      "evidence": "Impression: 'Chronic changes with no acute cardiopulmonary disease.'"
+    }
+  ]
+}

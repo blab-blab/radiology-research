@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings described in the Findings section. While 'No evidence of active disease' covers the negative lung/heart findings, it fails to mention the stable right paratracheal density (which requires characterization), aortic calcification, degenerative spine changes, surgical clips, and diaphragm eventration. These are not routine negatives that can be subsumed; they are positive findings that should be summarized or at least acknowledged in the impression for completeness.",
+      "evidence": "Findings: 'Right paratracheal density... aortic atherosclerotic vascular calcification... mild degenerative changes... Surgical clips... mild diaphragm eventration.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'right paratracheal density' which is described as stable but potentially vascular. However, the Impression provides no guidance on this finding. For any mediastinal abnormality, even if stable, the impression should ideally confirm stability explicitly or suggest comparison with prior studies to reassure the clinician that no further workup is needed. The complete absence of mention leaves the clinician unaware that a mediastinal finding was evaluated and deemed benign/stable.",
+      "evidence": "Findings: 'Right paratracheal density is stable from prior radiographs...' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings list multiple positive anatomical observations (calcifications, clips, eventration). The Impression states 'No evidence of active disease.' While technically true that these are not 'active' infectious or malignant processes, the phrasing creates a disconnect where the reader might assume a completely normal study, whereas the findings section reveals several chronic/incidental abnormalities. It is not a direct contradiction, but the summary does not align with the detail provided.",
+      "evidence": "Findings lists multiple positive findings; Impression implies a wholly negative study."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings use appropriate hedging ('may reflect tortuous vasculature') for the paratracheal density. However, the Impression's blanket statement 'No evidence of active disease' creates false certainty by ignoring the existence of the finding entirely. It fails to convey that there *was* a finding that was assessed and deemed non-acute, instead implying nothing was found.",
+      "evidence": "Findings: 'may reflect tortuous vasculature.' Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

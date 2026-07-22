@@ -1,0 +1,42 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 1,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Severe grammatical errors and missing anatomical words make the report extremely ambiguous and difficult to interpret. 'Separation of the right' omits the body part (likely clavicle/acromioclavicular joint). 'Sequela of old remote' omits the noun (e.g., trauma/fracture). 'Overlying' at the end of the sentence is a dangling modifier missing its noun.",
+      "evidence": "abnormal separation of the right... sequela of old remote... Partial obscuration retrosternal space due to overlying."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Gross typographical errors create nonsensical medical phrases that risk clinical misreading.",
+      "evidence": "The cardia mediastinal silhouette... No acute cortical artery disease."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a new finding ('cortical artery disease') that is entirely absent from the Findings, while omitting the actual cardiac/mediastinal findings that were mentioned.",
+      "evidence": "Findings: The cardia mediastinal silhouette... are normal. / Impression: No acute cortical artery disease."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary findings noted in the Findings, specifically the degenerative changes in the thoracic spine and the retrosternal partial obscuration.",
+      "evidence": "Findings: minimal endplate degenerative changes of the midthoracic spine. Partial obscuration retrosternal space..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for dedicated right shoulder films is appropriate but phrased somewhat generically ('If indicated consider').",
+      "evidence": "If indicated consider dedicated right shoulder films."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'question very acute versus chronic injury' is slightly awkwardly phrased, though it appropriately conveys the indeterminate nature of the finding.",
+      "evidence": "question very acute versus chronic injury"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address the clinically significant finding of right costophrenic angle blunting (potential pleural effusion or thickening) mentioned in the Findings. It also introduces a new finding ('Hyperexpanded lung') that is not described in the Findings section, making the report incomplete and disjointed.",
+      "evidence": "Findings: 'blunting of the right costophrenic...'; Impression: '1. Hyperexpanded lung. 2. No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between Findings and Impression. The Findings describe 'blunting of the right costophrenic' (an abnormality), while the Impression states 'No acute cardiopulmonary abnormalities.' Additionally, the Impression lists 'Hyperexpanded lung,' but the Findings contain no description of hyperinflation or COPD changes.",
+      "evidence": "Findings: 'blunting of the right costophrenic'; Impression: 'No acute cardiopulmonary abnormalities' and 'Hyperexpanded lung'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a persistent abnormality (right CP angle blunting) but provides no recommendation for clinical correlation or comparison with prior studies to determine if it represents stable scarring versus new pathology, despite the Findings noting it is 'unchanged.' More critically, the omission of this finding from the Impression prevents any actionable guidance.",
+      "evidence": "Findings: 'blunting of the right costophrenic... unchanged from prior'; Impression: Omits this finding entirely."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings appropriately hedge the etiology of the blunting ('may be secondary to scarring or pleural thickening'), but the Impression resolves this uncertainty by declaring 'No acute cardiopulmonary abnormalities,' which is false certainty given the presence of the blunting. Conversely, it asserts 'Hyperexpanded lung' with no supporting evidence in the text.",
+      "evidence": "Findings: 'may be secondary to scarring'; Impression: 'No acute cardiopulmonary abnormalities'"
+    }
+  ]
+}

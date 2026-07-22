@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical/grammatical error in the Findings makes the phrasing slightly awkward and non-standard.",
+      "evidence": "crowding lung"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency between Findings and Impression regarding the right infrahilar finding. Findings describes it as 'interstitial prominence', while the Impression labels it as an 'infiltrate'.",
+      "evidence": "Findings: 'infrahilar interstitial prominence' vs Impression: 'right infrahilar infiltrate'"
+    }
+  ]
+}

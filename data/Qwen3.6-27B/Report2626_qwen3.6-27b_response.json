@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically significant findings. The report lacks the necessary descriptive detail to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is fragmented and ungrammatical, starting with a fragment 'Comparison,.' and using vague terms like 'Anticipated senescent changes' without specifying anatomy or severity. It fails to provide clear, standard radiological phrasing.",
+      "evidence": "Comparison,. Anticipated senescent changes."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a fundamental disconnect between the empty Findings section and the specific conclusions in the Impression. The Impression claims stability ('Stable mediastinal contour') and lack of acute disease, but there are no findings provided to support these assertions.",
+      "evidence": "Findings: nan ... Impression: Stable mediastinal contour."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report provides no actionable next steps or clinical correlation. Given the vague nature of 'senescent changes' and the lack of detailed findings, it is unclear if further evaluation is needed, but the report offers no guidance.",
+      "evidence": "No acute abnormalities since the previous examination."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report expresses false certainty ('No acute airspace disease', 'Stable mediastinal contour') despite having no documented findings to base these confident statements on. The term 'Anticipated' is used vaguely without defining the uncertainty or specific changes.",
+      "evidence": "Anticipated senescent changes. No acute airspace disease"
+    }
+  ]
+}

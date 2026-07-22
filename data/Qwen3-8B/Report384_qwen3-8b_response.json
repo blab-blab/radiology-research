@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The impression omits a clinically relevant finding from the findings section, specifically the 'densities in the lingula' which are described as possibly scarring or subsegmental atelectasis. This finding is not explicitly addressed in the impression, which may lead to underestimation of the clinical significance.",
+      "evidence": "Findings: 'densities in the lingula may be compatible with scarring or subsegmental atelectasis, scattered chronic appearing irregular interstitial markings.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity. For example, 'scattered chronic appearing irregular interstitial markings' is unnecessarily verbose and could be simplified.",
+      "evidence": "'scattered chronic appearing irregular interstitial markings'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The impression lacks a specific recommendation for the 'densities in the lingula' which may represent a clinically relevant finding. While the findings are non-urgent, a general recommendation for follow-up or clinical correlation is warranted.",
+      "evidence": "Impression: 'densities in the lingula may be compatible with scarring or subsegmental atelectasis'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may be compatible with' introduces uncertainty that is appropriate for a non-definitive finding. However, the phrasing could be more precise and less vague, which may affect clinical interpretation.",
+      "evidence": "'densities in the lingula may be compatible with scarring or subsegmental atelectasis'"
+    }
+  ]
+}

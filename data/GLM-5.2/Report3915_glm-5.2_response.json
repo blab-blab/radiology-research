@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Significant typographical errors in the Findings section result in missing words, making the sentence ambiguous and confusing.",
+      "evidence": "There is a in the left chest with catheter tip terminating in the superior."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings mentioned in the Findings, including the presence of a catheter, minimal pulmonary vascular congestion, and stable mild interstitial lung changes.",
+      "evidence": "Impression: Stable cardiomegaly. No acute infiltrate or effusion."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'minimal pulmonary vascular congestion', but the Impression only states 'No acute infiltrate', which does not explicitly account for the congestion.",
+      "evidence": "Findings: There is minimal pulmonary vascular congestion. / Impression: No acute infiltrate or effusion."
+    }
+  ]
+}

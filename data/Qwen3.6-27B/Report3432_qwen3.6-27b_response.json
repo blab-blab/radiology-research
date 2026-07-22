@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'interstitial opacification' mentioned in the Findings. While it mentions 'prominent perihilar opacities', it fails to explicitly carry forward the interstitial component, which is a distinct radiological feature often associated with edema or fibrosis. This makes the summary slightly less precise than ideal.",
+      "evidence": "Findings: '...interstitial opacification.' Impression: '...prominent perihilar opacities...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces the descriptor 'Stable' for cardiomegaly, which is not supported by the Findings section. The Findings simply state 'Cardiomegaly is noted' without reference to prior studies or stability. Asserting stability without evidence in the current report text creates an inconsistency between the data presented and the conclusion drawn.",
+      "evidence": "Findings: 'Cardiomegaly is noted.' Impression: 'Stable cardiomegaly...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant findings (cardiomegaly, perihilar prominence, interstitial opacification) that suggest potential pulmonary edema or other pathology. However, it provides no recommendation for clinical correlation, comparison with prior imaging (to verify the claimed stability), or further workup. For uncertain or potentially acute findings like 'edema vs scarring', a suggestion to correlate clinically or compare with priors is standard and necessary.",
+      "evidence": "Impression: '...may represent scarring or edema.' [No follow-up recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses the word 'Stable' with high certainty, despite the Findings not providing evidence of prior comparison. This is false certainty regarding the chronicity/change of the condition. Additionally, while 'may represent' is an appropriate hedge for the differential diagnosis (scarring vs edema), the unearned confidence in stability undermines the overall calibration.",
+      "evidence": "Impression: 'Stable cardiomegaly...'"
+    }
+  ]
+}

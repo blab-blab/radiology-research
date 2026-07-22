@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'acute or pulmonary abnormality' is slightly awkward and non-standard. Standard radiology convention typically uses 'acute cardiopulmonary abnormality' or separates the concepts (e.g., 'no acute cardiopulmonary process'). The current phrasing could be interpreted as excluding *any* pulmonary abnormality, which contradicts the first impression point about scarring/atelectasis, though context makes the intent clear.",
+      "evidence": "Otherwise, no acute or pulmonary abnormality."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in laterality specificity. The Findings specify 'right midlung and left lower lobe', while the Impression generalizes this to 'patchy bilateral'. While clinically consistent, the Impression loses the specific anatomical localization provided in the Findings.",
+      "evidence": "Findings: 'right midlung and left lower lobe' vs Impression: 'bilateral'"
+    }
+  ]
+}

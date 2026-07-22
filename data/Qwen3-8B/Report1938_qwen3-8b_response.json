@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings section, specifically the 'cardiomediastinal silhouette is unremarkable' which is not reflected in the Impression.",
+      "evidence": "Findings: 'Cardiomediastinal silhouette is unremarkable.' Impression: 'No focal lung opacity, pleural effusion of pneumothorax.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a grammatical error and is unnecessarily wordy, with a non-standard phrasing ('pleural effusion of pneumothorax') that could confuse the reader.",
+      "evidence": "Impression: 'No focal lung opacity, pleural effusion of pneumothorax.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by omitting the 'cardiomediastinal silhouette is unremarkable' and incorrectly combines 'pleural effusion' and 'pneumothorax' in a way that implies a relationship not present in the Findings.",
+      "evidence": "Findings: 'No focal lung opacity, pleural effusion or pneumothorax. Cardiomediastinal silhouette is unremarkable.' Impression: 'No focal lung opacity, pleural effusion of pneumothorax.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal or routine finding, which is appropriate, but the Impression fails to reflect the full clinical context of the Findings.",
+      "evidence": "Impression: 'No focal lung opacity, pleural effusion of pneumothorax.'"
+    }
+  ]
+}

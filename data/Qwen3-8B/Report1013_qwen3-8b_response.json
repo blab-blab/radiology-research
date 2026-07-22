@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the stable mild cardiomegaly, which may require clinical correlation or follow-up, especially if the finding is borderline or of uncertain significance.",
+      "evidence": "Impression: Stable mild cardiomegaly without acute cardiopulmonary abnormality."
+    }
+  ]
+}

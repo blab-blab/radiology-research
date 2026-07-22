@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of calcified granuloma and fails to address the presence of opacities consistent with scarring or atelectasis, which are explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Calcified granuloma are noted. A few opacities are present consistent with of scarring or atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'A few basilar of opacity' is grammatically incorrect and unclear, which reduces the clarity of the report.",
+      "evidence": "Impression: 'A few basilar of opacity.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression refers to 'basilar of opacity' which is not mentioned in the Findings, introducing a minor inconsistency.",
+      "evidence": "Findings: 'A few opacities are present consistent with of scarring or atelectasis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the findings, which include opacities consistent with scarring or atelectasis, and a calcified granuloma, which may require further evaluation.",
+      "evidence": "Impression: 'A few basilar of opacity. This may represent scarring or atelectasis.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may represent' is appropriately hedged for uncertain findings, but the report lacks a clear explanation of the clinical significance of the opacities and granuloma.",
+      "evidence": "Impression: 'This may represent scarring or atelectasis.'"
+    }
+  ]
+}

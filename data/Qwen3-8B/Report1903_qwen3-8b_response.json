@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the stability of the mediastinum, which may be important in certain clinical contexts (e.g., post-operative or follow-up cases).",
+      "evidence": "Findings: 'The mediastinum is stable.' Impression: 'No acute disease.'"
+    }
+  ]
+}

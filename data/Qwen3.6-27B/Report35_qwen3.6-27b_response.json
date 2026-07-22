@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of multilevel degenerative changes of the thoracic spine. While often incidental, it is a distinct positive finding explicitly stated in the Findings section that is not subsumed by 'no acute cardiopulmonary finding' (which refers to lung/heart pathology). Omitting it entirely means the Impression does not address everything clinically important raised in the Findings.",
+      "evidence": "Findings: 'There multilevel degenerative changes of thoracic spine.' Impression: 'Emphysema, however no acute cardiopulmonary finding.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency. The Findings describe 'hyperexpansion... with flattening of the hemidiaphragms' (descriptive signs), while the Impression jumps directly to the diagnosis 'Emphysema'. While clinically consistent, the Impression does not explicitly link the descriptive findings to the conclusion, nor does it mention the hyperinflation itself, creating a slight gap in logical flow from observation to conclusion.",
+      "evidence": "Findings: 'hyperexpansion of the lungs with flattening of the hemidiaphragms' vs Impression: 'Emphysema'"
+    }
+  ]
+}

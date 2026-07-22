@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The report lacks any mention of the 'nan' in Findings, which may represent a missing or incomplete section, but the Impression does not address this omission.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next steps for the findings, which include increasing cardiomegaly and minimal interstitial edema. These are abnormal findings that may require further evaluation or follow-up.",
+      "evidence": "Impression: Increasing cardiomegaly. No effusions. Minimal interstitial edema."
+    }
+  ]
+}

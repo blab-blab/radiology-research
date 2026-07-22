@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (diffuse degenerative changes of the spine) and fails to address the presence of calcified granulomas, which may be significant depending on clinical context.",
+      "evidence": "Findings: 'There are several small calcified granulomas... There are diffuse degenerative changes of the spine.' Impression: 'No evidence of active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendation for the calcified granulomas or spinal changes, which may be relevant in certain clinical contexts (e.g., TB, sarcoidosis, or chronic degenerative conditions).",
+      "evidence": "Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

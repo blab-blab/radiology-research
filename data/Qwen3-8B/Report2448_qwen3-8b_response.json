@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of normal mediastinal contours, which is a clinically relevant negative finding that should be included if any other finding is mentioned.",
+      "evidence": "Findings: Mediastinal contours are normal. No significant change in pneumothorax or right pleural fluid."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that is described as 'no significant change', which could imply stability but does not provide actionable guidance.",
+      "evidence": "Impression: No significant change in right pneumothorax or pleural fluid."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains grammatical errors, non-standard phrasing, and extraneous administrative text that detract from clinical readability.",
+      "evidence": "may healing rib fracture; recommended to rule-out underlying pulmonary nodule. level Veriphy message was sent. regarding possible lung nodules at hours /."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'No acute osseous abnormality,' but the Impression raises the possibility of a healing rib fracture. While not a direct contradiction (healing fractures are not acute), the lack of mention of any periosteal reaction or callus formation in the Findings makes this a slightly unsupported leap.",
+      "evidence": "Findings: No acute osseous abnormality. / Impression: may healing rib fracture"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to 'rule-out underlying pulmonary nodule' is generic and lacks specificity regarding the modality or timeframe. Additionally, the inclusion of raw communication metadata ('Veriphy message was sent... at hours /') is extraneous administrative clutter rather than a concise clinical recommendation.",
+      "evidence": "recommended to rule-out underlying pulmonary nodule. level Veriphy message was sent. regarding possible lung nodules at hours /."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'may healing' is grammatically incorrect and poorly calibrated for standard radiology phrasing. It is unclear if the intended meaning is 'may represent a healing rib fracture' (which would be appropriate) or something else.",
+      "evidence": "may healing rib fracture"
+    }
+  ]
+}

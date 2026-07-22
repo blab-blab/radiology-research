@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific clinically significant findings mentioned in the Findings section. While 'Chronic changes' covers the interstitial markings and degenerative spine changes, it fails to explicitly mention the 'Right upper lobe granuloma'. Although described as stable, a pulmonary nodule/granuloma is a distinct finding that should be acknowledged in the summary to ensure continuity of care, rather than being subsumed into a vague 'chronic changes' statement.",
+      "evidence": "Findings: 'Right upper lobe granuloma, stable'; Impression: '1. Chronic changes without acute process'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a pulmonary nodule (granuloma). Even though it is described as stable, standard radiology practice requires explicit confirmation of stability by referencing prior imaging or stating 'stable compared to [date]'. The Impression provides no guidance on whether this finding has been tracked over time or if any further surveillance is needed. For a lung nodule, simply labeling it 'chronic' without addressing the need for continued monitoring or confirming comparison with old studies is insufficient actionability.",
+      "evidence": "Findings: 'Right upper lobe granuloma, stable'; Impression: '1. Chronic changes without acute process'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains minor grammatical errors and punctuation issues that reduce professional polish, such as the missing period after 'stable' and the run-on sentence structure.",
+      "evidence": "Findings: 'Right upper lobe granuloma, stable The lungs are normally inflated...'"
+    }
+  ]
+}

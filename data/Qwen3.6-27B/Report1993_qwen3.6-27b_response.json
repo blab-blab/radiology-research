@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'Hyperexpanded lungs' (a descriptive observation), while the Impression diagnoses 'Mild emphysema' (a specific pathological conclusion). While clinically related, the report does not explicitly link the hyperexpansion to emphysema in the findings section, creating a minor disconnect where the impression introduces a diagnostic label not explicitly stated as the cause of the finding in the body text.",
+      "evidence": "Findings: 'Hyperexpanded lungs.' Impression: 'Mild emphysema.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'emphysema' implies a specific pathological diagnosis (destruction of alveolar walls), whereas the finding is only 'hyperexpanded lungs.' Hyperexpansion can be caused by asthma, COPD, or other obstructive processes without frank emphysema. Labeling it definitively as 'Mild emphysema' based solely on hyperexpansion is slightly over-confident; 'findings suggestive of emphysema' or 'hyperinflation consistent with emphysema' would be more calibrated.",
+      "evidence": "Findings: 'Hyperexpanded lungs.' Impression: 'Mild emphysema.'"
+    }
+  ]
+}

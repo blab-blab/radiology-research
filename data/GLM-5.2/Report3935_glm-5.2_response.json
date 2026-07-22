@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Non-standard phrasing used to describe the movement of the PICC line.",
+      "evidence": "Outward of PICC line."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The PICC line tip is malpositioned (projecting over the upper SVC and having migrated outward), which is an actionable finding requiring notification or correction, but no specific recommendation for clinical correlation or line adjustment is provided.",
+      "evidence": "Outward of PICC line. Tip now projects over upper SVC."
+    }
+  ]
+}

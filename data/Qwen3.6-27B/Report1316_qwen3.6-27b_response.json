@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning no clinical data was provided to support the Impression. The report fails to address any findings because none were documented.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression claims specific normal findings (normal heart, clear lungs) which are completely unsupported by the empty Findings section. There is a total disconnect between the lack of evidence and the definitive conclusion.",
+      "evidence": "Findings: nan ... Impression: Heart size normal. Lungs clear."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report provides no basis for clinical decision-making because the underlying examination details are missing. It is impossible to determine if appropriate next steps were considered or omitted due to the lack of findings.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report expresses false certainty ('Heart size normal', 'Lungs clear') despite having no documented evidence (empty Findings) to support these conclusions.",
+      "evidence": "Impression: Heart size normal. Lungs clear."
+    }
+  ]
+}

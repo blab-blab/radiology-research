@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant positive findings documented in the Findings, specifically mild cardiomegaly and left mid lung atelectasis.",
+      "evidence": "Findings: \"Mild cardiomegaly. Small area of platelike atelectasis in left mid lung.\" vs Impression: \"No active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by stating 'No active disease' when active abnormalities (cardiomegaly, atelectasis) are present.",
+      "evidence": "Impression: \"No active disease.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Mild cardiomegaly is an actionable finding that typically warrants at least clinical correlation, but no follow-up or correlation is recommended.",
+      "evidence": "Findings: \"Mild cardiomegaly.\""
+    }
+  ]
+}

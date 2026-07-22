@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a generic 'right basilar air space opacity', but the Impression specifically diagnoses 'Right middle lobe and lower lobe pneumonia'. The extension to the middle lobe and the definitive diagnosis of pneumonia are not fully supported by the Findings text.",
+      "evidence": "Findings: 'There is right basilar air space opacity.' vs Impression: 'Right middle lobe and lower lobe pneumonia.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not address the heart size, which was noted as being at the 'upper limits of normal' in the Findings. While potentially routine, a borderline finding is often clinically relevant to mention or briefly acknowledge.",
+      "evidence": "Findings: 'Heart size is upper limits of normal.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a minor grammatical error in the Findings section ('The pulmonary and mediastinum' instead of 'The lungs and mediastinum' or 'The pulmonary vasculature and mediastinum').",
+      "evidence": "The pulmonary and mediastinum are within normal limits."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression assigns a confident, specific diagnosis of pneumonia to a finding described only as an 'air space opacity'. While clinically reasonable, this represents a slight overstatement of certainty from the radiographic evidence alone without clinical correlation.",
+      "evidence": "Findings: 'air space opacity' -> Impression: 'pneumonia'"
+    }
+  ]
+}

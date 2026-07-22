@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'endplate changes within the spine'. While this is a musculoskeletal/incidental finding, it is explicitly stated in the Findings. The Impression focuses solely on cardiopulmonary status ('No acute cardiopulmonary abnormality'), thereby failing to reflect all findings raised in the body text. Per the rubric, omitting a secondary clinically relevant detail (even if incidental) drops the score from 4/3 to 2.",
+      "evidence": "Findings: 'There are endplate changes within the spine.' Impression: 'Clear lungs. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor wording inconsistency regarding scope. The Findings describe specific normal limits for heart size and lung parenchyma, while the Impression generalizes this to 'No acute cardiopulmonary abnormality'. This is not a contradiction but a slight shift in descriptor precision (specific vs general summary).",
+      "evidence": "Findings: 'Heart size is normal... lungs are clear.' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

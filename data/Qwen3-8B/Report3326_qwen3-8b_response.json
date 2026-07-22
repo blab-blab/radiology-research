@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is the presence of 'bronchovascular crowding without typical findings of pulmonary edema'. This detail is not reflected in the Impression, which fails to address the full scope of the findings.",
+      "evidence": "Findings: 'Bronchovascular crowding without typical findings of pulmonary edema.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity, particularly in the phrase 'Exam quality limited by hypoventilation and apical lordotic frontal projection'.",
+      "evidence": "Exam quality limited by hypoventilation and apical lordotic frontal projection."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next steps for the findings, despite the presence of potentially actionable findings such as bronchovascular crowding and a mildly enlarged heart. This omission is inappropriate for a report with uncertain or abnormal findings.",
+      "evidence": "No focal alveolar consolidation, no definite pleural effusion seen. Bronchovascular crowding without typical findings of pulmonary edema."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'mildly enlarged' is used without appropriate hedging, which could be interpreted as overconfidence in a finding that may be uncertain due to technical limitations. The use of 'mildly' may not be sufficiently qualified given the technical factors mentioned.",
+      "evidence": "Considering technical factors heart size at mildly enlarged."
+    }
+  ]
+}

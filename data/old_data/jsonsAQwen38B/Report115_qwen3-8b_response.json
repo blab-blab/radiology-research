@@ -1,0 +1,21 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 5,
+    "internal_consistency": 5,
+    "actionability_language": 3,
+    "uncertainty_handling": 5
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of hyperinflation, which is a clinically relevant detail that could be related to the diagnosis of COPD.",
+      "evidence": "Findings: 'There is hyperinflation of the lungs.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the hyperinflation finding, which could be a sign of COPD and may require further evaluation or follow-up.",
+      "evidence": "Impression: 'COPD. No acute pulmonary disease.'"
+    }
+  ]
+}

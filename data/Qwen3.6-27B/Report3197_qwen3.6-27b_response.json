@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the Impression. A complete radiology report must contain both findings and an impression; the absence of findings makes it impossible to verify if all clinically significant details were addressed or if the impression is based on missing data.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression claims 'Comparison... as before' and describes specific stable findings (calcified granulomas, scarring), but the Findings section is empty. There is no textual basis in the provided report to support these conclusions, creating a disconnect between the stated evidence (none) and the conclusion.",
+      "evidence": "Findings: nan ... Impression: Comparison, Bilateral calcified granulomas... as before."
+    }
+  ]
+}

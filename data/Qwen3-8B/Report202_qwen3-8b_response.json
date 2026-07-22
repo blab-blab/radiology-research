@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the absence of pneumothorax, which is explicitly stated in the Findings but not reflected in the Impression.",
+      "evidence": "Findings: 'No visible pneumothorax.' Impression: 'No visible pneumothorax.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next steps for the identified findings, which include cardiomegaly, interstitial opacities, and pleural effusions, all of which may require further evaluation.",
+      "evidence": "Impression: '1. Cardiomegaly with central vascular congestion and increased interstitial opacities suggesting mild interstitial pulmonary edema. 2. Small bilateral pleural effusions. 3. No visible pneumothorax.'"
+    }
+  ]
+}

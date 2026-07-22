@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of stable aortic tortuosity, which may have implications for vascular health and could require further evaluation.",
+      "evidence": "Findings: 'They're stable tortuosity of the aorta.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the stable cardiomegaly, which may require monitoring or further investigation depending on clinical context.",
+      "evidence": "Impression: 'No acute process. Stable cardiomegaly.'"
+    }
+  ]
+}

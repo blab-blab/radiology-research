@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of thoracic spondylosis mentioned in the Findings. While it is an incidental and non-acute finding, standard radiology practice typically carries positive findings forward into the impression, even if just to state 'No acute cardiopulmonary process. Thoracic spondylosis.'",
+      "evidence": "Findings: \"Thoracic spondylosis.\" Impression: \"No acute process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While 'No acute process' is a valid summary of the negative cardiopulmonary findings, it does not explicitly account for the positive finding of thoracic spondylosis, making the Impression slightly less inclusive than the Findings.",
+      "evidence": "Findings: \"Thoracic spondylosis.\" Impression: \"No acute process.\""
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The addition of the word 'right' is unnecessary and non-standard when the Findings evaluate both lungs globally. It introduces a slight ambiguity regarding whether the left lung was actually evaluated.",
+      "evidence": "No acute right pulmonary findings."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the lungs generally without specifying laterality, but the Impression restricts the conclusion to the right lung, creating a minor inconsistency.",
+      "evidence": "Findings: No focal airspace disease. No pneumothorax or pleural effusion. / Impression: No acute right pulmonary findings."
+    }
+  ]
+}

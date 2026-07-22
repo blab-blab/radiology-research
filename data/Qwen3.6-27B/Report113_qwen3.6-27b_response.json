@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the clinically significant finding of two subcentimeter hyperdense nodular opacities in the right lung. While routine negatives can be condensed, specific indeterminate findings must be addressed in the summary.",
+      "evidence": "Findings: 'two subcentimeter hyperdense nodular opacities... may represent on end or alternatively, calcified granulomas.' Impression: '1. No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute cardiopulmonary disease,' which contradicts the Findings that identify specific pulmonary nodules requiring characterization or follow-up. The presence of indeterminate nodules means the lungs are not entirely unremarkable, making the blanket negative statement inconsistent with the detailed findings.",
+      "evidence": "Findings: 'two subcentimeter hyperdense nodular opacities... may represent on end...' vs Impression: 'No acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation for follow-up or comparison regarding the indeterminate pulmonary nodules. Even if deemed likely benign (granulomas), standard practice requires noting stability via comparison with prior imaging or specifying that no further workup is needed, rather than ignoring them entirely.",
+      "evidence": "Impression: '1. No acute cardiopulmonary disease.' (No mention of the nodules or next steps)."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and typos that hinder clarity, specifically 'are noted' appearing twice in a row and 'on end' which is likely a typo for 'end-on' (projection artifact) or similar.",
+      "evidence": "'There are two subcentimeter hyperdense nodular opacities are noted within the right lung. These may represent on end...'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The radiologist appropriately hedges the nature of the nodules ('may represent... alternatively'), but fails to carry this uncertainty into the Impression, effectively resolving the uncertainty by ignoring the finding rather than characterizing it.",
+      "evidence": "Findings: 'These may represent on end or alternatively, calcified granulomas.' Impression: [Omits finding entirely]"
+    }
+  ]
+}

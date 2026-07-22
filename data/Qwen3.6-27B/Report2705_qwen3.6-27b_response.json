@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report lacks the necessary structural components of a radiology report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a grammatical error and incomplete sentence ('Calcified aortic'), rendering it ambiguous and unprofessional. It is unclear if this refers to calcification of the aorta, aortic valve, or another structure.",
+      "evidence": "Calcified aortic."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There are no Findings provided to compare against the Impression, so consistency cannot be established. The report is structurally broken.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the incomplete and ambiguous nature of the report, no appropriate next steps can be derived or recommended. The lack of clear findings prevents any actionable guidance.",
+      "evidence": "Impression: Heart size is normal and the lungs are clear. Calcified aortic."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report fails to handle uncertainty because it provides no data (Findings) and ends with an incomplete statement, leaving the clinical status of the 'calcified aortic' finding entirely undefined.",
+      "evidence": "Calcified aortic."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'mild patchy bilateral airspace disease' and fails to mention the 'small bilateral pleural effusions' in a way that clearly reflects their clinical significance. The report also omits the removal of the endotracheal and NG tubes, which may be relevant in the context of post-operative or critical care follow-up.",
+      "evidence": "Findings: 'Mild patchy bilateral airspace disease. There are small bilateral pleural effusions. No pneumothorax. Heart and mediastinum are stable with normal size heart. Degenerative changes in the spine.' Impression: 'Small bilateral pleural effusions with a few scattered areas of patchy bilateral airspace disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for the 'mild patchy bilateral airspace disease' and 'small bilateral pleural effusions,' which are potentially significant findings that may require clinical correlation or further imaging.",
+      "evidence": "Impression: 'Small bilateral pleural effusions with a few scattered areas of patchy bilateral airspace disease.'"
+    }
+  ]
+}

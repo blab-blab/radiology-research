@@ -1,0 +1,21 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 5,
+    "internal_consistency": 5,
+    "actionability_language": 1,
+    "uncertainty_handling": 5
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings from the Findings, such as the presence of obstructive lung disease and degenerative changes in the spine.",
+      "evidence": "Findings: 'Lungs are overall hyperexpanded with flattening of the diaphragms consistent with obstructive lung disease. Degenerative changes in the spine.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend a specific next step for the obstructive lung disease, which is a clinically significant finding that warrants further evaluation.",
+      "evidence": "Impression: 'Hyperexpanded but clear lungs.'"
+    }
+  ]
+}

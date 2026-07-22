@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, 'Borderline cardiac enlargement' and 'Enlarged calcified thoracic aorta' are not mentioned in the summary. While 'Mild spondylosis' is often incidental, cardiomegaly and aortic changes are relevant cardiovascular findings that should be reflected in the impression for clinical awareness.",
+      "evidence": "Findings: 'Borderline cardiac enlargement. Enlarged calcified thoracic aorta.' Impression: 'Emphysema. No acute pulmonary findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope between the Findings and Impression. The Findings explicitly list multiple non-pulmonary abnormalities (cardiac, vascular, skeletal), but the Impression focuses exclusively on pulmonary status ('No acute pulmonary findings'), effectively ignoring the other documented pathologies rather than summarizing them or noting their stability/incidental nature.",
+      "evidence": "Findings lists 'Borderline cardiac enlargement' and 'Enlarged calcified thoracic aorta', which are absent from the Impression."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the report lacks a detailed description of the imaging study. The Impression contains descriptive findings (heart size, aortic changes) that should ideally be supported by or derived from a Findings section. Without Findings, the report structure is incomplete and fails to distinguish between observation and conclusion.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Apical lordotic frontal view' appears in the Impression section. This describes the technical acquisition/view of the image, not a clinical finding or conclusion. It is out of place in an Impression summary and adds no clinical value to the diagnostic takeaway.",
+      "evidence": "Impression: Apical lordotic frontal view."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'no definite pleural effusion seen' uses hedging ('definite') for a negative finding. While technically accurate if the view is limited, in a standard summary impression, stating 'No pleural effusion' is preferred unless there is specific ambiguity mentioned elsewhere. However, this is a minor calibration issue rather than a major error.",
+      "evidence": "no definite pleural effusion seen"
+    }
+  ]
+}

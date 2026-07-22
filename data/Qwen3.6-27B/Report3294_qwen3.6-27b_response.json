@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the study as having 'No acute intrathoracic abnormality' but omits mention of the incidental findings (tortuous aorta, calcified granuloma). While these are benign/chronic and do not require urgent action, standard high-quality reporting typically acknowledges significant incidental findings in the impression or ensures they are clearly distinguished from the negative acute workup. The phrasing 'No acute... abnormality' is technically accurate but slightly imprecise as it implies a completely normal study rather than a study with chronic/incidental changes.",
+      "evidence": "Findings: 'The thoracic aorta is tortuous. A calcified granuloma is identified...' Impression: '1. No acute intrathoracic abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the 'decreased lung volumes with associated bronchopulmonary crowding'.",
+      "evidence": "Findings: 'Decreased lung volumes with associated bronchopulmonary crowding without evidence of focal consolidation, suspicious pulmonary opacity, large pleural effusion, or pneumothorax is identified.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, particularly in the phrase 'Technically limited study secondary to patient.'",
+      "evidence": "Findings: 'Technically limited study secondary to patient.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'consider repeat CXR if any concern for vascular process' introduces a new concept not clearly supported by the Findings, which do not mention vascular processes.",
+      "evidence": "Impression: 'Mild nonspecific prominence of mediastinum, consider repeat CXR if any concern for vascular process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for a repeat CXR is not clearly justified by the findings, which do not mention vascular processes or suggest a need for further imaging.",
+      "evidence": "Impression: 'Consider repeat CXR if any concern for vascular process.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'consider' introduces unnecessary hedging for a finding that is not clearly uncertain, and the phrase 'mild nonspecific prominence of mediastinum' lacks clarity and precision.",
+      "evidence": "Impression: 'Mild nonspecific prominence of mediastinum, consider repeat CXR if any concern for vascular process.'"
+    }
+  ]
+}

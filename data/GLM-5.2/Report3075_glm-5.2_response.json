@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "A word is missing from the Findings, leaving an incomplete and confusing sentence regarding the transverse colon.",
+      "evidence": "There is a mild amount of seen in the transverse colon."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant positive findings documented in the Findings, specifically the mild cardiomegaly and low lung volumes.",
+      "evidence": "Findings: \"The heart is mildly enlarged. Lung volumes are low.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by stating there are no acute cardiopulmonary findings, despite documenting an enlarged heart and low lung volumes.",
+      "evidence": "Findings: \"The heart is mildly enlarged. Lung volumes are low.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

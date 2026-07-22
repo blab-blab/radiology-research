@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 3,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'right base patchy airspace opacity' described in the Findings. While the main right mid-lung opacity is addressed, the secondary basal opacity is clinically relevant (potentially indicating multifocal disease or atelectasis) and should be reflected in the summary or explicitly excluded if deemed insignificant.",
+      "evidence": "Findings: 'There is right base patchy airspace opacity.' Impression: 'Right upper lobe airspace consolidation...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression regarding the nature of the pathology. The Findings describe the opacity as appearing 'chronic' and potentially due to 'scarring,' while the Impression labels it as 'consolidation' and recommends correlation for 'pneumonia' (an acute process). This creates confusion about whether the finding is acute or chronic.",
+      "evidence": "Findings: 'This appears chronic and may be due to scarring.' Impression: 'Right upper lobe airspace consolidation Please correlate clinically for pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('consolidation') and suggests a specific acute diagnosis ('pneumonia') despite the Findings explicitly characterizing the appearance as 'chronic' and suggestive of 'scarring.' This represents false certainty regarding an acute etiology when the imaging features suggest chronicity.",
+      "evidence": "Findings: 'appears chronic and may be due to scarring.' Impression: 'Right upper lobe airspace consolidation Please correlate clinically for pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to correlate for pneumonia is potentially misleading given the radiologist's own assessment in the Findings that the opacity appears chronic/scarring. A more appropriate action would be comparison with prior imaging to confirm stability (since it was described as 'unchanged' in silhouette but the opacity itself needs temporal context) or noting the chronic nature rather than prompting an acute workup.",
+      "evidence": "Impression: 'Please correlate clinically for pneumonia.'"
+    }
+  ]
+}

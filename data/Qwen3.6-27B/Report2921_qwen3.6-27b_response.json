@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section. Specifically, it fails to mention the aortic tortuosity/ectasia and spinal degenerative changes. While these may be chronic/incidental, omitting them entirely from the summary when they are explicitly described in the findings creates an incomplete record of the study's observations.",
+      "evidence": "Findings: 'There is tortuosity and ectasia of the aorta. Degenerative changes in the spine.' Impression: 'Minimal left costophrenic airspace disease and/or pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an uncertain finding ('airspace disease and/or pleural effusion') but provides no recommendation for clinical correlation, comparison with prior studies, or follow-up imaging. Given the ambiguity (disease vs. effusion), a suggestion to correlate clinically or compare with priors is standard practice to determine if this represents acute pathology.",
+      "evidence": "Impression: 'Minimal left costophrenic airspace disease and/or pleural effusion.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the level of detail. The Findings describe multiple distinct anatomical regions (lungs, heart, mediastinum, aorta, spine), but the Impression only addresses one. While brevity is good, completely dropping the other findings without a summarizing phrase like 'No acute cardiopulmonary process' or 'Incidental aortic changes' makes the Impression feel disconnected from the full scope of the Findings.",
+      "evidence": "Findings list heart, mediastinum, aorta, and spine status; Impression only lists lung/pleural finding."
+    }
+  ]
+}

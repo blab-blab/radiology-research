@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address any of the specific findings listed in the Findings section (opacities, septal lines, heart size, aorta, spine). It only mentions pneumothorax (which was not explicitly stated as present or absent in the findings text provided, though implied by 'lungs are clear') and a vague comparison. Clinically significant details like potential early pulmonary edema (septal lines) or cardiomegaly are completely omitted from the summary.",
+      "evidence": "Findings: 'Minimal opacities... septal lines... Heart size upper normal...' vs Impression: 'No pneumothorax. Similar appearance.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression is unsupported by the Findings. The Findings describe multiple specific abnormalities (opacities, septal lines, calcified aorta, osteophytes), but the Impression reduces this to 'No pneumothorax' and 'Similar appearance'. There is no logical bridge between the detailed positive findings in the body and the near-empty impression.",
+      "evidence": "Findings list multiple abnormalities; Impression lists none of them."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'septal lines' (suggestive of interstitial edema) and 'minimal opacities', which may require clinical correlation or follow-up depending on patient history. The Impression provides no guidance, recommendation, or even acknowledgment of these findings, leaving the clinician without direction.",
+      "evidence": "Findings: 'A few septal lines... Minimal opacities...' Impression: [No mention of these findings or next steps]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors and awkward phrasing that hinder readability, such as 'Otherwise, The lungs are clear with granulomas and sulci' (sulci are anatomical structures, not findings to be 'clear with') and 'Heart size upper normal thin LV contour.'",
+      "evidence": "'Otherwise, The lungs are clear with granulomas and sulci. Heart size upper normal thin LV contour.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses the phrase 'Similar appearance' without specifying what it is similar to (prior study?) or acknowledging the new/ongoing findings described in the body. This creates false certainty that nothing of note has changed, despite the Findings describing specific opacities and lines.",
+      "evidence": "'Similar appearance.'"
+    }
+  ]
+}

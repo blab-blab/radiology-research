@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no documentation of the specific observations that support the final Impression. The Impression cannot be evaluated against the Findings, and the report lacks the required separation of raw data and conclusion.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states the exam is 'Unchanged', but without a Findings section or explicit mention of a prior comparison study in the report, this conclusion is entirely unsupported.",
+      "evidence": "Impression: ...No of active cardiopulmonary disease. Unchanged."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There are minor grammatical errors in the Impression, specifically the phrase 'No of' which is used twice. This is non-standard phrasing that slightly detracts from the professional quality of the report.",
+      "evidence": "No of pleural effusions. No of active cardiopulmonary disease."
+    }
+  ]
+}

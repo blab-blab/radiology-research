@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of acute bone abnormality.",
+      "evidence": "Findings: 'No acute bone abnormality.' Impression: 'No acute cardiopulmonary process. No evidence of active tuberculosis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A normal finding (no acute bone abnormality) is not addressed in the Impression, and no follow-up is recommended for a potentially actionable finding (e.g., no mention of bone imaging if there was a concern).",
+      "evidence": "Findings: 'No acute bone abnormality.' Impression: 'No acute cardiopulmonary process. No evidence of active tuberculosis.'"
+    }
+  ]
+}

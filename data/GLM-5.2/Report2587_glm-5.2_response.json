@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings documented in the Findings section, specifically the SVC catheter tip, the prosthetic humeral head, and the acute thoracolumbar kyphotic deformity.",
+      "evidence": "Impression: \"No acute pulmonary findings.\" omits Findings: \"Right chest tip low SVC... Prosthetic right humeral head... deformity at the thoracolumbar junction with an acute kyphosis.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings section is slightly non-standard and fragmented, which could momentarily slow clinical interpretation.",
+      "evidence": "\"Right chest tip low SVC.\" and \"Prior lower cervical spine surgery. deformity at the thoracolumbar junction with an acute kyphosis.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of a central venous catheter tip in the low SVC (especially if it is near the cavoatrial junction) typically warrants a recommendation for follow-up or correlation to ensure it is not too low. The report provides no recommendation for this actionable finding.",
+      "evidence": "Findings: \"Right chest tip low SVC.\" Impression: \"No acute pulmonary findings.\""
+    }
+  ]
+}

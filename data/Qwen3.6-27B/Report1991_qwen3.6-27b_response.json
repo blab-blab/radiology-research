@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces a new finding ('Mild central vascular congestion') that was not explicitly described in the Findings section. While B-lines can suggest congestion, the Findings did not mention vascular congestion or crowding, making the Impression incomplete regarding the source of this conclusion.",
+      "evidence": "Findings: 'B-lines are also noted.' Impression: '2. Mild central vascular congestion and bronchovascular crowding.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Impression is grammatically awkward and unclear ('Infiltrate is less but not entirely excluded'). It is ambiguous whether 'less' refers to likelihood, severity, or extent compared to a prior study (which is not mentioned).",
+      "evidence": "Impression: 'Infiltrate is less but not entirely excluded.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a discrepancy between the Findings and Impression regarding vascular status. The Findings describe B-lines (often associated with interstitial edema/congestion) but do not mention vascular congestion. The Impression asserts 'Mild central vascular congestion' without this being established in the descriptive text, creating an unsupported addition.",
+      "evidence": "Findings: 'B-lines are also noted.' vs Impression: 'Mild central vascular congestion...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an uncertain finding ('Definite infiltrate is not excluded' / 'Infiltrate... not entirely excluded') which implies a potential pneumonia or acute process. However, no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies is provided to resolve this uncertainty.",
+      "evidence": "Findings: 'Definite infiltrate is not excluded.' Impression: [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'Infiltrate is less' is poorly calibrated and vague. It suggests a comparison to a previous state or finding that isn't clear, rather than using standard probabilistic language (e.g., 'less likely', 'cannot exclude'). This creates confusion about the radiologist's confidence level.",
+      "evidence": "Impression: 'Infiltrate is less but not entirely excluded.'"
+    }
+  ]
+}

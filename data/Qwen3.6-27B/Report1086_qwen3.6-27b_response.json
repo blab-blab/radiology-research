@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression summarizes the negative cardiopulmonary findings well but omits mention of the incidental finding (old rib fracture) noted in the Findings. While this is a chronic, non-acute finding that does not require urgent action, best practice for completeness suggests acknowledging significant incidental findings in the impression or ensuring they are clearly distinguished as such so they are not overlooked by clinicians scanning only the summary.",
+      "evidence": "Findings: 'There is corticated irregularity of the right posterior 5th rib, secondary to old rib fracture.' Impression: 'No acute cardiopulmonary findings.'"
+    }
+  ]
+}

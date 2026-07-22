@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant detail from the Findings, specifically the absence of pulmonary edema, consolidation, and pleural effusion, which are not explicitly mentioned in the Impression.",
+      "evidence": "Findings: 'There is no pulmonary edema. There is no focal consolidation. There are no of pleural effusion. There is no evidence of pneumothorax.' Impression: 'Cardiomegaly similar to prior examination. Negative for evidence of acute pulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the cardiomegaly, which may be a significant or uncertain finding that warrants further evaluation or follow-up.",
+      "evidence": "Impression: 'Cardiomegaly similar to prior examination. Negative for evidence of acute pulmonary disease.'"
+    }
+  ]
+}

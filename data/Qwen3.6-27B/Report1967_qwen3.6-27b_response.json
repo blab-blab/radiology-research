@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to capture the clinically significant change described in the Findings ('interval development'). It lists the finding but omits the temporal context which is crucial for clinical decision-making (new vs. chronic). Additionally, it does not summarize the negative findings (normal heart, no effusion/pneumothorax) which are part of the complete clinical picture.",
+      "evidence": "Findings: 'interval development of some bandlike opacities'; Impression: 'opacities in the lingula'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is grammatically broken and ambiguous. The phrase 'The appearance scarring or atelectasis' lacks a verb (e.g., 'suggests', 'is consistent with') and is syntactically incomplete. The final fragment 'since the earlier study' is disconnected from the main sentence, making it unclear if it refers to the development of opacities or the nature of the scarring.",
+      "evidence": "Impression: 'The appearance scarring or atelectasis. since the earlier study.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the core finding (lingular opacities) is present in both, the Impression contradicts the Findings by omitting the 'interval development' aspect. The Findings explicitly state these are new ('interval development'), while the Impression presents them as a static observation without temporal context, creating a disconnect in clinical urgency.",
+      "evidence": "Findings: 'interval development'; Impression: [omits interval change]"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('scarring or atelectasis') that represents a new change ('interval development'). Standard practice requires a recommendation for clinical correlation, comparison with prior imaging (if not already done), or follow-up to ensure resolution. The Impression provides no guidance on next steps.",
+      "evidence": "Impression: 'opacities in the lingula. The appearance scarring or atelectasis.' [No recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents a differential diagnosis ('scarring or atelectasis') but fails to use appropriate hedging language (e.g., 'likely', 'suggestive of') due to grammatical errors. Furthermore, by omitting the fact that this is an *interval* change, it under-hedges the clinical significance; new opacities require more cautious handling than chronic stable scarring.",
+      "evidence": "Impression: 'The appearance scarring or atelectasis.'"
+    }
+  ]
+}

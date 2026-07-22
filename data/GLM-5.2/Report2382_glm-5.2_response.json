@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of severe mediastinal contour narrowing and the sternotomy, both of which are clinically relevant details mentioned in the Findings.",
+      "evidence": "Findings: \"narrowed severe mediastinal contours. Been sternotomy noted.\" vs Impression: omits both."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings contain non-standard phrasing and likely typographical errors that reduce clarity, such as 'Been sternotomy' instead of 'Status post sternotomy' or 'Sternal wires'. Additionally, 'narrowed severe mediastinal contours' is awkwardly worded.",
+      "evidence": "Been sternotomy noted. narrowed severe mediastinal contours."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings by stating 'No acute cardiopulmonary abnormalities' while simultaneously listing 'Moderate cardiomegaly' as an abnormal finding.",
+      "evidence": "Impression: \"1. No acute cardiopulmonary abnormalities. 2. Moderate cardiomegaly...\""
+    }
+  ]
+}

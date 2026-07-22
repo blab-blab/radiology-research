@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression ends abruptly with an incomplete sentence, cutting off the specific modality recommended for further evaluation.",
+      "evidence": "Recommend further evaluation with."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe a 'vague nodular density' on the right and a 'subtle left retrocardiac density', while the Impression labels both as 'airspace densities'. This is a slight wording inconsistency that changes the characterization of the right-sided finding from potentially nodular to airspace.",
+      "evidence": "Findings: 'vague nodular density in the right mid lung' vs Impression: 'Right midlung and left basilar airspace densities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for further evaluation is cut off mid-sentence, rendering the actionable next step incomplete and non-specific.",
+      "evidence": "Recommend further evaluation with."
+    }
+  ]
+}

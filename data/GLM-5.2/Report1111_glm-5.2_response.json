@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor grammatical awkwardness in the recommendation phrasing.",
+      "evidence": "Recommend for further evaluation of mediastinum..."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a new clinical detail (T/Spine injury noted on C/Spine imaging) that was not mentioned in the Findings section.",
+      "evidence": "...given T/Spine injury noted on C/Spine imaging."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for mediastinal evaluation is non-specific regarding the modality (e.g., CT chest), though the clinical rationale is clearly stated.",
+      "evidence": "Recommend for further evaluation of mediastinum..."
+    }
+  ]
+}

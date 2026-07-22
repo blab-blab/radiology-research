@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no detailed radiological description to support the Impression. The Findings and Impression cannot be meaningfully separated or evaluated against one another.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The opening phrase is slightly wordy and awkwardly constructed, though it does not risk clinical misinterpretation.",
+      "evidence": "Considering differences in technical factors stable cardiomediastinal silhouette..."
+    }
+  ]
+}

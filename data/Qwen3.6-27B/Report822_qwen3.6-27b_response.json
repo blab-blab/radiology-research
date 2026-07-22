@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'persistent bilateral lower lobe opacities' mentioned in the Findings. While these are likely explained by the atelectasis/scarring, the specific descriptor 'opacities' is dropped, and the transition from 'hyperexpanded lungs' to 'Emphysema' in the impression skips the explicit link, though this is a minor omission of detail rather than a critical finding.",
+      "evidence": "Findings: 'persistent bilateral lower lobe opacities...'; Impression: 'Bibasilar subsegmental atelectasis or scarring.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction between the overall conclusion and the specific findings. The Impression states 'No acute findings' as point 1, but then lists 'Bibasilar subsegmental atelectasis or scarring' and 'Emphysema'. While emphysema is chronic, 'persistent opacities' and 'atelectasis' can be ambiguous regarding acuity. More importantly, stating 'No acute findings' while listing specific abnormalities creates a confusing hierarchy where the reader must reconcile the negative summary with the positive list items. It is inconsistent to say 'no acute findings' if the opacities are considered potentially significant or if the atelectasis is new/persistent rather than purely chronic.",
+      "evidence": "Impression: '1. No acute findings. 2. Bibasilar subsegmental atelectasis or scarring.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings describe 'persistent bilateral lower lobe opacities' which are then characterized as 'subsegmental atelectasis and scarring'. The Impression hedges with 'atelectasis or scarring', which is appropriate. However, the jump from 'hyperexpanded lungs' in findings to 'Emphysema' in the impression introduces a diagnostic label not explicitly hedged or described in the findings text (hyperinflation is a sign, emphysema is a diagnosis). This is a slight calibration issue where the certainty of the diagnosis 'Emphysema' is higher than the descriptive finding 'hyperexpanded'.",
+      "evidence": "Findings: 'lungs remain hyperexpanded'; Impression: '3. Emphysema.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding regarding the right cardiac margin being partially obscured by overlying cardiophrenic fat.",
+      "evidence": "The lungs are otherwise clear."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (right cardiac margin obscured) lacks any recommendation or follow-up language, which is clinically inappropriate.",
+      "evidence": "The right cardiac margin is partially obscured and may be secondary to overlying cardiophrenic fat."
+    }
+  ]
+}

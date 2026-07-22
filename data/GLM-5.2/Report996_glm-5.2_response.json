@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is missing entirely (labeled 'nan'), making it impossible to verify if the Impression accurately reflects all documented observations or if Findings and Impression can be meaningfully separated.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

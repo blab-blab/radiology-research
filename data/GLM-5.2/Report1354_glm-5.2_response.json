@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the documented finding of low lung volumes with bronchovascular crowding, which is a clinically relevant abnormality that can mimic or obscure underlying pathology.",
+      "evidence": "Findings: \"The lung volumes are low with bronchovascular crowding.\" vs Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary disease, which slightly understates the presence of low lung volumes, an abnormal though non-acute finding.",
+      "evidence": "Findings: \"The lung volumes are low...\" vs Impression: \"No acute cardiopulmonary disease.\""
+    }
+  ]
+}

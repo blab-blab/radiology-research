@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings. The nodular density at the left base is unaddressed in the Impression, which instead broadly states 'No acute findings'.",
+      "evidence": "Findings: \"Nodular density projected over the left base...\" vs Impression: \"No acute findings.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is slightly wordy and non-standard, which could slow down clinical interpretation.",
+      "evidence": "...with no lateral view correlate secondary to soft tissue overlay."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings identify a nodular density, but the Impression broadly concludes there are no acute findings without explicitly clarifying the status of the nodule.",
+      "evidence": "Findings: \"Nodular density projected over the left base...\" vs Impression: \"No acute findings.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for additional imaging is overly generic and non-specific. While the report mentions a nodular density, the follow-up recommendation is a vague boilerplate statement about fractures rather than a specific suggestion to further evaluate the nodule (e.g., with a CT).",
+      "evidence": "Please note that fractures may not be demonstrated and consider additional imaging as clinically indicated."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The uncertainty regarding the nodular density is reasonably handled in the Findings (attributed to soft tissue overlay), but the Impression fails to convey this conclusion, leaving the overall clinical takeaway slightly under-calibrated.",
+      "evidence": "Impression: \"No acute findings.\""
+    }
+  ]
+}

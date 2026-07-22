@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (eventration of the right hemidiaphragm) that was explicitly noted in the Findings.",
+      "evidence": "Findings: \"Eventration of the right hemidiaphragm.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression's summary statement accurately reflects the acute pulmonary and cardiac negatives, it does not acknowledge the positive anatomical finding of the right hemidiaphragm eventration, making the summary incomplete rather than perfectly aligned.",
+      "evidence": "Findings: \"Eventration of the right hemidiaphragm.\" vs Impression: \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

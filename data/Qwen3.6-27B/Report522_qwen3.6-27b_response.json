@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section. Specifically, 'atherosclerotic changes of the aorta' and 'arthritic changes of the skeletal structures' are not mentioned. While routine negatives (effusion, pneumothorax) can be condensed, positive incidental findings like aortic atherosclerosis are often clinically significant for cardiovascular risk stratification and should ideally be reflected in the summary or at least not ignored if they constitute a distinct finding from the primary diagnosis.",
+      "evidence": "Findings: 'There are atherosclerotic changes of the aorta. Arthritic changes of the skeletal structures are noted.' Impression: 'COPD and small left basilar scar.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a slight terminological inconsistency regarding the location of the scarring. The Findings describe it as being in the 'left cardiophrenic region,' while the Impression describes it as 'left basilar.' While these areas overlap, 'cardiophrenic' is more specific to the angle between the heart and diaphragm, whereas 'basilar' refers generally to the lung bases. This is a minor discrepancy that does not change clinical management but reduces precision.",
+      "evidence": "Findings: 'small area scarring is seen in the left cardiophrenic region.' Impression: 'small left basilar scar.'"
+    }
+  ]
+}

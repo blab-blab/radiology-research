@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains incomplete sentences and missing words, specifically missing the date of the prior CT study, which creates awkward phrasing.",
+      "evidence": "previous CT chest study from."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error / missing word in the description of the opacity's location.",
+      "evidence": "a large left upper lobe"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency in the descriptor used for the aspergilloma between Findings and Impression.",
+      "evidence": "Findings states 'reflecting a superimposed aspergilloma' while Impression states 'Stable suspected superimposed left upper lobe aspergilloma'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The addition of 'suspected' in the Impression slightly alters the confidence level established in the Findings, where it is described more definitively as reflecting an aspergilloma.",
+      "evidence": "Findings: 'reflecting a superimposed aspergilloma' vs. Impression: 'Stable suspected superimposed... aspergilloma'"
+    }
+  ]
+}

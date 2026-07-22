@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings and Impression are too brief and generic to be meaningfully separated or evaluated for completeness. The Findings do not mention basic required elements of a chest radiograph report (e.g., pleural spaces, bony structures), and the Impression acts as a blanket statement that does not clearly outline the specific routine negatives evaluated.",
+      "evidence": "Findings: The heart and lungs have in the interval. Both lungs are clear and expanded. Heart and mediastinum normal. Impression: No active disease."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The first sentence in the Findings is grammatically incomplete and missing a key verb, making it ambiguous.",
+      "evidence": "The heart and lungs have in the interval."
+    }
+  ]
+}

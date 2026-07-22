@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the 5 mm stable right apical nodule) that is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'A 5 mm stable right apical nodule.' Impression: 'No acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (the 5 mm nodule) lacks any recommendation or follow-up language, which is inappropriate for a potentially clinically relevant lesion.",
+      "evidence": "Findings: 'A 5 mm stable right apical nodule.' Impression: 'No acute cardiopulmonary process.'"
+    }
+  ]
+}

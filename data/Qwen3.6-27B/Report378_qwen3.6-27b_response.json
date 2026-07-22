@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically significant findings. The report lacks the necessary descriptive evidence to support the conclusions.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic conclusions (atelectasis, no TB, normal heart) that are completely unsupported by the Findings section, which is empty. There is a total disconnect between the data presented and the conclusion drawn.",
+      "evidence": "Findings: nan ... Impression: Minimal atelectasis right base. No evidence of tuberculosis."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report makes definitive negative claims ('No evidence of tuberculosis') without providing the radiological findings that support this exclusion. Without findings, it is unclear if the study was adequate to rule out TB or if this is an unsupported assertion.",
+      "evidence": "No evidence of tuberculosis."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report expresses false certainty about negative findings (TB exclusion) and positive findings (atelectasis) in the absence of any described imaging features to justify these levels of confidence.",
+      "evidence": "No evidence of tuberculosis."
+    }
+  ]
+}

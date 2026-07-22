@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of cardiomegaly ('cardiac silhouette is enlarged'), which is a clinically significant abnormality distinct from the pulmonary findings. While routine negatives are condensed, positive structural abnormalities should be reflected in the summary.",
+      "evidence": "Findings: 'The cardiac silhouette is enlarged.' Impression: 'Bibasilar airspace disease...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency regarding laterality and plurality of effusions. The Findings specify a 'small right pleural effusion' (singular, right-sided), whereas the Impression states 'small effusions' (plural). This implies bilateral effusions in the summary when only one was explicitly identified in the findings.",
+      "evidence": "Findings: 'small right pleural effusion' vs Impression: 'small effusions'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report describes acute pathology (bibasilar airspace opacities and cardiomegaly) suggestive of conditions like pneumonia or heart failure. However, it provides no recommendation for clinical correlation, comparison with prior studies, or further workup. For significant acute findings, a lack of any guidance on next steps is a deficiency.",
+      "evidence": "Impression: 'Bibasilar airspace disease left greater than right with small effusions.' (No follow-up or correlation suggested)"
+    }
+  ]
+}

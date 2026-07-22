@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the specific findings of 'left pleural thickening' and a 'nodular opacity within the left midlung'. These are clinically significant abnormalities that require characterization or follow-up, yet the impression only states there is 'no acute cardiopulmonary abnormality', effectively hiding these findings from the clinician.",
+      "evidence": "Findings: 'Stable obscuration of the left cardiac... Stable nodular opacity within the left midlung.' Impression: '1. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction between the Findings and the Impression. The Findings describe specific abnormalities (pleural thickening, nodular opacity), while the Impression claims there is 'No acute cardiopulmonary abnormality'. Furthermore, the Impression adds a conclusion ('No evidence of tuberculosis') that is not supported by any specific analysis in the Findings section.",
+      "evidence": "Findings describe 'nodular opacity'; Impression states 'No acute cardiopulmonary abnormality' and 'No evidence of tuberculosis' without addressing the nodule."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'nodular opacity' but provides no recommendation for further evaluation, comparison with prior imaging (beyond stating it is stable), or clinical correlation. Given that pulmonary nodules require specific management pathways (e.g., Fleischner guidelines), the lack of any guidance on how to handle this finding is a critical omission.",
+      "evidence": "Findings: 'Stable nodular opacity within the left midlung.' Impression: [No mention of nodule or follow-up]."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a grammatical error and fragmented sentence ('Cardiomediastinal silhouette is stable. are unremarkable.') which creates ambiguity about what structures are being described as unremarkable.",
+      "evidence": "'Cardiomediastinal silhouette is stable. are unremarkable.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression asserts 'No evidence of tuberculosis' with false certainty. A single radiology report finding a 'stable nodular opacity' cannot definitively rule out tuberculosis without specific features (like cavitation or tree-in-bud) being explicitly analyzed and excluded, or clinical context. This is an unsupported absolute statement.",
+      "evidence": "Impression: '2. No evidence of tuberculosis.'"
+    }
+  ]
+}

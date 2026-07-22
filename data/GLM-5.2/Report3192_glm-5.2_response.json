@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the emphysematous changes and calcified granulomas, which are clinically relevant findings explicitly mentioned in the Findings.",
+      "evidence": "Lucencies throughout the chest representing emphysematous change. Scattered bilateral calcified granulomas."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'This may represent superimposed, adenopathy cannot be excluded on this exam' is slightly awkward and grammatically disjointed.",
+      "evidence": "This may represent superimposed, adenopathy cannot be excluded on this exam."
+    }
+  ]
+}

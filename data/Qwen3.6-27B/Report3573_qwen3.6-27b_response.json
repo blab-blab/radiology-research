@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific chronic/incidental findings noted in the Findings (aortic tortuosity/calcification and spinal degenerative changes/scoliosis). While these are not acute, they are clinically relevant for patient history and baseline comparison. The summary 'No acute intrathoracic abnormality' is too broad to capture the presence of these documented abnormalities, failing to distinguish between a completely normal study and one with chronic changes.",
+      "evidence": "Findings: 'The thoracic aorta is mildly tortuous and calcified... Mild degenerative changes of the thoracic spine. Mild levoscoliosis...' vs Impression: '1. No acute intrathoracic abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly document abnormalities (aortic calcification, spinal changes), yet the Impression states there is 'No acute intrathoracic abnormality.' While technically true regarding acuity, it creates a slight disconnect where the reader might assume the study was entirely unremarkable if they only read the impression, missing the documented chronic pathology.",
+      "evidence": "Findings list specific abnormalities; Impression summarizes as 'No acute... abnormality' without qualifying that chronic abnormalities were present."
+    }
+  ]
+}

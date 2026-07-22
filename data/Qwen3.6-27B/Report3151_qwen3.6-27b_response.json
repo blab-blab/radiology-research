@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a significant grammatical error ('in the setting of is concerning') that renders the sentence incoherent and difficult to parse. This violates the requirement for clear, unambiguous language.",
+      "evidence": "Lingular airspace disease which in the setting of is concerning for pneumonia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'in the setting of' implies a specific clinical context or comorbidity that justifies the diagnosis, but no such context is provided in the Findings. This creates false certainty by implying supporting evidence exists when it does not.",
+      "evidence": "which in the setting of is concerning for pneumonia"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a likely acute pathology (pneumonia) but fails to provide any recommendation regarding follow-up imaging or clinical correlation, which is standard for actionable findings.",
+      "evidence": "Impression: 1. Lingular airspace disease which in the setting of is concerning for pneumonia."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'There is lingular airspace disease' as a factual observation, while the Impression hedges with 'concerning for pneumonia'. While not a direct contradiction, the lack of clarity in the Impression makes it difficult to determine if the radiologist is confirming the finding or merely speculating due to the garbled syntax.",
+      "evidence": "Findings: There is lingular airspace disease. ... Impression: ...concerning for pneumonia."
+    }
+  ]
+}

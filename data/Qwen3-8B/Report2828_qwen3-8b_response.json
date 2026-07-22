@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (i.e., the degenerative changes in the thoracic spine) and misrepresents the lung findings as 'suggestive of emphysema' without supporting evidence.",
+      "evidence": "Findings: 'Degenerative changes in the thoracic spine.' Impression: 'Findings suggestive of emphysema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression makes a recommendation for a finding (emphysema) that is not supported by the Findings, and there is no mention of follow-up or clinical correlation for the degenerative changes.",
+      "evidence": "Impression: 'Findings suggestive of emphysema. No acute cardiopulmonary process.'"
+    }
+  ]
+}

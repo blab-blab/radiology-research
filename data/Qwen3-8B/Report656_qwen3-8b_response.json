@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The report includes 'no effusions or overt evidence of CHF' in the Impression, but the Findings section is blank, making it impossible to determine if any findings were actually present.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a finding that is described as 'mild cardiomegaly as before' and 'no acute abnormalities since the previous chest radiograph.' This is a significant finding that may require monitoring or further evaluation, yet no actionable language is provided.",
+      "evidence": "Impression: Mild cardiomegaly as before with no effusions or overt evidence of CHF. Large lung volumes as before. No acute airspace disease. Stable mediastinal contour. No acute abnormalities since the previous chest radiograph."
+    }
+  ]
+}

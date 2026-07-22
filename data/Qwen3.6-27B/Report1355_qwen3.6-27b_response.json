@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a grammatical error ('due at in part') and is wordy/awkwardly phrased compared to standard concise radiology syntax. It lists multiple differential diagnoses in a run-on manner rather than synthesizing them clearly.",
+      "evidence": "bibasilar opacities due at in part to atelectasis, infiltrates, pulmonary edema difficult to entirely exclude."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe 'indistinct central vascular margination' which suggests vascular congestion/edema, but the Impression does not explicitly mention vascular findings or heart size assessment (which was noted as normal in findings), creating a slight disconnect in how the etiology of the opacities is framed. The shift from specific vascular description to a broad list of causes without linking them is a minor inconsistency in narrative flow.",
+      "evidence": "Findings: 'indistinct central vascular margination' vs Impression: 'bibasilar opacities due at in part to atelectasis, infiltrates, pulmonary edema...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies indeterminate findings (opacities that could be atelectasis, infection, or edema) but provides no recommendation for clinical correlation, comparison with prior studies, or follow-up imaging. Given the ambiguity ('difficult to entirely exclude'), a suggestion for clinical correlation or short-interval follow-up is standard of care to ensure patient safety.",
+      "evidence": "Impression ends with 'pulmonary edema difficult to entirely exclude.' without any subsequent recommendation."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'difficult to entirely exclude' is vague and non-standard. It fails to clearly distinguish between the likelihood of atelectasis (likely given low volumes) versus pneumonia/edema (possible). This excessive hedging obscures the clinical probability, making it harder for the clinician to triage urgency.",
+      "evidence": "pulmonary edema difficult to entirely exclude"
+    }
+  ]
+}

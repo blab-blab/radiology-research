@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of multilevel degenerative disc disease of the thoracic spine, which is explicitly mentioned in the Findings.",
+      "evidence": "Findings: 'Multilevel degenerative disc disease of the thoracic spine noted.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (degenerative disc disease) is not addressed with any recommendation or follow-up, which is inappropriate for a non-urgent but potentially relevant finding.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

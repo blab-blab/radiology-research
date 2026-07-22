@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely. The Findings section is empty, but the Impression only partially addresses the findings that were present in the original report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise. The phrase 'possibly cyst, scarring, or pneumonia' is unnecessarily verbose and could be simplified for clarity.",
+      "evidence": "There is minimal streaky opacity in the posterior lungs, possibly cyst, scarring, or pneumonia."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for an uncertain finding. The Impression does not recommend further imaging, clinical correlation, or specialist consultation, which is required for an indeterminate finding.",
+      "evidence": "There is minimal streaky opacity in the posterior lungs, possibly cyst, scarring, or pneumonia."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'possibly' is appropriate for an uncertain finding, but the report could have been more precise in specifying the likelihood or the need for further evaluation.",
+      "evidence": "There is minimal streaky opacity in the posterior lungs, possibly cyst, scarring, or pneumonia."
+    }
+  ]
+}

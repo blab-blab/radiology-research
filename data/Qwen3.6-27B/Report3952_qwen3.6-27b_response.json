@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant findings present in the Findings section. Specifically, 'Pulmonary artery prominence' is a potentially actionable finding (suggesting pulmonary hypertension or embolism) that is not mentioned in the summary. Additionally, while 'unchanged elevation of the right hemidiaphragm' may be chronic, its omission alongside the acute-sounding 'No acute cardiopulmonary abnormality' creates an incomplete picture of the patient's status.",
+      "evidence": "Findings: 'Pulmonary artery prominence.' Impression: '1. Mild cardiomegaly. No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed findings and the broad summary. The Findings note 'Pulmonary artery prominence,' which is an abnormality, yet the Impression states 'No acute cardiopulmonary abnormality.' While this may be interpreted as 'no *acute* process' (implying chronic PAH), the phrasing is slightly contradictory without qualifying that the prominence is likely chronic or stable, especially since stability was not explicitly confirmed for the PA in the findings (only the diaphragm was noted as unchanged).",
+      "evidence": "Findings: 'Pulmonary artery prominence.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Pulmonary artery prominence' in the findings but provides no recommendation or comment on it in the impression. This is a significant finding that warrants clinical correlation (e.g., echocardiogram) or comparison with prior studies to determine if it represents pulmonary hypertension. The absence of any guidance for this specific abnormality constitutes a failure to address an uncertain/actionable finding.",
+      "evidence": "Findings: 'Pulmonary artery prominence.' Impression: [No mention of PA prominence or recommendation for echo/correlation]"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of borderline heart size, which is clinically relevant and could be related to the chronic obstructive pulmonary disease mentioned.",
+      "evidence": "Findings: 'Borderline heart size. The lungs are hyperexpanded and hyperlucent compatible with chronic obstructive pulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or next steps for the borderline heart size or the chronic obstructive pulmonary disease, which are both potentially actionable findings.",
+      "evidence": "Impression: 'Findings of chronic obstructive pulmonary disease.'"
+    }
+  ]
+}

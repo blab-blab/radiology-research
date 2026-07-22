@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of bilateral breast implants, which was explicitly noted in the Findings.",
+      "evidence": "Incidental note of bilateral breast implants."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a typographical or grammatical error in the Findings that makes the sentence slightly awkward to read.",
+      "evidence": "expanded area heart and mediastinum are normal"
+    }
+  ]
+}

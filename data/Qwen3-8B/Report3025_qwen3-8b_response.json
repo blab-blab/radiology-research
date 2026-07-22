@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific next steps for a borderline finding, which could be clinically relevant if the 'no acute cardiopulmonary abnormality' is interpreted as a normal finding. However, the absence of a recommendation is appropriate for a normal study, but the lack of follow-up language for a borderline finding (e.g., 'no acute cardiopulmonary abnormality') could be seen as missing an opportunity for clarification or further evaluation if there is uncertainty.",
+      "evidence": "Impression: No acute cardiopulmonary abnormality."
+    }
+  ]
+}

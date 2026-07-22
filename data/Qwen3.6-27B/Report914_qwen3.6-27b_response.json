@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section ends with the word 'Normal.' on a separate sentence after listing specific findings. This is redundant and slightly awkward phrasing, as the preceding sentences already described the normal structures and the incidental finding. It adds no clinical value.",
+      "evidence": "Middle lobe calcified granulomas. Normal."
+    }
+  ]
+}

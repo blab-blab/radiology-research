@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of hyperexpanded lungs, which is a significant abnormality that should be reflected in the summary.",
+      "evidence": "Findings: 'Hyperexpanded lungs. Lungs are clear without focal consolidation, effusion, or pneumothorax. Normal heart size. Multiple surgical clips overlie the midabdomen.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the hyperexpanded lungs, which could indicate underlying chronic obstructive pulmonary disease (COPD) or other chronic conditions requiring follow-up.",
+      "evidence": "Impression: 'Negative for acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of an elevated right hemidiaphragm. While routine negatives (no effusion/pneumothorax) can be condensed, an elevated hemidiaphragm is a distinct anatomical abnormality that may have clinical significance (e.g., phrenic nerve palsy, subpulmonic effusion, eventration) and should not be silently dropped from the summary.",
+      "evidence": "Findings: 'Elevated right hemidiaphragm.' Impression: [Does not mention diaphragm]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in how findings are grouped. The Findings list the elevated hemidiaphragm as a separate observation, but the Impression ignores it entirely, creating a disconnect between the detailed observations and the final summary.",
+      "evidence": "Findings lists 'Elevated right hemidiaphragm' separately from the airspace disease; Impression only addresses airspace disease."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('airspace disease, may reflect atelectasis or pneumonia') but provides no recommendation for clinical correlation or follow-up. Given the differential includes pneumonia, a suggestion for clinical correlation (e.g., 'clinical correlation recommended' or 'follow-up imaging if symptoms persist') is standard and necessary to guide management.",
+      "evidence": "Impression: 'Right middle lobe airspace disease may reflect atelectasis or pneumonia.' [No recommendation provided]"
+    }
+  ]
+}

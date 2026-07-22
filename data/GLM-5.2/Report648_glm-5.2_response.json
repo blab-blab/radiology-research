@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding (the calcified granuloma) mentioned in the Findings. While it is a benign and non-acute finding, standard radiology practice dictates that it should still be briefly acknowledged in the summary rather than omitted entirely.",
+      "evidence": "Findings: \"There is a calcified granuloma in the right lower lobe.\" vs Impression: \"No acute findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings mention a non-acute finding (calcified granuloma) and mild hypoinflation, which technically makes 'No acute findings' a slight oversimplification, though the clinical takeaway remains accurate.",
+      "evidence": "Findings: \"calcified granuloma... mildly hypoinflated\" vs Impression: \"No acute findings.\""
+    }
+  ]
+}

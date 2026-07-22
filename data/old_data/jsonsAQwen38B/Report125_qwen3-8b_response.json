@@ -1,0 +1,21 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 5,
+    "internal_consistency": 5,
+    "actionability_language": 3,
+    "uncertainty_handling": 5
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings (sternotomy changes), which may be important for clinical correlation or follow-up.",
+      "evidence": "Findings: 'sternotomy changes are again noted.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks specific recommendations for the 'sternotomy changes' noted in the Findings, which may require clinical correlation or further imaging.",
+      "evidence": "Findings: 'sternotomy changes are again noted.' Impression: 'No acute disease.'"
+    }
+  ]
+}

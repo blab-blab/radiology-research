@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation is overly specific and potentially more aggressive than necessary for a stable, non-urgent finding. The report suggests 'correlate clinically' which is appropriate, but the phrase 'possibly consistent with enlarged pulmonary arteries/pulmonary hypertension' introduces a level of uncertainty that may not be fully supported by the findings. A more neutral or less specific recommendation would be more appropriate for a stable, non-urgent finding.",
+      "evidence": "Stable, mild prominence of the bilateral hilar regions, possibly consistent with enlarged pulmonary arteries/pulmonary hypertension. Please correlate clinically."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding ('possibly due to airspace disease or atelectasis') but provides no recommendation for clinical correlation or follow-up. While not a critical emergency, distinguishing between pneumonia and atelectasis often requires clinical context (e.g., fever, symptoms) or short-interval follow-up imaging if the diagnosis is unclear. The absence of any guidance (even generic 'clinical correlation') for an equivocal finding warrants a slight deduction from the top score.",
+      "evidence": "Impression: Obscured right heart with streaky right medial basilar airspace opacities, possibly due to airspace disease versus atelectasis."
+    }
+  ]
+}

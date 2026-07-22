@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'cardiomegaly or less, pericardial effusion is suspected' is grammatically awkward and non-standard, making it difficult to parse the intended clinical meaning.",
+      "evidence": "however, cardiomegaly or less, pericardial effusion is suspected."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'less pericardial effusion' in the Impression is vague and non-standard radiology phrasing.",
+      "evidence": "Suspected cardiomegaly, less pericardial effusion."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the right anterior hemidiaphragm eventration, which is a distinct anatomical finding noted in the Findings section.",
+      "evidence": "eventration of the anterior right hemidiaphragm"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency between Findings and Impression regarding the recommendation for comparison studies.",
+      "evidence": "Findings: \"with no comparison studies\" vs Impression: \"Prior comparison studies would be helpful.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge 'suspected' is slightly miscalibrated for a pericardial effusion that is not definitively identified, where phrasing like 'cannot be excluded' might be more appropriate.",
+      "evidence": "pericardial effusion is suspected."
+    }
+  ]
+}

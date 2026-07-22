@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'scattered chronic appearing irregular interstitial markings'. While hyperinflation is the dominant feature, chronic interstitial changes are clinically significant (suggesting COPD/emphysema or fibrosis) and should be reflected in the summary to guide clinical management, rather than being buried in the findings.",
+      "evidence": "Findings: 'Scattered chronic appearing irregular interstitial markings...'; Impression: 'Hyperinflated lungs, air trapping versus inspiratory.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the characterization of the hyperinflation. The Findings describe objective signs of chronic hyperinflation ('flattened diaphragm', 'increased retrosternal airspace'), whereas the Impression hedges significantly by suggesting it might be technical ('air trapping versus inspiratory'). While not a direct contradiction, the Impression downplays the structural evidence presented in the Findings.",
+      "evidence": "Findings: 'flattened diaphragm and increased retrosternal airspace'; Impression: 'air trapping versus inspiratory'"
+    }
+  ]
+}

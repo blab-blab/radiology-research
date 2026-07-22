@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of thoracic injury, which is not addressed in the Findings. The report fails to capture the main finding of no injury, which is implied but not explicitly stated.",
+      "evidence": "Findings: 'The lungs are clear. The cardiomediastinal silhouette is within normal limits. No pleural effusion is identified.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal finding, which is appropriate, but the Impression is overly vague and fails to provide any actionable information, especially if the report was intended for a specific clinical context (e.g., trauma or follow-up).",
+      "evidence": "Impression: 'No evidence of thoracic injury.'"
+    }
+  ]
+}

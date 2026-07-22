@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and typos that render sentences incoherent and difficult to read. Phrases like 'The there is', 'pattern the lungs', and 'of chest for further characterization' are syntactically broken.",
+      "evidence": "\"The there is a diffuse reticulonodular pattern the lungs bilaterally.\" ... \"of chest for further characterization.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for next steps is grammatically incomplete and lacks specificity. It mentions 'of chest' (likely meaning CT or MRI) but fails to specify the modality, contrast status, or urgency, making it clinically ambiguous.",
+      "evidence": "\"of chest for further characterization.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state 'Cardiomediastinal silhouettes are within normal limits,' which typically argues against acute heart failure (which usually presents with cardiomegaly or vascular congestion). The Impression lists 'heart failure' as a primary differential without acknowledging this discrepancy or qualifying it appropriately, creating a slight logical tension.",
+      "evidence": "Findings: \"Cardiomediastinal silhouettes are within normal limits.\" vs Impression: \"may represent heart failure\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "While the use of 'may represent' is appropriate for an indeterminate pattern, the list of differentials (heart failure, opportunistic infection, idiopathic interstitial pneumonitis) is broad and somewhat speculative without clinical context. However, this is a minor issue compared to the clarity problems.",
+      "evidence": "\"The this may represent heart failure, opportunistic infection, or idiopathic interstitial pneumonitis.\""
+    }
+  ]
+}

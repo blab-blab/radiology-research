@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the posttraumatic deformities of the ribs, which are a clinically relevant finding.",
+      "evidence": "Findings: 'There are posttraumatic deformities of the right posterior ribs.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is unnecessarily wordy and lacks precision, particularly in the first bullet point.",
+      "evidence": "Impression: '1. Right lower lobe pulmonary nodule. for better characterization.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The nodule is not characterized as indeterminate, and no specific follow-up is recommended despite its size and new appearance.",
+      "evidence": "Impression: '1. Right lower lobe pulmonary nodule. for better characterization.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The second bullet point is redundant and could be more concise, as the absence of acute pulmonary process is already implied by the findings.",
+      "evidence": "Impression: '2. No acute pulmonary process.'"
+    }
+  ]
+}

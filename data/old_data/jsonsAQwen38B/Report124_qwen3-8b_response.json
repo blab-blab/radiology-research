@@ -1,0 +1,36 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits key findings from the Findings section, such as the 'limited assessment of heart size due to obscured heart' which is not reflected in the Impression.",
+      "evidence": "Findings: 'Limited assessment of heart size due to obscured heart.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more precise, particularly in the phrase 'which may be secondary to crowding, infiltrates or pulmonary edema.'",
+      "evidence": "Right lung bronchovascular crowding and indistinct vascular margination which may be secondary to crowding, infiltrates or pulmonary edema."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'which may be secondary to crowding, infiltrates or pulmonary edema' introduces uncertainty not clearly supported by the Findings, creating a minor inconsistency.",
+      "evidence": "Right lung bronchovascular crowding and indistinct vascular margination which may be secondary to crowding, infiltrates or pulmonary edema."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or next steps for the identified pleural effusions and other findings, which is inappropriate for abnormal findings.",
+      "evidence": "Large left pleural effusion with minimal residual left lung aeration. Small right pleural effusion."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'which may be secondary to crowding, infiltrates or pulmonary edema' introduces unnecessary uncertainty without clear clinical justification.",
+      "evidence": "Right lung bronchovascular crowding and indistinct vascular margination which may be secondary to crowding, infiltrates or pulmonary edema."
+    }
+  ]
+}

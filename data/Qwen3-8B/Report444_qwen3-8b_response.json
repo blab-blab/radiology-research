@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific next steps for a finding that may require follow-up, despite being non-urgent. While the finding is normal, the absence of a recommendation for routine follow-up is acceptable, but the report could have included a more precise statement about the absence of any actionable findings.",
+      "evidence": "Impression: No acute radiographic cardiopulmonary process."
+    }
+  ]
+}

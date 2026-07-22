@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical errors and awkward phrasing in the Findings section.",
+      "evidence": "There are no of pleural effusion. opacities representing surgical clips..."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains fragmented, confusing language that obscures the recommended next step.",
+      "evidence": "...chest for further evaluation. Result notification Primordial."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for further evaluation is generic and lacks specificity (e.g., omitting 'CT' before 'chest' and failing to specify with or without contrast).",
+      "evidence": "chest for further evaluation."
+    }
+  ]
+}

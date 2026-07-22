@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Missing punctuation and grammatical errors in the Findings section make the text slightly ambiguous and unpolished. 'Normal heart size mediastinal contours' lacks a conjunction or comma. 'Visualized are unremarkable in appearance' is awkwardly phrased and missing a noun (e.g., 'Visualized bones').",
+      "evidence": "Normal heart size mediastinal contours. ... Visualized are unremarkable in appearance."
+    }
+  ]
+}

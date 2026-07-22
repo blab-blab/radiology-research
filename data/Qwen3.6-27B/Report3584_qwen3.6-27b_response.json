@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The 'Findings' section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the conclusions in the Impression. The Impression cannot be evaluated for completeness against Findings because no Findings exist.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific diagnostic conclusions (pneumonia, atelectasis) that are completely unsupported by the Findings section, which is blank. There is a total disconnect between the two sections.",
+      "evidence": "Findings: nan ... Impression: ... concerning for pneumonia or aspiration."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a clinically significant finding ('focal airspace disease... concerning for pneumonia') but provides no recommendation for clinical correlation, follow-up imaging, or treatment consideration. Given the potential seriousness of pneumonia/aspiration, silence on next steps is a critical omission.",
+      "evidence": "Impression: ...concerning for pneumonia or aspiration."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "While the Impression uses appropriate hedging ('concerning for'), it is impossible to calibrate this uncertainty against the Findings because the Findings are missing. The report fails to provide the basis for the level of certainty expressed.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

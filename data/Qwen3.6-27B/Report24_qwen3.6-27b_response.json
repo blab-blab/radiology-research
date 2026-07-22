@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'incompletely evaluated lumbar levoscoliosis'. While this is a musculoskeletal/incidental finding, it is explicitly noted as 'incompletely evaluated' in the Findings. A score of 4 requires every clinically significant or uncertain finding to be reflected. Omitting an incomplete evaluation entirely from the summary means the reader might miss that the spine was not fully assessed, which is a relevant detail for clinical context (e.g., if back pain is present). It falls to a 2 because it omits a secondary but explicitly flagged detail.",
+      "evidence": "Findings: 'There is incompletely evaluated lumbar levoscoliosis.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency in scope. The Findings explicitly state that the bone evaluation was 'limited' and noted scoliosis, implying the study is not a comprehensive skeletal survey. The Impression states 'No acute cardiopulmonary abnormality', which is technically consistent with the lung/heart findings, but by omitting the skeletal limitation entirely, it creates a slight disconnect where the reader might assume a normal overall exam rather than a limited one with a specific incidental note. However, since the impression correctly summarizes the *cardiopulmonary* status (which was the primary focus), this is a minor wording/scope issue rather than a direct contradiction of facts.",
+      "evidence": "Findings: 'Limited bone evaluation...' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of 'incompletely evaluated lumbar levoscoliosis' suggests a limitation in the study's ability to fully assess the spine. While scoliosis itself is often chronic, the phrase 'incompletely evaluated' implies that if there were acute bony pathology (fracture, etc.), it might have been missed or not fully characterized. A score of 4 would ideally include a brief note such as 'dedicated spinal imaging recommended if clinical concern for osseous abnormality exists' or simply acknowledging the limitation in the impression to guide the clinician. The complete absence of any comment on this limitation is a miss in actionability regarding the study's limits.",
+      "evidence": "Findings: 'There is incompletely evaluated lumbar levoscoliosis.' Impression: [No mention of skeletal limitations or follow-up]."
+    }
+  ]
+}

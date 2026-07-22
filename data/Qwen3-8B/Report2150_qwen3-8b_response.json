@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of a 'small nodule seen in the left upper lung, possibly granuloma' by only stating 'Left lung nodule' without specifying the possibility of a granuloma, which is a clinically relevant differential.",
+      "evidence": "Findings: 'Small nodule seen in the left upper lung, possibly granuloma.' Impression: 'Left lung nodule.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up imaging in 6 months is somewhat generic and does not account for the nodule's size (small) and the possibility of a granuloma, which may not require immediate follow-up.",
+      "evidence": "Impression: 'If none are available, followup imaging in 6 months is suggested.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits secondary but clinically relevant findings mentioned in the Findings, specifically the borderline heart size and the degenerative changes of the thoracic spine.",
+      "evidence": "Heart size top normal. Degenerative changes thoracic spine."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Grammatical error ('a opacity') and awkward, wordy phrasing in the Impression make the recommendation slightly clunky.",
+      "evidence": "a opacity projecting over the left midlung. Comparison examinations would be useful. If no comparison examinations exist, would be helpful for further evaluation."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for an indeterminate lung opacity is too vague. Rather than generically stating 'further evaluation' would be helpful, it should specify the appropriate modality, such as a dedicated chest CT.",
+      "evidence": "If no comparison examinations exist, would be helpful for further evaluation."
+    }
+  ]
+}

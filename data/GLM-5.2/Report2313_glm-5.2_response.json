@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant detail. The Findings note a sternotomy, which indicates prior significant cardiothoracic surgery and is an important piece of clinical context that should be reflected in the summary.",
+      "evidence": "Findings: \"There has been sternotomy.\" | Impression: \"No acute pulmonary disease.\""
+    }
+  ]
+}

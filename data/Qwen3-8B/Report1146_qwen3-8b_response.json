@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of a calcified lingular pulmonary granuloma, which is explicitly mentioned in the Findings section.",
+      "evidence": "Findings: 'Calcified lingular pulmonary granuloma.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to address the presence of a calcified granuloma, which may have clinical implications (e.g., TB history, chronic infection), and no recommendation is made for further evaluation.",
+      "evidence": "Impression: 'No acute abnormality.'"
+    }
+  ]
+}

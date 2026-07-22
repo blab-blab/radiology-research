@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the heart as 'top normal in size,' which implies the upper limit of normal but not necessarily pathological enlargement. The Impression labels this as 'Mild cardiomegaly,' which is a definitive diagnosis of enlargement. This creates a contradiction between the descriptive finding (normal/borderline) and the diagnostic conclusion (abnormal).",
+      "evidence": "Findings: 'The heart is top normal in size.' vs Impression: 'Mild cardiomegaly'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('Mild cardiomegaly') for a finding described as 'top normal' in the findings section. 'Top normal' is an uncertain/borderline state that should be reflected with appropriate hedging (e.g., 'borderline cardiomegaly' or 'heart size at upper limits of normal') rather than asserting a pathological condition.",
+      "evidence": "Findings: 'top normal in size' -> Impression: 'Mild cardiomegaly'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'The mediastinum is Stable' is slightly non-standard and vague without context (stable compared to what?). While understandable, it lacks the precision of standard phrasing like 'Mediastinal contours are unremarkable' or 'Stable mediastinal widening.' Additionally, 'mild chronic changes' in the findings is somewhat vague regarding the specific nature of the changes (e.g., scarring, bronchial wall thickening), though this is common in brief reports.",
+      "evidence": "The mediastinum is Stable."
+    }
+  ]
+}

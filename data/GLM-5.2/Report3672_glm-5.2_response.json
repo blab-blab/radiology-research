@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings mentioned in the Findings, specifically the mild cardiomegaly and the post-surgical changes (aortic valve prosthesis and sternotomy).",
+      "evidence": "Findings: 'Mild cardiomegaly.' and 'Stable appearance of aortic valve prosthesis. Sternotomy.' vs Impression: 'Mild interstitial edema.'"
+    }
+  ]
+}

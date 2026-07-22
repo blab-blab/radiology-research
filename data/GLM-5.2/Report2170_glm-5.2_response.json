@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no underlying observation text to support the Impression. The report lacks basic structural completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The word 'Comparison' at the beginning of the Impression is awkwardly placed and lacks context, making the phrasing slightly ambiguous (e.g., it is unclear if it means 'in comparison to prior' or if it is a typo).",
+      "evidence": "Impression: Comparison Well-expanded and clear lungs."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Because the Findings section is blank, the statements made in the Impression are completely unsupported by any preceding text.",
+      "evidence": "Findings: nan vs. Impression: No acute cardiopulmonary abnormality identified."
+    }
+  ]
+}

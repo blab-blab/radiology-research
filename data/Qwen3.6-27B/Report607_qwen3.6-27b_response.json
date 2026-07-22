@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'scattered bilateral calcified pulmonary nodules'. While these are likely benign (granulomas), they are a distinct positive finding mentioned in the Findings section. A score of 4 requires every clinically significant or actionable finding to be reflected; omitting them entirely means the reader might miss that these were noted, potentially leading to unnecessary repeat imaging if not documented as stable/benign in the summary.",
+      "evidence": "Findings: 'Scattered bilateral calcified pulmonary nodules.' Impression: 'No acute cardiopulmonary process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the detailed Findings and the broad Impression. The Findings explicitly identify specific chronic changes (calcified nodules), while the Impression states 'No acute cardiopulmonary process' without acknowledging these chronic findings. While not a direct contradiction (chronic != acute), it creates a disconnect where the summary does not fully reflect the content of the body.",
+      "evidence": "Findings mention 'calcified pulmonary nodules'; Impression only says 'No acute cardiopulmonary process'."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'scattered bilateral calcified pulmonary nodules'. While often benign, standard practice for new or uncharacterized nodules (even if likely calcified) usually warrants a brief comment on stability or comparison with prior studies to confirm benignity, or at least acknowledging them in the impression so they are not overlooked. By omitting them from the Impression and providing no guidance (e.g., 'consistent with granulomatous disease, no follow-up needed' or 'compare with prior'), the report fails to provide appropriate clinical context for a positive finding.",
+      "evidence": "Findings: 'Scattered bilateral calcified pulmonary nodules.' Impression lacks any mention or recommendation regarding these nodules."
+    }
+  ]
+}

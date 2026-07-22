@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 2,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression uses the clinical diagnosis 'COPD' which is not explicitly stated in the Findings. The Findings only describe 'hyperinflation'. While hyperinflation is a sign of COPD, it is not synonymous (can be seen in asthma, emphysema without chronic bronchitis, or other obstructive diseases). The Impression should ideally reflect the radiographic finding ('Hyperinflated lungs') rather than asserting a specific clinical diagnosis not fully supported by the limited text provided.",
+      "evidence": "Findings: 'hyperinflation of the lungs' vs Impression: 'COPD'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report asserts a definitive clinical diagnosis ('COPD') based solely on radiographic hyperinflation. Hyperinflation is a non-specific finding. Without mention of parenchymal changes (e.g., bullae, attenuation) or clinical history in the findings, stating 'COPD' with certainty is an overreach. It should be phrased as 'Findings suggestive of COPD' or simply 'Hyperinflated lungs' to maintain radiological objectivity.",
+      "evidence": "Impression: 'COPD.'"
+    }
+  ]
+}

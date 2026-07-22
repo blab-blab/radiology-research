@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 2,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a new finding ('prominence of mediastinum') that is not mentioned in the Findings section. The Findings state 'Mediastinal contours are within normal limits' (implied by absence of abnormality description and explicit negatives for other structures) or simply omit it, but certainly do not describe prominence. This creates a direct contradiction where the conclusion claims an abnormality that was not documented in the body.",
+      "evidence": "Findings: '...without evidence of focal consolidation... Visualized osseous structures appear intact.' [No mention of mediastinum]. Impression: 'Mild nonspecific prominence of mediastinum...'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address the 'Technically limited study' noted in the Findings. A technically limited exam is a clinically significant constraint that affects diagnostic confidence and should be reflected in the impression or recommendations (e.g., suggesting repeat if clinical suspicion remains). By stating 'No acute cardiopulmonary abnormality' without qualifying the limitation, it overstates the certainty of the negative result.",
+      "evidence": "Findings: 'Technically limited study secondary to patient.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation to 'consider repeat CXR if any concern for vascular process' is vague and potentially misleading. If the mediastinum is truly prominent (as claimed in the impression), a CT angiogram or dedicated mediastinal imaging would be more appropriate than a repeat CXR, which has low sensitivity for vascular processes. Furthermore, since the finding wasn't in the findings, the recommendation lacks a clear basis.",
+      "evidence": "Impression: '...consider repeat CXR if any concern for vascular process.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('No acute cardiopulmonary abnormality') despite explicitly stating the study was 'Technically limited'. This represents false certainty; a limited study cannot definitively rule out acute abnormalities, so the impression should have hedged (e.g., 'No definite acute abnormality identified, though evaluation is limited').",
+      "evidence": "Findings: 'Technically limited study...' Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

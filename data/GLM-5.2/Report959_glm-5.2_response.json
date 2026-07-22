@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression identifies an uncertain finding (atelectasis vs. infiltrate) but provides no recommendation for clinical correlation or follow-up imaging to help resolve the etiology, which is warranted given the ambiguity.",
+      "evidence": "Patchy right lower lobe airspace disease may be due to atelectasis or infiltrate."
+    }
+  ]
+}

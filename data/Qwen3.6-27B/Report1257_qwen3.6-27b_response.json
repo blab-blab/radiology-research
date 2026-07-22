@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild cardiomegaly and lung hypoinflation. While 'Stigmata of cell disease' covers the skeletal findings, the cardiac silhouette size is a distinct clinical parameter often requiring monitoring or correlation with heart failure status, especially in patients with sickle cell disease. Omitting it reduces the completeness of the summary.",
+      "evidence": "Findings: 'Mild cardiomegaly.' Impression: Does not mention cardiomegaly."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of lung hypoinflation. In the context of a patient with sickle cell disease (implied by 'cell disease'), hypoinflation can be clinically significant regarding acute chest syndrome risk or restrictive physiology, so it should ideally be reflected in the summary alongside the atelectasis.",
+      "evidence": "Findings: 'Hypoinflation of the lungs.' Impression: Does not mention hypoinflation."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Stigmata of cell disease' is non-standard and slightly ambiguous. While likely referring to Sickle Cell Disease given the context of AVN and cholelithiasis, it is not a standard radiological term for the specific skeletal findings described (AVN, vertebral changes). It forces the reader to infer the specific diagnosis rather than stating 'Findings consistent with sickle cell disease' or listing the specific abnormalities.",
+      "evidence": "Impression: '2. Stigmata of cell disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings state the right basilar opacity 'may represent atelectasis' (uncertain), but the Impression states it is 'favored to represent atelectasis'. While 'favored' is a reasonable hedge, the shift from 'may' to 'favored' without additional justification in the impression slightly overstates confidence, though this is minor.",
+      "evidence": "Findings: 'Right basilar opacity may represent atelectasis.' Impression: 'Right basilar opacities favored to represent atelectasis.'"
+    }
+  ]
+}

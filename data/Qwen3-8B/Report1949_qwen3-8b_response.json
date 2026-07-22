@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail from the Findings, specifically the mention of 'no acute airspace disease' which is not reflected in the Impression.",
+      "evidence": "Findings: 'No acute airspace disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily wordy and lacks precision, particularly with the phrase 'appearance of emphysema' which is vague and not standard radiology phrasing.",
+      "evidence": "Impression: 'There are chronic changes in both lungs with appearance of emphysema.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'Findings are grossly unchanged compared with prior chest CT from' is incomplete and introduces ambiguity, making it unclear what the prior study was or how the findings compare.",
+      "evidence": "Impression: 'Findings are grossly unchanged compared with prior chest CT from.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for a finding that may require clinical correlation, especially given the mention of chronic changes and emphysema.",
+      "evidence": "Impression: 'There are chronic changes in both lungs with appearance of emphysema.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The term 'appearance of emphysema' is used without appropriate hedging, which may imply certainty where there is uncertainty about the diagnosis.",
+      "evidence": "Impression: 'There are chronic changes in both lungs with appearance of emphysema.'"
+    }
+  ]
+}

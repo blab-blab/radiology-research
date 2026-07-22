@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of bibasilar atelectasis mentioned in the Findings. While 'pulmonary edema' is added, the specific presence of atelectasis (a distinct entity from edema) is not addressed or summarized, leading to an incomplete clinical picture.",
+      "evidence": "Findings: 'right greater than left bibasilar atelectasis.' Impression: 'bilateral pleural effusions... Early interstitial show pulmonary edema.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a new diagnosis ('pulmonary edema') that is not explicitly stated in the Findings. The Findings mention 'B-lines' and 'atelectasis', but do not conclude pulmonary edema. While B-lines suggest edema, the Impression should ideally reflect the terminology used in the Findings or clearly link the two without introducing a new diagnostic label unsupported by the text provided.",
+      "evidence": "Findings: 'B-lines seen at the lung bases.' Impression: 'Early interstitial show pulmonary edema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant pathology (bilateral pleural effusions, pulmonary edema) but provides no recommendation for clinical correlation, comparison with prior studies (despite mentioning 'unchanged' contours), or follow-up. Given the acute nature of potential heart failure exacerbation suggested by these findings, a lack of guidance is a significant omission.",
+      "evidence": "Impression: 'bilateral pleural effusions, right larger than left. Early interstitial show pulmonary edema.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Early interstitial show pulmonary edema' is grammatically awkward and non-standard. It should likely read 'Early interstitial changes suggestive of pulmonary edema' or similar.",
+      "evidence": "Impression: 'Early interstitial show pulmonary edema.'"
+    }
+  ]
+}

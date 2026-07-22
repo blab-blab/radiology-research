@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. The stable calcified right peritracheal lymph node is mentioned in the Findings but is not reflected or summarized in the Impression.",
+      "evidence": "Findings: \"There are stable calcified right peritracheal lymph.\" vs Impression: \"No acute cardiopulmonary finding.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression does not strictly contradict the Findings, stating \"No acute cardiopulmonary finding\" ignores the presence of the calcified lymph node, making the summary slightly incomplete relative to the documented observations.",
+      "evidence": "Findings: \"There are stable calcified right peritracheal lymph.\" vs Impression: \"No acute cardiopulmonary finding.\""
+    }
+  ]
+}

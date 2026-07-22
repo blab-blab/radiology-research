@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the key finding of 'some scattered of right base atelectasis' and fails to clearly reflect the presence of a 'right pleural effusion that is increased'. The main findings are not fully captured in the Impression.",
+      "evidence": "Findings: 'Some scattered of right base atelectasis are seen. Surgical remain in. The left lung appears clear.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Scattered of right base atelectasis' is grammatically incorrect and unclear, which reduces clarity and conciseness.",
+      "evidence": "Impression: 'Scattered of right base atelectasis.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'Increased' in reference to the pleural effusion, but this is not clearly linked to the finding, creating minor inconsistency in phrasing.",
+      "evidence": "Impression: '1. Small right pleural effusion. Increased.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps for the right pleural effusion or the atelectasis, which are clinically relevant findings that may require follow-up.",
+      "evidence": "Impression: '1. Small right pleural effusion. Increased. 2. No pneumothorax is seen. 3. Scattered of right base atelectasis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Surgical remain in' is unclear and likely a typo or grammatical error, which reduces clarity and conciseness.",
+      "evidence": "Findings: 'Surgical remain in.'"
+    }
+  ]
+}

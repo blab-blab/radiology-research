@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of thoracic aorta tortuosity mentioned in the Findings. While it may not be an acute process, it is a clinically significant finding that should be reflected in the summary.",
+      "evidence": "Findings: \"Tortuosity of the thoracic aorta.\" Impression: \"No acute cardiopulmonary process.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute cardiopulmonary process, which implicitly covers the lungs, pleura, and heart. However, the thoracic aorta is part of the cardiopulmonary system, and the presence of aortic tortuosity makes the blanket statement slightly imprecise, even if it is not an acute process.",
+      "evidence": "Findings: \"Tortuosity of the thoracic aorta.\" Impression: \"No acute cardiopulmonary process.\""
+    }
+  ]
+}

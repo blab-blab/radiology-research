@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Heart size at the upper limits of normal' (borderline cardiomegaly). While not an acute emergency, it is a distinct clinical finding separate from the pulmonary and mediastinal issues. The Impression focuses heavily on the lungs and mediastinum but fails to summarize the cardiac silhouette status, which could be relevant for fluid management or cardiac workup.",
+      "evidence": "Findings: 'Heart size at the upper limits of normal.' Impression: [Does not mention heart size]"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Patchy bibasilar air airspace opacities' and concludes they represent an 'acute infectious process'. For a finding suggestive of acute pneumonia, standard practice often includes a recommendation for clinical correlation or follow-up imaging to ensure resolution, especially in a patient with a central line (risk factor for infection). The absence of any recommendation (e.g., 'clinical correlation recommended' or 'follow-up CXR after treatment') is a missed opportunity for actionable guidance on an acute finding.",
+      "evidence": "Impression: '1. Bilateral lower lung airspace disease right greater than left, most representing acute infectious process.' [No follow-up recommendation provided]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The phrase 'most representing acute infectious process' is slightly ambiguous in its hedging. It implies a high probability but uses 'most representing' which is non-standard phrasing for confidence levels (usually 'likely', 'consistent with', or 'suggestive of'). Additionally, regarding the mediastinum, the report says 'secondary to lymphadenopathy related to sarcoid, or possibly reactive adenopathy.' This is appropriately hedged given the history, but the shift from 'prominence' in findings to specific etiologies in impression without explicit comparison to prior studies (if available) makes the certainty level slightly opaque. However, it is not a major error.",
+      "evidence": "Impression: '...most representing acute infectious process.' and '...secondary to lymphadenopathy related to sarcoid, or possibly reactive adenopathy.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail about the body habitus limitation mentioned in the Findings, which may impact the interpretation of the study.",
+      "evidence": "Findings: 'Single view of chest was obtained in AP projection. Limited study secondary to body habitus.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression lacks any recommendation or follow-up for a limited study due to body habitus, which may affect diagnostic accuracy.",
+      "evidence": "Findings: 'Limited study secondary to body habitus.' Impression: '1. No acute pulmonary disease.'"
+    }
+  ]
+}

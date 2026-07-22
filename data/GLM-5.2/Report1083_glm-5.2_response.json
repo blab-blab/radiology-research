@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant detail mentioned in the Findings.",
+      "evidence": "Findings state: 'There are gastroesophageal junction and epigastric postsurgical changes.' The Impression makes no mention of this."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'No acute or active cardiac... disease', which slightly contradicts the Findings' mention of postsurgical changes in the chest/upper abdomen, though the overall clinical takeaway of no acute intrathoracic disease is recoverable.",
+      "evidence": "Findings: 'There are gastroesophageal junction and epigastric postsurgical changes.' vs Impression: 'No acute or active cardiac, pulmonary or pleural disease.'"
+    }
+  ]
+}

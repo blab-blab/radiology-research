@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically significant findings mentioned in the Findings, including the presence of the ICD, hilar enlargement, enlarged pulmonary vasculature, and opacities compatible with atelectasis/scarring.",
+      "evidence": "Impression: Stable moderate to marked cardiomegaly."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is slightly awkward and contains grammatical issues, which affects readability.",
+      "evidence": "There is again hilar enlargement, superimposes enlarged pulmonary vasculature. opacities are unchanged..."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings describe the heart as 'enlarged', while the Impression characterizes it as 'moderate to marked cardiomegaly'. While this is a reasonable clinical interpretation, the specific degree of severity is not explicitly supported by the Findings text.",
+      "evidence": "Findings: The heart is enlarged. vs Impression: Stable moderate to marked cardiomegaly."
+    }
+  ]
+}

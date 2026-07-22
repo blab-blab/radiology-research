@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific clinically significant findings mentioned in the Findings section. 'Prominent pulmonary arteries' is a positive finding that may indicate pulmonary hypertension or other cardiopulmonary pathology and should be explicitly stated in the impression rather than subsumed under a generic 'no acute process'. 'Thoracic spondylosis' is also omitted, though less critical.",
+      "evidence": "Findings: 'Prominent pulmonary arteries. ... Thoracic spondylosis.' Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the specific positive findings in the body and the blanket negative conclusion in the impression. While 'no acute process' might technically be true if the prominence is chronic, it fails to reflect the presence of the abnormality described ('prominent pulmonary arteries'), creating a disconnect where the impression suggests normalcy while the findings describe an anomaly.",
+      "evidence": "Findings: 'Prominent pulmonary arteries.' Impression: 'No acute process.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of 'prominent pulmonary arteries' is potentially significant and warrants clinical correlation or further evaluation (e.g., echocardiogram) to rule out pulmonary hypertension. The report provides no recommendation, leaving the clinician with an unexplained abnormality in the findings that is ignored in the impression.",
+      "evidence": "Findings: 'Prominent pulmonary arteries.' Impression: 'No acute process.'"
+    }
+  ]
+}

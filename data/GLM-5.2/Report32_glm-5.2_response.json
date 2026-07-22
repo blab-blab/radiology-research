@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the only positive finding in the report (mild blunting of the right costophrenic angle), instead giving a completely negative summary.",
+      "evidence": "Findings: \"Mild blunting of right costophrenic.\" Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing in the Findings is slightly fragmented and non-standard, missing the word 'angle' after 'costophrenic'.",
+      "evidence": "Mild blunting of right costophrenic."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not align well with the Findings because a mild pleural effusion or pleural thickening is suggested by the blunting, which contradicts a wholly negative 'No acute disease' impression without at least acknowledging the finding.",
+      "evidence": "Findings: \"Mild blunting of right costophrenic.\" Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A mild pleural effusion or pleural reaction is an actionable finding that may require clinical correlation or comparison to prior imaging, but no follow-up or correlation is suggested.",
+      "evidence": "Impression: \"No acute disease.\""
+    }
+  ]
+}

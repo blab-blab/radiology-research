@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to summarize any of the specific findings listed in the Findings section. It provides a generic statement ('Stable appearance') that does not reflect the presence of emphysema, calcified lymph nodes, or borderline cardiomegaly. The phrase 'see above' is not a valid summary and forces the reader to parse the entire findings section manually, violating the purpose of an Impression.",
+      "evidence": "Impression: Stable appearance of the chest, see above."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction between the detailed list of abnormalities in the Findings (cardiomegaly, lymphadenopathy, emphysema) and the Impression which implies a normal or unremarkable study by stating 'Stable appearance of the chest' without qualification. The Impression does not align with the specific pathological entities described.",
+      "evidence": "Findings: Stable borderline enlarged cardiac contour... Emphysema. Impression: Stable appearance of the chest, see above."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lists several chronic but clinically relevant findings (emphysema, calcified mediastinal lymph node, borderline cardiomegaly). The Impression provides no guidance on whether these require follow-up, comparison with prior studies to confirm stability, or clinical correlation. 'See above' is not an actionable recommendation.",
+      "evidence": "Impression: Stable appearance of the chest, see above."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses confident language ('Stable appearance') to summarize a set of findings that includes chronic disease (emphysema) and indeterminate/stable abnormalities. By collapsing distinct pathologies into a vague 'stable' label without specifying what is stable, it creates false certainty about the overall health status of the chest.",
+      "evidence": "Impression: Stable appearance of the chest"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'see above' is non-standard and ambiguous in a formal report summary. It does not convey information but rather directs attention, which is poor practice for an Impression section intended to stand alone for quick clinical decision-making.",
+      "evidence": "Impression: Stable appearance of the chest, see above."
+    }
+  ]
+}

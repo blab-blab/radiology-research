@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 1,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 1
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings. The report structure is fundamentally broken as there are no detailed observations to support the summary.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No heart size is normal' is grammatically incorrect and ambiguous. It likely intends to say 'Heart size is normal,' but the current phrasing could be misread as a negation of normality or a typo that obscures meaning.",
+      "evidence": "No heart size is normal."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There are no Findings to compare against the Impression, creating a total lack of internal consistency. The Impression contains specific details (nipple shadows, fibrosis) that have no source text in the Findings section.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report mentions 'Minimal fibrosis... may be due to radiation treatment.' This is a specific clinical context (post-radiation) that often warrants correlation with prior imaging or clinical history to ensure stability, yet no recommendation for comparison or follow-up is provided.",
+      "evidence": "Minimal fibrosis in the right apex, may be due to radiation treatment."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'may be due to' is appropriate hedging for etiology, but because the Findings are missing, it is impossible to assess if this uncertainty was properly derived from image analysis. Furthermore, the grammatical error in the first sentence introduces false ambiguity about a clear finding (normal heart size).",
+      "evidence": "No heart size is normal."
+    }
+  ]
+}

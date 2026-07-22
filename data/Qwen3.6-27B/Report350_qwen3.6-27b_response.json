@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a 'Small hiatal hernia'. While often incidental, it is a distinct anatomical finding mentioned in the Findings section. A score of 4 requires every clinically significant or actionable finding to be reflected; omitting a positive finding entirely drops the score. It is not a critical emergency omission (which would be 1), but it fails to capture all raised points.",
+      "evidence": "Findings: 'Small hiatal hernia.' Impression: [Does not mention hiatal hernia]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "Minor inconsistency in scope. The Findings explicitly state 'No ... large pleural effusions', implying small ones might be present or were ruled out as 'large'. The Impression does not address the status of pleural effusions at all, nor does it summarize the negative findings (like pneumothorax) into a general statement like 'no acute cardiopulmonary process'. While not a direct contradiction, the Impression is narrower than the Findings without a summarizing clause for the negatives.",
+      "evidence": "Findings: 'No pneumothorax or large pleural effusions.' Impression: [Silent on pneumothorax/effusion status]"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'Left basilar patchy opacities' which are indeterminate ('may represent atelectasis or infection'). For an uncertain finding that could represent infection, standard practice often suggests clinical correlation or follow-up imaging if symptoms persist. The Impression provides a differential but no recommendation for next steps (e.g., 'clinical correlation recommended' or 'follow-up CXR in X weeks if symptoms persist'). This is a borderline case; while not a critical error, the lack of any guidance on how to manage the uncertainty is a weakness.",
+      "evidence": "Impression: 'Left basilar patchy opacities, which may represent atelectasis or infection.' [No recommendation provided]"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of fluid within the right horizontal fissure, as well as the stable sternotomy mentioned in the Findings.",
+      "evidence": "Findings: 'Minimal fluid within the right horizontal fissure.' / Impression: 'Stable pacemaker generator... No pneumothorax.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is slightly wordy and repeats the phrase 'in stable position' unnecessarily for the leads.",
+      "evidence": "Impression: '...with 2 distal leads terminating in the right atrium and right ventricle, also in stable position.'"
+    }
+  ]
+}

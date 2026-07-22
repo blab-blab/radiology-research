@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a small effusion, which is clinically relevant and should be mentioned, even if it is not explicitly labeled as 'pneumonia'.",
+      "evidence": "Findings: '...small effusion suspicious for pneumonia...'; Impression: 'Right lower lobe airspace disease and small effusion probably representing pneumonia.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is slightly wordy and could be more concise without losing clarity.",
+      "evidence": "Impression: 'Right lower lobe airspace disease and small effusion probably representing pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, which is needed for a suspicious effusion and airspace disease that may represent pneumonia.",
+      "evidence": "Impression: 'Right lower lobe airspace disease and small effusion probably representing pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'probably representing pneumonia' is slightly over-hedged for a finding that is suspicious but not definitively diagnostic.",
+      "evidence": "Impression: 'Right lower lobe airspace disease and small effusion probably representing pneumonia.'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary finding of thoracic spondylosis mentioned in the Findings.",
+      "evidence": "Findings: 'Thoracic spondylosis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'active pulmonary pneumonia' is slightly wordy and redundant; 'active pneumonia' or 'acute pulmonary disease' would be more standard.",
+      "evidence": "Impression: 'No evidence of active pulmonary pneumonia on today's exam.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression specifically mentions excluding 'pneumonia', whereas the Findings only generally state the lungs are 'clear', a minor wording mismatch that doesn't change the clinical meaning.",
+      "evidence": "Findings: 'The lungs are clear.' vs Impression: 'No evidence of active pulmonary pneumonia...'"
+    }
+  ]
+}

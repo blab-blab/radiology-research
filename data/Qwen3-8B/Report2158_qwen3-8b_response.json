@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant detail about the progression of fibrosis over time.",
+      "evidence": "Findings: 'The fibrosis appears to slightly increased compared to previous examination'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks precision, particularly regarding the description of fibrosis progression.",
+      "evidence": "Findings: 'The fibrosis appears to slightly increased compared to previous examination'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression uses 're-demonstrated' which may imply a prior finding, but the Findings do not explicitly reference a prior study or comparison.",
+      "evidence": "Impression: 'Redemonstrated pulmonary fibrosis without evidence for acute infiltrate'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No specific recommendation is provided for a potentially progressive fibrotic process, which may require further imaging or clinical follow-up.",
+      "evidence": "Impression: 'Redemonstrated pulmonary fibrosis without evidence for acute infiltrate'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 're-demonstrated' may imply certainty about the presence of fibrosis, but the report does not clarify whether the fibrosis is stable or progressive, which could affect management.",
+      "evidence": "Impression: 'Redemonstrated pulmonary fibrosis without evidence for acute infiltrate'"
+    }
+  ]
+}

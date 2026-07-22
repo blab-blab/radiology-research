@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely fails to address the primary findings described in the Findings section (lungs, heart, mediastinum). Instead, it introduces a new finding ('No acute bony findings') that was not mentioned in the Findings text provided. The clinically relevant negative findings regarding pulmonary and cardiac status are omitted from the summary.",
+      "evidence": "Findings: 'No focal consolidation... Heart size is normal.' Impression: '1. No acute bony findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a direct contradiction/mismatch between the Findings and the Impression. The Findings describe thoracic soft tissue and airway structures, while the Impression reports on skeletal structures not described in the Findings. The Impression does not follow from or summarize the provided Findings.",
+      "evidence": "Findings discuss 'cardiomediastinal silhouette' and 'pleural effusions'; Impression discusses 'bony findings'."
+    }
+  ]
+}

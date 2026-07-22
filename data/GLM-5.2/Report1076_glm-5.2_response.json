@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the old right rib fracture deformities, which is a clinically significant finding that should be carried forward to ensure the ordering provider is aware of prior trauma and to establish a baseline.",
+      "evidence": "Findings: \"Old fracture deformities of multiple right ribs.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For an abnormal finding with uncertain etiology (consolidation vs. effusion) suggesting possible pneumonia, there is no recommendation for clinical correlation or follow-up imaging to ensure resolution.",
+      "evidence": "Impression: \"1. Question of left lower lobe pneumonia and/or pleural effusion.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state there 'may also be' a bilateral pleural effusion, but the Impression merges this into the primary left-sided finding without explicitly mentioning the bilateral nature, slightly understating the secondary finding.",
+      "evidence": "Findings: \"There may also be small bilateral pleural effusion.\" vs Impression: \"1. Question of left lower lobe pneumonia and/or pleural effusion.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings state the opacity 'probably represents' consolidation, indicating a higher likelihood. The Impression downgrades this to a 'Question of', which slightly under-represents the radiologist's actual confidence level.",
+      "evidence": "Findings: \"probably represents left lower lobe consolidation\" vs Impression: \"Question of left lower lobe pneumonia\""
+    }
+  ]
+}

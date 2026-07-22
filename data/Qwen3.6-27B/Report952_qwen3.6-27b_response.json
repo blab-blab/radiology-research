@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of calcified granulomas mentioned in the Findings. While often benign, omitting a specific positive finding entirely from the summary is a completeness issue. Additionally, the Impression fails to explicitly state that the heart size and pulmonary vascularity are normal, relying solely on the negative implication of the single positive finding, which is less robust than a general 'no acute cardiopulmonary disease' statement.",
+      "evidence": "Findings: 'Calcified granuloma are noted.' Impression: '1. A few basilar of opacity...'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains a grammatical error ('basilar of opacity') that makes the sentence awkward and slightly confusing. It should read 'basilar opacities'.",
+      "evidence": "Impression: '1. A few basilar of opacity.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in specificity. The Findings describe the opacities generally ('A few opacities'), while the Impression specifies them as 'basilar'. While likely consistent with the image, the Impression adds anatomical localization not explicitly stated in the Findings text provided.",
+      "evidence": "Findings: 'A few opacities are present...' vs Impression: 'A few basilar of opacity.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding. While routine negatives are correctly subsumed under 'No acute disease', the mild eventration of the right hemidiaphragm is an abnormal finding that should be reflected in the summary.",
+      "evidence": "Findings: \"There is mild eventration of right hemidiaphragm.\" Impression: \"No acute disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between Findings and Impression. The Findings explicitly note an abnormality (mild eventration), but the Impression states 'No acute disease' without acknowledging it, which could be slightly misleading even though eventration is typically non-acute.",
+      "evidence": "Findings: \"There is mild eventration of right hemidiaphragm.\" vs Impression: \"No acute disease.\""
+    }
+  ]
+}

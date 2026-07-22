@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' but omits the specific finding of 'unchanged opacity in the left lung base, scarring'. While this is a chronic/stable finding, explicitly mentioning it (e.g., 'Stable left basilar scarring') prevents confusion with new pathology and ensures the reader knows the opacity was evaluated and deemed non-acute. Omitting it entirely risks the impression being read as 'completely normal' rather than 'normal except for known stable scar'.",
+      "evidence": "Findings: 'Unchanged opacity in the left lung base, scarring.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly identify an abnormality (opacity/scarring), whereas the Impression declares 'No ... abnormality'. While clinically consistent in that the finding is not *acute*, strictly speaking, scarring is an abnormality. A more precise impression would be 'No acute cardiopulmonary process; stable left basilar scarring.'",
+      "evidence": "Findings: 'Unchanged opacity... scarring' vs Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

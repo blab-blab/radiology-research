@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error in the Findings section makes a word non-standard and slightly ambiguous.",
+      "evidence": "noted to represent a granuloma on of."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for CT is appropriately triggered by the questioned/uncertain finding, but the phrasing 'may be warranted' is a non-specific hedge-action rather than a definitive recommendation.",
+      "evidence": "CT may be warranted given patient's history."
+    }
+  ]
+}

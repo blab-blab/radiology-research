@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'no pneumothorax' and 'visualized osseous structures are unremarkable in appearance', which are routine but clinically relevant negatives that should be included or at least implied in the summary.",
+      "evidence": "Findings: 'No pneumothorax. Visualized osseous structures are unremarkable in appearance.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'chronic appearing left greater than right lung base scarring with possible small effusions' is unnecessarily wordy and could be more concise without losing clarity.",
+      "evidence": "Findings: 'Chronic appearing left greater than right lung base scarring with possible small effusions.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation for the possible small effusions or the chronic scarring, which could be clinically relevant and warrant further evaluation.",
+      "evidence": "Impression: '1. Chronic appearing bibasilar pleural abnormality with possible small effusions. 2. No evidence of pneumonia. TIPS shunt visualized.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The finding of 'no focal airspace consolidation' is not reflected in the Impression, which could be important for ruling out acute processes.",
+      "evidence": "Findings: 'No focal airspace consolidation.'"
+    }
+  ]
+}

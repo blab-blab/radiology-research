@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding mentioned in the Findings. Mild hyperexpansion is an abnormal finding that is not reflected in the Impression.",
+      "evidence": "Findings: 'The lungs are mildly hyperexpanded.' vs Impression: 'No acute abnormality demonstrated.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. While 'no acute abnormality' could technically encompass a chronic finding like hyperexpansion, stating 'No acute abnormality' directly after noting an abnormal finding without explicitly addressing it creates a slight disconnect.",
+      "evidence": "Findings: 'The lungs are mildly hyperexpanded.' vs Impression: 'No acute abnormality demonstrated.'"
+    }
+  ]
+}

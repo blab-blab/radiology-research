@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contradicts the Findings regarding laterality. The Findings describe increased opacity in the LEFT upper lobe, but the Impression incorrectly states there are increased RIGHT upper lobe opacities.",
+      "evidence": "Findings: 'increased opacity in the left upper lobe' vs Impression: 'increased right upper lobe opacities'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression fails to address the finding of pulmonary hyperexpansion mentioned in the Findings, and due to the laterality error, it misrepresents the location of the new opacity.",
+      "evidence": "Findings: 'There is pulmonary hyperexpansion.' Impression omits this entirely."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a potentially serious condition (possible TB reactivation or infection) but provides no recommendation for clinical correlation, further imaging, or infectious disease consultation.",
+      "evidence": "Impression: 'This could represent reactivation of tuberculosis or other infection.' [No follow-up suggested]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "While the hedge 'could represent' is appropriate for the differential, the lack of a recommendation to resolve this uncertainty (e.g., sputum studies, CT) leaves the clinical management ambiguous despite the high stakes of the finding.",
+      "evidence": "Impression: 'This could represent reactivation of tuberculosis or other infection.'"
+    }
+  ]
+}

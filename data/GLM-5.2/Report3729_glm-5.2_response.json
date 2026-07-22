@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a secondary clinically relevant finding mentioned in the Findings. The spinal curvature is not carried forward into the summary.",
+      "evidence": "Findings: \"There is curvature of the thoracolumbar spine.\" vs Impression: \"1. Chest. No radiographic evidence of acute cardiopulmonary abnormality. 2. Abdomen. Nonobstructive bowel pattern.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No free intraperitoneal air in the diaphragm' is slightly non-standard and awkward; free air is typically described as being 'under the diaphragm' or 'within the abdomen'.",
+      "evidence": "Findings: \"No free intraperitoneal air in the diaphragm.\""
+    }
+  ]
+}

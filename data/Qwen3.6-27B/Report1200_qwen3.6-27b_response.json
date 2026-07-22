@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression contains severe grammatical errors and incomplete sentences that render it ambiguous and unprofessional. It ends abruptly with prepositions ('in the setting of', 'to document') without completing the thought.",
+      "evidence": "Small right juxtahilar opacity may represent infiltrate in the setting of. Followup chest x- is recommended at an appropriate interval following treatment to document."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up is vague and syntactically broken. It fails to specify the timeframe (e.g., 'after completion of antibiotics' or 'in 4-6 weeks') or the specific goal (e.g., 'to document resolution'), making it difficult for the clinician to act upon.",
+      "evidence": "Followup chest x- is recommended at an appropriate interval following treatment to document."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the main finding (opacity) is consistent, the Impression introduces a phrase 'in the setting of' which implies additional clinical context or findings not present in the Findings section, creating a disconnect.",
+      "evidence": "Findings do not mention any systemic condition or other pathology that would justify the phrase 'in the setting of'."
+    }
+  ]
+}

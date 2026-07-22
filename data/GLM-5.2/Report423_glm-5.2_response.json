@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical errors and awkward phrasing are present in both the Findings and Impression. 'Below the -of-view' and 'out of the -of-view' appear to be missing the word 'field'. Additionally, 'feeding tube the courses' contains a grammatical error.",
+      "evidence": "extends below the diaphragm and below the -of-view. / 4. Interval placement of feeding tube the courses beneath the diaphragm and out of the -of-view."
+    }
+  ]
+}

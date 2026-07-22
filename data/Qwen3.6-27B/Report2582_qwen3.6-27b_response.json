@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of a 'dense nodule in the right base' suggestive of a granulomatous process. While routine negatives are correctly condensed, a discrete pulmonary nodule is a clinically significant finding that should be explicitly mentioned in the summary to ensure it is not overlooked, even if deemed benign.",
+      "evidence": "Findings: 'A dense nodule in the right base suggest a previous granulomatous process.' Impression: 'Low lung volumes with no definite acute findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a pulmonary nodule but provides no recommendation regarding follow-up or comparison with prior imaging. Even if the radiologist believes it is benign (granuloma), standard practice requires either stating 'no further follow-up recommended' or suggesting comparison with old studies to confirm stability. The complete absence of guidance for an identified nodule is a significant omission.",
+      "evidence": "Findings: 'A dense nodule in the right base...' Impression: [No mention of nodule or follow-up]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression. The Findings explicitly describe a specific abnormality (nodule), while the Impression states 'no definite acute findings.' While a granuloma is not 'acute,' summarizing the study as having 'no definite acute findings' without acknowledging the chronic finding creates a disconnect where the reader might assume the lungs are entirely clear of nodules.",
+      "evidence": "Findings: 'A dense nodule in the right base...' Impression: '...no definite acute findings.'"
+    }
+  ]
+}

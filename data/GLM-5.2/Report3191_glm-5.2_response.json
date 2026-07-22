@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits multiple clinically significant findings documented in the Findings, specifically the borderline cardiac enlargement and the enlarged calcified thoracic aorta.",
+      "evidence": "Findings: \"Borderline cardiac enlargement. Enlarged calcified thoracic aorta.\" vs Impression: \"Emphysema. No acute pulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there are no acute pulmonary findings, which implicitly covers the negative portion of the Findings, but it fails to reflect the positive pulmonary finding (emphysema) in a way that aligns with the overall conclusion without being slightly disjointed. However, the primary inconsistency is the omission of the cardiac and aortic findings which makes the Impression feel disconnected from the Findings.",
+      "evidence": "Findings: \"Borderline cardiac enlargement. Enlarged calcified thoracic aorta.\" is not reflected in the Impression."
+    }
+  ]
+}

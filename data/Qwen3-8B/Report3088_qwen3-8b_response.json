@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a recommendation for the levoscoliosis, which may require further evaluation or follow-up, especially if it is a new finding or associated with symptoms.",
+      "evidence": "Impression: No acute cardiopulmonary abnormality. Levoscoliosis of the thoracic spine."
+    }
+  ]
+}

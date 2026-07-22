@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant historical/surgical findings present in the Findings. Specifically, the presence of a prosthetic aortic valve and sternotomy wires is not mentioned in the summary. While these are chronic changes, they are critical for clinical context (e.g., anticoagulation status, surgical history) and should be reflected in the impression or at least acknowledged if the report claims to summarize all relevant findings.",
+      "evidence": "Findings: 'sternotomy and prosthetic aortic valve noted.' Impression: Does not mention valve or sternotomy."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in the description of cardiac size. The Findings state 'Heart size is enlarged' (a definitive statement), while the Impression qualifies this as 'Mild cardiomegaly'. While 'mild' is likely an accurate interpretation, the shift from a general positive finding to a specific severity grade without explicit measurement support in the findings creates a slight inconsistency in precision.",
+      "evidence": "Findings: 'Heart size is enlarged' vs Impression: 'Mild cardiomegaly'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the positive finding of a calcified granuloma identified in the Findings. While benign, it is a distinct finding that should be reflected in the summary.",
+      "evidence": "Findings: \"Calcified granuloma is identified.\" vs Impression: \"1. No evidence of active disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no evidence of active disease, which implicitly covers the granuloma by suggesting it is inactive/benign, but it fails to explicitly acknowledge the finding, creating a minor disconnect between the Findings text and the summary conclusion.",
+      "evidence": "Findings: \"Calcified granuloma is identified.\" vs Impression: \"No evidence of active disease.\""
+    }
+  ]
+}

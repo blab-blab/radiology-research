@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of 'sternotomy sutures and coronary bypass clips remain intact'.",
+      "evidence": "Findings: 'Sternotomy sutures and coronary bypass clips remain intact.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is vague and lacks specificity, particularly in the Impression which is overly brief and does not reflect the full clinical context.",
+      "evidence": "Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable next steps or clinical correlation for findings that may be relevant in a post-operative or cardiac context, such as the status of coronary bypass clips.",
+      "evidence": "Impression: 'No active disease.'"
+    }
+  ]
+}

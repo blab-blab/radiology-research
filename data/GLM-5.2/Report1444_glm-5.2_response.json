@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 3,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the clinically significant findings of a healing rib fracture and vertebral body deformity, failing to reflect the primary abnormalities described in the Findings.",
+      "evidence": "Findings: \"There is a healing fracture involving the left posterolateral 7th rib. There is deformity of the 8th vertebral body.\" vs Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not align with the Findings; it ignores the bony abnormalities entirely and makes it seem as if the exam was completely normal.",
+      "evidence": "Impression: \"No acute cardiopulmonary disease.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Significant findings (fracture and vertebral deformity potentially secondary to multiple myeloma) are presented without any recommendation for clinical correlation, further imaging, or specialist follow-up.",
+      "evidence": "Findings: \"These bony lesions may be secondary to the patient's known multiple myeloma.\""
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "Minor typographical error/omission in the Findings section makes phrasing slightly non-standard.",
+      "evidence": "The heart and pulmonary are normal."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The hedge used for the etiology of the bony lesions is reasonable, but the lack of context in the Impression makes it impossible to evaluate if the uncertainty was properly communicated to the clinician.",
+      "evidence": "These bony lesions may be secondary to the patient's known multiple myeloma."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of prominent pulmonary arteries, which may be significant in certain clinical contexts (e.g., pulmonary hypertension, chronic thromboembolic disease).",
+      "evidence": "Findings: 'Prominent pulmonary arteries.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to address the prominent pulmonary arteries, which may require further evaluation or clinical correlation, especially if the finding is abnormal or uncertain.",
+      "evidence": "Impression: 'No acute process.'"
+    }
+  ]
+}

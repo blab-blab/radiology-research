@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a specific statement about tuberculosis that is completely unsupported by the Findings. The Findings do not mention tuberculosis, cavities, apical opacities, or any related findings to justify this specific conclusion.",
+      "evidence": "Impression: [...] Specifically, no radiographic evidence of active tuberculosis."
+    }
+  ]
+}

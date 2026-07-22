@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains severe grammatical errors and missing words that render sentences incoherent and difficult to interpret. Specifically, 'measuring the of which measure' is nonsensical, and 'an extremely dilated in the same region' is missing the noun (likely 'loop'). This violates the requirement for clear, unambiguous language.",
+      "evidence": "measuring the of which measure up to about 3.7 cm... There is also an extremely dilated in the same region"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a small bowel obstruction (SBO) with significant dilation (up to 5.9 cm), which is a potentially serious acute condition requiring clinical correlation or urgent management advice. The impression provides no recommendation for clinical correlation, surgical consultation, or further imaging (e.g., CT abdomen/pelvis if not already done or to define transition point). For a clearly abnormal and actionable finding, the absence of any next-step language is a critical omission.",
+      "evidence": "Impression: ...These findings are consistent with small bowel obstruction."
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section, including the specific measurements of dilation (which indicate severity), the presence of a soft tissue pannus (relevant for image quality/interpretation limits), prior surgery (etiology context), and chest findings such as fissure thickening and hemidiaphragm elevation. While some negatives are condensed appropriately, omitting the severity metrics of an obstruction is clinically significant.",
+      "evidence": "Findings mention '5.9 cm in diameter', 'extensive soft tissue pannus', 'Prior abdominal surgery', 'thickening of the fissure'. Impression only mentions 'numerous air-filled dilated loops' and 'Left basilar airspace disease'."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses definitive language ('consistent with small bowel obstruction') for a finding that, while suggestive on KUB, often requires CT confirmation for definitive diagnosis and management planning. While 'consistent with' is acceptable, the lack of hedging regarding the *cause* or *severity* (given the missing noun in findings) creates false certainty about a complex clinical picture. Additionally, labeling left basilar opacity definitively as 'atelectasis' without qualifying it as 'likely' or suggesting pneumonia cannot be excluded is slightly under-hedged for an equivocal radiographic sign.",
+      "evidence": "These findings are consistent with small bowel obstruction... Left basilar airspace disease, atelectasis."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in detail level. The Findings describe specific measurements (3.7 cm, 5.9 cm) and specific anatomical details (fissure thickening), while the Impression generalizes these to 'numerous air-filled dilated loops' without referencing the severity implied by the 5.9 cm measurement. While not a direct contradiction, it fails to carry forward the clinical weight of the specific findings.",
+      "evidence": "Findings: 'measure up to about 3.7 cm... 5.9 cm'. Impression: 'numerous air-filled dilated loops'."
+    }
+  ]
+}

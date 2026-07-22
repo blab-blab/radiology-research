@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains non-clinical administrative text and typos that clutter the report.",
+      "evidence": "\"Results called. p.m.,.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A small to moderate pneumothorax (2.0 cm) is a clinically significant finding that typically warrants specific management guidance (e.g., admission, chest tube placement, or urgent follow-up imaging depending on symptoms). The report provides no recommendation for next steps, leaving the clinical team without radiological guidance on urgency.",
+      "evidence": "\"Small to moderate right apical pneumothorax.\""
+    }
+  ]
+}

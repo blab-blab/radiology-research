@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (the calcified granuloma) and fails to address the calcified thoracic aorta, which may be significant in certain clinical contexts.",
+      "evidence": "Findings: 'The thoracic aorta is calcified. A calcified granuloma is demonstrated in the left upper lobe.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression is overly brief and lacks specificity, which could lead to misinterpretation or underestimation of clinically relevant findings.",
+      "evidence": "Impression: '1. No acute intrathoracic abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the calcified granuloma, which may require further evaluation depending on the clinical context.",
+      "evidence": "Impression: '1. No acute intrathoracic abnormality.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression does not mention the minimal osteophytes of the thoracic spine, which may be relevant in the context of chronic spinal disease or degenerative changes.",
+      "evidence": "Findings: 'Minimal osteophytes of the thoracic spine.'"
+    }
+  ]
+}

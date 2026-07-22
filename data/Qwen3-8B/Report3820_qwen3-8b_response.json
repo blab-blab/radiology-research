@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically relevant findings from the Findings, including the spinal abnormalities and incomplete imaging.",
+      "evidence": "Findings: 'Straightening of the normal thoracic kyphosis. Levocurvature the lumbar spine, incompletely imaged.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A significant finding (spinal curvature and incomplete imaging) has no recommendation or follow-up language, which is clinically inappropriate.",
+      "evidence": "Impression: '1. No acute pulmonary abnormality.'"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (mildly hyperinflated lungs) and fails to clearly distinguish between findings and impression.",
+      "evidence": "Findings: 'The lungs are mildly hyperinflated but clear.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Findings communicated primordial' is vague, ambiguous, and does not convey meaningful clinical information.",
+      "evidence": "Impression: 'Findings communicated primordial.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The phrase 'Findings communicated primordial' is inconsistent with the rest of the report and does not logically follow from the findings.",
+      "evidence": "Impression: 'Findings communicated primordial.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A mildly hyperinflated lung is a potentially clinically relevant finding that lacks any recommendation or follow-up language, which is inappropriate for a finding that may have clinical implications.",
+      "evidence": "Findings: 'The lungs are mildly hyperinflated but clear.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses confident language for findings that are not explicitly uncertain, and there is no hedging or ambiguity that would suggest uncertainty.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a 'dense right lower lobe nodule' and 'right hilar calcifications' described in the Findings. While these are attributed to a previous granulomatous process, they are distinct structural findings that should be acknowledged or summarized (e.g., 'stable granulomatous changes') rather than ignored entirely, especially since the Impression focuses heavily on acute pathology.",
+      "evidence": "Findings: 'Dense right lower lobe nodule and right hilar calcifications suggest a previous granulomatous process.' Impression: [Does not mention nodule or calcifications]"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in terminology. The Findings describe 'mild bilateral costophrenic blunting', which the Impression interprets as 'small bilateral pleural effusions'. While clinically consistent, the Findings also mention 'fissural thickening' and 'interstitial opacities' which are subsumed under 'pulmonary edema' in the Impression without explicitly linking the fissural thickening to the effusion/edema complex, creating a slight gap in descriptive continuity.",
+      "evidence": "Findings: 'Mild bilateral costophrenic blunting and fissural thickening...' vs Impression: 'small bilateral pleural effusions'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies significant findings (cardiomegaly, pulmonary edema vs atypical infection) but provides no recommendation for clinical correlation or further workup. Given the differential diagnosis includes 'atypical infection and inflammation', a suggestion to correlate with clinical symptoms, labs, or consider follow-up imaging if symptoms persist is standard of care. The complete absence of next-step language for an equivocal/abnormal study is a significant omission.",
+      "evidence": "Impression: '...primary differential diagnosis atypical infection and inflammation' [End of report]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses the phrase 'most suggestive of pulmonary edema', which is appropriately confident for the primary impression, but then lists 'atypical infection and inflammation' as a 'primary differential diagnosis'. This phrasing is slightly awkward; typically, one would say 'findings are most consistent with pulmonary edema, though atypical infection cannot be excluded.' The current phrasing is understandable but slightly less precise in its hedging hierarchy.",
+      "evidence": "Impression: '...most suggestive of pulmonary edema, primary differential diagnosis atypical infection and inflammation'"
+    }
+  ]
+}

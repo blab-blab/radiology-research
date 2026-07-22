@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings present in the Findings section. While routine negatives (normal heart/lungs) can be condensed, incidental but notable findings like calcified granulomas and hilar lymph nodes are often included to establish a baseline or rule out active disease. More importantly, the omission of 'minimal degenerative changes' is minor, but the complete absence of any comment on the benign nature of the calcifications (granuloma/lymph node) leaves the reader without a conclusion regarding potential malignancy or infection history, which is often part of the radiologist's interpretive value-add. However, the primary issue is that the Impression focuses *only* on the fractures, ignoring the other positive findings entirely.",
+      "evidence": "Findings mention 'calcified right hilar lymph node', 'basilar calcified granulomas', and 'minimal degenerative changes'. Impression only states 'Multiple age-indeterminate left-sided rib fractures.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in the description of the fractures. The Findings describe them as 'several', while the Impression describes them as 'Multiple'. While semantically similar, 'several' often implies a smaller number (3-5) whereas 'multiple' can imply more. This is a minor wording inconsistency that doesn't change clinical meaning significantly but lacks precision.",
+      "evidence": "Findings: 'several age-indeterminate left-sided rib fractures'; Impression: 'Multiple age-indeterminate left-sided rib fractures.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies 'age-indeterminate' rib fractures. This is a clinically significant finding that requires specific guidance. Age-indeterminate fractures could be acute (trauma) or chronic. The Impression fails to recommend clinical correlation (e.g., history of trauma), comparison with prior imaging, or further evaluation if the etiology is unclear. Without this, the clinician does not know if these are new injuries requiring pain management/orthopedic consult or old healed fractures. This is a significant omission for an uncertain finding.",
+      "evidence": "Impression: 'Multiple age-indeterminate left-sided rib fractures.' No recommendation for clinical correlation or comparison with prior studies."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant chronic findings documented in the Findings. While 'No acute findings' correctly summarizes the acute negatives, it entirely fails to mention the mild cardiomegaly, aortic ectasia and tortuosity, and chronic rib fractures in the summary.",
+      "evidence": "Findings: \"mild cardiomegaly and aortic ectasia and tortuosity... Chronic appearing bilateral rib contour deformities\" vs Impression: \"No acute findings.\""
+    }
+  ]
+}

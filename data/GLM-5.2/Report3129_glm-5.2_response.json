@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant positive findings mentioned in the Findings, specifically the tortuous aorta and the severe degenerative change of the thoracolumbar junction with T12 wedging.",
+      "evidence": "Findings: \"Tortuous aorta... There is severe degenerative change at the thoracolumbar junction with mild anterior wedging at approximately T12.\" Impression: \"No acute cardiopulmonary findings.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the Impression does not strictly contradict the Findings, it fails to reflect the positive skeletal and mediastinal findings, making the summary incomplete relative to the documented radiological observations.",
+      "evidence": "Findings mention \"Tortuous aorta\" and \"severe degenerative change\", but the Impression only states \"No acute cardiopulmonary findings.\""
+    }
+  ]
+}

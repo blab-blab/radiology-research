@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific differential diagnosis raised in the Findings. The Findings explicitly state the hilar distortion 'may be postsurgical versus neoplastic.' The Impression reduces this to 'Question prior right upper lobe resection,' effectively dropping the 'neoplastic' possibility which is a critical clinical alternative that requires consideration or exclusion.",
+      "evidence": "Findings: 'distortion of the right hilum which may be postsurgical versus neoplastic.' Impression: 'Question prior right upper lobe resection...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction between the Findings and the Impression regarding the nature of the abnormality. The Findings describe an indeterminate finding ('may be postsurgical versus neoplastic') which implies uncertainty about pathology. The Impression concludes 'no acute abnormality,' which typically implies a benign or normal study, thereby dismissing the potential malignancy raised in the findings without explanation.",
+      "evidence": "Findings: 'distortion... may be postsurgical versus neoplastic.' Impression: 'no acute abnormality.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a significant indeterminate finding (hilar distortion with potential neoplasm) but provides no recommendation for further evaluation. Standard of care would require comparison with prior imaging to confirm stability or progression, or further characterization (e.g., CT chest). The absence of any guidance on how to resolve the 'postsurgical vs neoplastic' uncertainty is a critical omission.",
+      "evidence": "Impression: 'Question prior right upper lobe resection, no acute abnormality.' [No recommendation for comparison or further imaging provided.]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('no acute abnormality') to summarize a finding that was explicitly described as uncertain and potentially malignant in the Findings. This under-hedges the risk, potentially leading the clinician to overlook the need for oncologic workup or comparison.",
+      "evidence": "Findings: 'may be postsurgical versus neoplastic.' Impression: 'no acute abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'Question prior right upper lobe resection' is slightly ambiguous. It is unclear if the radiologist is stating that a resection *did* happen and explaining the distortion, or if they are unsure if a resection happened. Given the Findings said 'postsurgical versus neoplastic,' the Impression should clarify whether surgical changes are confirmed or just suspected.",
+      "evidence": "Impression: 'Question prior right upper lobe resection...'"
+    }
+  ]
+}

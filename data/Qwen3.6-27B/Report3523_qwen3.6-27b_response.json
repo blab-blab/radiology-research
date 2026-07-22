@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The first sentence contains a significant grammatical error or typo ('have in the interval') that renders it nonsensical and ambiguous. It is unclear if this was intended to mean 'are unchanged' or if words are missing, which hinders clear interpretation.",
+      "evidence": "The heart and lungs have in the interval."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the Findings and Impression regarding stability. The Findings explicitly state 'No change' for surgical clips and imply stability of the heart/lungs (despite the typo), whereas the Impression states 'No active disease.' While not a direct contradiction, the Impression fails to capture the explicit statement of stability/no interval change found in the findings, focusing only on the absence of acute pathology.",
+      "evidence": "Findings: 'No change right anterior soft tissue surgical clips.' Impression: 'No active disease.'"
+    }
+  ]
+}

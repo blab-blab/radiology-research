@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces 'focal atelectasis' which was not mentioned in the Findings.",
+      "evidence": "Findings: 'A strandy infiltrate has developed...' vs Impression: '...and focal atelectasis...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression uses the descriptor 'patchy' whereas the Findings described the infiltrate as 'strandy'.",
+      "evidence": "Findings: 'strandy infiltrate' vs Impression: 'Patchy left lower lobe infiltrate'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression assigns a definitive diagnosis of 'pneumonitis' to an infiltrate, which represents false certainty for a non-specific radiographic finding that could represent pneumonia, atelectasis, or other processes.",
+      "evidence": "Impression: '...consistent with pneumonitis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A new finding of pulmonary infiltrate/pneumonitis lacks any recommendation for clinical correlation or follow-up imaging to ensure resolution.",
+      "evidence": "Impression: 'Patchy left lower lobe infiltrate and focal atelectasis, consistent with pneumonitis.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression introduces a new finding (atelectasis) not present in the Findings section, making the summary structurally unsupported.",
+      "evidence": "Impression: '...and focal atelectasis...'"
+    }
+  ]
+}

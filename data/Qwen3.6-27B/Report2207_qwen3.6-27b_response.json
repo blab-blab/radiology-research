@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a 'tortuous thoracic aorta'. While often incidental, it is a distinct anatomical observation mentioned in the Findings that is not subsumed by the general conclusion of pneumonia. The omission of this secondary finding prevents the Impression from fully reflecting all clinically relevant observations raised in the text.",
+      "evidence": "Findings: 'Tortuous thoracic aorta.' Impression: 'Right lower lobe pneumonia.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor discrepancy in anatomical specificity. The Findings describe 'patchy right base airspace disease' (which could involve the middle or lower lobe), while the Impression definitively localizes it to the 'Right lower lobe'. While likely correct, the Impression adds specificity not explicitly confirmed in the descriptive text.",
+      "evidence": "Findings: 'patchy right base airspace disease.' Impression: 'Right lower lobe pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings describe 'patchy... airspace disease', which is a non-specific radiographic term that can represent pneumonia, atelectasis, or aspiration. The Impression uses definitive language ('pneumonia') without hedging (e.g., 'consistent with pneumonia' or 'likely pneumonia'). While clinically acceptable if the context is clear, strictly speaking, it converts an uncertain radiographic appearance into a definite diagnosis without explicit qualification.",
+      "evidence": "Findings: 'patchy right base airspace disease.' Impression: 'Right lower lobe pneumonia.'"
+    }
+  ]
+}

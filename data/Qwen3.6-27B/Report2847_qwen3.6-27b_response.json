@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression ('No acute findings') omits clinically significant chronic/stable findings that are explicitly detailed in the Findings. Specifically, the presence of an aortic stent graft and its stability is a key piece of information for patient management (e.g., surveillance) that should be reflected in the summary to confirm no interval change or complication.",
+      "evidence": "Findings: 'Aortic stent graft overlies the descending thoracic aorta... grossly stable'; Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in scope. The Findings explicitly describe specific anatomical observations (tortuous aorta, stent graft, elevated hemidiaphragm), while the Impression provides a blanket negative statement ('No acute findings') that does not acknowledge these positive descriptive findings, creating a disconnect between the detailed observation and the summary conclusion.",
+      "evidence": "Findings: 'The thoracic aorta is tortuous... Aortic stent graft... left hemidiaphragm remains mildly elevated'; Impression: 'No acute findings.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an aortic stent graft. While described as stable, standard practice for patients with known vascular interventions often implies or requires explicit confirmation of stability in the impression to reassure the referring clinician that no acute endoleak or migration is suspected on this limited view. By stating only 'No acute findings' without mentioning the stent's status, the report fails to provide the specific clinical reassurance regarding the device that a clinician would look for.",
+      "evidence": "Findings: 'Aortic stent graft... grossly stable'; Impression: 'No acute findings.'"
+    }
+  ]
+}

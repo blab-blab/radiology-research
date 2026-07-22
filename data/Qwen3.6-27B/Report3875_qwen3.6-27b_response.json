@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The term 'infiltrates' is used in the Impression but was not present in the Findings (which described 'interstitial markings'). 'Infiltrate' often implies alveolar disease or infection, whereas 'markings' suggests interstitial pathology. This introduces slight ambiguity regarding the nature of the finding.",
+      "evidence": "Findings: 'increased interstitial markings' vs Impression: 'interstitial infiltrates'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency between the descriptive term in Findings ('markings') and the diagnostic label in Impression ('infiltrates or fibrosis'). While clinically recoverable, 'infiltrates' is not a direct synonym for 'interstitial markings' and represents a slight shift in terminology that could confuse a reader expecting strict alignment.",
+      "evidence": "Findings: 'Stable left lower lung increased interstitial markings' vs Impression: 'Stable left lower lung interstitial infiltrates or fibrosis'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression offers a differential ('infiltrates or fibrosis') for a finding described as 'stable'. While appropriate to acknowledge uncertainty, the phrasing is slightly less precise than simply stating 'stable interstitial changes' or 'likely chronic fibrotic changes given stability'. However, this is a minor calibration issue rather than a significant error.",
+      "evidence": "Impression: 'interstitial infiltrates or fibrosis'"
+    }
+  ]
+}

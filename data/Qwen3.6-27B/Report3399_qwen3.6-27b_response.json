@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 2,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression introduces a new finding ('focal atelectasis') that is not mentioned in the Findings section. The Findings only describe a 'strandy infiltrate'. While atelectasis and infiltrates can coexist, the report fails to document the atelectasis in the descriptive findings, creating an inconsistency between the detailed observation and the summary.",
+      "evidence": "Findings: 'A strandy infiltrate has developed...' vs Impression: '...and focal atelectasis...'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an acute abnormality ('infiltrate', 'pneumonitis') but provides no recommendation for clinical correlation, follow-up imaging, or comparison with prior studies to assess progression. For an acute pulmonary finding, stating the diagnosis without suggesting next steps (e.g., 'clinical correlation recommended' or 'follow-up CXR in X weeks') is a significant omission.",
+      "evidence": "Impression: 'Patchy left lower lobe infiltrate and focal atelectasis, consistent with pneumonitis.' [No follow-up language]"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('consistent with pneumonitis') to diagnose a specific etiology based on non-specific radiographic findings ('strandy infiltrate'). Radiographically, infiltrates can represent pneumonia, atelectasis, edema, or hemorrhage. Asserting 'pneumonitis' (often implying inflammatory/non-infectious etiology) as the definitive conclusion without hedging (e.g., 'suggestive of', 'likely') or qualifying it with clinical context is over-confident.",
+      "evidence": "Impression: '...consistent with pneumonitis.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The terminology shifts from 'strandy infiltrate' in the findings to 'patchy... infiltrate and focal atelectasis' in the impression. While not confusing, the lack of alignment in descriptors makes the report slightly less precise than ideal.",
+      "evidence": "Findings: 'strandy infiltrate' vs Impression: 'Patchy... infiltrate'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank ('nan'), meaning there is no supporting documentation for the Impression. The Findings and Impression cannot be meaningfully separated, and the report lacks basic structural completeness.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A focal airspace disease concerning for pneumonia or aspiration is an actionable finding, but the report lacks any recommendation for clinical correlation or follow-up imaging to ensure resolution.",
+      "evidence": "focal airspace disease in the right lung base concerning for pneumonia or aspiration."
+    }
+  ]
+}

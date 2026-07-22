@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'mild thoracic spine degenerative changes' and generalizes all findings as 'no active disease'. While degenerative changes are often incidental, they are a distinct positive finding mentioned in the Findings section. A score of 2 is assigned because the main negative findings (no acute osseous abnormalities, no consolidation) are captured by the general statement, but the specific secondary finding (degenerative changes) is not explicitly carried forward or addressed, leading to a loss of information regarding the musculoskeletal status.",
+      "evidence": "Findings: 'Mild thoracic spine degenerative changes.' Impression: '1. No finding suggestive of active disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency between the Findings and Impression. The Findings explicitly state 'No acute osseous abnormalities' (a specific negative) and 'Mild thoracic spine degenerative changes' (a specific positive). The Impression summarizes this as 'No finding suggestive of active disease.' While clinically consistent in that degenerative changes are not 'active disease,' the phrasing is slightly imprecise because it ignores the presence of the degenerative changes entirely rather than contextualizing them (e.g., 'Degenerative changes without acute osseous abnormality'). This is a minor wording inconsistency that doesn't change clinical meaning but lacks precision.",
+      "evidence": "Findings: 'No acute osseous abnormalities. Mild thoracic spine degenerative changes.' Impression: 'No finding suggestive of active disease.'"
+    }
+  ]
+}

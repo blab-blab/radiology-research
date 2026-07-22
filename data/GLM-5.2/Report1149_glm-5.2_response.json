@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding. The calcified granulomas are mentioned in the Findings but are not reflected in the Impression.",
+      "evidence": "Findings: \"Several calcified granulomas in bilateral hilar regions.\" vs Impression: \"1. No acute cardiopulmonary abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the overall clinical takeaway is recoverable, the Impression's general statement does not explicitly account for the abnormal finding described in the Findings, creating a minor disconnect between the two sections.",
+      "evidence": "Findings mention \"calcified granulomas\" but the Impression only states \"No acute cardiopulmonary abnormality.\""
+    }
+  ]
+}

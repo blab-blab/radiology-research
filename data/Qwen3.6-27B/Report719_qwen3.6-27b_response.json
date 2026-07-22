@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning no anatomical structures were described or evaluated. The Impression asserts normality for the heart and lungs without any supporting descriptive evidence in the Findings, failing to address whether other structures (mediastinum, pleura, bones) were even visualized.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression claims specific normal findings ('Heart size normal and lungs are clear') which are completely unsupported by the Findings section, as the Findings section contains no data.",
+      "evidence": "Findings: nan ... Impression: Heart size normal and lungs are clear."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report provides a definitive conclusion of normality without any underlying findings to justify it. This is clinically dangerous as it implies a complete evaluation was performed when none is documented, potentially masking significant pathology that was not described.",
+      "evidence": "Impression: Heart size normal and lungs are clear."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report exhibits false certainty. It states definitive normal findings despite having no recorded observations to base them on.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

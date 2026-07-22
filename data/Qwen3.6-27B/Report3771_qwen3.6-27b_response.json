@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the report lacks the detailed descriptive evidence required to support the Impression. A complete radiology report must contain both findings and an impression; the absence of findings makes it impossible to verify if all clinically significant details were captured or if the impression is supported by specific observations.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression uses fragmented, telegraphic phrasing ('Left knee.', 'Chest.') rather than standard complete sentences or clear structural markers. While brief, the abrupt sentence fragments reduce readability and professional tone compared to standard radiology reporting conventions.",
+      "evidence": "Impression: Left knee. Moderately severe medial joint space narrowing and spurring. Chest. Heart size normal. Lungs clear."
+    }
+  ]
+}

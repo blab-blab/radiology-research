@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits clinically significant secondary findings present in the Findings section. Specifically, it fails to mention the 'limited right base stringy density compatible with atelectasis' and the 'dextroscoliosis'. While routine negatives are correctly condensed, positive findings like atelectasis (which may indicate underlying pathology or post-procedural change) and structural spine abnormalities should be reflected in the summary if they are distinct from the primary diagnosis.",
+      "evidence": "Findings: 'Limited right base stringy density compatible with atelectasis. Dextroscoliosis of the thoracic spine.' Impression: 'Recurrent moderate sized left pleural effusion.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor wording inconsistency regarding the nature of the effusion. The Findings explicitly state 'recurrence', implying a known history, while the Impression states 'Recurrent'. While semantically similar, the Impression should ideally mirror the specific clinical context provided in the findings (e.g., confirming it is indeed a recurrence vs new onset) or simply state the finding. More importantly, the omission of other positive findings creates an inconsistency between the detailed observations and the summarized conclusion.",
+      "evidence": "Findings: 'There is a recurrence moderate-sized left pleural effusion.' Impression: 'Recurrent moderate sized left pleural effusion.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a 'moderate-sized' pleural effusion and notes it is a 'recurrence'. This is a significant abnormal finding that typically warrants clinical correlation, consideration for thoracentesis (if symptomatic or diagnostic uncertainty exists), or comparison with prior imaging to assess progression. The Impression provides no recommendation, follow-up suggestion, or call for clinical correlation, leaving the clinician without guidance on how to manage this moderate-sized fluid collection.",
+      "evidence": "Impression: 'Recurrent moderate sized left pleural effusion.' (No recommendation provided)"
+    }
+  ]
+}

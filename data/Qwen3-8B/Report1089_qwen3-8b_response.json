@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of a tortuous descending thoracic aorta, which is a clinically relevant anatomical abnormality that may have implications for patient management.",
+      "evidence": "Findings: 'The descending thoracic aorta is tortuous.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the tortuous aorta or central venous catheter, which are both potentially significant findings that may require further evaluation.",
+      "evidence": "Impression: 'No evidence of active disease.'"
+    }
+  ]
+}

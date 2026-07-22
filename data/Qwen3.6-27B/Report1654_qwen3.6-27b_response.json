@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of aortic tortuosity/atherosclerosis. While this is often an incidental chronic finding, it is explicitly stated in the Findings as 'compatible with atherosclerosis'. A score of 4 requires every clinically significant or actionable finding to be reflected; omitting a specific vascular abnormality mentioned in the findings drops the precision slightly, though it does not miss an acute emergency.",
+      "evidence": "Findings: 'There is tortuosity of the aorta, compatible with atherosclerosis.' Impression: Does not mention aorta."
+    }
+  ]
+}

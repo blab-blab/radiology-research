@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'mild bilateral posterior sulcus blunting' which is a clinically relevant finding that may be associated with pulmonary edema or other cardiopulmonary conditions.",
+      "evidence": "Findings: 'Mild bilateral posterior sulcus blunting, interstitial and alveolar opacities greatest in the central lungs and bases with indistinct vascular margination.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing is slightly wordy and could be more concise without losing clarity, particularly in the description of the pulmonary opacities.",
+      "evidence": "Impression: 'Abnormal pulmonary opacities most suggestive of pulmonary edema, primary differential diagnosis includes infection and aspiration, clinical correlation recommended'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for 'clinical correlation' is appropriate, but the report lacks specificity in the next steps, such as whether further imaging or specific tests are needed.",
+      "evidence": "Impression: 'clinical correlation recommended'"
+    }
+  ]
+}

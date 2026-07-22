@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the clinically relevant finding of 'narrowed severe mediastinal contours' and 'been sternotomy noted' from the Findings.",
+      "evidence": "Findings: 'Moderate cardiomegaly with narrowed severe mediastinal contours. Been sternotomy noted. No pneumothorax. no large pleural effusions. No focal lung consolidation.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'been sternotomy noted' is awkwardly phrased and lacks clarity.",
+      "evidence": "'Been sternotomy noted'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression mentions 'no acute cardiopulmonary abnormalities' but does not clearly address the 'narrowed severe mediastinal contours' which may be clinically significant.",
+      "evidence": "Findings: 'Moderate cardiomegaly with narrowed severe mediastinal contours...'; Impression: 'No acute cardiopulmonary abnormalities.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression does not provide any actionable next steps for the finding of 'moderate cardiomegaly' or 'narrowed mediastinal contours', which may require further evaluation.",
+      "evidence": "Impression: '1. No acute cardiopulmonary abnormalities. 2. Moderate cardiomegaly without significant pulmonary edema.'"
+    }
+  ]
+}

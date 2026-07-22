@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states the nodular density is in the left upper lobe, but the Findings explicitly localize it to the right upper lobe. This is a significant laterality contradiction.",
+      "evidence": "Findings: \"Vague nodular density right upper lobe\" vs Impression: \"Vague left upper lobe nodular density\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "For an indeterminate nodular density, a generic recommendation for 'further imaging' is non-specific where a more concrete recommendation (e.g., dedicated chest CT) would be clinically appropriate and achievable.",
+      "evidence": "Further imaging may be helpful."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'as described above' is slightly wordy and unnecessary, though it does not risk clinical misreading.",
+      "evidence": "Vague left upper lobe nodular density as described above."
+    }
+  ]
+}

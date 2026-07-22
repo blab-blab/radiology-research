@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings. The dense right lower lobe nodule is not mentioned in the Impression.",
+      "evidence": "Dense nodule in the right lower lobe suggests a previous granulomatous process."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states 'no acute pulmonary findings', which broadly covers the lack of acute disease but fails to acknowledge the chronic/indeterminate pulmonary nodule specifically mentioned in the Findings, creating a slight disconnect in the overall clinical takeaway.",
+      "evidence": "Findings: Dense nodule in the right lower lobe... Impression: no acute pulmonary findings"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding (no pneumothorax or pleural effusion) that is explicitly mentioned in the Findings, and does not address the potential for pneumonia as a differential, which is a key clinical implication.",
+      "evidence": "Findings: 'There are are streaky retrocardiac left lower lobe opacities, in the correct clinical setting this could represent a pneumonia. There is no pneumothorax or pleural effusion. The cardiac silhouette is within normal limits.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'in the correct clinical setting this could represent a pneumonia' is unnecessarily wordy and introduces ambiguity, which could confuse the clinical interpretation.",
+      "evidence": "Impression: 'Streaky left retrocardiac airspace opacities, in the correct clinical setting this could represent a pneumonia.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for a potentially significant finding (streaky opacities possibly representing pneumonia), which is a critical omission for actionable care.",
+      "evidence": "Impression: 'Streaky left retrocardiac airspace opacities, in the correct clinical setting this could represent a pneumonia.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The use of 'in the correct clinical setting this could represent a pneumonia' introduces uncertainty in a way that is not fully calibrated. The phrase 'could represent' is vague and could be interpreted as either a strong or weak suggestion, depending on context.",
+      "evidence": "Impression: 'Streaky left retrocardiac airspace opacities, in the correct clinical setting this could represent a pneumonia.'"
+    }
+  ]
+}

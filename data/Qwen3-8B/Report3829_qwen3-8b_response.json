@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'decreased left basilar airspace disease' which is explicitly mentioned in the Findings section, and instead refers to it as 'improved left basilar atelectasis or infiltrate' which is slightly less precise and may imply a different clinical context.",
+      "evidence": "Findings: 'Decreased left basilar airspace disease. No visible pleural effusion or pneumothorax.' Impression: 'Improved left basilar atelectasis or infiltrate.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrasing 'improved left basilar atelectasis or infiltrate' is slightly wordy and could be more concise, though it is still understandable.",
+      "evidence": "Impression: 'Improved left basilar atelectasis or infiltrate.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a stable finding, which is appropriate, but the absence of any mention of the stable cardiomegaly or pulmonary vasculature may be seen as missing an opportunity for actionable language, especially if these findings are clinically relevant.",
+      "evidence": "Impression: 'Stable moderate cardiomegaly with prominent central pulmonary vasculature. 2. Improved left basilar atelectasis or infiltrate.'"
+    }
+  ]
+}

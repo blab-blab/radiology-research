@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of sequelae of old granulomatous disease, which is a clinically relevant secondary finding that should be carried forward.",
+      "evidence": "Findings: 'Sequelae of old granulomatous disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The finding of airspace disease and a pleural effusion lacks any recommendation for clinical correlation or follow-up imaging, which is warranted for an abnormal, actionable finding.",
+      "evidence": "Impression: '2. Small left pleural effusion with associated airspace disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Findings section uses slightly awkward phrasing ('consistent with') for what appears to be a definitive finding of effusion and airspace disease, though the Impression correctly states it without hedging.",
+      "evidence": "Findings: 'blunting of the left costophrenic consistent with a small left pleural effusion and associated airspace disease.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains a minor grammatical omission, missing the word 'angle' after 'costophrenic'.",
+      "evidence": "Findings: 'blunting of the left costophrenic consistent with...'"
+    }
+  ]
+}

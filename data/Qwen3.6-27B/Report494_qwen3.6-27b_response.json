@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Impression section contains significant non-clinical boilerplate text and grammatical errors that render it confusing and unprofessional. The sentence structure is broken, making the clinical summary difficult to parse.",
+      "evidence": "\"Otherwise unremarkable. for the opportunity to assist in the care of your patient. If there are any questions about this examination please., certified radiologist, at.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies an indeterminate finding (atelectasis vs scarring) but provides no recommendation for clinical correlation or follow-up imaging to distinguish between the two, which is standard practice for equivocal basilar opacities.",
+      "evidence": "\"opacities left lung base may represent atelectasis versus scarring... Impression: Atelectasis versus scar left lung base.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "While the clinical content aligns, the inclusion of broken administrative text in the Impression creates a structural inconsistency where the 'Impression' is not purely a summary of findings but includes unrelated noise.",
+      "evidence": "\"Otherwise unremarkable. for the opportunity to assist...\""
+    }
+  ]
+}

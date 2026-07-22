@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically significant finding from the Findings, which are not provided. The absence of Findings makes it impossible to assess whether the Impression is complete.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily verbose and repetitive, with redundant phrasing that could slow clinical interpretation.",
+      "evidence": "1. Low lung volumes 2. Lungs appear clear 3. Heart and pulmonary are normal 4. Pleural spaces are clear"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No actionable recommendation is provided for any abnormal or uncertain findings, despite the report being devoid of Findings. This is appropriate for a normal study, but the lack of Findings makes the report incomplete.",
+      "evidence": "Impression: 1. Low lung volumes 2. Lungs appear clear 3. Heart and pulmonary are normal 4. Pleural spaces are clear"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The report lacks Findings, making it impossible to determine whether the Impression is complete or whether any clinically significant findings are omitted.",
+      "evidence": "Findings: nan"
+    }
+  ]
+}

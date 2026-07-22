@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the blunting of the right costophrenic angle which may be due to scarring or pleural thickening.",
+      "evidence": "There is blunting of the right costophrenic which appears unchanged from prior examination and may be secondary to scarring or pleural thickening of the right lung base."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise without losing clarity.",
+      "evidence": "The cardiomediastinal silhouette is normal in size and unchanged from prior examinations with sternotomy and surgical clips overlying."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks specific recommendations for the blunting of the right costophrenic angle, which may be a secondary finding requiring further evaluation.",
+      "evidence": "There is blunting of the right costophrenic which appears unchanged from prior examination and may be secondary to scarring or pleural thickening of the right lung base."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits several clinically relevant findings from the Findings section, including the calcified granuloma, neurostimulator, and degenerative changes in the thoracic spine.",
+      "evidence": "Findings: 'Calcified granuloma seen bilaterally. Normal heart size. Elevated right hemidiaphragm, with a nodular soft tissue contour, containing liver. Degenerative changes demonstrated within the visualized thoracic spine. There is neurostimulator, overlying the mid and lower thoracic spine.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is somewhat wordy and could be more concise, particularly in the description of the elevated right hemidiaphragm.",
+      "evidence": "Impression: 'Elevation of the right diaphragm, containing liver.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to provide any actionable recommendations for the calcified granuloma, neurostimulator, or degenerative changes, which are clinically relevant findings.",
+      "evidence": "Impression: '1. No acute cardiopulmonary abnormality. 2. Elevation of the right diaphragm, containing liver.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The neurostimulator is mentioned in the Findings but not addressed in the Impression, which is a clinically relevant detail.",
+      "evidence": "Findings: 'There is neurostimulator, overlying the mid and lower thoracic spine.'"
+    },
+    {
+      "aspect": "structure_completeness",
+      "problem": "The degenerative changes in the thoracic spine are mentioned in the Findings but not reflected in the Impression, which is a clinically relevant finding.",
+      "evidence": "Findings: 'Degenerative changes demonstrated within the visualized thoracic spine.'"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the secondary, but clinically relevant, skeletal findings mentioned in the Findings. While 'No acute cardiopulmonary abnormality' is an appropriate summary for the lungs and heart, the degenerative changes and cervical fusion hardware are ignored entirely in the Impression.",
+      "evidence": "Findings: 'Cervical fusion. Degenerative changes of the spine and the acromioclavicular joints.' vs Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

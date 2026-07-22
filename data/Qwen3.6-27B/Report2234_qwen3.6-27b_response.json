@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning the Impression contains clinical conclusions (emphysema, scarring) that are not supported by or derived from any stated observations in the report body. The report fails to distinguish between observation and conclusion.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression asserts specific pathological findings (emphysema, biapical scarring) that are completely absent from the Findings section. There is no logical link between an empty findings section and a detailed impression.",
+      "evidence": "Findings: nan ... Impression: Emphysema. Biapical scarring..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies chronic changes (emphysema, scarring) but provides no context regarding stability compared to prior studies (other than the word 'unchanged' in the impression which lacks source data) and offers no guidance on whether these findings require further workup or are incidental. Given the lack of findings, no actionable next steps can be validated.",
+      "evidence": "Impression: ...Biapical scarring and fibrosis unchanged"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report presents definitive diagnoses ('Emphysema', 'fibrosis') without any supporting descriptive evidence in the findings. This creates false certainty because the reader cannot verify if these labels are accurate interpretations of the image data.",
+      "evidence": "Impression: Emphysema. Biapical scarring and fibrosis"
+    }
+  ]
+}

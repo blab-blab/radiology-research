@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of postsurgical changes in the left breast, which may have implications for the patient's clinical management.",
+      "evidence": "Findings: 'There are postsurgical changes of the left breast.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to address the postsurgical changes in the left breast, which may require further evaluation or follow-up, especially if the changes are abnormal or uncertain.",
+      "evidence": "Impression: 'No acute disease.'"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 3,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "Typographical error in the Findings section ('vasculaturity' instead of 'vascularity') and slightly non-standard phrasing ('edema' as a standalone noun fragment) which, while understandable, reduces professional polish.",
+      "evidence": "The pulmonary vasculaturity is increased... Mild perihilar opacities, edema."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report describes significant acute pathology (large pleural effusion, cardiomegaly, pulmonary edema/congestion) but provides no clinical correlation or recommendation for next steps. While the diagnosis is clear, standard practice for such findings often includes a suggestion for clinical correlation regarding heart failure status or consideration of thoracentesis if symptomatic, rather than leaving it entirely open-ended.",
+      "evidence": "Impression: 1. Cardiomegaly and central vascular congestion with perihilar opacities, possibly edema. 2. Large right pleural effusion."
+    }
+  ]
+}

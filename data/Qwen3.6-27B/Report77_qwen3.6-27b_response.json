@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), making it impossible to verify if the Impression addresses all clinically important findings raised in the detailed description. The report lacks the necessary structural component (Findings) to support the summary.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression contains specific clinical conclusions (stable silhouette, no pneumothorax, etc.) that are completely unsupported by the Findings section, which is empty. There is a total disconnect between the evidence provided and the conclusion drawn.",
+      "evidence": "Findings: nan ... Impression: Stable silhouette. No pneumothorax..."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Due to the missing Findings section, it is impossible to determine if appropriate next steps were recommended for any potential abnormalities that might have been present in the full study but omitted from the text. The report fails to provide a basis for clinical decision-making.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression states definitive negatives (e.g., 'No pneumothorax') without any supporting descriptive text in the Findings to justify this certainty. It is unclear if these are true negatives or simply assumed, leading to false certainty.",
+      "evidence": "Impression: No pneumothorax."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 2,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is entirely blank (labeled 'nan'), making it impossible to verify if the Impression accurately reflects the detailed observations of the study. The Findings and Impression cannot be meaningfully separated or evaluated against one another.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The phrase 'No comparison chest x-' is cut off and lacks a noun (presumably 'x-ray'), resulting in a minor typographical error and non-standard phrasing.",
+      "evidence": "No comparison chest x-."
+    }
+  ]
+}

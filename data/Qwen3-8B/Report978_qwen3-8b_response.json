@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of mild hypoinflation and blunted costophrenic angles, which are clinically relevant and suggest small bilateral pleural effusions, but the phrasing is slightly less precise than ideal.",
+      "evidence": "Findings: 'Lungs are mildly hypoinflated with blunted costophrenic suggesting small bilateral pleural effusions.' Impression: 'Small bilateral pleural effusions.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for the small bilateral pleural effusions, which may require clinical correlation or further imaging, especially given the suggestion of pleural effusions.",
+      "evidence": "Impression: 'Small bilateral pleural effusions.' No recommendation for follow-up or clinical correlation."
+    }
+  ]
+}

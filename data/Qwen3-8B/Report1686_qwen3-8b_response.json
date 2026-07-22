@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the mention of a 'calcified aorticopulmonary node' which is not reflected in the Impression.",
+      "evidence": "Findings: 'No change calcified aorticopulmonary node.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section is poorly phrased and lacks clarity, making it difficult to interpret the actual findings.",
+      "evidence": "Findings: 'The heart and lungs have in the interval. Both lungs are clear and expanded. Heart and mediastinum normal. No change calcified aorticopulmonary node.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression does not align with the Findings, as the Impression states 'No active disease' without addressing the presence of a calcified aorticopulmonary node, which may be a stable finding but is still clinically relevant.",
+      "evidence": "Findings: 'No change calcified aorticopulmonary node.' Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The Impression fails to provide any actionable language or follow-up for a potentially stable but clinically relevant finding, such as a calcified aorticopulmonary node, which may require monitoring or further clarification.",
+      "evidence": "Impression: 'No active disease.'"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The Impression uses definitive language ('No active disease') without acknowledging the presence of a calcified aorticopulmonary node, which may be a stable finding but is still worth noting in the context of follow-up.",
+      "evidence": "Impression: 'No active disease.'"
+    }
+  ]
+}

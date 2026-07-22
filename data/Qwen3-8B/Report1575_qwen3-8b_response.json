@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, which is missing entirely in the report.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The language is unnecessarily vague and lacks standard radiology phrasing, making interpretation less precise.",
+      "evidence": "Chest. Heart size is normal lungs are clear. Calcified left lung and left hilar granulomas. Left shoulder. No fractures and no dislocations. Minimal degenerative disease."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings and Impression are not clearly separated, and the report lacks standard formatting, making it difficult to distinguish between findings and impression.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "There is no recommendation or follow-up language for a clinically significant finding (calcified left lung and left hilar granulomas), which may require clinical correlation or further evaluation.",
+      "evidence": "Calcified left lung and left hilar granulomas."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report uses confident language for findings that may require further clarification, but since the findings are described as calcified and granulomas, which are typically non-urgent and non-ambiguous, the language is appropriately calibrated.",
+      "evidence": "Calcified left lung and left hilar granulomas."
+    }
+  ]
+}

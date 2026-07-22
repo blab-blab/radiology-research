@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the specific finding of 'nodular densities consistent with chronic granulomatous disease'. While this is a chronic finding, it is a distinct positive observation that differentiates this study from a completely normal one. Omitting it entirely in favor of a generic 'negative for acute disease' statement loses clinically relevant context regarding the patient's underlying lung status.",
+      "evidence": "Findings: 'Nodular densities consistent with chronic granulomatous disease.' Impression: 'Negative for acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor semantic inconsistency. The Findings explicitly identify positive abnormalities (nodular densities), whereas the Impression states the study is 'Negative' for disease. While 'negative for acute disease' is technically true, stating the overall impression is 'Negative' when positive chronic findings exist is slightly misleading and imprecise phrasing.",
+      "evidence": "Findings: 'Nodular densities...' vs Impression: 'Negative for acute cardiopulmonary disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a specific finding ('nodular densities consistent with chronic granulomatous disease') but provides no guidance on whether this represents stable chronic disease or requires comparison with prior imaging to confirm stability. For any identified pulmonary nodules or granulomatous changes, standard practice dictates recommending comparison with prior studies if available to assess for interval change. The complete absence of such a recommendation is a significant oversight.",
+      "evidence": "Findings: 'Nodular densities consistent with chronic granulomatous disease.' Impression: [No mention of comparison or follow-up]"
+    }
+  ]
+}

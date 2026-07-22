@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of a right central line tip at the superior mediastinum, which may be a critical safety concern.",
+      "evidence": "A right central line has its tip at the superior."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "No recommendation is provided for the right central line tip at the superior mediastinum, which could be a significant clinical concern.",
+      "evidence": "A right central line has its tip at the superior."
+    }
+  ]
+}

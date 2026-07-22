@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of 'Mild cardiomegaly'. While the prompt notes that routine negatives can be condensed, cardiomegaly is a positive, clinically significant finding (abnormality) rather than a routine negative. Omitting it from the summary means the reader might miss this specific abnormality if they only read the Impression.",
+      "evidence": "Findings: 'Mild cardiomegaly.' Impression: 'Chronic lung disease with no acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency in terminology. The Findings describe 'Mild cardiomegaly' (an anatomical observation), while the Impression states 'no acute cardiopulmonary abnormality'. While cardiomegaly can be chronic and non-acute, stating 'no... abnormality' when an abnormality (cardiomegaly) was just identified is slightly contradictory phrasing. It implies normalcy where a specific deviation exists.",
+      "evidence": "Findings: 'Mild cardiomegaly.' Impression: '...no acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

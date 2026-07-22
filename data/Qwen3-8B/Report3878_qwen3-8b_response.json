@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the postoperative changes of CABG and mild cardiomegaly, which are clinically significant findings from the Findings section.",
+      "evidence": "Findings: 'Postop changes of CABG with mild cardiomegaly. There is an infiltrate in the right lower lobe. Thoracic spondylosis.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The recommendation for follow-up chest x-rays is somewhat generic and lacks specificity regarding the timing or type of imaging, which could be more precisely tailored to the clinical context.",
+      "evidence": "Impression: 'Consider followup PA and lateral chest x- in 4-6 weeks to ensure resolution and exclude an underlying mass.'"
+    }
+  ]
+}

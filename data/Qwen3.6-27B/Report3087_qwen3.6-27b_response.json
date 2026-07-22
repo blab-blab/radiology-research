@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 3,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of cardiomegaly ('heart is enlarged') and compressive atelectasis. While 'No acute disease' covers the clear lungs, it fails to address the chronic but significant structural abnormalities (enlarged heart, large hernia with small bowel) which are clinically relevant for patient management and comparison.",
+      "evidence": "Findings: 'The heart is enlarged... adjacent compressive atelectasis.' Impression: 'No acute disease. Stable appearance of large hiatal hernia...'"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a contradiction between the Findings and Impression regarding the nature of the findings. The Findings describe an enlarged heart and atelectasis, which are positive findings. The Impression states 'No acute disease,' which implies a normal or non-pathologic study, ignoring the documented cardiomegaly and atelectasis. Additionally, the Findings state mediastinal contours are 'stable,' but the Impression does not mention this stability, focusing only on the hernia.",
+      "evidence": "Findings: 'The heart is enlarged... adjacent compressive atelectasis.' Impression: 'No acute disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report identifies a large hiatal hernia containing small bowel loops. This carries a risk of incarceration or strangulation. The Impression provides no recommendation for clinical correlation, surgical consultation, or specific follow-up imaging to monitor for complications, despite the potential seriousness of small bowel involvement in a large hernia.",
+      "evidence": "Findings: 'Questionable small bowel loops are also visualized inthe large hernia.' Impression: [No recommendation provided]"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "There is a typo ('inthe') and slightly imprecise terminology. The Findings say 'colon' while the Impression says 'large bowel'; while synonymous, consistency is preferred. More importantly, the phrase 'No acute disease' is vague when specific chronic abnormalities are present.",
+      "evidence": "Findings: '...visualized inthe large hernia.'"
+    }
+  ]
+}

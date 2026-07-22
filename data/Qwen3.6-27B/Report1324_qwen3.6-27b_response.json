@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 1,
+    "internal_consistency": 3,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression states 'No acute cardiopulmonary abnormality' but omits the finding of dextroscoliosis. While scoliosis is often chronic and not 'acute,' it is a structural abnormality explicitly noted in the Findings. A score of 2 is assigned because the main cardiopulmonary status is captured, but a secondary clinically relevant anatomical detail (spinal deformity) is understated/omitted from the summary, which could be relevant for clinical context or comparison.",
+      "evidence": "Findings: 'No there is an dextroscoliosis of the thoracic spine.' Impression: 'No acute cardiopulmonary abnormality.'"
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains a significant grammatical error and typo in the first sentence ('No there is an dextroscoliosis'), which makes the language ambiguous and unprofessional. It is unclear if the author meant 'There is no...' or 'There is...'. Given the rest of the report describes normal limits, it likely means scoliosis is present, but the phrasing is confusing.",
+      "evidence": "\"No there is an dextroscoliosis of the thoracic spine.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "There is a minor inconsistency between the explicit finding of scoliosis and the impression of 'no acute cardiopulmonary abnormality.' While scoliosis is not typically an acute cardiopulmonary issue, the phrasing in the findings is garbled ('No there is...'), creating ambiguity about whether the spine was normal or abnormal. If the spine was abnormal, the impression should ideally acknowledge it or clarify that the 'no acute' statement refers strictly to the lungs/heart, not the musculoskeletal system.",
+      "evidence": "Findings mention scoliosis; Impression says 'No acute cardiopulmonary abnormality' without addressing the spinal finding."
+    }
+  ]
+}

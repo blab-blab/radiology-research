@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 2,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression completely omits the 9 mm pulmonary nodule, which is a clinically significant and actionable finding that must be addressed in the summary.",
+      "evidence": "Findings: \"A 9 mm pulmonary nodule is noted partially overlying the posterior 6th right rib on the frontal view.\" Impression: \"No acute abnormality.\""
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression states there is no acute abnormality, which contradicts the presence of a 9 mm pulmonary nodule described in the Findings. While the nodule may not be 'acute', summarizing the exam as completely negative is misleading.",
+      "evidence": "Findings: \"A 9 mm pulmonary nodule is noted...\" Impression: \"No acute abnormality.\""
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "A 9 mm pulmonary nodule requires a specific follow-up recommendation (such as a dedicated chest CT) per standard guidelines, but none is provided.",
+      "evidence": "Findings: \"A 9 mm pulmonary nodule is noted partially overlying the posterior 6th right rib on the frontal view.\""
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report fails to characterize the uncertainty of the nodule (e.g., indeterminate, likely bone island vs. true pulmonary nodule) given it partially overlies a rib, and the Impression projects false certainty by implying a completely normal exam.",
+      "evidence": "A 9 mm pulmonary nodule is noted partially overlying the posterior 6th right rib on the frontal view."
+    }
+  ]
+}

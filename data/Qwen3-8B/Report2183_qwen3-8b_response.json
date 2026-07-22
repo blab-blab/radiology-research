@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the 'bibasilar and perihilar interstitial opacities' from the Findings, which may suggest interstitial lung disease or other pulmonary pathology, and does not explicitly mention the 'moderate cardiomegaly' which is a significant finding.",
+      "evidence": "Findings: 'Moderate cardiomegaly. Bibasilar and perihilar interstitial opacities. No pneumothorax. No pleural effusions.' Impression: 'Cardiomegaly and mild interstitial pulmonary edema.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks a specific recommendation for follow-up, which is needed for both cardiomegaly and interstitial opacities, especially if they are suggestive of an underlying condition such as heart failure or interstitial lung disease.",
+      "evidence": "Impression: 'Cardiomegaly and mild interstitial pulmonary edema.'"
+    }
+  ]
+}

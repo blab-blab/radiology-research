@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 2,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding from the Findings section, specifically the absence of acute osseous abnormality, which is a routine negative but could be relevant in certain clinical contexts.",
+      "evidence": "Findings: 'No evidence of acute osseous abnormality.' Impression: '1. No evidence of active cardiopulmonary disease. 2. No suspicious pulmonary nodules or masses.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report lacks any recommendation or follow-up language for a normal finding, which is appropriate, but the absence of any actionable language for a normal study may be seen as underutilization of the report's potential to guide clinical management.",
+      "evidence": "Impression: '1. No evidence of active cardiopulmonary disease. 2. No suspicious pulmonary nodules or masses.'"
+    }
+  ]
+}

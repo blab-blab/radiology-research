@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits the finding of degenerative spinal changes. While often incidental, it is a distinct positive finding in the Findings section that is not subsumed by the general summary of pulmonary/cardiac status. However, given its likely low clinical urgency compared to the pneumonia, this omission is minor rather than critical.",
+      "evidence": "Findings: 'Degenerative changes are present spine.' Impression: [Does not mention spine]"
+    }
+  ]
+}

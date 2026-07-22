@@ -1,0 +1,22 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 1,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits a clinically relevant finding of multiple scattered calcified pulmonary nodules, which are identified in the Findings as a sequela of prior granulomatous disease.",
+      "evidence": "Findings: 'Multiple scattered calcified pulmonary nodules, sequela of prior granulomatous disease.'"
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report fails to recommend any follow-up or clinical correlation for the calcified pulmonary nodules, despite their potential clinical significance as a sequela of prior granulomatous disease.",
+      "evidence": "Impression: 'No acute cardiopulmonary abnormality.'"
+    }
+  ]
+}

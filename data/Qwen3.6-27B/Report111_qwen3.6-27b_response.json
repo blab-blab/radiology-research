@@ -1,0 +1,32 @@
+{
+  "scores": {
+    "structure_completeness": 1,
+    "clarity_concision": 4,
+    "internal_consistency": 1,
+    "actionability_language": 1,
+    "uncertainty_handling": 1,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Findings section is empty ('nan'), meaning no clinical data was provided to support the Impression. The report fails to address any findings because none were documented.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Impression claims specific findings (unchanged loculated right pleural fusion, chronic interstitial lung disease) that are completely absent from the Findings section. There is no basis in the text to support these conclusions.",
+      "evidence": "Findings: nan ... Impression: Unchanged loculated right pleural fusion."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "Because the Findings are missing, it is impossible to determine if appropriate next steps were recommended for the conditions cited in the Impression. The report provides no clinical guidance based on documented evidence.",
+      "evidence": "Findings: nan"
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "The report expresses certainty about specific pathologies ('Unchanged loculated right pleural fusion') without any supporting descriptive text in the Findings section, representing false certainty based on non-existent data.",
+      "evidence": "Impression: Unchanged loculated right pleural fusion."
+    }
+  ]
+}

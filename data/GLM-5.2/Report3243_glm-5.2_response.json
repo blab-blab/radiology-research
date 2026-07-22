@@ -1,0 +1,27 @@
+{
+  "scores": {
+    "structure_completeness": 4,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 3,
+    "uncertainty_handling": 4,
+    "overall": 3
+  },
+  "issues": [
+    {
+      "aspect": "clarity_concision",
+      "problem": "The report contains multiple typographical errors and garbled phrasing that make it difficult to read smoothly.",
+      "evidence": "There are no of a large pleural effusion. ... are unremarkable. ... Compared to, there are ... Result notification Primordial."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings section redundantly states normal heart size twice, which is a minor wording inconsistency.",
+      "evidence": "Normal heart size. ... Heart is not enlarged."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "The report indicates a result notification was initiated, which is an appropriate action for a concerning finding, but the phrasing is nonsensical and lacks specific clinical follow-up recommendations (e.g., CT or lab correlation).",
+      "evidence": "Result notification Primordial."
+    }
+  ]
+}

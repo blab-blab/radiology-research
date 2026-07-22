@@ -1,0 +1,17 @@
+{
+  "scores": {
+    "structure_completeness": 3,
+    "clarity_concision": 4,
+    "internal_consistency": 4,
+    "actionability_language": 4,
+    "uncertainty_handling": 4,
+    "overall": 4
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression omits specific incidental findings mentioned in the Findings (calcified granulomas and vascular calcification). While these are often benign, they are distinct observations listed in the body. The phrase 'No evidence of acute disease' is a valid summary for negatives, but it does not explicitly account for the presence of chronic/incidental positives like granulomas or vascular calcifications, which were itemized in the findings. This represents a slight lack of precision where secondary findings are implied rather than stated outright.",
+      "evidence": "Findings: 'Calcified granuloma are noted. Vascular calcification is noted.' Impression: '3. No evidence of acute disease.'"
+    }
+  ]
+}

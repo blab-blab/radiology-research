@@ -1,0 +1,37 @@
+{
+  "scores": {
+    "structure_completeness": 2,
+    "clarity_concision": 2,
+    "internal_consistency": 3,
+    "actionability_language": 2,
+    "uncertainty_handling": 3,
+    "overall": 2
+  },
+  "issues": [
+    {
+      "aspect": "structure_completeness",
+      "problem": "The Impression is overly generic and fails to mention the right mid lung nodule, which is the primary finding discussed in the Findings section.",
+      "evidence": "Impression: Stable radiographic view of chest."
+    },
+    {
+      "aspect": "clarity_concision",
+      "problem": "The Findings section contains grammatical errors, missing words, and awkward phrasing that hinder readability. The Impression is also too vague.",
+      "evidence": "stable since a CT examination from and is benign etiology. ... Costophrenic clear. ... Visualized spine vertebrae appear normal in and alignment."
+    },
+    {
+      "aspect": "internal_consistency",
+      "problem": "The Findings state the nodule's etiology is 'not determined' but subsequently state it 'is benign etiology', which is slightly contradictory. The Impression's 'Stable radiographic view' aligns with the stability of the nodule but misses the nuance.",
+      "evidence": "etiology not determined. This is noncalcified, and is stable since a CT examination from and is benign etiology."
+    },
+    {
+      "aspect": "actionability_language",
+      "problem": "An indeterminate/benign-appearing noncalcified nodule typically warrants at least a recommendation for continued routine surveillance or clinical correlation, but none is provided.",
+      "evidence": "Right mid lung nodule stable ; etiology not determined."
+    },
+    {
+      "aspect": "uncertainty_handling",
+      "problem": "There is a slight miscalibration in uncertainty, as the report states the etiology is 'not determined' but then asserts it 'is benign etiology' without using appropriate hedging like 'likely benign'.",
+      "evidence": "etiology not determined. This is noncalcified, and is stable since a CT examination from and is benign etiology."
+    }
+  ]
+}
